@@ -1,6 +1,6 @@
 # Minimal control change after reward-free exploration
 
-Date: 2026-11-27. Owner: this report. Scope confirmed by the user: every reachable learned DG landmark. **Status: both native readouts are fitted and verified. The original four control-evaluation jobs are running; the smaller candidate's evaluations await those exact matched-start/control artifacts. The bounded-target design reaches every tested local goal with unchanged weights; its original six-step misses remain failures. Native all-landmark efficacy remains open.** The user requests GeoMem-style controlled simulations first and DMLab execution on NEMO. No DMLab installation was performed locally.
+Date: 2026-11-27. Owner: this report. Scope confirmed by the user: every reachable learned DG landmark. **The first completed DMLab partition rules out both the frozen PPO policy and the finite-horizon readout under the declared all-landmark criterion. The stationary original-head candidate remains unresolved.** The user requests GeoMem-style controlled simulations first and DMLab execution on NEMO. No DMLab installation was performed locally.
 
 ## Question and candidate
 
@@ -170,6 +170,12 @@ The [matched-sampling audit](runtime/stationary_sampling_audit.json) verifies al
 Full candidate-only evaluations reuse every original source history and requested goal. Original-actor paths are imported by immutable reference, with their provenance kept separate from new candidate paths. Unissued or missing original blocks remain missing. No discovery or original-control rollout is repeated. The source release and this experiment's results remain separate from the running finite-horizon study.
 
 The original PPO actor receives no budget-matched offline refit. Relative to that actor, additional optimization, all-goal labels, the first-hit objective, current-goal masking and acting-value selection change jointly. The native comparison tests this complete readout procedure on a frozen representation; it cannot isolate the causal effect of objective or routing alone. The paired local projected-versus-unprojected tests isolate bootstrap projection under their synthetic task conditions.
+
+## Native arrival results from sources 0–3
+
+Each controller received all 16 commands from three histories for each of four starting landmarks. Excluding 12 commands already satisfied at the start leaves 180 trials per controller. All 180 were issued and had known outcomes. The frozen PPO readout reached the requested winner in 130/180 trials (72.2%). The finite-horizon readout reached it in 62/180 (34.4%). [Completed shard summary](runtime/main_results/evaluation_sources_00/summary.json)
+
+The full panel contains 45 noninitial trials per target (15 other sources times three histories). Passing 90% requires at least 41 successes per target. PPO already missed goal 4 in 10 of 12 trials, so its best possible full-panel result for that goal is 35/45. The finite-horizon readout missed goal 8 in all 12 trials, leaving at most 33/45 for that goal. Both therefore fail the declared criterion regardless of the remaining outcomes. Full-panel rates, competing-target ordering and the stationary candidate's performance require the remaining artifacts.
 
 ## Required full-scale evidence
 
