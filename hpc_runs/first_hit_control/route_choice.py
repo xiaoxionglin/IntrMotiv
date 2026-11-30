@@ -67,7 +67,7 @@ def analyze(original, stationary):
     output = [dict(panel=panel, policy=name,goal=group,pairs=n,
                    lower=scores[k,"lo"]/n, upper=scores[k,"hi"]/n)
               for (k,metric),n in scores.items() if metric=="n" for panel,name,group in [k]]
-    return dict(sources=sources, inputs={p.name+":"+p.parent.name:digest(p) for p in (original,stationary)},
+    return dict(sources=sources, inputs={"original": digest(original), "stationary": digest(stationary)},
                 source_sha256=digest(Path(__file__)), unordered_pair_counts=dict(counts), contrasts=output)
 
 
