@@ -1,0 +1,7 @@
+# Closed-loop test of the distilled decoder
+
+Freeze the decoder and original five-action head trained to imitate the planned action table after reward-free exploration. Use the weight archive with SHA-256 8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c. On the controlled grid the student and planner must already have been tested on identical starts. The frozen native replay fit fixes the learner, training data, runtime and weights. The final-linear-layer-only model did not pass the replay screen.
+
+Execute all 16 commands at the first fresh history of starting DG 0 and DG 8, including the two initially satisfied commands. Reuse the sealed starts and the frozen native engine of the original table pilot. The agent selects the largest action score for its requested DG until that DG first wins or 256 decisions elapse. Preserve complete time-stamped poses, rotations, DG activities, winner and actions. Score paired FIRST, timing, physical field entry and unknown outcomes from all resulting packets. Compare with the pre-existing teacher and blind executions on these exact histories. The legacy PPO comparison is confined to previously evaluated histories.
+
+A positive complete matched FIRST mean on these two histories, with the original blind trajectories verified, supports assessing the student on independent histories. It establishes a pilot result only. This submission schedules exactly 32 new commands. Further student rollouts require the student's own paired outcomes.

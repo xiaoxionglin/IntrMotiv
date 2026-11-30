@@ -1,0 +1,34 @@
+{
+  "schema": "intrmotiv/distilled-c05-closed-loop-pilot/v1",
+  "frozen_without_new_closed_loop_outcomes": true,
+  "source_histories": [
+    [
+      0,
+      0
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "cohort": "fresh",
+  "commands_per_history": 16,
+  "deadline": 256,
+  "new_native_commands": 32,
+  "separate_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_distilled_native_20261130_r1",
+  "teacher_start_discovery_job": "8967780",
+  "matched_prior_comparison_job": "8967822",
+  "fit_report_sha256": "b7b5d61a4222810ac13d78f025eb44591087ad425c65abf143469a53c9c73108",
+  "weights_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+  "fixture_sha256": "71d3fb5a1e9a8ac7bd8d71cb9e66bad9ab4d60bfbec86d60da3de3641a67bd67",
+  "files_sha256": "242cd41bddb04d8aff24b8b99e8a17a6c5f17067e7f33b21c30fb6b2401e5c2e",
+  "archive_sha256": "d32aeb6a14538479ac96ea732958405bd18cf79ed31814423392ae4967c89254",
+  "local_runtime_qualification": {
+    "requested_logits_and_actions": 256,
+    "logit_tolerance": 1e-05,
+    "original_model_hash_preserved": true,
+    "student_parameters": 166405,
+    "all_cells_synthetic_blind_first": 0.0,
+    "all_cells_synthetic_direct_first": 1.0
+  }
+}
