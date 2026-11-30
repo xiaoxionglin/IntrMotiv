@@ -1,0 +1,81 @@
+{
+  "cohort": "fresh",
+  "source": 0,
+  "repeat": 0,
+  "seed": 51000,
+  "prefix": [
+    3,
+    2,
+    0
+  ],
+  "starts_sha256": "f79194bf0da307bbe5ae6195f6c58e5411382fe0a628a8cbe684f252e82b44e1",
+  "atlas_sha256": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7",
+  "table_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "actor_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+  "rows": [
+    {
+      "policy": "one_step",
+      "command": 4,
+      "decisions": 119,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "38aa1aba74fd42404ce1200d2d530bddc7797dc9807f04c773ada4c8c5b64bd9"
+    },
+    {
+      "policy": "one_step",
+      "command": 11,
+      "decisions": 6,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "dcf9ecc1e8d4556c1142bd8f52d1e076d7aec0289b7cab8a28fc890ebbb85815"
+    },
+    {
+      "policy": "planned",
+      "command": 4,
+      "decisions": 256,
+      "hit": false,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "01a577bdfa6c1195296a8e8b93de753c452f8198401d4c8a3fab7ceb07838098"
+    },
+    {
+      "policy": "planned",
+      "command": 11,
+      "decisions": 8,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "552e7ffda41c55bc8cbd0665f85f88830b9cb205e516fdc951d209d5496c000f"
+    },
+    {
+      "policy": "distilled",
+      "command": 4,
+      "decisions": 256,
+      "hit": false,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "6771a24ada2ba2cbf3e0553e4835adf6415eeb0173404ef6469b340398429a53"
+    },
+    {
+      "policy": "distilled",
+      "command": 11,
+      "decisions": 4,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "c0e6731423f58ca42c82074d73a49cef5302bdd3d383275beff0d8eacbc29f5d"
+    },
+    {
+      "policy": "blind",
+      "command": 4,
+      "decisions": 60,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "ec243cfc16b83ec90360001c561de0201c7e097027e143dcd5a4995202698256"
+    },
+    {
+      "policy": "blind",
+      "command": 11,
+      "decisions": 14,
+      "hit": true,
+      "terminal_unknown": false,
+      "packet_receipt_sha256": "90205441b7e251e12ae2e3c6f5b03fd34db05221b33a693f6cd35eb0bc23caee"
+    }
+  ]
+}
