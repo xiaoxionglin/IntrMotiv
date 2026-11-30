@@ -1,0 +1,72 @@
+{
+  "student_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+  "table_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "source_native_receipt": "5811a764eff5656497047a75c7286cac551492fd0b1c668f98d683e1f70e131b",
+  "study": "four retrospectively selected histories, single deterministic primitive",
+  "starts": [
+    {
+      "source": 4,
+      "repeat": 0,
+      "table_state": 84,
+      "teacher_action": 2,
+      "teacher_DG11": false,
+      "student_action": 2,
+      "student_DG11": false,
+      "student_logits": [
+        -0.1696980893611908,
+        0.20245309174060822,
+        0.37027987837791443,
+        -2.2673721313476562,
+        -0.400778591632843
+      ]
+    },
+    {
+      "source": 4,
+      "repeat": 1,
+      "table_state": 84,
+      "teacher_action": 2,
+      "teacher_DG11": true,
+      "student_action": 2,
+      "student_DG11": true,
+      "student_logits": [
+        -0.1643964946269989,
+        0.2152986079454422,
+        0.37847092747688293,
+        -2.223947525024414,
+        -0.3914499878883362
+      ]
+    },
+    {
+      "source": 14,
+      "repeat": 0,
+      "table_state": 244,
+      "teacher_action": 3,
+      "teacher_DG11": false,
+      "student_action": 4,
+      "student_DG11": true,
+      "student_logits": [
+        -1.234410047531128,
+        -0.22210854291915894,
+        -0.40657663345336914,
+        -0.21171393990516663,
+        0.11687898635864258
+      ]
+    },
+    {
+      "source": 14,
+      "repeat": 2,
+      "table_state": 238,
+      "teacher_action": 0,
+      "teacher_DG11": true,
+      "student_action": 3,
+      "student_DG11": true,
+      "student_logits": [
+        -0.8802938461303711,
+        -0.6758886575698853,
+        -3.952134370803833,
+        0.10087177902460098,
+        -0.218547523021698
+      ]
+    }
+  ]
+}
