@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Forward frozen project accounting calls to Slurm, fixing their bundled help flag."""
+import os
+from pathlib import Path
+import sys
+
+
+def main():
+    argv = sys.argv[1:]
+    if argv[:1] == ["-XnhP"]:
+        argv = ["-X", "--noheader", "-P", *argv[1:]]
+    this_executable = Path(__file__).resolve()
+    for directory in os.get_exec_path():
+        candidate = Path(directory) / "sacct"
+        if candidate.is_file() and os.access(candidate, os.X_OK) and candidate.resolve() != this_executable:
+            os.execv(candidate, [str(candidate), *argv])
+    sys.exit("No real Slurm sacct executable found behind the project compatibility wrapper")
+
+
+if __name__ == "__main__":
+    main()
