@@ -1,0 +1,16 @@
+{
+  "schema": "intrmotiv/full-native-student-expansion-preparation/v1",
+  "status": "Verified local release; native deployment and registration require separate Slurm receipts.",
+  "archive_sha256": "59c1a7a5c72dbdcb9491fee3959f66ef977711dab0e6be76a13bb84f04981c3b",
+  "files_listing_sha256": "5f245bf39ee94e61765977c0e97c9049f30fae02ab980ae76bd9d1d238b5652f",
+  "print_only_manifest_sha256": "c0f60e72be81ec0b7dba3f354ab9ba0d0ae590f210195207102faeb693a989d3",
+  "reviewed_local_archive": "/tmp/intrmotiv-c05-full-student-review-r1.tar",
+  "nemo_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_distilled_full_20261130_r1",
+  "preserved_inputs": ["frozen student pilot", "frozen action-table pilot", "sealed historical and fresh matched starts"],
+  "new_student_commands_after_positive_gate": 1504,
+  "reused_student_commands": 32,
+  "prospective_source_jobs": 32,
+  "prospective_scorers": 2,
+  "prerequisite_registration_jobs": 1,
+  "full_jobs_submitted_by_this_preparation": 0
+}
