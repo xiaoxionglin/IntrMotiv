@@ -29,6 +29,8 @@ For the full decoder student the paired effect difference from the teacher was â
 
 The output-layer student often agreed with the teacher on the common action while almost never reproducing both actions at a genuine command choice. The decoder student recovered part of that distinction. Its result supports a training-only modification for short-range DG steering. Sustained navigation to every reachable landmark and steering to a particular physical field remain open. The decoder student is frozen for a separate matched-start comparison with the existing table and blind control.
 
+A second estimator uses all 33,300 decision origins in the same 37 held-out episodes. It reconstructs the original donor's action probabilities at the factual input and incorporates the collector's uniform exploration probability. The estimated two-decision effect was +1.05 pp [0.56, 1.59] for the decoder student and +3.21 pp [2.54, 3.96] for the table. The blind controller scored zero. This reuses the episodes above and improves action coverage. It provides a cross-check within this donor. [Behavior-policy reconstruction and estimates](../behavior_propensity/README.md)
+
 ## Reproduction
 
 Run from the repository root with the project Python environment and the Sample Factory source checkout on the import path. Use a new output directory. Run the grid stage before the native stage. The latter requires the certified replay, its donor snapshot and the exact runtime arithmetic files referenced in the result. The directory contains final state dictionaries for both C05 students. [Training, real grid execution and replay evaluation](fit.py)
