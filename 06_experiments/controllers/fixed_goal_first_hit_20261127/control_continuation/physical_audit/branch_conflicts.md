@@ -1,26 +1,34 @@
 # Can the same landmark and destination call for different actions?
 
-Two real DMLab examples show that the ordering of candidate actions can reverse when the current DG winner and the requested DG are the same. Both examples concern reaching DG11 on the next decision. They come from retrospective action branches at exact C05 starts. A winner is a detector event. The source poses for both examples lie outside the source unit's mapped half-peak regions.
+Yes, for a one-decision arrival at DG11. Two historical DMLab resets gave the planner the same current DG4 and the same empty trace context. At one reset only turning while moving forward reached DG11. At the other, moving straight or strafing reached DG11. Testing all five actions leaves no choice that succeeds at both. A second pair with source DG14 also required different moves, and the trace distinguished those starts.
 
-| Start history | Straight forward (0) | Forward with turn −20 (3) | Forward with turn +20 (4) | Missing strafes |
-| --- | --- | --- | --- | --- |
-| DG4, seed 41000 | Silent | **DG11** | Silent | 1, 2 |
-| DG4, seed 41001 | **DG11** | Silent | DG0 | 1, 2 |
-| DG14, seed 41000 | Silent | DG0 | **DG11** | 1, 2 |
-| DG14, seed 41002 | **DG11** | **DG11** | DG9 | 1, 2 |
+| Start history | Straight forward (0) | Strafe (1) | Strafe (2) | Forward with turn −20 (3) | Forward with turn +20 (4) |
+| --- | --- | --- | --- | --- | --- |
+| DG4, seed 41000 | Silent | Silent | Silent | **DG11** | Silent |
+| DG4, seed 41001 | **DG11** | DG0 | **DG11** | Silent | DG0 |
+| DG14, seed 41000 | Silent | DG0 | DG15 | DG0 | **DG11** |
+| DG14, seed 41002 | **DG11** | **DG11** | DG14 | **DG11** | DG9 |
 
-The DG4 pair began at reset. Their recurrent states before viewing the scene were identical, neither start had a previous action, and both gave the planner exactly the same state code. Their initial camera images differed. DG4 was the only active DG in either observation, with amplitudes 34.356 and 33.186. Its identity and CA3 trace label discard that amplitude distinction. Among the recorded actions, turning forward produced DG11 at the first start while straight forward produced it at the second. The planner chooses strafe 2 at both starts. Its success there cannot be inferred from any historical command. The original actor receives a richer input that can distinguish these observations. These two histories alone cannot establish a generalizable action rule.
+The original archive supplied actions 0, 3 and 4. NEMO2 job 8969559 reconstructed each start from its saved seed and action prefix, repeated one successful action per start, then executed each missing strafe at each start. All four controls reproduced the original successor DG vector and six-dimensional pose exactly. All eight new branches yielded observed successors. [Native branch packet](../historical_branches/native_result/results.json) · [Registered intervention](../historical_branches/protocol.md)
 
-On the DG14 pair the table distinguished the starts using trace contexts DG6 and DG0. It chose action 3 at the first start, which produced DG0, and action 0 at the second, which produced DG11. A distinguishable state does not suffice if the learned action preference is inaccurate. Both the immediate and planned policies made these choices. [Frozen action choices for all starts and requests](../historical_prefix/first_actions.csv)
+## What the controller can infer
 
-## What the archive identifies
+For two equally weighted deterministic starts, let $H_i(a)$ indicate that action $a$ reaches the target on the next decision at start $i$. A policy receiving the same input at both starts can attain at most $\max_a (H_1(a)+H_2(a))/2$. A stochastic policy averages these same action scores. The disjoint successful sets measured in the DG4 pair give a ceiling of one half. With an informative cue and the right action mapping, both hits are attainable. This result concerns a single decision on these selected starts. Later observations can distinguish routes.
 
-The three prior controllers supplied 45 noninitial command paths per start. Across 48 starts these cover 163 of 240 possible first-action interventions. When two commands used the same primitive action at the same start, their measured first-step pose and DG winner agreed in every case. The independent first-event tables also reproduced every noninitial one-step winner.
+The DG4 resets shared the same recurrent state before viewing the scene, and neither had a preceding motor action. Their initial camera images differed. DG4 was the only active DG in either observation, with amplitudes 34.356 and 33.186. The existing actor receives the amplitude difference. Both the planner and the actor trained to imitate it chose strafe 2 twice, reaching DG11 on one of the two attempts. Whether the magnitude difference predicts which action works at other starts is an empirical question.
 
-For each source DG, compare each of its three pairs of start histories on each of the 15 initially absent target identities. This gives 720 start-pair–target cases, including 45 for each target. A common successful action was witnessed in two cases. The two tabled cases showed opposite preferences on observed actions, with additional actions untested. In 30 cases every primitive at one start missed that target on the first decision. The remaining 688 cases, including the two reversals, leave the existence of a common successful action unresolved. Only four cases had a witnessed one-decision hit from both histories. Longer routes can exist even when every first action misses a target.
+The DG14 starts had different trace contexts, DG6 and DG0 respectively. The immediate and planning tables chose actions 3 and 0, reaching DG11 only at the second start. The actor trained to imitate the planner chose 4 and 3 and reached DG11 in both cases. This second pair illustrates error in action choice even where the planner already has distinguishable inputs. The actor choices were evaluated on the authenticated original pre-action cores against the measured native outcomes. [Frozen actor scores](../historical_branches/student.json) · [Frozen table choices](../historical_prefix/first_actions.csv)
 
-To establish that two different actions are *necessary* for a one-decision hit, each start must admit at least one successful action, and each of the five actions must be known to fail at one start or the other. A single untried common action could change that conclusion. The prospective branch check executes both missing strafes at each of the four tabled starts, plus one recorded successful action per start to certify the replay. It can resolve this particular ambiguity without selecting a new model or consuming the fresh validation starts.
+## How often could the panel resolve the question?
 
-For two equally weighted deterministic starts with identical policy input, let $H_i(a)$ indicate that action $a$ reaches the target in one decision at start $i$. The best policy using the shared input attains $\max_a (H_1(a)+H_2(a))/2$. Randomizing produces a weighted average of the same action scores. If both starts have a hit but their successful actions are disjoint, the ceiling is one half. If any action succeeds at both, it is one. A policy with an informative cue distinguishing the two starts can reach one in either case if it learns the correct choices. This calculation concerns the first action only. Later observations can distinguish trajectories and support a longer route.
+The three historical controllers supplied 45 noninitial command paths per start, covering 163 of 240 possible first-action branches across 48 starts. The new native probes bring coverage to 171 of 240. Each source identity supplies three pairs of histories and 15 initially absent targets, giving 720 pair–target cases. The table retains every case, including those where the successful action cannot be inferred.
 
-Of the 48 historical starts, three were inside an independently mapped field of their active DG, 32 were outside its mapped fields in a surveyed bin, and 13 lay in unassessed bins. No pair started in two distinct known components of the same DG. The action reversals therefore establish dependence on the underlying history or view. Their attribution to multi-field structure remains untested by this panel. [All starts, per-target counts, action outcomes and input hashes](branch_conflicts.json) · [Scoring implementation](branch_conflicts.py)
+| One-decision question | Historical actions | With the eight new branches |
+| --- | ---: | ---: |
+| A common action was observed to reach the target at both starts | 2 | 2 |
+| Both starts can reach it, but require different actions | 0 | 2 |
+| All five actions miss at one or both starts | 30 | 110 |
+| A common successful action remains unresolved | 688 | 606 |
+| Total | 720 | 720 |
+
+The two confirmed conflicts were selected from the historical evidence. Their frequency cannot estimate aliasing prevalence. Of the 48 starting positions, three lay inside an independently mapped field of their active DG, 32 were in surveyed bins outside its mapped fields, and 13 lay in unassessed bins. All four tested positions were outside the source DG's mapped fields. No two start histories occupied distinct known components of the same DG. The experiment identifies information lost by the DG4/trace code, while a physical multi-field explanation remains open. [Historical inputs and per-target classifications](branch_conflicts.json) · [Classification rule](branch_conflicts.py)
