@@ -1,0 +1,604 @@
+{
+  "schema": "intrmotiv/prospective-dg-pilot-independent-summary/v1",
+  "scope": "Two preselected histories from seed 51000; complete data for 16 commands and 4 policies",
+  "native_own_trajectories": 128,
+  "all_native_target_rows": 2048,
+  "noninitial_per_policy": 30,
+  "initial_per_policy": 2,
+  "all_initially_absent_requests_reached_under_other_commands": 30,
+  "third_command_order_witnesses": {
+    "neither": 0,
+    "one": 16,
+    "both": 194
+  },
+  "blind": {
+    "complete": true,
+    "same_actions": true,
+    "same_pose_and_dg": true
+  },
+  "discovery_seeds": [
+    51000
+  ],
+  "pilot_starts": [
+    {
+      "source": 0,
+      "repeat": 0,
+      "prefix_length": 3
+    },
+    {
+      "source": 8,
+      "repeat": 0,
+      "prefix_length": 86
+    }
+  ],
+  "full_design": {
+    "fresh_starts": 48,
+    "other_histories_sharing_pilot_seed": 12,
+    "seed_disjoint_histories": 34,
+    "seed_disjoint_seeds": [
+      51001,
+      51002,
+      51003,
+      51004,
+      51005
+    ]
+  },
+  "score_units": "All differences in this JSON are probability units. Multiply by 100 for percentage points.",
+  "policies": {
+    "one_step": {
+      "commands": 32,
+      "noninitial_requests": 30,
+      "arrivals": 19,
+      "restricted_time_mean_decisions": 150.9,
+      "ordered_comparisons": 420,
+      "requested_goal_before_rival": 185,
+      "goal_before_rival_under_rival_command": 145,
+      "first_difference": 0.09523809523809523,
+      "first_by_source": {
+        "0": {
+          "net": 12,
+          "comparisons": 210
+        },
+        "8": {
+          "net": 28,
+          "comparisons": 210
+        }
+      },
+      "goals_by_direction": {
+        "positive": 10,
+        "zero": 2,
+        "negative": 4
+      },
+      "by_goal": {
+        "0": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 2,
+          "comparisons": 14
+        },
+        "1": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": -2,
+          "comparisons": 28
+        },
+        "2": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "3": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 5,
+          "comparisons": 28
+        },
+        "4": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 6,
+          "comparisons": 28
+        },
+        "5": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": -9,
+          "comparisons": 28
+        },
+        "6": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 5,
+          "comparisons": 28
+        },
+        "7": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 6,
+          "comparisons": 28
+        },
+        "8": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 0,
+          "comparisons": 14
+        },
+        "9": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 4,
+          "comparisons": 28
+        },
+        "10": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 3,
+          "comparisons": 28
+        },
+        "11": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 1,
+          "comparisons": 28
+        },
+        "12": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 16,
+          "comparisons": 28
+        },
+        "13": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": -2,
+          "comparisons": 28
+        },
+        "14": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": -1,
+          "comparisons": 28
+        },
+        "15": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 6,
+          "comparisons": 28
+        }
+      },
+      "requested_field_entries": 7,
+      "winner_arrivals_without_observed_field": 14,
+      "winner_trajectories_with_xy_translation": 19,
+      "unmapped_pose_samples": 1131,
+      "posed_samples": 4557,
+      "fully_observed_physical_order_comparisons": 38,
+      "field_order_difference_on_observed_samples": 0.02857142857142857,
+      "field_order_identification_bounds": [
+        -0.819047619047619,
+        0.8761904761904762
+      ]
+    },
+    "planned": {
+      "commands": 32,
+      "noninitial_requests": 30,
+      "arrivals": 21,
+      "restricted_time_mean_decisions": 134.16666666666666,
+      "ordered_comparisons": 420,
+      "requested_goal_before_rival": 181,
+      "goal_before_rival_under_rival_command": 171,
+      "first_difference": 0.023809523809523808,
+      "first_by_source": {
+        "0": {
+          "net": -10,
+          "comparisons": 210
+        },
+        "8": {
+          "net": 20,
+          "comparisons": 210
+        }
+      },
+      "goals_by_direction": {
+        "positive": 8,
+        "zero": 2,
+        "negative": 6
+      },
+      "by_goal": {
+        "0": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 3,
+          "comparisons": 14
+        },
+        "1": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 10,
+          "comparisons": 28
+        },
+        "2": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": -6,
+          "comparisons": 28
+        },
+        "3": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": -7,
+          "comparisons": 28
+        },
+        "4": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": -2,
+          "comparisons": 28
+        },
+        "5": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": -10,
+          "comparisons": 28
+        },
+        "6": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 5,
+          "comparisons": 28
+        },
+        "7": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "8": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 2,
+          "comparisons": 14
+        },
+        "9": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": -3,
+          "comparisons": 28
+        },
+        "10": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 1,
+          "comparisons": 28
+        },
+        "11": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "12": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 8,
+          "comparisons": 28
+        },
+        "13": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": -4,
+          "comparisons": 28
+        },
+        "14": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 5,
+          "comparisons": 28
+        },
+        "15": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 8,
+          "comparisons": 28
+        }
+      },
+      "requested_field_entries": 6,
+      "winner_arrivals_without_observed_field": 15,
+      "winner_trajectories_with_xy_translation": 21,
+      "unmapped_pose_samples": 902,
+      "posed_samples": 4055,
+      "fully_observed_physical_order_comparisons": 122,
+      "field_order_difference_on_observed_samples": 0.01904761904761905,
+      "field_order_identification_bounds": [
+        -0.65,
+        0.6547619047619048
+      ]
+    },
+    "blind": {
+      "commands": 32,
+      "noninitial_requests": 30,
+      "arrivals": 13,
+      "restricted_time_mean_decisions": 152.63333333333333,
+      "ordered_comparisons": 420,
+      "requested_goal_before_rival": 144,
+      "goal_before_rival_under_rival_command": 144,
+      "first_difference": 0.0,
+      "first_by_source": {
+        "0": {
+          "net": 0,
+          "comparisons": 210
+        },
+        "8": {
+          "net": 0,
+          "comparisons": 210
+        }
+      },
+      "goals_by_direction": {
+        "positive": 0,
+        "zero": 16,
+        "negative": 0
+      },
+      "by_goal": {
+        "0": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 0,
+          "comparisons": 14
+        },
+        "1": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "2": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "3": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "4": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "5": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "6": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "7": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "8": {
+          "arrivals": 0,
+          "requests": 1,
+          "first_net": 0,
+          "comparisons": 14
+        },
+        "9": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "10": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "11": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "12": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "13": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "14": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "15": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        }
+      },
+      "requested_field_entries": 2,
+      "winner_arrivals_without_observed_field": 13,
+      "winner_trajectories_with_xy_translation": 13,
+      "unmapped_pose_samples": 442,
+      "posed_samples": 4609,
+      "fully_observed_physical_order_comparisons": 420,
+      "field_order_difference_on_observed_samples": 0.0,
+      "field_order_identification_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    "distilled": {
+      "commands": 32,
+      "noninitial_requests": 30,
+      "arrivals": 27,
+      "restricted_time_mean_decisions": 76.03333333333333,
+      "ordered_comparisons": 420,
+      "requested_goal_before_rival": 218,
+      "goal_before_rival_under_rival_command": 194,
+      "first_difference": 0.05714285714285714,
+      "first_by_source": {
+        "0": {
+          "net": 11,
+          "comparisons": 210
+        },
+        "8": {
+          "net": 13,
+          "comparisons": 210
+        }
+      },
+      "goals_by_direction": {
+        "positive": 9,
+        "zero": 2,
+        "negative": 5
+      },
+      "by_goal": {
+        "0": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 3,
+          "comparisons": 14
+        },
+        "1": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": -1,
+          "comparisons": 28
+        },
+        "2": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": -1,
+          "comparisons": 28
+        },
+        "3": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": -6,
+          "comparisons": 28
+        },
+        "4": {
+          "arrivals": 0,
+          "requests": 2,
+          "first_net": -3,
+          "comparisons": 28
+        },
+        "5": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 6,
+          "comparisons": 28
+        },
+        "6": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 4,
+          "comparisons": 28
+        },
+        "7": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": -2,
+          "comparisons": 28
+        },
+        "8": {
+          "arrivals": 1,
+          "requests": 1,
+          "first_net": 1,
+          "comparisons": 14
+        },
+        "9": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 4,
+          "comparisons": 28
+        },
+        "10": {
+          "arrivals": 1,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        },
+        "11": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 3,
+          "comparisons": 28
+        },
+        "12": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 4,
+          "comparisons": 28
+        },
+        "13": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 4,
+          "comparisons": 28
+        },
+        "14": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 8,
+          "comparisons": 28
+        },
+        "15": {
+          "arrivals": 2,
+          "requests": 2,
+          "first_net": 0,
+          "comparisons": 28
+        }
+      },
+      "requested_field_entries": 6,
+      "winner_arrivals_without_observed_field": 21,
+      "winner_trajectories_with_xy_translation": 27,
+      "unmapped_pose_samples": 491,
+      "posed_samples": 2311,
+      "fully_observed_physical_order_comparisons": 190,
+      "field_order_difference_on_observed_samples": 0.07857142857142857,
+      "field_order_identification_bounds": [
+        -0.4785714285714286,
+        0.5738095238095238
+      ]
+    }
+  },
+  "provenance": {
+    "starts_receipt_sha256": "f79194bf0da307bbe5ae6195f6c58e5411382fe0a628a8cbe684f252e82b44e1",
+    "table_policy_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+    "student_weights_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+    "field_atlas_sha256": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7",
+    "field_audit_sha256": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc",
+    "native_scores_sha256": "25e02f289f40b37a21a190e79daf08e79833f409472ffdda6750a1f3a14503b0",
+    "student_scores_sha256": "f1ba855271e398c6ac27961d5b9bda49309b80269c89dbf3156842f283e69142",
+    "table_physical_scores_sha256": "f232ceb9942f614968cb26154bc6ad2a653daaf693c9a0c77b86ebc7ff824bbd",
+    "student_physical_scores_sha256": "f1115ea0f6f596997570cd6ef5e80de6004ff6c20daece8123de044efafdaf91",
+    "student_physical_scorer_sha256": "4db094c1096a52bc0b937ae9e1a9d2461b8d38b0d57a6eed1247662cab30a7c7",
+    "table_physical_scorer_sha256": "abf80748dd1fbee701423692e35f1c28c764361c8190f4681e1b9ff47c12ec46",
+    "packet_receipts_sha256": {
+      "one_step": "a81c6ba3b7f476c2a32bedc6b8fee0a1356f0bdd229e8210142f94852e8b0f34",
+      "planned": "3836b8e25fa3e60963bcb301dc4b9dfe880e2686f02e0f1f436d31b627b878c4",
+      "blind": "096ce7d0ab342c2c142b1b62c62ff0be07aae1425b64d41f7dd685543c6aceae",
+      "distilled": "c1ee95ebcff1ba43cdbf13cb5c48fab4b28ebeecf9a1627296c55946ace27b1b"
+    }
+  }
+}
