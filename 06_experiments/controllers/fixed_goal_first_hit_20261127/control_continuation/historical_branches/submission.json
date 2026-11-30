@@ -1,0 +1,21 @@
+{
+  "job_id": "8969559",
+  "utc": "2026-11-30T16:30:25.447880+00:00",
+  "archive_sha256": "497a833e047adfc314b7797abe69bdf74ebaaa7e6038a08dd6c034b633dbcd74",
+  "files_sha256": "30a1ed80fb205d1fae2192b137e225c1caa8a5c811c116a35dd186cf3e7e4561",
+  "verified_remote_tests": 3,
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=cpu",
+    "--ntasks=1",
+    "--cpus-per-task=2",
+    "--mem=12G",
+    "--time=00:45:00",
+    "--job-name=dg11_primitive_history",
+    "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/historical_dg11_primitive_20261130_r1",
+    "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/historical_dg11_primitive_20261130_r1/slurm/%j.out",
+    "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/historical_dg11_primitive_20261130_r1/slurm/%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/historical_dg11_primitive_20261130_r1/run.sh"
+  ]
+}
