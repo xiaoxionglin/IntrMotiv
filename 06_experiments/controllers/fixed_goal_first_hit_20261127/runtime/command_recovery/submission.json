@@ -1,0 +1,46 @@
+{
+  "schema": "intrmotiv/command-recovery-launch/v1",
+  "plan_sha256": "4752fac98c9dd96fb3277e0aa0615a8d8658bc55858af663f07f4b6d04ec43f2",
+  "accounting": "8963433|COMPLETED|0:0|01:33:25\n8963434|FAILED|134:0|01:33:42\n8963435|FAILED|134:0|01:33:28\n",
+  "free_bytes": 1345333657600,
+  "phases": [
+    "discover",
+    "commands"
+  ],
+  "dependency": "commands after successful discovery",
+  "qualified_check": "Focused adapter tests run on the compute node before discovery",
+  "data": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/work",
+  "outputs": {
+    "13": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13",
+    "14": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14"
+  },
+  "jobs": [
+    {
+      "phase": "discover",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/discover.sbatch"
+      ],
+      "returncode": 0,
+      "stdout": "8963684\n",
+      "stderr": "",
+      "utc": "2026-11-30T02:26:46.903000+00:00",
+      "job_id": "8963684"
+    },
+    {
+      "phase": "commands",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8963684",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/commands.sbatch"
+      ],
+      "returncode": 0,
+      "stdout": "8963685\n",
+      "stderr": "",
+      "utc": "2026-11-30T02:26:46.916265+00:00",
+      "job_id": "8963685"
+    }
+  ]
+}

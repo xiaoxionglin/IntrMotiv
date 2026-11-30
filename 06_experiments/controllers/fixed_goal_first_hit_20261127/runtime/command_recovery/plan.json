@@ -1,0 +1,63 @@
+{
+  "schema": "intrmotiv/atomic-native-command-recovery/v1",
+  "sources": [
+    13,
+    14
+  ],
+  "failed_jobs": {
+    "13": "8963434",
+    "14": "8963435"
+  },
+  "reference_job": "8963433",
+  "reference": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s12",
+  "reference_sha256": "f81c758ac33470efdaade0f4acf554a73ca12e97c430aa8807b7e0200ac6dcdd",
+  "original_release_bundle_sha256": "bc3ed3bda201fdcd107f8668f22d7dd15843a72be634f4be7ff0157c8271375f",
+  "diagnostic_sha256": "04006e3241fc4a06976c8a422e13b9b544c15b472239fa9c0064a166cfbdb6fa",
+  "release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14",
+  "work": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/work",
+  "logs": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/process_logs",
+  "outputs": {
+    "13": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13",
+    "14": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14"
+  },
+  "native_source": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3",
+  "analysis_source": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130",
+  "runtime_paths": [
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/runtime/torch_cuda_2_9_1",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/runtime/controller_terminal_binding_v1"
+  ],
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99",
+  "horizon": 256,
+  "repeats": 3,
+  "commands": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "group_size": 8,
+  "parallel_processes": 4,
+  "test_file": "test_adapter.py",
+  "local_files": {
+    "adapter.py": "13f53fc9e6c853e860825cd2a33cebfa30b67db024bdc269da515fcd092d387b",
+    "test_adapter.py": "86b9ebe46eade088ee5ab0b101b5df05371b8e99b5aec6ee1ff9ca033ab2ea89",
+    "run_batch.py": "32d255afaaa4c6e76430504b11ad3cd2d5488abdaefc0dc75753050cb53839eb",
+    "submit.py": "8587de75c5b7488a4b1d19c8c3e18d8a9577114b7b21fb152d49e48e0da5eeaa"
+  },
+  "scripts_sha256": {
+    "discover.sbatch": "4d5800e7716552a7b74eb1c6a1a88eba2c197bc0ed471479938376e59df6c1ef",
+    "commands.sbatch": "c767ed56c602a59535328784326e6f064d9f41b7929c82e21365a22e958ab56d"
+  }
+}
