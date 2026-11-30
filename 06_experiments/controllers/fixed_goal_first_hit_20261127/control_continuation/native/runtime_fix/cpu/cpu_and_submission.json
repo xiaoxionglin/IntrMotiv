@@ -1,0 +1,391 @@
+{
+  "schema": "intrmotiv/native-cpu-prefix-recovery/v1",
+  "release": "native_prefix_isa_20261130_r1",
+  "probe_inputs": {
+    "original_source": 0,
+    "fresh_source": 14,
+    "repeat": 0
+  },
+  "exact_checks": {
+    "milan": {
+      "family": "milan",
+      "job": "8969670",
+      "node": "n3103",
+      "torch": "2.9.1+cu128",
+      "cpu_capability": "AVX2",
+      "starts_sha256": "a17dd1623d05c49510acbfcd934f6a2a8b50d3add172a15e6bfe1724f6960a35",
+      "cases": [
+        {
+          "cohort": "original",
+          "source": 0,
+          "repeat": 0,
+          "seed": 41000,
+          "decisions": 12,
+          "fields": {
+            "INSTR": {
+              "elements": 1,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+              "observed_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+            },
+            "__position": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e",
+              "observed_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e"
+            },
+            "__rotation": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947",
+              "observed_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947"
+            },
+            "__state": {
+              "elements": 1164,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "e9701e3ecd690dbc40c12e224e967790efd2199d7f91a88b850e7cdaf1705bcf",
+              "observed_sha256": "e9701e3ecd690dbc40c12e224e967790efd2199d7f91a88b850e7cdaf1705bcf"
+            },
+            "obs": {
+              "elements": 27648,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "d1870501fcd6763ed6ed51ed248d3050c479edd6ee0dbe8bafa40e61924cd731",
+              "observed_sha256": "d1870501fcd6763ed6ed51ed248d3050c479edd6ee0dbe8bafa40e61924cd731"
+            },
+            "pos": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e",
+              "observed_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e"
+            },
+            "rot": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947",
+              "observed_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947"
+            }
+          },
+          "exact": true
+        },
+        {
+          "cohort": "fresh",
+          "source": 14,
+          "repeat": 0,
+          "seed": 51000,
+          "decisions": 8,
+          "fields": {
+            "INSTR": {
+              "elements": 1,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+              "observed_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+            },
+            "__position": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb",
+              "observed_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb"
+            },
+            "__rotation": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9",
+              "observed_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9"
+            },
+            "__state": {
+              "elements": 1164,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "55c219fd2d7869a05e44515ab499dbce8e40590eb1f1a8c4f251f6537be32f4e",
+              "observed_sha256": "55c219fd2d7869a05e44515ab499dbce8e40590eb1f1a8c4f251f6537be32f4e"
+            },
+            "obs": {
+              "elements": 27648,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "b904d8e34b11933c6085e0a2f2d605e809c44960ac36ff791c00d1c2e09dd489",
+              "observed_sha256": "b904d8e34b11933c6085e0a2f2d605e809c44960ac36ff791c00d1c2e09dd489"
+            },
+            "pos": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb",
+              "observed_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb"
+            },
+            "rot": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9",
+              "observed_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9"
+            }
+          },
+          "exact": true
+        }
+      ]
+    },
+    "genoa": {
+      "family": "genoa",
+      "job": "8969671",
+      "node": "n4105",
+      "torch": "2.9.1+cu128",
+      "cpu_capability": "AVX512",
+      "starts_sha256": "a17dd1623d05c49510acbfcd934f6a2a8b50d3add172a15e6bfe1724f6960a35",
+      "cases": [
+        {
+          "cohort": "original",
+          "source": 0,
+          "repeat": 0,
+          "seed": 41000,
+          "decisions": 12,
+          "fields": {
+            "INSTR": {
+              "elements": 1,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+              "observed_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+            },
+            "__position": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e",
+              "observed_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e"
+            },
+            "__rotation": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947",
+              "observed_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947"
+            },
+            "__state": {
+              "elements": 1164,
+              "different": 16,
+              "max_absolute": 3.814697265625e-06,
+              "expected_sha256": "e9701e3ecd690dbc40c12e224e967790efd2199d7f91a88b850e7cdaf1705bcf",
+              "observed_sha256": "f98e9df7f96831ef58aad9a98159d8eb0377d3722daa419e857213ff856ed6d6"
+            },
+            "obs": {
+              "elements": 27648,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "d1870501fcd6763ed6ed51ed248d3050c479edd6ee0dbe8bafa40e61924cd731",
+              "observed_sha256": "d1870501fcd6763ed6ed51ed248d3050c479edd6ee0dbe8bafa40e61924cd731"
+            },
+            "pos": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e",
+              "observed_sha256": "0b6f67c4fc9ad315fe8a61578cecd7035add47c08ce9a226e5c22a89b710896e"
+            },
+            "rot": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947",
+              "observed_sha256": "dce20467e0c3c39e2da5ee78a84502fb0610bd96a0c2e84d25665e0f7050e947"
+            }
+          },
+          "exact": false
+        },
+        {
+          "cohort": "fresh",
+          "source": 14,
+          "repeat": 0,
+          "seed": 51000,
+          "decisions": 8,
+          "fields": {
+            "INSTR": {
+              "elements": 1,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+              "observed_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+            },
+            "__position": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb",
+              "observed_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb"
+            },
+            "__rotation": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9",
+              "observed_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9"
+            },
+            "__state": {
+              "elements": 1164,
+              "different": 17,
+              "max_absolute": 1.9073486328125e-06,
+              "expected_sha256": "55c219fd2d7869a05e44515ab499dbce8e40590eb1f1a8c4f251f6537be32f4e",
+              "observed_sha256": "2dbf28bbfd2d5de7ff8c3b247443dcbca8d718183e47a6bd61b8f6a6764d037e"
+            },
+            "obs": {
+              "elements": 27648,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "b904d8e34b11933c6085e0a2f2d605e809c44960ac36ff791c00d1c2e09dd489",
+              "observed_sha256": "b904d8e34b11933c6085e0a2f2d605e809c44960ac36ff791c00d1c2e09dd489"
+            },
+            "pos": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb",
+              "observed_sha256": "577af9bd51bd5350e353b1b1d2116047e5e3b234714541ef24991ad783c68bbb"
+            },
+            "rot": {
+              "elements": 3,
+              "different": 0,
+              "max_absolute": 0.0,
+              "expected_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9",
+              "observed_sha256": "930864b04b2e6ecbe016570c4eb48c246927625f5d7f849ff095132b7cdb20f9"
+            }
+          },
+          "exact": false
+        }
+      ]
+    }
+  },
+  "unchanged_scientific_inputs": "All native weights, policy tables, sealed starts, source programs, RNG schedules, horizon and exact replay signature fields.",
+  "jobs": {
+    "paths_student_fresh": {
+      "job": "8969694",
+      "scoring_job": "8969693"
+    },
+    "paths_student_original": {
+      "job": "8969699",
+      "scoring_job": "8969698"
+    },
+    "paths_table_fresh": {
+      "job": "8969691",
+      "scoring_job": "8969690"
+    },
+    "paths_table_original": {
+      "job": "8969696",
+      "scoring_job": "8969695"
+    },
+    "physical_seed_disjoint": {
+      "job": "8969701"
+    },
+    "score_physical_fresh": {
+      "job": "8969692",
+      "replaces": "8969630"
+    },
+    "score_physical_original": {
+      "job": "8969697",
+      "replaces": "8969631"
+    },
+    "score_student_fresh": {
+      "job": "8969693",
+      "replaces": "8969669"
+    },
+    "score_student_original": {
+      "job": "8969698",
+      "replaces": "8969652"
+    },
+    "score_table_fresh": {
+      "job": "8969690",
+      "replaces": "8969628"
+    },
+    "score_table_original": {
+      "job": "8969695",
+      "replaces": "8969629"
+    },
+    "student_fresh_12": {
+      "job": "8969683",
+      "replaces": "8969665",
+      "failed_node": "n4118",
+      "retained_sealed_commands": 0
+    },
+    "student_fresh_13": {
+      "job": "8969684",
+      "replaces": "8969666",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "student_fresh_14": {
+      "job": "8969685",
+      "replaces": "8969667",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "student_fresh_15": {
+      "job": "8969686",
+      "replaces": "8969668",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "student_original_3": {
+      "job": "8969687",
+      "replaces": "8969639",
+      "failed_node": "n4118",
+      "retained_sealed_commands": 0
+    },
+    "table_fresh_12": {
+      "job": "8969675",
+      "replaces": "8969608",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "table_fresh_13": {
+      "job": "8969676",
+      "replaces": "8969609",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "table_fresh_14": {
+      "job": "8969677",
+      "replaces": "8969610",
+      "failed_node": "n4127",
+      "retained_sealed_commands": 0
+    },
+    "table_fresh_15": {
+      "job": "8969678",
+      "replaces": "8969611",
+      "failed_node": "n4204",
+      "retained_sealed_commands": 0
+    },
+    "table_original_0": {
+      "job": "8969679",
+      "replaces": "8969612",
+      "failed_node": "n4520",
+      "retained_sealed_commands": 18
+    },
+    "table_original_1": {
+      "job": "8969680",
+      "replaces": "8969613",
+      "failed_node": "n4602",
+      "retained_sealed_commands": 16
+    },
+    "table_original_2": {
+      "job": "8969681",
+      "replaces": "8969614",
+      "failed_node": "n4610",
+      "retained_sealed_commands": 16
+    },
+    "table_original_3": {
+      "job": "8969682",
+      "replaces": "8969615",
+      "failed_node": "n4614",
+      "retained_sealed_commands": 0
+    }
+  }
+}
