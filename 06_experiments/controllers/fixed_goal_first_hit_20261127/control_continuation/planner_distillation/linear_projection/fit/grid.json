@@ -1,0 +1,392 @@
+{
+  "runs": [
+    {
+      "seed": 8,
+      "passed_grid_screen": true,
+      "fit": {
+        "rows": 61440,
+        "features": 128,
+        "nonconstant": 128,
+        "retained_rank": 128,
+        "relative_svd_cutoff": 1.3642420526593924e-11,
+        "retained_condition": 9.113702257689267,
+        "mean_squared_error": 0.11984236301319902,
+        "train_fold_max_abs_float64": 1.9984014443252818e-15,
+        "train_original_head_max_abs_float32": 5.264597454646136e-07,
+        "float32_vs_oracle_action_disagreements": 0,
+        "train_float32_teacher_agreement": 0.6620930989583333,
+        "original_parameter_count_changed": 516,
+        "decoder_state_sha256": "e80aeaeabf26b054739e88c9c0d80a5934be778c4c153ed014a06b507c1a5961"
+      },
+      "hits": 47,
+      "summary": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.19583333333333333,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.16666666666666666,
+        "mean_decisions_nontrivial_queries": 13.2625,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.03333333333333333,
+        "memoryless_competing_first_contrast": 0.04494047619047619,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.06666666666666667
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.19583333333333333,
+          "shuffled_goal": 0.07916666666666666,
+          "continuing_main": 0.1875,
+          "memoryless": 0.14583333333333334
+        }
+      },
+      "previous_adam_final_hits": 24,
+      "previous_adam_final_first": 0.0,
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "original_grid_replay_sha256": "29dc9116503cc3b0525ac64e6ee8d31403d46f3506602880bd5ce7e570115c70",
+      "final_state_sha256": "8d3c883a0317cf79c8f28e99c6c04d01ada86505ed9ed477ea0fd90211cc12df"
+    },
+    {
+      "seed": 99,
+      "passed_grid_screen": true,
+      "fit": {
+        "rows": 61440,
+        "features": 128,
+        "nonconstant": 128,
+        "retained_rank": 128,
+        "relative_svd_cutoff": 1.3642420526593924e-11,
+        "retained_condition": 8.691209327858648,
+        "mean_squared_error": 0.11850497064451292,
+        "train_fold_max_abs_float64": 1.6653345369377348e-15,
+        "train_original_head_max_abs_float32": 3.365884277961584e-07,
+        "float32_vs_oracle_action_disagreements": 0,
+        "train_float32_teacher_agreement": 0.6672688802083333,
+        "original_parameter_count_changed": 516,
+        "decoder_state_sha256": "9ce7b6c7fbc280d10478a8056bca13ac8e561ed3681b69458f0393de78da7b18"
+      },
+      "hits": 50,
+      "summary": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.20833333333333334,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.15,
+        "mean_decisions_nontrivial_queries": 13.375,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.043154761904761904,
+        "memoryless_competing_first_contrast": 0.048214285714285716,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.0
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.3333333333333333,
+            "shortest_success": 0.2
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.20833333333333334,
+          "shuffled_goal": 0.0625,
+          "continuing_main": 0.1625,
+          "memoryless": 0.15416666666666667
+        }
+      },
+      "previous_adam_final_hits": 37,
+      "previous_adam_final_first": 0.0035714285714285713,
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "original_grid_replay_sha256": "d7ee8492e81f2319bdd449d962ba7c13d1b8975a5b17afdffd3b37ebf9149191",
+      "final_state_sha256": "cb1cd136646bb95d069012ebf9ba261ad94bcf23f5899f5f689d71ddca84e326"
+    },
+    {
+      "seed": 123,
+      "passed_grid_screen": true,
+      "fit": {
+        "rows": 61440,
+        "features": 128,
+        "nonconstant": 128,
+        "retained_rank": 128,
+        "relative_svd_cutoff": 1.3642420526593924e-11,
+        "retained_condition": 9.636712038162393,
+        "mean_squared_error": 0.11500651171876085,
+        "train_fold_max_abs_float64": 1.1657341758564144e-15,
+        "train_original_head_max_abs_float32": 2.8481742553321254e-07,
+        "float32_vs_oracle_action_disagreements": 0,
+        "train_float32_teacher_agreement": 0.6743001302083333,
+        "original_parameter_count_changed": 516,
+        "decoder_state_sha256": "1ba3609c25a891fb554b33650a7391d325d54240adbf01dc7fb5828601c05e80"
+      },
+      "hits": 48,
+      "summary": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.2,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.15416666666666667,
+        "mean_decisions_nontrivial_queries": 13.2375,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.029166666666666667,
+        "memoryless_competing_first_contrast": 0.03125,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.2,
+          "shuffled_goal": 0.07916666666666666,
+          "continuing_main": 0.19166666666666668,
+          "memoryless": 0.12916666666666668
+        }
+      },
+      "previous_adam_final_hits": 44,
+      "previous_adam_final_first": 0.006547619047619048,
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "original_grid_replay_sha256": "e75d4c81fca3081b1a6ec5bbd428a922ed2b92e453d97571efeef1840f9ff950",
+      "final_state_sha256": "a734961e066fff1812fbbade1a2552c5982cf0d7884cb46815d1a3c9130c8e79"
+    }
+  ],
+  "passed_grid_screen": true,
+  "design_sha256": "572b386eab1daa7acc2dfeaf57e18a6ac09c8ce5806676f827f64b958d249395",
+  "source_sha256": "246d06844366d620fac4e8a40351e42887b8de9f45787b848eb06a604bdf0486",
+  "previous_grid_sha256": "2a2fbcf2ece65c397e3b1d8b3ae0b9340d6b25b65142acf99d65e18f19cd69be"
+}

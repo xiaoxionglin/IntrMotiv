@@ -1,0 +1,13 @@
+# Can a single affine action layer use the frozen decoder?
+
+Use exactly the goal-conditioned hidden vector presented to the original categorical action layer, denoted $h$. For every eligible training state and initially absent command, let $y$ be the one-hot action chosen by the frozen reward-free planner. The head solves the training-only empirical problem
+
+$$
+\min_{B,b}\;\sum_i \|h_i B+b-y_i\|_2^2.
+$$
+
+Center $H$ and $Y$ by their training means. Scale each nonconstant column of $H$ by its training standard deviation. Let $Z$ be the result. Use the float64 SVD least-squares solution $C=Z^+(Y-\bar Y)$, with numerical singular-value cutoff $\epsilon_{64}\max(n,d)\sigma_{\max}$. Drop only rank-deficient directions by this predeclared convention. Constant columns have coefficient zero. Fold the scale and centering into the native head as $B_j=C_j/s_j$, $b=\bar Y-\bar H B$. The executed action uses the original float32 affine weights, bias and argmax. Report rank, conditioning, residual, actual float32 agreement with the float64 oracle, numerical error and frozen decoder identity. Equal empirical least-squares predictions need not imply that every possible goal policy is linearly decodable. An optimal squared-error fit to hard labels need not optimize either classification or control.
+
+First test all three original GeoMem grids from matched saved initial tensors. Use the same reward-free replay, same empirical teacher, all eligible command labels, and original recurrent rollouts over 240 noninitial requests and 3,360 encounter orders per seed. Compare to the earlier 16-pass Adam final-layer and decoder-plus-layer fits and planning teacher. Proceed to the already saved native replay if, on every grid seed, actual closed-loop hits and matched ordering exceed the previous final-layer fit, with positive matched ordering. This is a local screen for an informative readout, with no universal success cutoff. No native rollout is scheduled by this experiment.
+
+If the grid screen is met, refit only the original five-action layer of the C05 donor on exactly the teacher's 13,318 randomized training rows, teaching all initially absent targets. Check the donor/runtime/replay/teacher hashes. Preserve the native preprocess, original full frozen decoder and action parameterization. Score held-out first actions and recomputed second actions, using the exact earlier two-decision estimator and episode resamples. Report paired intervals against the teacher and the earlier Adam final-only and decoder-plus-head fits, including held-out landmark effects and conditional teacher agreement on distinct choices. The previously examined held-out episodes test the estimator and local steering. New-start long-range control remains an empirical question.
