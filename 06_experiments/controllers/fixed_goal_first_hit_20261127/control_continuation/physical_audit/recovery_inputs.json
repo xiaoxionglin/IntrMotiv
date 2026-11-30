@@ -1,0 +1,13 @@
+{
+  "schema": "intrmotiv/physical-scorer-recovered-table-dependencies/v1",
+  "native_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1",
+  "native_manifest_sha256": "178e63c4daa5928cf019b56ab6c9832d6487b8d1c056259ec5aafee2e6b8b576",
+  "score_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_score_20261130_v2",
+  "score_manifest_sha256": "3322e8d00eeb26e624d06fa69e5ca9e1be02418baf80aadae9afdadb75117207",
+  "submitted_job_id": "8969018",
+  "afterok": [
+    "8969016",
+    "8969017"
+  ],
+  "input_scope": "Replacement pilot rollout dependencies and official pilot gate, as supplied by native release owner. All table, gate and physical-scoring scientific files are unchanged."
+}

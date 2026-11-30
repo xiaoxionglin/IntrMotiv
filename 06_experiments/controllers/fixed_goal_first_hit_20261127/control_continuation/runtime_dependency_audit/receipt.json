@@ -1,0 +1,19 @@
+{
+  "scope": "local Python import and frozen C05 action qualification",
+  "wheel_sha256": "69ea6e56d00977f355c0f84eba69877b6df084516c602d93a33812aa04d90a3d",
+  "numpy_version": "1.26.4",
+  "torch_version": "2.7.1",
+  "scipy_version": "1.15.2",
+  "original_test_module_passed": true,
+  "n_cores": 100000,
+  "actions_equal": {
+    "requested_immediate": 1600000,
+    "requested_planned": 1600000,
+    "command_blind": 1600000
+  },
+  "frozen_manifest_sha256": "178e63c4daa5928cf019b56ab6c9832d6487b8d1c056259ec5aafee2e6b8b576",
+  "frozen_fit_sha256": "831e0aba9cebc6e1556c13ad7f93241a410880a86b1c2caad783fab2c4dff50f",
+  "frozen_table_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "frozen_replay_sha256": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+  "verifier_sha256": "04ed31b22bc5c92170203f2efe57f2f069bec2c616ae520ef5ea014ac12266cd"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "intrmotiv/physical-scoring-recovery-stage/v1",
+  "status": "prepared_for_registration_by_native_owner",
+  "remote_acknowledgement": null,
+  "planned_remote_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_physical_20261130_r2",
+  "pilot_rollout_jobs": [
+    "8969016",
+    "8969017"
+  ],
+  "pilot_gate_job": "8969018",
+  "preserved_physical_protocol_and_code_from": "aacdd654931025e330307cb308b55dab81cbccf1e91716ebb1d3deb56daf472b",
+  "source_member_changes": [
+    "inputs.json",
+    "files.sha256"
+  ],
+  "input_receipt": "recovery_inputs.json",
+  "local_tar": "/tmp/intrmotiv-c05-physical-next-r2.tar",
+  "tar_sha256": "c10e42789883ef02beea2ca1cfea05ad7dccff4976d6de3b7b7a103b34f59a34",
+  "manifest_sha256": "bba24a7909d57519ffb1aa5eb90fc52b911c370a49fc5155a95f8352c1110022",
+  "file_sha256": {
+    "README.md": "7e65cb01a62621ad29178b7aa9b4b444fd7e05d494022871e861a5e83652b39c",
+    "after_gate.sh": "32cbe512bcec5bbcdec09b57e69025d9c75ad3c582778bbac23ee1348361f9f7",
+    "inputs.json": "47b7b2da67d578e64dffb53864e78bbff1455cc05b1b40192da373cd4e02a78c",
+    "run_nemo.sh": "509a4a4de52d5cc1e1888b464b5c21e22fa4a640f92681f0da25ddd9d5b7ba58",
+    "schedule.py": "5bd6579857def9501dd4b003c99c6da6fc5517b60c862ad75aad9b20eaff90e5",
+    "score.py": "abf80748dd1fbee701423692e35f1c28c764361c8190f4681e1b9ff47c12ec46",
+    "test_score.py": "8a63fb47350cd814515d1a77d16142a40bf3a84393b122145303279bb3b9a0a5"
+  }
+}
