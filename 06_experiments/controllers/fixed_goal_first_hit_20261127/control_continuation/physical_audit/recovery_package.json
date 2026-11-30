@@ -1,7 +1,27 @@
 {
   "schema": "intrmotiv/physical-scoring-recovery-stage/v1",
-  "status": "prepared_for_registration_by_native_owner",
-  "remote_acknowledgement": null,
+  "status": "registered_with_slurm",
+  "remote_acknowledgement": {
+    "stdout_sha256": "469a33583138beb2aa829605412d7d9aa38d9dbb5f28d9ca0f5b4ce68a63acac",
+    "native_preflight_tests_passed": 3,
+    "jobs": [
+      {
+        "stage": "pilot_fresh",
+        "job_id": "8969026",
+        "afterok": [
+          "8969016",
+          "8969017"
+        ]
+      },
+      {
+        "stage": "dispatch_full",
+        "job_id": "8969027",
+        "afterok": [
+          "8969018"
+        ]
+      }
+    ]
+  },
   "planned_remote_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_physical_20261130_r2",
   "pilot_rollout_jobs": [
     "8969016",
