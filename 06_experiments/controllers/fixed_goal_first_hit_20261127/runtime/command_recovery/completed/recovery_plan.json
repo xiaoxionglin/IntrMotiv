@@ -1,0 +1,55 @@
+{
+  "schema": "intrmotiv/command-recovery-plan/v1",
+  "sources": [
+    13,
+    14
+  ],
+  "reference": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s12",
+  "reference_sha256": "f81c758ac33470efdaade0f4acf554a73ca12e97c430aa8807b7e0200ac6dcdd",
+  "source_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3",
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99",
+  "reference_manifest_sha256": "f8fae4ffd68e06bda9972fd81da81aa747fd8afcd692953849364f46d63308ca",
+  "reference_starts_sha256": "d304d872f4dbb2c5452b0bdfd495ffd08ea9a8d7f4766e5a42d4f7326dc502a5",
+  "loader_sha256": "d54a79b870df96f18577ffeaac084756f2398c94a96c88574e1daf9084778803",
+  "adapter_sha256": "13f53fc9e6c853e860825cd2a33cebfa30b67db024bdc269da515fcd092d387b",
+  "config": {
+    "horizon": 256,
+    "discovery_episodes": 96,
+    "prefix_cap": 512,
+    "repeats": 3,
+    "max_sources": 4,
+    "discovery_seed": 41000,
+    "phase": "full",
+    "preflight_targets": [],
+    "focus_sources": [
+      12
+    ]
+  },
+  "targets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "original_discovery_decisions": 49152,
+  "original_joint_worst_case_decisions": 344064,
+  "original_guard": 350000,
+  "expected_frozen": {
+    "actor": "0092566c1881681915a51073dd90be8ee1550e38ed7beddac3202990e248685e",
+    "graph": "b14b816ca36685d81dfedb87ff98cccced075e10d07b51a7febc78d848135c48",
+    "readout": "395df77ca9780ac4ba8ca2890029cb1de5896ebbbf15a852c6f314cceabe5da4",
+    "q": "9b1a78601f335cce46ad58092efe09e4d6e314118789a298b847e0d52dc9ea98"
+  }
+}

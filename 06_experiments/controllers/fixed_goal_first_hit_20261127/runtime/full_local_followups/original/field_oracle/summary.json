@@ -1,0 +1,654 @@
+{
+  "schema": "intrmotiv/recorded-option-field-oracle/v1",
+  "analysis": "post hoc diagnostic",
+  "included_sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "excluded_sources": [],
+  "lookup_sha256": "197cc844bc6fd20e926771b870fc5558168f3c6894a937ccd1617c1057ddac17",
+  "input_events_sha256": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df",
+  "implementation_sha256": "e9629bdec5c5c9335418258ccd60da09742ca4d41e545a62cafec4249a5ff901",
+  "start_component_csv_sha256": "06d23b0dc205215b58e0bf51e5bb4c614eda6dfb0aa03a5205e2753b583581ea",
+  "semantics": "Noninitial source-goal pairs only. Each component intention may choose any of the 16 recorded own-command-stopped paths after seeing its outcome. Unknown options can collectively cover at most one additional component per option at a given start and goal. Upper bounds allow different unknown options to cover different components and can be loose. Macro weights each assessed target equally. Per-goal rates weight its histories and components equally. This ceiling applies only to these saved paths.",
+  "per_goal": [
+    {
+      "policy": "source",
+      "goal": 0,
+      "components": 12,
+      "histories": 45,
+      "intentions": 540,
+      "feasible_lower": 4,
+      "feasible_upper": 148,
+      "rate_lower": 0.007407407407407408,
+      "rate_upper": 0.2740740740740741,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 153
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 536,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 1,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 0,
+      "feasible_upper": 57,
+      "rate_lower": 0.0,
+      "rate_upper": 0.31666666666666665,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 136
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 180
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 2,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 4,
+      "feasible_upper": 31,
+      "rate_lower": 0.044444444444444446,
+      "rate_upper": 0.34444444444444444,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 88
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 86,
+        "1": 1,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 3,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 1,
+      "feasible_upper": 30,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.3333333333333333,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 132
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 89,
+        "14": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 4,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 0,
+      "feasible_upper": 3,
+      "rate_lower": 0.0,
+      "rate_upper": 0.022222222222222223,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 5
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 135
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 5,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 2,
+      "feasible_upper": 68,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.37777777777777777,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 158
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 178,
+        "7": 1,
+        "12": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 6,
+      "components": 6,
+      "histories": 45,
+      "intentions": 270,
+      "feasible_lower": 0,
+      "feasible_upper": 97,
+      "rate_lower": 0.0,
+      "rate_upper": 0.3592592592592593,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 156
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 270
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 7,
+      "components": 5,
+      "histories": 45,
+      "intentions": 225,
+      "feasible_lower": 2,
+      "feasible_upper": 41,
+      "rate_lower": 0.008888888888888889,
+      "rate_upper": 0.18222222222222223,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 70
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 223,
+        "1": 1,
+        "13": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 8,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 2,
+      "feasible_upper": 51,
+      "rate_lower": 0.014814814814814815,
+      "rate_upper": 0.37777777777777777,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 139
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 133,
+        "11": 2
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 9,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 0,
+      "feasible_upper": 16,
+      "rate_lower": 0.0,
+      "rate_upper": 0.17777777777777778,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 84
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 90
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 10,
+      "components": 1,
+      "histories": 45,
+      "intentions": 45,
+      "feasible_lower": 0,
+      "feasible_upper": 5,
+      "rate_lower": 0.0,
+      "rate_upper": 0.1111111111111111,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 27
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 45
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 11,
+      "components": 7,
+      "histories": 45,
+      "intentions": 315,
+      "feasible_lower": 3,
+      "feasible_upper": 59,
+      "rate_lower": 0.009523809523809525,
+      "rate_upper": 0.1873015873015873,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 104
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 312,
+        "7": 1,
+        "9": 1,
+        "13": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 12,
+      "components": 1,
+      "histories": 45,
+      "intentions": 45,
+      "feasible_lower": 7,
+      "feasible_upper": 13,
+      "rate_lower": 0.15555555555555556,
+      "rate_upper": 0.28888888888888886,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 55
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 38,
+        "1": 1,
+        "5": 2,
+        "6": 2,
+        "13": 2
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 13,
+      "components": 5,
+      "histories": 45,
+      "intentions": 225,
+      "feasible_lower": 2,
+      "feasible_upper": 68,
+      "rate_lower": 0.008888888888888889,
+      "rate_upper": 0.3022222222222222,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 132
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 223,
+        "8": 1,
+        "9": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 14,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 4,
+      "feasible_upper": 30,
+      "rate_lower": 0.02962962962962963,
+      "rate_upper": 0.2222222222222222,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 95
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 131,
+        "7": 1,
+        "8": 1,
+        "14": 1,
+        "15": 1
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 15,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 0,
+      "feasible_upper": 52,
+      "rate_lower": 0.0,
+      "rate_upper": 0.28888888888888886,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 126
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 180
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 0,
+      "components": 12,
+      "histories": 45,
+      "intentions": 540,
+      "feasible_lower": 22,
+      "feasible_upper": 139,
+      "rate_lower": 0.040740740740740744,
+      "rate_upper": 0.2574074074074074,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 129
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 518,
+        "1": 7,
+        "2": 2,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "12": 4,
+        "13": 3
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 1,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 3,
+      "feasible_upper": 17,
+      "rate_lower": 0.016666666666666666,
+      "rate_upper": 0.09444444444444444,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 15
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 177,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 2,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 1,
+      "feasible_upper": 12,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.13333333333333333,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 24
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 89,
+        "1": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 3,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 0,
+      "feasible_upper": 10,
+      "rate_lower": 0.0,
+      "rate_upper": 0.1111111111111111,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 23
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 90
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 4,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 0,
+      "feasible_upper": 1,
+      "rate_lower": 0.0,
+      "rate_upper": 0.007407407407407408,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 1
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 135
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 5,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 1,
+      "feasible_upper": 20,
+      "rate_lower": 0.005555555555555556,
+      "rate_upper": 0.1111111111111111,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 19
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 179,
+        "1": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 6,
+      "components": 6,
+      "histories": 45,
+      "intentions": 270,
+      "feasible_lower": 3,
+      "feasible_upper": 21,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.07777777777777778,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 22
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 267,
+        "1": 3
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 7,
+      "components": 5,
+      "histories": 45,
+      "intentions": 225,
+      "feasible_lower": 6,
+      "feasible_upper": 28,
+      "rate_lower": 0.02666666666666667,
+      "rate_upper": 0.12444444444444444,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 22
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 219,
+        "1": 6
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 8,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 0,
+      "feasible_upper": 11,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08148148148148149,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 15
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 135
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 9,
+      "components": 2,
+      "histories": 45,
+      "intentions": 90,
+      "feasible_lower": 1,
+      "feasible_upper": 22,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.24444444444444444,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 45
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 89,
+        "1": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 10,
+      "components": 1,
+      "histories": 45,
+      "intentions": 45,
+      "feasible_lower": 0,
+      "feasible_upper": 10,
+      "rate_lower": 0.0,
+      "rate_upper": 0.2222222222222222,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 15
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 45
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 11,
+      "components": 7,
+      "histories": 45,
+      "intentions": 315,
+      "feasible_lower": 4,
+      "feasible_upper": 55,
+      "rate_lower": 0.012698412698412698,
+      "rate_upper": 0.1746031746031746,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 77
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 311,
+        "1": 1,
+        "6": 1,
+        "7": 1,
+        "15": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 12,
+      "components": 1,
+      "histories": 45,
+      "intentions": 45,
+      "feasible_lower": 0,
+      "feasible_upper": 9,
+      "rate_lower": 0.0,
+      "rate_upper": 0.2,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 16
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 45
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 13,
+      "components": 5,
+      "histories": 45,
+      "intentions": 225,
+      "feasible_lower": 5,
+      "feasible_upper": 24,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.10666666666666667,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 19
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 220,
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 14,
+      "components": 3,
+      "histories": 45,
+      "intentions": 135,
+      "feasible_lower": 10,
+      "feasible_upper": 31,
+      "rate_lower": 0.07407407407407407,
+      "rate_upper": 0.22962962962962963,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 50
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 125,
+        "1": 6,
+        "2": 1,
+        "3": 1,
+        "9": 1,
+        "15": 1
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 15,
+      "components": 4,
+      "histories": 45,
+      "intentions": 180,
+      "feasible_lower": 5,
+      "feasible_upper": 70,
+      "rate_lower": 0.027777777777777776,
+      "rate_upper": 0.3888888888888889,
+      "unresolved_option_events_by_reason": {
+        "unmapped_bin": 147
+      },
+      "intentions_by_number_of_matching_options": {
+        "0": 175,
+        "1": 3,
+        "2": 1,
+        "14": 1
+      }
+    }
+  ],
+  "overall": {
+    "source": {
+      "histories": 720,
+      "intentions": 2880,
+      "feasible_lower": 31,
+      "feasible_upper": 769,
+      "micro_lower": 0.010763888888888889,
+      "micro_upper": 0.2670138888888889,
+      "macro_lower": 0.018835978835978838,
+      "macro_upper": 0.26038690476190474,
+      "macro_goals": 16
+    },
+    "first_hit": {
+      "histories": 720,
+      "intentions": 2880,
+      "feasible_lower": 61,
+      "feasible_upper": 480,
+      "micro_lower": 0.021180555555555557,
+      "micro_upper": 0.16666666666666666,
+      "macro_lower": 0.01623346560846561,
+      "macro_upper": 0.16031084656084657,
+      "macro_goals": 16
+    }
+  }
+}

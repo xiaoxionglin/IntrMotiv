@@ -1,0 +1,143 @@
+{
+  "schema": "intrmotiv/recovered-full-analysis/v1",
+  "cohort": "original",
+  "job_id": "8963734",
+  "commands": [
+    [
+      "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+      "-m",
+      "hpc_runs.first_hit_control.aggregate_evaluation",
+      "--shards",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2",
+      "--output",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate"
+    ],
+    [
+      "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+      "-m",
+      "hpc_runs.first_hit_control.trace_analysis",
+      "--aggregate",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json",
+      "--field-audit",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/field_reuse_audit.json",
+      "--field-npz",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/cosyne27_checkpoint_20261011/common_panel/raw/COS27_C05_TEMPORAL_TEMPORAL_S99__00_COS27_C05_TEMPORAL_TEMPORAL_S99__COS27_C05_TEMPORAL_TEMPORAL__s99__f100007936/place_fields.npz",
+      "--output",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/traces"
+    ],
+    [
+      "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+      "-m",
+      "hpc_runs.first_hit_control.command_metrics",
+      "--aggregate",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json",
+      "--output",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/command_metrics.json"
+    ],
+    [
+      "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+      "-m",
+      "hpc_runs.first_hit_control.field_arrivals",
+      "--aggregate",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json",
+      "--field-audit",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/field_reuse_audit.json",
+      "--field-npz",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/cosyne27_checkpoint_20261011/common_panel/raw/COS27_C05_TEMPORAL_TEMPORAL_S99__00_COS27_C05_TEMPORAL_TEMPORAL_S99__COS27_C05_TEMPORAL_TEMPORAL__s99__f100007936/place_fields.npz",
+      "--output",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/fields"
+    ],
+    [
+      "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+      "-m",
+      "hpc_runs.first_hit_control.plot_evaluation",
+      "--aggregate",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json",
+      "--traces",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/traces/summary.json",
+      "--output",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/figures"
+    ]
+  ],
+  "input_summaries": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00": "e1114cdf35092bd34e96ace4ab28d9f6ba0ea37a5325f9f803f6e8757330a0e6",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01": "ee500aceb5869b7fe611ae7545577845b9fa91b54e060d83b5399b364a508b06",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02": "7cc9b228b99fe100186868893d6d67c70efbc0e649a23ec144ba67cbc35ed45b",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2": "22df17cef2bbf2689df721024d54a6c57036c899834b302cd8c58270aecaa078"
+  },
+  "source_manifest_sha256": "d3ff7c156af4eea91f94f8b814b3b283206777179acd97d760715a78c41d6bf3",
+  "uncompressed_events_sha256": "7bf81c28e389257a29c70253f6c4a0b68c1a92d37e32c27ce28481ed29c6f453",
+  "outputs": {
+    "aggregate/aggregate.json": {
+      "bytes": 104691,
+      "sha256": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b"
+    },
+    "aggregate/protocol.json": {
+      "bytes": 6394,
+      "sha256": "b208b97125252637dd8a8ce24bd234e5c6675c7a437ec763202d4159f207e0b4"
+    },
+    "aggregate/per_goal.csv": {
+      "bytes": 4802,
+      "sha256": "96ce0546c8cbe6779a35953d5187fc4c7b61fe637ce6100fa904233ff54121f9"
+    },
+    "aggregate/source_target.csv": {
+      "bytes": 39718,
+      "sha256": "c6675e82f847e4b3a7535220db10679f5416b04367c518d5cc09609a9c13f90c"
+    },
+    "aggregate/competing_targets.csv": {
+      "bytes": 30429,
+      "sha256": "07591708b192d9f67d33155b21cfbb5e7d3d9fa74cd5f238d26f99e94aaab48a"
+    },
+    "command_metrics.json": {
+      "bytes": 88818,
+      "sha256": "330947d2126459de5127f631e28671529989f61091e30e7f8dd7f4d7ca4c8bdc"
+    },
+    "traces/summary.json": {
+      "bytes": 11487,
+      "sha256": "fd4c010a040b8f4eb9e90e4cf68ef18503983ba1ff497cf21a0fa27fadf9bb05"
+    },
+    "fields/summary.json": {
+      "bytes": 1481,
+      "sha256": "635016c0183f67f3ff2b9b70395d46fa915826aacaa8828e8aaf936825d14eca"
+    },
+    "fields/first_events.csv.gz": {
+      "bytes": 145447,
+      "sha256": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df"
+    },
+    "figures/mapping.json": {
+      "bytes": 190149,
+      "sha256": "5e6b8d1f931cee77e69806e892ef35ce78d4e13acb4e4660c773d4eeb44da1b4"
+    },
+    "figures/per_goal_success.png": {
+      "bytes": 87486,
+      "sha256": "9adbaad031f336cec941fa7ac8383122b303388f2857812d84c9ef20e811434f"
+    },
+    "figures/per_goal_FIRST.png": {
+      "bytes": 96290,
+      "sha256": "2ca399d3b3f57dcb1fe1be73eac7b402b69cb7360cef25091ec0fd51aa2e8c82"
+    },
+    "figures/source_target_success.png": {
+      "bytes": 108814,
+      "sha256": "74d3fa7cdcf4a9f6a677f60b6fc845f36399a0119103f105a386871506263eee"
+    },
+    "figures/trajectory_source_0_command_1.png": {
+      "bytes": 144823,
+      "sha256": "7e28e34c4e9703d397a41bfd29a447fffa9de27bddf22a10b2fd54a2cec85fa8"
+    },
+    "figures/trajectory_source_0_command_6.png": {
+      "bytes": 146665,
+      "sha256": "4946cc6a071c0a7ae7df2ae55010190c9ec412e368b7e7e18876174f5c1a4e47"
+    },
+    "figures/trajectory_source_0_command_10.png": {
+      "bytes": 152275,
+      "sha256": "b6adeab5394116a79348e8c506ea0d75c069d2298439231105198b31e12ddd9a"
+    },
+    "figures/trajectory_source_0_command_15.png": {
+      "bytes": 141621,
+      "sha256": "694fc603065e8dfec36a82d644271f4af2bb0fcd819504767a22bc390d370f52"
+    }
+  }
+}

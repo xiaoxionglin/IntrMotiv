@@ -1,0 +1,21 @@
+{
+  "schema": "intrmotiv/recovered-successors-submission/v2",
+  "source_manifest_sha256": "d3ff7c156af4eea91f94f8b814b3b283206777179acd97d760715a78c41d6bf3",
+  "jobs": [
+    {
+      "stage": "qualify",
+      "cohort": null,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/qualify.sbatch"
+      ],
+      "utc": "2026-11-30T02:47:00.773703+00:00",
+      "script_sha256": "79c580c82320eabf35e2e230cda2b1c1732d339f0f852cae24e2a55afa922aa6",
+      "stdout": "8963723\n",
+      "stderr": "",
+      "returncode": 0,
+      "job_id": "8963723"
+    }
+  ]
+}

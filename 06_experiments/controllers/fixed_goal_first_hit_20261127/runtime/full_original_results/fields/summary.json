@@ -1,0 +1,20 @@
+{
+  "schema": "intrmotiv/first-winner-field-arrivals/v1",
+  "input_sha256": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/field_reuse_audit.json": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/cosyne27_checkpoint_20261011/common_panel/raw/COS27_C05_TEMPORAL_TEMPORAL_S99__00_COS27_C05_TEMPORAL_TEMPORAL_S99__COS27_C05_TEMPORAL_TEMPORAL__s99__f100007936/place_fields.npz": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7"
+  },
+  "cohort": "joint_fresh_source_and_first_hit",
+  "classifier_sha256": "5de2911b42e720c036e2fbada5c74a596382223ee8833242464a652a0663e4f8",
+  "declared_paths": 1536,
+  "unassessed_commands": [],
+  "path_goal_outcomes": {
+    "initial": 1536,
+    "absent_before_command_stop": 9203,
+    "hit": 8754,
+    "absent_by_deadline": 5083
+  },
+  "events_sha256": "7bf81c28e389257a29c70253f6c4a0b68c1a92d37e32c27ce28481ed29c6f453",
+  "interpretation": "Component IDs are local to one goal on the frozen half-peak map. Incidental arrivals cover the observed interval up to command stopping."
+}

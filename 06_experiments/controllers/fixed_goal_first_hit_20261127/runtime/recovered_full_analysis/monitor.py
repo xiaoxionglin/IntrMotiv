@@ -7,9 +7,10 @@ from pathlib import Path
 import subprocess
 import time
 
-IDS = ("8963433","8963434","8963435","8963436","8963445","8963446","8963449","8963450")
+IDS = ("8963433","8963434","8963435","8963436","8963445","8963446","8963449","8963450","8963490","8963491")
 LIVE = {"PENDING","RUNNING","CONFIGURING","COMPLETING","SUSPENDED","RESIZING","REQUEUED"}
 ROOT = Path(__file__).resolve().parent
+DESKTOP_PYTHON = "/home/xiaoxiong/miniforge3/envs/SF_git/bin/python"
 SSH = ["ssh","-F","/dev/null","-o","IdentityAgent=none","-o","IdentitiesOnly=yes","-o","BatchMode=yes",
        "-o","ConnectTimeout=15","-i",str(Path.home()/".ssh/id_ed25519_NEMO2_v2"),
        "fr_xl1014@nemo2-login.nemo.uni-freiburg.de"]
@@ -48,7 +49,16 @@ def main():
             if states[job]["state"] == "COMPLETED" and not destination.exists():
                 subprocess.run([os.sys.executable,str(ROOT/"retrieve.py"),cohort,str(destination)],check=True)
                 print(f"Verified {cohort} artifacts in {destination}",flush=True)
-                return
+            if destination.is_dir() and not (ROOT.parent/"full_local_followups"/cohort/"completion.json").exists():
+                subprocess.run([DESKTOP_PYTHON,str(ROOT/"complete_local.py"),cohort],check=True)
+        dirs = [ROOT.parent/f"full_{cohort}_results" for cohort in ("original","stationary")]
+        if all(d.is_dir() for d in dirs) and not (ROOT.parent/"full_local_followups/shared/completion.json").exists():
+            subprocess.run([DESKTOP_PYTHON,str(ROOT/"complete_local.py"),"shared"],check=True)
+        crossings = ROOT.parents[1]/"multifield_command/physical_crossings"
+        for job,cohort in (("8963490","main_r1"),("8963491","stationary_projected_r1")):
+            if states[job]["state"] == "COMPLETED" and not (crossings/"full"/cohort).exists():
+                subprocess.run([os.sys.executable,str(crossings/"retrieve.py"),"full",cohort],check=True)
+                print(f"Verified physical crossings for {cohort}",flush=True)
         if all(row["state"]=="COMPLETED" for row in states.values()):
             return
         if i+1<args.checks:

@@ -1,0 +1,95 @@
+{
+  "launch": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2",
+  "source_manifest_sha256": "d3ff7c156af4eea91f94f8b814b3b283206777179acd97d760715a78c41d6bf3",
+  "unchanged_source_shards": [
+    0,
+    1,
+    2
+  ],
+  "original_source_modes": [
+    [
+      12,
+      "native"
+    ],
+    [
+      13,
+      "command_blocks"
+    ],
+    [
+      14,
+      "command_blocks"
+    ],
+    [
+      15,
+      "native"
+    ]
+  ],
+  "preserved_native_summaries": {
+    "8963433": "f81c758ac33470efdaade0f4acf554a73ca12e97c430aa8807b7e0200ac6dcdd",
+    "8963436": "ba607f394c3b7fa36eb737ecd8ed5b22e309b247614f981626e688020bdef1d9"
+  },
+  "baseline": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2",
+  "stationary_candidate": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2",
+  "prior_native_argv": [
+    "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+    "-m",
+    "hpc_runs.first_hit_control.reused_control",
+    "--source-root",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_stationary_20261127_r1",
+    "--run-dir",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99",
+    "--checkpoint",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99/checkpoint_p0/milestones/checkpoint_000006104_100007936.pth",
+    "--checkpoint-sha256",
+    "f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38",
+    "--plan",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_stationary_20261127_r1/hpc_runs/studies/stationary_projected_c05_s99_20261127.analysis.json",
+    "--fitted",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/fit",
+    "--baseline",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v1",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v1",
+    "--runfiles",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/runfiles",
+    "--decision-cap",
+    "350000"
+  ],
+  "new_native_argv": [
+    "/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python",
+    "-m",
+    "hpc_runs.first_hit_control.reused_control",
+    "--source-root",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_stationary_20261127_r1",
+    "--run-dir",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99",
+    "--checkpoint",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99/checkpoint_p0/milestones/checkpoint_000006104_100007936.pth",
+    "--checkpoint-sha256",
+    "f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38",
+    "--plan",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_stationary_20261127_r1/hpc_runs/studies/stationary_projected_c05_s99_20261127.analysis.json",
+    "--fitted",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/fit",
+    "--baseline",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2",
+    "--runfiles",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/runfiles",
+    "--decision-cap",
+    "350000"
+  ],
+  "scientific_native_argv_change": [
+    "--baseline PATH",
+    "--output PATH"
+  ],
+  "analyses": {
+    "original": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2",
+    "stationary": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2"
+  },
+  "physical": {
+    "main_r1": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/physical/main_r1",
+    "stationary_projected_r1": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/physical/stationary_projected_r1"
+  }
+}

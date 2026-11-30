@@ -1,0 +1,377 @@
+{
+  "schema": "intrmotiv/mixed-execution-source-union/v2",
+  "description": "Four certified singleton results in original source order.",
+  "original_failed_job": "8950237",
+  "recovery_bundle_sha256": "af4c17e58b06197d1d178022772190be9e27daaa221341d9682fadebcdd98b51",
+  "unchanged_control_receipts": [
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00",
+      "summary_sha256": "e1114cdf35092bd34e96ace4ab28d9f6ba0ea37a5325f9f803f6e8757330a0e6",
+      "pre_run_manifest_sha256": "0a7d5d0fe6188245e5656a80265725e223b250943456bb6d54420664405e3eed",
+      "trials_sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+      "matched_starts_sha256": "b8c7ad346d662c7c2b18128b2f67a737dc7349c3827830aa2fbf1e14a9e84687",
+      "archived_sources_manifest_sha256": "e0853793d81497e26dc809cab6306a9974c5518380805a3e63d5cacbe94ba956",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "trial_rows": 6144,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl",
+          "sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01",
+      "summary_sha256": "ee500aceb5869b7fe611ae7545577845b9fa91b54e060d83b5399b364a508b06",
+      "pre_run_manifest_sha256": "6f1bcb8298c0658a3613d8b430ea487f16dac4f1b16a4fecfea873a69f149647",
+      "trials_sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+      "matched_starts_sha256": "058ace07045fcb7530ce8b3e22da5611f6d4a698d329a9b32bc2ecf4f1c3269f",
+      "archived_sources_manifest_sha256": "f4c149b276cbac1b17d82551b6f15df61fc80ae01458052dc375b1c765181b5d",
+      "source_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "trial_rows": 6144,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl",
+          "sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02",
+      "summary_sha256": "7cc9b228b99fe100186868893d6d67c70efbc0e649a23ec144ba67cbc35ed45b",
+      "pre_run_manifest_sha256": "bd96eebc4d238f4e5b49675c6bfae1fa777800b03d44817aea347b7bfe17637d",
+      "trials_sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+      "matched_starts_sha256": "29ce9b0229d7ae4d557907b0a218f80e37775d28ed41327628ed300c448f3380",
+      "archived_sources_manifest_sha256": "62a0ebc53d265e16b7a20ff03c5e5c961b70730a6794690f61b877653087a644",
+      "source_ids": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "trial_rows": 6144,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl",
+          "sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    }
+  ],
+  "input_receipts": [
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s12",
+      "summary_sha256": "f81c758ac33470efdaade0f4acf554a73ca12e97c430aa8807b7e0200ac6dcdd",
+      "pre_run_manifest_sha256": "f8fae4ffd68e06bda9972fd81da81aa747fd8afcd692953849364f46d63308ca",
+      "trials_sha256": "6ff38f4de463b7a8644230fcdc355b3a6d4b4d4f048d6f25ea57fd5747da8ff3",
+      "matched_starts_sha256": "d304d872f4dbb2c5452b0bdfd495ffd08ea9a8d7f4766e5a42d4f7326dc502a5",
+      "archived_sources_manifest_sha256": "9ad1cfa19399011e794cbb36a069c254bd61b426f831978e8d4c71f4a55c5154",
+      "source_ids": [
+        12
+      ],
+      "trial_rows": 1536,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s12/trials.jsonl",
+          "sha256": "6ff38f4de463b7a8644230fcdc355b3a6d4b4d4f048d6f25ea57fd5747da8ff3",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13",
+      "summary_sha256": "9ed4811894f0145d388701fd41b9336c0df8a162bc9e071681bb99e4b47e44ee",
+      "pre_run_manifest_sha256": "0643cf0ed24ad5b7b5605d693a3f69137599e9faaa2b7db1373020f567204d79",
+      "trials_sha256": "14a960d7f98ca0dca71c1138aaa1115444bbeefc0db56215e5f411fd1bc880bd",
+      "matched_starts_sha256": "e21eff69722a73c05ad38ae981fbe1452b5a032887a54f5c85a7ab24d52e4e7d",
+      "archived_sources_manifest_sha256": "9ad1cfa19399011e794cbb36a069c254bd61b426f831978e8d4c71f4a55c5154",
+      "source_ids": [
+        13
+      ],
+      "trial_rows": 1536,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13/trials.jsonl",
+          "sha256": "14a960d7f98ca0dca71c1138aaa1115444bbeefc0db56215e5f411fd1bc880bd",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14",
+      "summary_sha256": "bd94367cac751dca6d1077babfed5937b64dab082eb9f73eaffe6ea815c462c5",
+      "pre_run_manifest_sha256": "f4d39a0b78059a8db9a0fcb4935c15f6015ecb3f2e24574f552ccda807bc2e63",
+      "trials_sha256": "f0dd93170bac7f596a3b87df209cc563177950eda1945970a828e12b2414bf10",
+      "matched_starts_sha256": "e7904e1c97a0e4edaed83adcb797accd246495b2388f66947f103d84018b6d9d",
+      "archived_sources_manifest_sha256": "9ad1cfa19399011e794cbb36a069c254bd61b426f831978e8d4c71f4a55c5154",
+      "source_ids": [
+        14
+      ],
+      "trial_rows": 1536,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14/trials.jsonl",
+          "sha256": "f0dd93170bac7f596a3b87df209cc563177950eda1945970a828e12b2414bf10",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s15",
+      "summary_sha256": "ba607f394c3b7fa36eb737ecd8ed5b22e309b247614f981626e688020bdef1d9",
+      "pre_run_manifest_sha256": "d06c1843b2b858e2c336ce10efad13e63d651219999f759d12b17fe09a0cc344",
+      "trials_sha256": "4c82f6984de78b4b35330aecc0589ad2b535d507d4c49971c0d55848eee7c607",
+      "matched_starts_sha256": "b99c30e6102a525130752d39aa5dbafbd1621c0769e422be5639befb1e202b29",
+      "archived_sources_manifest_sha256": "2a14267f32f7d4fd6e3a113d5a514ab70693f06c02b2d63e44f948d19a6c6df8",
+      "source_ids": [
+        15
+      ],
+      "trial_rows": 1536,
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery_s15/trials.jsonl",
+          "sha256": "4c82f6984de78b4b35330aecc0589ad2b535d507d4c49971c0d55848eee7c607",
+          "policies": [
+            "source",
+            "first_hit"
+          ],
+          "cohort": "original_joint_evaluation"
+        }
+      ]
+    }
+  ],
+  "start_signatures": [
+    {
+      "source": 12,
+      "repeat": 0,
+      "seed": 41001,
+      "prefix_sha256": "f2134307707bee235692d8a21e7db5299f27623b925e928784a43f3b0690a6cc",
+      "prefix_length": 70,
+      "full_signature_sha256": "788bb4e194e82dccf785fe92de76c028382d62c7a9ee714e3db6bbb540038c82"
+    },
+    {
+      "source": 12,
+      "repeat": 1,
+      "seed": 41004,
+      "prefix_sha256": "147a5bc474d7255bf442c5058a63b973db48728f978743e87994bb465fd551bb",
+      "prefix_length": 134,
+      "full_signature_sha256": "ed6924087390da161ad13a268d5c6b063cccd6ef6a3761375b3867a383f3ce04"
+    },
+    {
+      "source": 12,
+      "repeat": 2,
+      "seed": 41007,
+      "prefix_sha256": "dff0018cd2bbc299c95cea802276a2ed3f68e8f04dd41ebc326832119602f711",
+      "prefix_length": 235,
+      "full_signature_sha256": "f063049e8644ebf9500673f90a66a1f82e261123b6cbb6a0aa3006b39ef72270"
+    },
+    {
+      "source": 13,
+      "repeat": 0,
+      "seed": 41000,
+      "prefix_sha256": "e17cf869293cd8bddb5d4cb9fc7f476ece682a310776771d24a985a73769357e",
+      "prefix_length": 237,
+      "full_signature_sha256": "a02c0e03a99c207bfca93b971c1c20141ea36df3f7807e1b89906b8516803764"
+    },
+    {
+      "source": 13,
+      "repeat": 1,
+      "seed": 41002,
+      "prefix_sha256": "eab09778955d71433629874a66e5baec30a23ac9b0c45cc70491cd7c04d336f6",
+      "prefix_length": 344,
+      "full_signature_sha256": "e1c37cb5396ddae708486aab8da939404cacdd52a5a7b73a4096fa085921c11b"
+    },
+    {
+      "source": 13,
+      "repeat": 2,
+      "seed": 41003,
+      "prefix_sha256": "32e5c4fdf8c9e4ddd1edce483704e715a3232cfefe41025ef994145c91638b61",
+      "prefix_length": 471,
+      "full_signature_sha256": "61752c04c2b5dcb38460a88038fba6dd5ad5cbc982c169fb89030ea9fb265fea"
+    },
+    {
+      "source": 14,
+      "repeat": 0,
+      "seed": 41000,
+      "prefix_sha256": "717692141c4cb24b9271a64ecce1c4c2b285f244fe491464b5252a53850ecd13",
+      "prefix_length": 259,
+      "full_signature_sha256": "ed7f5eede4d0272915e3b9509952b11d06d525ad79436f4c62dc9f3d1731d19d"
+    },
+    {
+      "source": 14,
+      "repeat": 1,
+      "seed": 41001,
+      "prefix_sha256": "87bcf4612872d32d5f5a791d6093456fed71383a21d794df07e668b1f272f4a2",
+      "prefix_length": 267,
+      "full_signature_sha256": "b25215d9d45d1a2e2e781d98268f91fe78d8f68a82e54f222b66146ec60d1eda"
+    },
+    {
+      "source": 14,
+      "repeat": 2,
+      "seed": 41002,
+      "prefix_sha256": "0e48e9eb4d297208eebca4c54224fe63fe59d7732dd80749787219e59cca345a",
+      "prefix_length": 33,
+      "full_signature_sha256": "0a1cb36c3eefc4624f4a047702a691604ddc778782a3bc76398bed99db869060"
+    },
+    {
+      "source": 15,
+      "repeat": 0,
+      "seed": 41000,
+      "prefix_sha256": "6f741e09941751e54046be1ab57f15a7d567e841193ae1e9196874bf0056980c",
+      "prefix_length": 331,
+      "full_signature_sha256": "9cde45f3dcac56a6a63b9bd32d02b879c647fe3483666a5de528c8deff8aafd8"
+    },
+    {
+      "source": 15,
+      "repeat": 1,
+      "seed": 41001,
+      "prefix_sha256": "024b94ccd9f8a8021d9a361f23ae062c3ac4a7ad5723ee39fcecef682451abe8",
+      "prefix_length": 17,
+      "full_signature_sha256": "06cca07c6fdd3ff67560a72aecda76096a602058ec28b8d75c47d7d347c37895"
+    },
+    {
+      "source": 15,
+      "repeat": 2,
+      "seed": 41002,
+      "prefix_sha256": "c76f4a699fb75496e9df2f0b8a619f957c34d59de640c3734588ef9e02f7b1d4",
+      "prefix_length": 13,
+      "full_signature_sha256": "6dd7621d56c850f4234a70e702b49d033a2a4e78deea6b4f98635c28f944d751"
+    }
+  ],
+  "decisions": {
+    "logical_decisions": 175302,
+    "original_cap": 350000,
+    "logical_upper_bound": 344064,
+    "physical_decisions": 226461,
+    "physical_decisions_lower": 226461,
+    "physical_decisions_upper": 226461,
+    "physical_scan_decisions_bounds": [
+      100311,
+      100311
+    ],
+    "physical_trial_decisions_bounds": [
+      126150,
+      126150
+    ],
+    "original_discovery_by_native_source": {
+      "12": 49152,
+      "15": 49152
+    },
+    "shared_scans": {
+      "73246f826d1ec25a998f091fad5e5642fcee6ec17d1626466d0c16d515ad432b": 2007
+    },
+    "reference_discovery_per_singleton": [
+      49152,
+      49152,
+      49152,
+      49152
+    ],
+    "trial_decisions_per_singleton": [
+      25570,
+      45261,
+      29735,
+      25584
+    ],
+    "scope": "Includes journals of the command-block recovery and successful native singletons. Costs of earlier aborted native evaluations are unknown and excluded."
+  },
+  "execution_receipts": [
+    {
+      "source": 12,
+      "mode": "native",
+      "job_id": "8963433",
+      "summary_sha256": "f81c758ac33470efdaade0f4acf554a73ca12e97c430aa8807b7e0200ac6dcdd"
+    },
+    {
+      "source": 13,
+      "mode": "command_blocks",
+      "recovery_receipt": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13/recovery_receipt.json",
+      "recovery_receipt_sha256": "37d7493bade21326611b739940eab27a06db1bd2974adf82c2553f216138d9a9",
+      "costs": {
+        "reference_discovery_decisions": 49152,
+        "shared_scan_id": "73246f826d1ec25a998f091fad5e5642fcee6ec17d1626466d0c16d515ad432b",
+        "shared_scan_decisions": 2007,
+        "shared_scan_physical": {
+          "lower": 2007,
+          "upper": 2007,
+          "unfinished_attempts": 0
+        },
+        "trial_decisions": 45261,
+        "trial_physical": {
+          "lower": 45261,
+          "upper": 45261,
+          "unfinished_attempts": 0
+        }
+      }
+    },
+    {
+      "source": 14,
+      "mode": "command_blocks",
+      "recovery_receipt": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14/recovery_receipt.json",
+      "recovery_receipt_sha256": "039f7c06d17f18efa00d44c30b8cdb588a9921225d8bf51ccd9b2f247de48b3d",
+      "costs": {
+        "reference_discovery_decisions": 49152,
+        "shared_scan_id": "73246f826d1ec25a998f091fad5e5642fcee6ec17d1626466d0c16d515ad432b",
+        "shared_scan_decisions": 2007,
+        "shared_scan_physical": {
+          "lower": 2007,
+          "upper": 2007,
+          "unfinished_attempts": 0
+        },
+        "trial_decisions": 29735,
+        "trial_physical": {
+          "lower": 29735,
+          "upper": 29735,
+          "unfinished_attempts": 0
+        }
+      }
+    },
+    {
+      "source": 15,
+      "mode": "native",
+      "job_id": "8963436",
+      "summary_sha256": "ba607f394c3b7fa36eb737ecd8ed5b22e309b247614f981626e688020bdef1d9"
+    }
+  ],
+  "prior_aborted_jobs": [
+    "8950237",
+    "8963434",
+    "8963435"
+  ]
+}

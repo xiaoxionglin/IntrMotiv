@@ -18,7 +18,29 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def retrieve(mode, cohort):
+def retrieve(mode, cohort, launch=None):
+    remote_output = Path(REMOTE)/mode/cohort
+    expected_report = None
+    accounting = None
+    if launch is not None:
+        if mode != "full":
+            raise ValueError("Rebound releases cover the complete panel")
+        env = json.loads((launch/"environment.json").read_text())
+        submitted = json.loads((launch/"submission.json").read_text())
+        if digest(launch/"source.sha256") != submitted["source_manifest_sha256"]:
+            raise ValueError("Analysis release differs from reviewed submission")
+        label = {"main_r1":"original","stationary_projected_r1":"stationary"}[cohort]
+        job = next(row for row in submitted["jobs"] if row["stage"]=="cross_"+label)["job_id"]
+        if not job.isdigit():
+            raise ValueError("Require a numeric submitted job ID")
+        accounting = subprocess.check_output(SSH+[f"sacct -X -P -n -j {job} -o JobID,State,ExitCode,Elapsed"],text=True)
+        if not any(line.split("|")[:3]==[job,"COMPLETED","0:0"] for line in accounting.splitlines()):
+            raise ValueError("Physical field scoring has no successful completion")
+        remote_output = Path(env["crossings"][cohort])
+        report = "aggregate/aggregate.json"
+        remote_report = str(Path(env["cohort_outputs"][label])/report)
+        local_report = HERE.parents[1]/"runtime"/f"full_{label}_results"/report
+        expected_report = (remote_report,digest(local_report))
     output = HERE / mode / cohort
     if output.exists():
         raise FileExistsError(output)
@@ -28,8 +50,12 @@ def retrieve(mode, cohort):
         directory.mkdir()
         for name in ("summary.json", "path_goal_entries.csv.gz", "matched_prefix_pairs.csv.gz"):
             with (directory/name).open("xb") as stream:
-                subprocess.run(SSH + [f"cat {REMOTE}/{mode}/{cohort}/{name}"], check=True, stdout=stream)
+                subprocess.run(SSH + [f"cat {remote_output}/{name}"], check=True, stdout=stream)
         result = json.loads((directory/"summary.json").read_text())
+        if expected_report and result["input_sha256"].get(expected_report[0]) != expected_report[1]:
+            raise ValueError("Physical crossing result is bound to another full-panel aggregate")
+        if accounting:
+            (directory/"accounting.txt").write_text(accounting)
         n_sources = 12 if mode=="partial" else 16
         if (result["schema"] != "intrmotiv/physical-crossing-comparison/v1"
                 or result["included_sources"] != list(range(n_sources))
@@ -50,5 +76,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode",choices=("partial","full"))
     parser.add_argument("cohort",choices=("main_r1","stationary_projected_r1"))
+    parser.add_argument("--launch-dir",type=Path,help="Rebound release with cohort-specific scoring path and job receipts")
     options = parser.parse_args()
-    retrieve(options.mode,options.cohort)
+    retrieve(options.mode,options.cohort,options.launch_dir)

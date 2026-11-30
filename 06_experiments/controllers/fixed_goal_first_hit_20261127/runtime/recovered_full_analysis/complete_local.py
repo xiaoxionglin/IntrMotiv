@@ -43,15 +43,15 @@ def write(path, obj):
         stream.write('\n')
 
 
-def verified_cohort(cohort):
+def verified_cohort(cohort, launch=HERE):
     root = RESULTS[cohort]
     native = read_complete(root)
     receipt = read(root/'retrieval.json')
-    job = next(j for j in read(HERE/'submission.json')['jobs'] if j['cohort']==cohort)
+    job = next(j for j in read(launch/'submission.json')['jobs'] if j['cohort']==cohort)
     accounting = (root/'accounting.txt').read_text().splitlines()
     if (receipt['cohort'] != cohort or receipt['job_id'] != job['job_id']
             or not any(row.split('|')[:3]==[job['job_id'],'COMPLETED','0:0'] for row in accounting)
-            or receipt['source_manifest_sha256'] != cue.digest(HERE/'source.sha256')):
+            or receipt['source_manifest_sha256'] != cue.digest(launch/'source.sha256')):
         raise ValueError('Retrieved outputs do not bind their completed reviewed job')
     identity = native['identities']
     if (native['sources'] != GOALS or identity['goal_vocabulary'] != GOALS
@@ -65,7 +65,8 @@ def verified_cohort(cohort):
     aggregate = read(root/'aggregate/aggregate.json')
     union_path = root/'recovered_source_summary.json'
     recovered = [r for r in aggregate['input_receipts'] if r['source_ids']==RESERVED]
-    if (len(recovered)!=1 or Path(recovered[0]['directory']).name != 'evaluation_sources_03_union_v1'
+    recovered_name = read(launch/'environment.json').get('recovered_source_shard','evaluation_sources_03_union_v1')
+    if (len(recovered)!=1 or Path(recovered[0]['directory']).name != recovered_name
             or receipt['input_summaries'].get(recovered[0]['directory']) != recovered[0]['summary_sha256']
             or cue.digest(union_path) != recovered[0]['summary_sha256']):
         raise ValueError('Reserved start summary does not match the aggregate and retrieval receipts')
@@ -160,9 +161,9 @@ def shared(work):
     render_landmark_plot(*(RESULTS[c]/'aggregate/aggregate.json' for c in BOTH),work/'landmark_control')
 
 
-def stage_inputs(stage):
+def stage_inputs(stage, launch=HERE):
     cohorts = BOTH if stage=='shared' else (stage,)
-    paths = [Path(__file__),HERE/'source.sha256',HERE/'submission.json']
+    paths = [Path(__file__),launch/'source.sha256',launch/'submission.json',launch/'environment.json']
     for cohort in cohorts:
         root = RESULTS[cohort]
         paths.extend(root/filename for filename in ('retrieval.json','accounting.txt',
@@ -221,7 +222,9 @@ def main():
     parser.add_argument('stage',nargs='?',default='all',choices=['all',*ACTIONS])
     parser.add_argument('--output',type=Path,default=HERE.parent/'full_local_followups')
     parser.add_argument('--print-only',action='store_true')
+    parser.add_argument('--launch-dir',type=Path,default=HERE,help='Reviewed analysis release containing its submission and source manifest')
     args = parser.parse_args()
+    launch = args.launch_dir.resolve()
     stages = list(ACTIONS) if args.stage=='all' else [args.stage]
     for stage in stages:
         destination = args.output/stage
@@ -230,14 +233,14 @@ def main():
             print(json.dumps(dict(stage=stage,inputs=[str(RESULTS[c]) for c in cohorts],
                                   actions=ACTIONS[stage],output=str(destination))))
             continue
-        natives = {c:verified_cohort(c) for c in cohorts}
-        inputs = stage_inputs(stage)
+        natives = {c:verified_cohort(c,launch) for c in cohorts}
+        inputs = stage_inputs(stage,launch)
         def run(work):
             if stage=='shared':
                 shared(work)
             else:
                 score_cohort(stage,natives[stage],work)
-            if stage_inputs(stage)!=inputs:
+            if stage_inputs(stage,launch)!=inputs:
                 raise RuntimeError('Inputs changed during local analysis')
         print(stage, publish(destination,inputs,run),destination,flush=True)
 

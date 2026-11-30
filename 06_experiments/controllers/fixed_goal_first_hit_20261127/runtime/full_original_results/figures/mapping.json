@@ -1,0 +1,8168 @@
+{
+  "schema": "intrmotiv/first-hit-evaluation-figures/v1",
+  "inputs": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/aggregate.json": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/traces/summary.json": "fd4c010a040b8f4eb9e90e4cf68ef18503983ba1ff497cf21a0fa27fadf9bb05",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/aggregate/source_target.csv": "c6675e82f847e4b3a7535220db10679f5416b04367c518d5cc09609a9c13f90c",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/full_analysis_recovery_v2/traces/per_trial.csv": "3a8dbffd967c9b00365a77009b681c0879e4e7138ee7c5c190b716c07968d848",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719"
+  },
+  "sources": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/plot_evaluation.py": "548bfc36b0d783b6fa1827c7a025b61861f50c4d858cd02506fcb696e3e87360",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/intrmotiv_study/spatial.py": "822b0165e6ea7e99d66f84bbb2806e2c46ac7c8bb67b979b95a33fc59340fe85"
+  },
+  "font": {
+    "path": "/home/fr/fr_xl1014/.conda/envs/SFgit/lib/python3.10/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
+    "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "minimum_points": 30,
+    "minimum_display_pixels": 41.7,
+    "canvas_width_px": 1000,
+    "intended_display_ppi": 220
+  },
+  "matplotlib_version": "3.10.9",
+  "per_goal": [
+    {
+      "goal": 0,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.9111111111111111,
+        0.9111111111111111
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 0,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        1.0,
+        1.0
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.03015873015873016,
+        -0.03015873015873016
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.06666666666666667,
+          -0.004451884920635101
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 1,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7777777777777778,
+        0.7777777777777778
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0031746031746031746,
+        0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.007936507936507936
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 1,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.03968253968253968,
+        -0.03968253968253968
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.09158163265306121,
+          0.013612528344671098
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 2,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8666666666666667,
+        0.8666666666666667
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.007936507936507936,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 2,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.17777777777777778,
+        0.17777777777777778
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.06825892857142855,
+          0.06399095695970691
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 3,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8666666666666667,
+        0.8666666666666667
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.006349206349206349,
+        -0.006349206349206349
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.01746031746031746,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 3,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.15555555555555556,
+        0.15555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.03492063492063492,
+        -0.03492063492063492
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.07692307692307693,
+          0.014285714285714285
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 4,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.13333333333333333,
+        0.13333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0015873015873015873,
+        -0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.00510204081632653,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 4,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0746031746031746,
+        -0.0746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.18412698412698414,
+          0.034013605442176874
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 5,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8,
+        0.8
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.004761904761904762,
+        0.004761904761904762
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.015306122448979591
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 5,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.2222222222222222,
+        0.2222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.01746031746031746,
+        -0.01746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.07886904761904762,
+          0.044642857142857144
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 6,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 6,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.2,
+        0.2
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.052083333333333336,
+          0.04931972789115646
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 7,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.00510204081632653
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 7,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.28888888888888886,
+        0.28888888888888886
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.03333333333333333,
+        0.03333333333333333
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.052083333333333336,
+          0.12351190476190477
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 8,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.004761904761904762,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 8,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.08888888888888889,
+        0.08888888888888889
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.031746031746031744,
+        -0.031746031746031744
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.08035714285714286,
+          0.022222222222222223
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 9,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.00510204081632653
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 9,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.0680328798185941,
+          0.06666666666666667
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 10,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.009523809523809525,
+        -0.009523809523809525
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.03482142857142855,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 10,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.17777777777777778,
+        0.17777777777777778
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.011111111111111112,
+        -0.011111111111111112
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.07142857142857142,
+          0.049206349206349205
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 11,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.01020408163265306,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 11,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9777777777777777,
+        0.9777777777777777
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.006349206349206349,
+        -0.006349206349206349
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.044642857142857144,
+          0.026984126984126985
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 12,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7555555555555555,
+        0.7555555555555555
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0015873015873015873,
+        -0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.00510204081632653,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 12,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.049206349206349205,
+        0.049206349206349205
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.016483516483516484,
+          0.11564625850340136
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 13,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.014285714285714285,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 13,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.15555555555555556,
+        0.15555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.05714285714285714,
+        -0.05714285714285714
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.10863095238095238,
+          -0.0017006802721088435
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 14,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.004464285714285714,
+          0.009523809523809525
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 14,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.03333333333333333,
+        -0.03333333333333333
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.10476190476190476,
+          0.03968253968253968
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 15,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7111111111111111,
+        0.7111111111111111
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 15,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9555555555555556,
+        0.9555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.044444444444444446,
+        0.044444444444444446
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.014285714285714285,
+          0.10714285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    }
+  ],
+  "matrices": {
+    "source": {
+      "lower": [
+        [
+          null,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null
+        ]
+      ],
+      "upper": [
+        [
+          null,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null
+        ]
+      ],
+      "missing": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "censored": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "histories": [
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      ]
+    },
+    "first_hit": {
+      "lower": [
+        [
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          null,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          null,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          null,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          1.0,
+          0.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0,
+          null,
+          1.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          null,
+          0.0,
+          0.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          1.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          null
+        ]
+      ],
+      "upper": [
+        [
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          null,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          null,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          null,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          1.0,
+          0.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          1.0,
+          null,
+          1.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          null,
+          0.0,
+          0.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          1.0,
+          0.0,
+          null,
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          null,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          null
+        ]
+      ],
+      "missing": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "censored": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "histories": [
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      ]
+    }
+  },
+  "evaluation_config": {
+    "horizon": 256,
+    "discovery_episodes": 96,
+    "prefix_cap": 512,
+    "repeats": 3,
+    "max_sources": 4,
+    "discovery_seed": 41000,
+    "phase": "full",
+    "preflight_targets": []
+  },
+  "trajectory_selection": {
+    "source": 0,
+    "repeat": 0,
+    "commands": [
+      1,
+      6,
+      10,
+      15
+    ],
+    "rule": "Minimum issued source at repeat0; round(linspace(0,N-1,min(4,N))) over sorted noninitial capacity IDs; no outcome selection"
+  },
+  "trajectories": {
+    "1": {
+      "source": {
+        "policy": "source",
+        "command": 1,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command1",
+        "elapsed": 18,
+        "hit": true,
+        "hit_time": 18,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          977.4867553710938,
+          1013.7503662109375
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 1,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command1",
+        "elapsed": 256,
+        "hit": false,
+        "hit_time": null,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1173.9549560546875,
+              716.1251831054688
+            ],
+            [
+              1164.8917236328125,
+              716.1259155273438
+            ],
+            [
+              1169.45849609375,
+              716.1259155273438
+            ],
+            [
+              1179.0174560546875,
+              716.1259155273438
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1162.0274658203125,
+              716.125244140625
+            ],
+            [
+              1120.68359375,
+              716.1251831054688
+            ],
+            [
+              1078.6754150390625,
+              716.1251831054688
+            ],
+            [
+              1036.667236328125,
+              716.1251220703125
+            ],
+            [
+              993.6736450195312,
+              716.1251831054688
+            ],
+            [
+              952.1497192382812,
+              713.5792846679688
+            ],
+            [
+              916.130126953125,
+              706.0423583984375
+            ],
+            [
+              916.1256103515625,
+              694.7435913085938
+            ],
+            [
+              916.1259155273438,
+              679.0263061523438
+            ],
+            [
+              916.1259155273438,
+              661.6046752929688
+            ],
+            [
+              922.4302978515625,
+              628.1243896484375
+            ],
+            [
+              932.3886108398438,
+              588.6929931640625
+            ],
+            [
+              943.20703125,
+              549.5140380859375
+            ],
+            [
+              954.4473876953125,
+              509.4583740234375
+            ],
+            [
+              965.4273071289062,
+              470.3266906738281
+            ],
+            [
+              976.6676635742188,
+              430.2709655761719
+            ],
+            [
+              987.6475830078125,
+              391.1392822265625
+            ],
+            [
+              998.887939453125,
+              351.08355712890625
+            ],
+            [
+              1009.8678588867188,
+              311.9518737792969
+            ],
+            [
+              1020.8477783203125,
+              272.8201904296875
+            ],
+            [
+              1031.827880859375,
+              233.68853759765625
+            ],
+            [
+              1042.80810546875,
+              194.55690002441406
+            ],
+            [
+              1054.048828125,
+              154.50120544433594
+            ],
+            [
+              1065.029052734375,
+              116.1257553100586
+            ],
+            [
+              1078.88427734375,
+              116.12588500976562
+            ],
+            [
+              1095.4765625,
+              116.12588500976562
+            ],
+            [
+              1113.8673095703125,
+              116.12588500976562
+            ],
+            [
+              1132.43212890625,
+              116.12588500976562
+            ],
+            [
+              1151.02490234375,
+              116.12560272216797
+            ],
+            [
+              1169.6177978515625,
+              116.12588500976562
+            ],
+            [
+              1188.2105712890625,
+              116.12560272216797
+            ],
+            [
+              1207.24365234375,
+              116.12588500976562
+            ],
+            [
+              1225.83642578125,
+              116.12560272216797
+            ],
+            [
+              1244.8695068359375,
+              116.12588500976562
+            ],
+            [
+              1263.46240234375,
+              116.12588500976562
+            ],
+            [
+              1282.495361328125,
+              116.12588500976562
+            ],
+            [
+              1301.0882568359375,
+              116.12588500976562
+            ],
+            [
+              1319.6810302734375,
+              116.12560272216797
+            ],
+            [
+              1338.714111328125,
+              116.12588500976562
+            ],
+            [
+              1356.86669921875,
+              116.12560272216797
+            ],
+            [
+              1375.8997802734375,
+              116.12588500976562
+            ],
+            [
+              1394.49267578125,
+              116.12588500976562
+            ],
+            [
+              1413.525634765625,
+              116.12588500976562
+            ],
+            [
+              1432.1185302734375,
+              116.12588500976562
+            ],
+            [
+              1450.7113037109375,
+              116.12560272216797
+            ],
+            [
+              1469.744384765625,
+              116.12588500976562
+            ],
+            [
+              1488.337158203125,
+              116.12560272216797
+            ],
+            [
+              1507.3702392578125,
+              116.12588500976562
+            ],
+            [
+              1525.5228271484375,
+              116.12560272216797
+            ],
+            [
+              1544.555908203125,
+              116.12588500976562
+            ],
+            [
+              1563.1488037109375,
+              116.12588500976562
+            ],
+            [
+              1582.1817626953125,
+              116.12588500976562
+            ],
+            [
+              1600.774658203125,
+              116.12588500976562
+            ],
+            [
+              1619.367431640625,
+              116.12560272216797
+            ],
+            [
+              1638.4005126953125,
+              116.12588500976562
+            ],
+            [
+              1656.9932861328125,
+              116.12560272216797
+            ],
+            [
+              1676.0263671875,
+              116.12588500976562
+            ],
+            [
+              1694.178955078125,
+              116.12560272216797
+            ],
+            [
+              1713.2120361328125,
+              116.12588500976562
+            ],
+            [
+              1731.804931640625,
+              116.12588500976562
+            ],
+            [
+              1750.837890625,
+              116.12588500976562
+            ],
+            [
+              1769.4307861328125,
+              116.12588500976562
+            ],
+            [
+              1788.0235595703125,
+              116.12560272216797
+            ],
+            [
+              1807.056640625,
+              116.12588500976562
+            ],
+            [
+              1825.6494140625,
+              116.12560272216797
+            ],
+            [
+              1844.6824951171875,
+              116.12588500976562
+            ],
+            [
+              1863.275390625,
+              116.12588500976562
+            ],
+            [
+              1881.8681640625,
+              116.12588500976562
+            ],
+            [
+              1900.4610595703125,
+              116.12588500976562
+            ],
+            [
+              1919.0538330078125,
+              116.12560272216797
+            ],
+            [
+              1938.0869140625,
+              116.12588500976562
+            ],
+            [
+              1956.6796875,
+              116.12560272216797
+            ],
+            [
+              1975.7127685546875,
+              116.12588500976562
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1960.8660888671875,
+              116.12525939941406
+            ],
+            [
+              1919.3663330078125,
+              116.12511444091797
+            ],
+            [
+              1876.3729248046875,
+              116.12516784667969
+            ],
+            [
+              1834.36474609375,
+              116.12516784667969
+            ],
+            [
+              1792.3565673828125,
+              116.12511444091797
+            ],
+            [
+              1750.348388671875,
+              116.12516784667969
+            ],
+            [
+              1708.3402099609375,
+              116.12511444091797
+            ],
+            [
+              1665.3468017578125,
+              116.12516784667969
+            ],
+            [
+              1623.338623046875,
+              116.12511444091797
+            ],
+            [
+              1580.34521484375,
+              116.12516784667969
+            ],
+            [
+              1559.39990234375,
+              116.12588500976562
+            ],
+            [
+              1560.6280517578125,
+              116.12588500976562
+            ],
+            [
+              1567.60791015625,
+              116.12588500976562
+            ],
+            [
+              1579.2880859375,
+              116.12560272216797
+            ],
+            [
+              1594.8887939453125,
+              116.12588500976562
+            ],
+            [
+              1612.4434814453125,
+              116.12560272216797
+            ],
+            [
+              1631.328857421875,
+              116.12588500976562
+            ],
+            [
+              1649.921630859375,
+              116.12560272216797
+            ],
+            [
+              1668.9547119140625,
+              116.12588500976562
+            ],
+            [
+              1687.547607421875,
+              116.12588500976562
+            ],
+            [
+              1706.58056640625,
+              116.12588500976562
+            ],
+            [
+              1725.1734619140625,
+              116.12588500976562
+            ],
+            [
+              1743.7662353515625,
+              116.12560272216797
+            ],
+            [
+              1762.359130859375,
+              116.12588500976562
+            ],
+            [
+              1780.951904296875,
+              116.12560272216797
+            ],
+            [
+              1799.9849853515625,
+              116.12588500976562
+            ],
+            [
+              1818.5777587890625,
+              116.12560272216797
+            ],
+            [
+              1837.61083984375,
+              116.12588500976562
+            ],
+            [
+              1856.2037353515625,
+              116.12588500976562
+            ],
+            [
+              1844.9444580078125,
+              116.12525939941406
+            ],
+            [
+              1805.9134521484375,
+              116.12516784667969
+            ],
+            [
+              1763.9052734375,
+              116.12511444091797
+            ],
+            [
+              1720.911865234375,
+              116.12516784667969
+            ],
+            [
+              1679.888916015625,
+              116.12511444091797
+            ],
+            [
+              1636.8955078125,
+              116.12516784667969
+            ],
+            [
+              1594.8873291015625,
+              116.12516784667969
+            ],
+            [
+              1551.8939208984375,
+              116.12516784667969
+            ],
+            [
+              1530.9486083984375,
+              116.12588500976562
+            ],
+            [
+              1532.052734375,
+              116.12560272216797
+            ],
+            [
+              1539.145751953125,
+              116.12588500976562
+            ],
+            [
+              1550.825927734375,
+              116.12560272216797
+            ],
+            [
+              1566.7777099609375,
+              116.12588500976562
+            ],
+            [
+              1583.8907470703125,
+              116.12560272216797
+            ],
+            [
+              1602.776123046875,
+              116.12588500976562
+            ],
+            [
+              1621.3690185546875,
+              116.12588500976562
+            ],
+            [
+              1640.4019775390625,
+              116.12588500976562
+            ],
+            [
+              1658.994873046875,
+              116.12588500976562
+            ],
+            [
+              1677.587646484375,
+              116.12560272216797
+            ],
+            [
+              1696.6207275390625,
+              116.12588500976562
+            ],
+            [
+              1715.2135009765625,
+              116.12560272216797
+            ],
+            [
+              1734.24658203125,
+              116.12588500976562
+            ],
+            [
+              1752.399169921875,
+              116.12560272216797
+            ],
+            [
+              1771.4322509765625,
+              116.12588500976562
+            ],
+            [
+              1790.025146484375,
+              116.12588500976562
+            ],
+            [
+              1809.05810546875,
+              116.12588500976562
+            ],
+            [
+              1827.6510009765625,
+              116.12588500976562
+            ],
+            [
+              1846.2437744140625,
+              116.12560272216797
+            ],
+            [
+              1865.27685546875,
+              116.12588500976562
+            ],
+            [
+              1883.86962890625,
+              116.12560272216797
+            ],
+            [
+              1902.9027099609375,
+              116.12588500976562
+            ],
+            [
+              1921.49560546875,
+              116.12588500976562
+            ],
+            [
+              1940.08837890625,
+              116.12588500976562
+            ],
+            [
+              1929.70556640625,
+              116.12525939941406
+            ],
+            [
+              1890.9908447265625,
+              116.12511444091797
+            ],
+            [
+              1847.9974365234375,
+              116.12516784667969
+            ],
+            [
+              1805.9892578125,
+              116.12511444091797
+            ],
+            [
+              1762.995849609375,
+              116.12516784667969
+            ],
+            [
+              1720.9876708984375,
+              116.12511444091797
+            ],
+            [
+              1677.9942626953125,
+              116.12516784667969
+            ],
+            [
+              1635.986083984375,
+              116.12516784667969
+            ],
+            [
+              1593.9779052734375,
+              116.12516784667969
+            ],
+            [
+              1551.9697265625,
+              116.12516784667969
+            ],
+            [
+              1509.9615478515625,
+              116.12511444091797
+            ],
+            [
+              1466.9681396484375,
+              116.12516784667969
+            ],
+            [
+              1446.0556640625,
+              116.12560272216797
+            ],
+            [
+              1447.28369140625,
+              116.12588500976562
+            ],
+            [
+              1454.2655029296875,
+              116.12560272216797
+            ],
+            [
+              1466.287353515625,
+              116.12588500976562
+            ],
+            [
+              1481.9205322265625,
+              116.12588500976562
+            ],
+            [
+              1499.4752197265625,
+              116.12560272216797
+            ],
+            [
+              1517.912353515625,
+              116.12588500976562
+            ],
+            [
+              1536.505126953125,
+              116.12560272216797
+            ],
+            [
+              1555.5382080078125,
+              116.12588500976562
+            ],
+            [
+              1574.1309814453125,
+              116.12560272216797
+            ],
+            [
+              1593.1640625,
+              116.12588500976562
+            ],
+            [
+              1611.7569580078125,
+              116.12588500976562
+            ],
+            [
+              1630.7899169921875,
+              116.12588500976562
+            ],
+            [
+              1649.3828125,
+              116.12588500976562
+            ],
+            [
+              1667.9755859375,
+              116.12560272216797
+            ],
+            [
+              1686.5684814453125,
+              116.12588500976562
+            ],
+            [
+              1720.3992919921875,
+              122.41783905029297
+            ],
+            [
+              1760.7633056640625,
+              132.60694885253906
+            ],
+            [
+              1799.9415283203125,
+              143.42770385742188
+            ],
+            [
+              1839.9969482421875,
+              154.66815185546875
+            ],
+            [
+              1879.12841796875,
+              165.6481475830078
+            ],
+            [
+              1919.183837890625,
+              176.88858032226562
+            ],
+            [
+              1951.368408203125,
+              161.59393310546875
+            ],
+            [
+              1974.28857421875,
+              125.97193908691406
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1961.7806396484375,
+              116.12517547607422
+            ],
+            [
+              1919.375732421875,
+              116.12516784667969
+            ],
+            [
+              1877.3675537109375,
+              116.12511444091797
+            ],
+            [
+              1834.3741455078125,
+              116.12516784667969
+            ],
+            [
+              1792.365966796875,
+              116.12516784667969
+            ],
+            [
+              1749.37255859375,
+              116.12516784667969
+            ],
+            [
+              1707.3643798828125,
+              116.12516784667969
+            ],
+            [
+              1665.356201171875,
+              116.12511444091797
+            ],
+            [
+              1622.36279296875,
+              116.12516784667969
+            ],
+            [
+              1581.33984375,
+              116.12511444091797
+            ],
+            [
+              1538.346435546875,
+              116.12516784667969
+            ],
+            [
+              1496.3382568359375,
+              116.12516784667969
+            ],
+            [
+              1453.3448486328125,
+              116.12516784667969
+            ],
+            [
+              1411.336669921875,
+              116.12516784667969
+            ],
+            [
+              1369.3284912109375,
+              116.12511444091797
+            ],
+            [
+              1364.9561767578125,
+              122.64476776123047
+            ],
+            [
+              1383.245361328125,
+              116.12560272216797
+            ],
+            [
+              1402.2784423828125,
+              116.12588500976562
+            ],
+            [
+              1420.4310302734375,
+              116.12560272216797
+            ],
+            [
+              1455.217041015625,
+              122.67050170898438
+            ],
+            [
+              1458.710205078125,
+              122.25151062011719
+            ],
+            [
+              1424.020751953125,
+              116.12518310546875
+            ],
+            [
+              1382.0135498046875,
+              116.12516784667969
+            ],
+            [
+              1340.00537109375,
+              116.12511444091797
+            ],
+            [
+              1297.011962890625,
+              116.12516784667969
+            ],
+            [
+              1255.0037841796875,
+              116.12511444091797
+            ],
+            [
+              1212.0103759765625,
+              116.12516784667969
+            ],
+            [
+              1170.9874267578125,
+              116.12511444091797
+            ],
+            [
+              1127.9940185546875,
+              116.12516784667969
+            ],
+            [
+              1123.1070556640625,
+              122.46033477783203
+            ],
+            [
+              1156.62744140625,
+              135.4658203125
+            ],
+            [
+              1159.532470703125,
+              137.45753479003906
+            ],
+            [
+              1126.3167724609375,
+              128.03773498535156
+            ],
+            [
+              1086.3243408203125,
+              116.58143615722656
+            ],
+            [
+              1044.7991943359375,
+              116.12511444091797
+            ],
+            [
+              1001.8057250976562,
+              116.12516784667969
+            ],
+            [
+              959.7975463867188,
+              116.12516784667969
+            ],
+            [
+              917.7893676757812,
+              116.12516784667969
+            ],
+            [
+              916.1259155273438,
+              116.125
+            ],
+            [
+              916.1256103515625,
+              116.125
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          916.1256103515625,
+          116.125
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "6": {
+      "source": {
+        "policy": "source",
+        "command": 6,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command6",
+        "elapsed": 23,
+        "hit": true,
+        "hit_time": 23,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          925.951904296875,
+          823.4783325195312
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 6,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command6",
+        "elapsed": 256,
+        "hit": false,
+        "hit_time": null,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1173.9549560546875,
+              716.1251831054688
+            ],
+            [
+              1135.23779296875,
+              716.1251831054688
+            ],
+            [
+              1114.2923583984375,
+              716.1259155273438
+            ],
+            [
+              1115.5203857421875,
+              716.1259155273438
+            ],
+            [
+              1122.500244140625,
+              716.1259155273438
+            ],
+            [
+              1134.180419921875,
+              716.1256103515625
+            ],
+            [
+              1150.148193359375,
+              716.1259155273438
+            ],
+            [
+              1167.702880859375,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1160.8663330078125,
+              716.125244140625
+            ],
+            [
+              1119.3665771484375,
+              716.1251831054688
+            ],
+            [
+              1077.3583984375,
+              716.1251831054688
+            ],
+            [
+              1035.3502197265625,
+              716.1251831054688
+            ],
+            [
+              993.3419189453125,
+              716.1251220703125
+            ],
+            [
+              950.8253173828125,
+              713.6047973632812
+            ],
+            [
+              916.1256103515625,
+              706.0404052734375
+            ],
+            [
+              916.1259155273438,
+              693.8901977539062
+            ],
+            [
+              916.1256103515625,
+              678.1753540039062
+            ],
+            [
+              916.1259155273438,
+              660.1845092773438
+            ],
+            [
+              922.5219116210938,
+              626.6637573242188
+            ],
+            [
+              932.4970703125,
+              587.2373046875
+            ],
+            [
+              943.3150634765625,
+              548.0581665039062
+            ],
+            [
+              954.2949829101562,
+              508.9265441894531
+            ],
+            [
+              965.5353393554688,
+              468.8708190917969
+            ],
+            [
+              976.5152587890625,
+              429.7391357421875
+            ],
+            [
+              987.755615234375,
+              389.68341064453125
+            ],
+            [
+              998.7355346679688,
+              350.5517272949219
+            ],
+            [
+              1009.9758911132812,
+              310.4960021972656
+            ],
+            [
+              1020.955810546875,
+              271.36431884765625
+            ],
+            [
+              1031.9359130859375,
+              232.232666015625
+            ],
+            [
+              1042.9161376953125,
+              193.1010284423828
+            ],
+            [
+              1053.8963623046875,
+              153.96939086914062
+            ],
+            [
+              1065.136962890625,
+              116.12721252441406
+            ],
+            [
+              1078.6158447265625,
+              116.12560272216797
+            ],
+            [
+              1095.6099853515625,
+              116.12588500976562
+            ],
+            [
+              1113.574951171875,
+              116.12588500976562
+            ],
+            [
+              1132.5926513671875,
+              116.12588500976562
+            ],
+            [
+              1151.185546875,
+              116.12588500976562
+            ],
+            [
+              1169.7783203125,
+              116.12560272216797
+            ],
+            [
+              1188.3712158203125,
+              116.12588500976562
+            ],
+            [
+              1206.9639892578125,
+              116.12560272216797
+            ],
+            [
+              1225.9970703125,
+              116.12588500976562
+            ],
+            [
+              1244.58984375,
+              116.12560272216797
+            ],
+            [
+              1263.6229248046875,
+              116.12588500976562
+            ],
+            [
+              1282.2158203125,
+              116.12588500976562
+            ],
+            [
+              1301.248779296875,
+              116.12588500976562
+            ],
+            [
+              1319.8416748046875,
+              116.12588500976562
+            ],
+            [
+              1338.4344482421875,
+              116.12560272216797
+            ],
+            [
+              1357.467529296875,
+              116.12588500976562
+            ],
+            [
+              1375.6201171875,
+              116.12560272216797
+            ],
+            [
+              1394.6531982421875,
+              116.12588500976562
+            ],
+            [
+              1413.24609375,
+              116.12588500976562
+            ],
+            [
+              1432.279052734375,
+              116.12588500976562
+            ],
+            [
+              1450.8719482421875,
+              116.12588500976562
+            ],
+            [
+              1469.4647216796875,
+              116.12560272216797
+            ],
+            [
+              1488.497802734375,
+              116.12588500976562
+            ],
+            [
+              1507.090576171875,
+              116.12560272216797
+            ],
+            [
+              1526.1236572265625,
+              116.12588500976562
+            ],
+            [
+              1544.2762451171875,
+              116.12560272216797
+            ],
+            [
+              1563.309326171875,
+              116.12588500976562
+            ],
+            [
+              1581.9022216796875,
+              116.12588500976562
+            ],
+            [
+              1600.9351806640625,
+              116.12588500976562
+            ],
+            [
+              1619.528076171875,
+              116.12588500976562
+            ],
+            [
+              1638.120849609375,
+              116.12560272216797
+            ],
+            [
+              1657.1539306640625,
+              116.12588500976562
+            ],
+            [
+              1675.7467041015625,
+              116.12560272216797
+            ],
+            [
+              1694.77978515625,
+              116.12588500976562
+            ],
+            [
+              1712.932373046875,
+              116.12560272216797
+            ],
+            [
+              1731.9654541015625,
+              116.12588500976562
+            ],
+            [
+              1750.558349609375,
+              116.12588500976562
+            ],
+            [
+              1769.59130859375,
+              116.12588500976562
+            ],
+            [
+              1788.1842041015625,
+              116.12588500976562
+            ],
+            [
+              1806.7769775390625,
+              116.12560272216797
+            ],
+            [
+              1825.81005859375,
+              116.12588500976562
+            ],
+            [
+              1844.40283203125,
+              116.12560272216797
+            ],
+            [
+              1863.4359130859375,
+              116.12588500976562
+            ],
+            [
+              1882.02880859375,
+              116.12588500976562
+            ],
+            [
+              1900.62158203125,
+              116.12588500976562
+            ],
+            [
+              1919.2144775390625,
+              116.12588500976562
+            ],
+            [
+              1937.8072509765625,
+              116.12560272216797
+            ],
+            [
+              1956.84033203125,
+              116.12588500976562
+            ],
+            [
+              1975.43310546875,
+              116.12560272216797
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1961.7806396484375,
+              116.12517547607422
+            ],
+            [
+              1945.275390625,
+              116.12588500976562
+            ],
+            [
+              1948.160888671875,
+              116.12560272216797
+            ],
+            [
+              1956.2896728515625,
+              116.12588500976562
+            ],
+            [
+              1968.9439697265625,
+              116.12560272216797
+            ],
+            [
+              1983.87353515625,
+              116.12528991699219
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1961.7806396484375,
+              116.12517547607422
+            ],
+            [
+              1920.4097900390625,
+              116.12516784667969
+            ],
+            [
+              1878.401611328125,
+              116.12511444091797
+            ],
+            [
+              1835.408203125,
+              116.12516784667969
+            ],
+            [
+              1814.4957275390625,
+              116.12560272216797
+            ],
+            [
+              1815.7237548828125,
+              116.12588500976562
+            ],
+            [
+              1822.70361328125,
+              116.12588500976562
+            ],
+            [
+              1834.7255859375,
+              116.12588500976562
+            ],
+            [
+              1850.3587646484375,
+              116.12588500976562
+            ],
+            [
+              1867.9134521484375,
+              116.12560272216797
+            ],
+            [
+              1886.3458251953125,
+              116.12588500976562
+            ],
+            [
+              1904.9385986328125,
+              116.12560272216797
+            ],
+            [
+              1893.7177734375,
+              116.12525939941406
+            ],
+            [
+              1882.36376953125,
+              116.12560272216797
+            ],
+            [
+              1886.466064453125,
+              116.12588500976562
+            ],
+            [
+              1868.235595703125,
+              116.12525939941406
+            ],
+            [
+              1826.5452880859375,
+              116.12516784667969
+            ],
+            [
+              1784.537109375,
+              116.12516784667969
+            ],
+            [
+              1742.5289306640625,
+              116.12511444091797
+            ],
+            [
+              1700.520751953125,
+              116.12516784667969
+            ],
+            [
+              1658.5125732421875,
+              116.12511444091797
+            ],
+            [
+              1615.5191650390625,
+              116.12516784667969
+            ],
+            [
+              1573.510986328125,
+              116.12511444091797
+            ],
+            [
+              1530.517578125,
+              116.12516784667969
+            ],
+            [
+              1488.5093994140625,
+              116.12516784667969
+            ],
+            [
+              1445.5159912109375,
+              116.12516784667969
+            ],
+            [
+              1403.5078125,
+              116.12516784667969
+            ],
+            [
+              1382.5953369140625,
+              116.12560272216797
+            ],
+            [
+              1383.8233642578125,
+              116.12588500976562
+            ],
+            [
+              1390.5692138671875,
+              116.12560272216797
+            ],
+            [
+              1372.5146484375,
+              116.12525939941406
+            ],
+            [
+              1331.81982421875,
+              116.12516784667969
+            ],
+            [
+              1288.826416015625,
+              116.12516784667969
+            ],
+            [
+              1246.8182373046875,
+              116.12516784667969
+            ],
+            [
+              1204.81005859375,
+              116.12511444091797
+            ],
+            [
+              1161.816650390625,
+              116.12516784667969
+            ],
+            [
+              1119.8084716796875,
+              116.12511444091797
+            ],
+            [
+              1076.8150634765625,
+              116.12516784667969
+            ],
+            [
+              1035.7921142578125,
+              116.12511444091797
+            ],
+            [
+              992.7986450195312,
+              116.12516784667969
+            ],
+            [
+              950.7904663085938,
+              116.12516784667969
+            ],
+            [
+              916.1258544921875,
+              116.125
+            ],
+            [
+              916.1259155273438,
+              116.125
+            ],
+            [
+              916.1256103515625,
+              116.125
+            ],
+            [
+              916.1259155273438,
+              116.125
+            ],
+            [
+              920.0671997070312,
+              116.12560272216797
+            ],
+            [
+              928.9761962890625,
+              116.12588500976562
+            ],
+            [
+              941.9613037109375,
+              116.12560272216797
+            ],
+            [
+              958.7208862304688,
+              116.12588500976562
+            ],
+            [
+              976.5711059570312,
+              116.12588500976562
+            ],
+            [
+              995.5457763671875,
+              116.12588500976562
+            ],
+            [
+              1014.1387329101562,
+              116.12588500976562
+            ],
+            [
+              1032.7315673828125,
+              116.12560272216797
+            ],
+            [
+              1051.7646484375,
+              116.12588500976562
+            ],
+            [
+              1070.357421875,
+              116.12560272216797
+            ],
+            [
+              1089.3905029296875,
+              116.12588500976562
+            ],
+            [
+              1107.9833984375,
+              116.12588500976562
+            ],
+            [
+              1126.576171875,
+              116.12588500976562
+            ],
+            [
+              1145.1690673828125,
+              116.12588500976562
+            ],
+            [
+              1163.7618408203125,
+              116.12560272216797
+            ],
+            [
+              1182.794921875,
+              116.12588500976562
+            ],
+            [
+              1201.3876953125,
+              116.12560272216797
+            ],
+            [
+              1220.4207763671875,
+              116.12588500976562
+            ],
+            [
+              1239.0135498046875,
+              116.12560272216797
+            ],
+            [
+              1258.046630859375,
+              116.12588500976562
+            ],
+            [
+              1276.6395263671875,
+              116.12588500976562
+            ],
+            [
+              1295.2322998046875,
+              116.12588500976562
+            ],
+            [
+              1313.8251953125,
+              116.12588500976562
+            ],
+            [
+              1332.41796875,
+              116.12560272216797
+            ],
+            [
+              1351.4510498046875,
+              116.12588500976562
+            ],
+            [
+              1370.0438232421875,
+              116.12560272216797
+            ],
+            [
+              1389.076904296875,
+              116.12588500976562
+            ],
+            [
+              1407.669677734375,
+              116.12560272216797
+            ],
+            [
+              1426.7027587890625,
+              116.12588500976562
+            ],
+            [
+              1445.295654296875,
+              116.12588500976562
+            ],
+            [
+              1463.888427734375,
+              116.12560272216797
+            ],
+            [
+              1482.4813232421875,
+              116.12588500976562
+            ],
+            [
+              1501.0740966796875,
+              116.12560272216797
+            ],
+            [
+              1520.107177734375,
+              116.12588500976562
+            ],
+            [
+              1509.5950927734375,
+              116.12517547607422
+            ],
+            [
+              1469.8291015625,
+              116.12516784667969
+            ],
+            [
+              1427.8209228515625,
+              116.12516784667969
+            ],
+            [
+              1384.8275146484375,
+              116.12516784667969
+            ],
+            [
+              1342.8193359375,
+              116.12516784667969
+            ],
+            [
+              1300.8111572265625,
+              116.12511444091797
+            ],
+            [
+              1258.802978515625,
+              116.12516784667969
+            ],
+            [
+              1216.7947998046875,
+              116.12511444091797
+            ],
+            [
+              1173.8013916015625,
+              116.12516784667969
+            ],
+            [
+              1131.793212890625,
+              116.12511444091797
+            ],
+            [
+              1088.7998046875,
+              116.12516784667969
+            ],
+            [
+              1046.7916259765625,
+              116.12516784667969
+            ],
+            [
+              1003.7982788085938,
+              116.12516784667969
+            ],
+            [
+              998.9114379882812,
+              122.46033477783203
+            ],
+            [
+              1031.52294921875,
+              135.15419006347656
+            ],
+            [
+              1070.12939453125,
+              147.92384338378906
+            ],
+            [
+              1101.9810791015625,
+              133.45167541503906
+            ],
+            [
+              1126.155029296875,
+              116.12588500976562
+            ],
+            [
+              1147.02587890625,
+              116.12560272216797
+            ],
+            [
+              1167.336181640625,
+              116.12588500976562
+            ],
+            [
+              1186.96240234375,
+              116.12588500976562
+            ],
+            [
+              1207.05078125,
+              116.12588500976562
+            ],
+            [
+              1226.677001953125,
+              116.12588500976562
+            ],
+            [
+              1246.3031005859375,
+              116.12560272216797
+            ],
+            [
+              1266.3916015625,
+              116.12588500976562
+            ],
+            [
+              1285.555419921875,
+              116.12560272216797
+            ],
+            [
+              1275.2933349609375,
+              116.12525939941406
+            ],
+            [
+              1236.5186767578125,
+              116.12516784667969
+            ],
+            [
+              1193.5252685546875,
+              116.12516784667969
+            ],
+            [
+              1151.51708984375,
+              116.12516784667969
+            ],
+            [
+              1109.5089111328125,
+              116.12511444091797
+            ],
+            [
+              1066.5155029296875,
+              116.12516784667969
+            ],
+            [
+              1024.50732421875,
+              116.12511444091797
+            ],
+            [
+              981.5138549804688,
+              116.12516784667969
+            ],
+            [
+              940.4909057617188,
+              116.12511444091797
+            ],
+            [
+              916.1259155273438,
+              116.125
+            ],
+            [
+              937.9876098632812,
+              122.56989288330078
+            ],
+            [
+              977.8168334960938,
+              134.26100158691406
+            ],
+            [
+              1016.8154296875,
+              145.69480895996094
+            ],
+            [
+              1055.813720703125,
+              157.1286163330078
+            ],
+            [
+              1095.733154296875,
+              168.83253479003906
+            ],
+            [
+              1127.7864990234375,
+              153.82728576660156
+            ],
+            [
+              1151.1041259765625,
+              117.34110260009766
+            ],
+            [
+              1169.250732421875,
+              116.12560272216797
+            ],
+            [
+              1188.2838134765625,
+              116.12588500976562
+            ],
+            [
+              1206.876708984375,
+              116.12588500976562
+            ],
+            [
+              1225.90966796875,
+              116.12588500976562
+            ],
+            [
+              1244.5025634765625,
+              116.12588500976562
+            ],
+            [
+              1263.0953369140625,
+              116.12560272216797
+            ],
+            [
+              1251.87451171875,
+              116.12525939941406
+            ],
+            [
+              1212.818115234375,
+              116.12511444091797
+            ],
+            [
+              1169.82470703125,
+              116.12516784667969
+            ],
+            [
+              1127.8165283203125,
+              116.12516784667969
+            ],
+            [
+              1122.887939453125,
+              122.35368347167969
+            ],
+            [
+              1155.478759765625,
+              134.9287567138672
+            ],
+            [
+              1158.37255859375,
+              136.8373565673828
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1158.37255859375,
+          136.8373565673828
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "10": {
+      "source": {
+        "policy": "source",
+        "command": 10,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command10",
+        "elapsed": 33,
+        "hit": true,
+        "hit_time": 33,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ],
+            [
+              950.756103515625,
+              788.5546264648438
+            ],
+            [
+              985.4661865234375,
+              761.7863159179688
+            ],
+            [
+              1025.50390625,
+              746.685546875
+            ],
+            [
+              1069.2099609375,
+              743.8590087890625
+            ],
+            [
+              1110.884521484375,
+              753.6364135742188
+            ],
+            [
+              1147.9373779296875,
+              775.1065063476562
+            ],
+            [
+              1177.2603759765625,
+              806.3534545898438
+            ],
+            [
+              1196.2222900390625,
+              844.740966796875
+            ],
+            [
+              1203.2474365234375,
+              887.9470825195312
+            ],
+            [
+              1197.5374755859375,
+              930.3407592773438
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1197.5374755859375,
+          930.3407592773438
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 10,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command10",
+        "elapsed": 256,
+        "hit": false,
+        "hit_time": null,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1173.9549560546875,
+              716.1251831054688
+            ],
+            [
+              1164.8917236328125,
+              716.1259155273438
+            ],
+            [
+              1169.45849609375,
+              716.1259155273438
+            ],
+            [
+              1179.0174560546875,
+              716.1259155273438
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1183.8748779296875,
+              716.125
+            ],
+            [
+              1183.874755859375,
+              716.125
+            ],
+            [
+              1162.0274658203125,
+              716.125244140625
+            ],
+            [
+              1120.68359375,
+              716.1251831054688
+            ],
+            [
+              1078.6754150390625,
+              716.1251831054688
+            ],
+            [
+              1036.667236328125,
+              716.1251220703125
+            ],
+            [
+              993.6736450195312,
+              716.1251831054688
+            ],
+            [
+              952.1497192382812,
+              713.5792846679688
+            ],
+            [
+              916.130126953125,
+              706.0423583984375
+            ],
+            [
+              916.1256103515625,
+              694.7435913085938
+            ],
+            [
+              922.8579711914062,
+              662.860595703125
+            ],
+            [
+              933.2020874023438,
+              623.5424194335938
+            ],
+            [
+              944.1519775390625,
+              584.4020385742188
+            ],
+            [
+              955.1318969726562,
+              545.2704467773438
+            ],
+            [
+              966.11181640625,
+              506.1388244628906
+            ],
+            [
+              977.3521728515625,
+              466.0830993652344
+            ],
+            [
+              988.3320922851562,
+              426.951416015625
+            ],
+            [
+              999.5724487304688,
+              386.89569091796875
+            ],
+            [
+              1010.5523681640625,
+              347.7640075683594
+            ],
+            [
+              1021.792724609375,
+              307.7082824707031
+            ],
+            [
+              1032.77294921875,
+              268.57659912109375
+            ],
+            [
+              1043.753173828125,
+              229.4449462890625
+            ],
+            [
+              1054.7333984375,
+              190.3133087158203
+            ],
+            [
+              1065.713623046875,
+              151.18167114257812
+            ],
+            [
+              1076.9542236328125,
+              116.12999725341797
+            ],
+            [
+              1090.4332275390625,
+              116.12560272216797
+            ],
+            [
+              1107.4273681640625,
+              116.12588500976562
+            ],
+            [
+              1125.392333984375,
+              116.12588500976562
+            ],
+            [
+              1144.4100341796875,
+              116.12588500976562
+            ],
+            [
+              1163.0029296875,
+              116.12588500976562
+            ],
+            [
+              1181.595703125,
+              116.12560272216797
+            ],
+            [
+              1200.1885986328125,
+              116.12588500976562
+            ],
+            [
+              1218.7813720703125,
+              116.12560272216797
+            ],
+            [
+              1237.814453125,
+              116.12588500976562
+            ],
+            [
+              1256.4072265625,
+              116.12560272216797
+            ],
+            [
+              1275.4403076171875,
+              116.12588500976562
+            ],
+            [
+              1294.033203125,
+              116.12588500976562
+            ],
+            [
+              1313.066162109375,
+              116.12588500976562
+            ],
+            [
+              1331.6590576171875,
+              116.12588500976562
+            ],
+            [
+              1350.2518310546875,
+              116.12560272216797
+            ],
+            [
+              1369.284912109375,
+              116.12588500976562
+            ],
+            [
+              1387.4375,
+              116.12560272216797
+            ],
+            [
+              1406.4705810546875,
+              116.12588500976562
+            ],
+            [
+              1425.0634765625,
+              116.12588500976562
+            ],
+            [
+              1444.096435546875,
+              116.12588500976562
+            ],
+            [
+              1462.6893310546875,
+              116.12588500976562
+            ],
+            [
+              1481.2821044921875,
+              116.12560272216797
+            ],
+            [
+              1500.315185546875,
+              116.12588500976562
+            ],
+            [
+              1518.907958984375,
+              116.12560272216797
+            ],
+            [
+              1537.9410400390625,
+              116.12588500976562
+            ],
+            [
+              1556.0936279296875,
+              116.12560272216797
+            ],
+            [
+              1575.126708984375,
+              116.12588500976562
+            ],
+            [
+              1593.7196044921875,
+              116.12588500976562
+            ],
+            [
+              1612.7525634765625,
+              116.12588500976562
+            ],
+            [
+              1631.345458984375,
+              116.12588500976562
+            ],
+            [
+              1649.938232421875,
+              116.12560272216797
+            ],
+            [
+              1668.9713134765625,
+              116.12588500976562
+            ],
+            [
+              1687.5640869140625,
+              116.12560272216797
+            ],
+            [
+              1706.59716796875,
+              116.12588500976562
+            ],
+            [
+              1724.749755859375,
+              116.12560272216797
+            ],
+            [
+              1743.7828369140625,
+              116.12588500976562
+            ],
+            [
+              1762.375732421875,
+              116.12588500976562
+            ],
+            [
+              1781.40869140625,
+              116.12588500976562
+            ],
+            [
+              1800.0015869140625,
+              116.12588500976562
+            ],
+            [
+              1818.5943603515625,
+              116.12560272216797
+            ],
+            [
+              1837.62744140625,
+              116.12588500976562
+            ],
+            [
+              1856.22021484375,
+              116.12560272216797
+            ],
+            [
+              1875.2532958984375,
+              116.12588500976562
+            ],
+            [
+              1893.84619140625,
+              116.12588500976562
+            ],
+            [
+              1912.43896484375,
+              116.12588500976562
+            ],
+            [
+              1931.0318603515625,
+              116.12588500976562
+            ],
+            [
+              1949.6246337890625,
+              116.12560272216797
+            ],
+            [
+              1968.65771484375,
+              116.12588500976562
+            ],
+            [
+              1983.8748779296875,
+              116.12500762939453
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1962.02197265625,
+              116.12517547607422
+            ],
+            [
+              1919.6812744140625,
+              116.12516784667969
+            ],
+            [
+              1877.673095703125,
+              116.12516784667969
+            ],
+            [
+              1835.6649169921875,
+              116.12511444091797
+            ],
+            [
+              1793.65673828125,
+              116.12516784667969
+            ],
+            [
+              1751.6485595703125,
+              116.12511444091797
+            ],
+            [
+              1708.6551513671875,
+              116.12516784667969
+            ],
+            [
+              1666.64697265625,
+              116.12511444091797
+            ],
+            [
+              1645.71728515625,
+              116.12588500976562
+            ],
+            [
+              1647.4112548828125,
+              116.12588500976562
+            ],
+            [
+              1655.0201416015625,
+              116.12588500976562
+            ],
+            [
+              1667.1912841796875,
+              116.12588500976562
+            ],
+            [
+              1682.9755859375,
+              116.12560272216797
+            ],
+            [
+              1700.54541015625,
+              116.12588500976562
+            ],
+            [
+              1718.992919921875,
+              116.12560272216797
+            ],
+            [
+              1738.0260009765625,
+              116.12588500976562
+            ],
+            [
+              1756.6187744140625,
+              116.12560272216797
+            ],
+            [
+              1775.65185546875,
+              116.12588500976562
+            ],
+            [
+              1794.2447509765625,
+              116.12588500976562
+            ],
+            [
+              1813.2777099609375,
+              116.12588500976562
+            ],
+            [
+              1831.87060546875,
+              116.12588500976562
+            ],
+            [
+              1850.46337890625,
+              116.12560272216797
+            ],
+            [
+              1869.0562744140625,
+              116.12588500976562
+            ],
+            [
+              1887.6490478515625,
+              116.12560272216797
+            ],
+            [
+              1906.68212890625,
+              116.12588500976562
+            ],
+            [
+              1925.27490234375,
+              116.12560272216797
+            ],
+            [
+              1944.3079833984375,
+              116.12588500976562
+            ],
+            [
+              1962.90087890625,
+              116.12588500976562
+            ],
+            [
+              1981.933837890625,
+              116.12588500976562
+            ],
+            [
+              1983.875,
+              116.12588500976562
+            ],
+            [
+              1983.875,
+              116.12560272216797
+            ],
+            [
+              1983.875,
+              116.12588500976562
+            ],
+            [
+              1962.86083984375,
+              116.12517547607422
+            ],
+            [
+              1920.6138916015625,
+              116.12516784667969
+            ],
+            [
+              1878.605712890625,
+              116.12516784667969
+            ],
+            [
+              1835.6123046875,
+              116.12516784667969
+            ],
+            [
+              1793.6041259765625,
+              116.12516784667969
+            ],
+            [
+              1751.595947265625,
+              116.12511444091797
+            ],
+            [
+              1708.6025390625,
+              116.12516784667969
+            ],
+            [
+              1666.5943603515625,
+              116.12511444091797
+            ],
+            [
+              1645.6646728515625,
+              116.12588500976562
+            ],
+            [
+              1647.2305908203125,
+              116.12560272216797
+            ],
+            [
+              1654.7093505859375,
+              116.12588500976562
+            ],
+            [
+              1666.75634765625,
+              116.12588500976562
+            ],
+            [
+              1682.98046875,
+              116.12588500976562
+            ],
+            [
+              1700.5728759765625,
+              116.12588500976562
+            ],
+            [
+              1719.0203857421875,
+              116.12560272216797
+            ],
+            [
+              1738.053466796875,
+              116.12588500976562
+            ],
+            [
+              1756.646240234375,
+              116.12560272216797
+            ],
+            [
+              1775.6793212890625,
+              116.12588500976562
+            ],
+            [
+              1793.8319091796875,
+              116.12560272216797
+            ],
+            [
+              1812.864990234375,
+              116.12588500976562
+            ],
+            [
+              1831.4578857421875,
+              116.12588500976562
+            ],
+            [
+              1850.4908447265625,
+              116.12588500976562
+            ],
+            [
+              1869.083740234375,
+              116.12588500976562
+            ],
+            [
+              1887.676513671875,
+              116.12560272216797
+            ],
+            [
+              1906.7095947265625,
+              116.12588500976562
+            ],
+            [
+              1925.3023681640625,
+              116.12560272216797
+            ],
+            [
+              1944.33544921875,
+              116.12588500976562
+            ],
+            [
+              1962.9283447265625,
+              116.12588500976562
+            ],
+            [
+              1981.5211181640625,
+              116.12588500976562
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1983.874755859375,
+              116.125
+            ],
+            [
+              1983.8748779296875,
+              116.125
+            ],
+            [
+              1960.8660888671875,
+              116.12525939941406
+            ],
+            [
+              1919.366455078125,
+              116.12511444091797
+            ],
+            [
+              1876.373046875,
+              116.12516784667969
+            ],
+            [
+              1834.3648681640625,
+              116.12516784667969
+            ],
+            [
+              1792.356689453125,
+              116.12516784667969
+            ],
+            [
+              1750.3485107421875,
+              116.12516784667969
+            ],
+            [
+              1708.34033203125,
+              116.12511444091797
+            ],
+            [
+              1665.346923828125,
+              116.12516784667969
+            ],
+            [
+              1623.3387451171875,
+              116.12511444091797
+            ],
+            [
+              1580.3453369140625,
+              116.12516784667969
+            ],
+            [
+              1538.337158203125,
+              116.12511444091797
+            ],
+            [
+              1495.34375,
+              116.12516784667969
+            ],
+            [
+              1453.3355712890625,
+              116.12516784667969
+            ],
+            [
+              1432.423095703125,
+              116.12560272216797
+            ],
+            [
+              1433.425537109375,
+              116.12588500976562
+            ],
+            [
+              1440.1573486328125,
+              116.12560272216797
+            ],
+            [
+              1451.9228515625,
+              116.12588500976562
+            ],
+            [
+              1467.3475341796875,
+              116.12560272216797
+            ],
+            [
+              1485.162353515625,
+              116.12588500976562
+            ],
+            [
+              1503.5433349609375,
+              116.12588500976562
+            ],
+            [
+              1522.5762939453125,
+              116.12588500976562
+            ],
+            [
+              1541.169189453125,
+              116.12588500976562
+            ],
+            [
+              1559.761962890625,
+              116.12560272216797
+            ],
+            [
+              1578.3548583984375,
+              116.12588500976562
+            ],
+            [
+              1596.9476318359375,
+              116.12560272216797
+            ],
+            [
+              1615.980712890625,
+              116.12588500976562
+            ],
+            [
+              1634.573486328125,
+              116.12560272216797
+            ],
+            [
+              1653.6065673828125,
+              116.12588500976562
+            ],
+            [
+              1687.4227294921875,
+              122.49742889404297
+            ],
+            [
+              1727.7894287109375,
+              132.67764282226562
+            ],
+            [
+              1766.9674072265625,
+              143.4990692138672
+            ],
+            [
+              1796.170654296875,
+              127.48741149902344
+            ],
+            [
+              1806.489990234375,
+              116.12588500976562
+            ],
+            [
+              1798.6337890625,
+              116.12551879882812
+            ],
+            [
+              1772.47802734375,
+              116.12557983398438
+            ],
+            [
+              1731.657958984375,
+              116.1251449584961
+            ],
+            [
+              1689.1170654296875,
+              116.12504577636719
+            ],
+            [
+              1648.3399658203125,
+              116.97337341308594
+            ],
+            [
+              1606.39111328125,
+              123.86628723144531
+            ],
+            [
+              1567.3458251953125,
+              139.87374877929688
+            ],
+            [
+              1533.5767822265625,
+              165.7316131591797
+            ],
+            [
+              1534.6614990234375,
+              183.87457275390625
+            ],
+            [
+              1567.01416015625,
+              183.8747100830078
+            ],
+            [
+              1582.984619140625,
+              183.87417602539062
+            ],
+            [
+              1573.9359130859375,
+              183.87417602539062
+            ],
+            [
+              1552.6151123046875,
+              183.87417602539062
+            ],
+            [
+              1526.0299072265625,
+              183.87417602539062
+            ],
+            [
+              1496.9256591796875,
+              183.87445068359375
+            ],
+            [
+              1465.9708251953125,
+              193.27023315429688
+            ],
+            [
+              1437.9879150390625,
+              224.20326232910156
+            ],
+            [
+              1399.653076171875,
+              234.758544921875
+            ],
+            [
+              1359.073974609375,
+              226.82501220703125
+            ],
+            [
+              1319.6131591796875,
+              212.559326171875
+            ],
+            [
+              1282.4447021484375,
+              195.9560089111328
+            ],
+            [
+              1249.7203369140625,
+              207.34852600097656
+            ],
+            [
+              1230.7181396484375,
+              246.40451049804688
+            ],
+            [
+              1226.469482421875,
+              289.6624450683594
+            ],
+            [
+              1236.169189453125,
+              332.6864318847656
+            ],
+            [
+              1257.7410888671875,
+              369.8251037597656
+            ],
+            [
+              1292.294677734375,
+              383.874755859375
+            ],
+            [
+              1332.3060302734375,
+              383.9605407714844
+            ],
+            [
+              1374.2269287109375,
+              381.8100280761719
+            ],
+            [
+              1414.8701171875,
+              372.07781982421875
+            ],
+            [
+              1453.2772216796875,
+              352.05072021484375
+            ],
+            [
+              1484.377685546875,
+              322.9316711425781
+            ],
+            [
+              1507.1427001953125,
+              316.1256103515625
+            ],
+            [
+              1518.0076904296875,
+              316.12591552734375
+            ],
+            [
+              1513.3448486328125,
+              316.12554931640625
+            ],
+            [
+              1492.39404296875,
+              316.1256408691406
+            ],
+            [
+              1456.0048828125,
+              308.5309753417969
+            ],
+            [
+              1417.4876708984375,
+              295.2010803222656
+            ],
+            [
+              1376.9654541015625,
+              286.53411865234375
+            ],
+            [
+              1334.81884765625,
+              286.7783203125
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1334.81884765625,
+          286.7783203125
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "15": {
+      "source": {
+        "policy": "source",
+        "command": 15,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command15",
+        "elapsed": 67,
+        "hit": true,
+        "hit_time": 67,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ],
+            [
+              950.756103515625,
+              788.5546264648438
+            ],
+            [
+              985.4661865234375,
+              761.7863159179688
+            ],
+            [
+              1025.50390625,
+              746.685546875
+            ],
+            [
+              1069.2099609375,
+              743.8590087890625
+            ],
+            [
+              1110.884521484375,
+              753.6364135742188
+            ],
+            [
+              1147.9373779296875,
+              775.1065063476562
+            ],
+            [
+              1177.2603759765625,
+              806.3534545898438
+            ],
+            [
+              1196.2222900390625,
+              844.740966796875
+            ],
+            [
+              1203.2474365234375,
+              887.9470825195312
+            ],
+            [
+              1197.5374755859375,
+              930.3407592773438
+            ],
+            [
+              1179.3818359375,
+              970.2335815429688
+            ],
+            [
+              1151.120849609375,
+              1002.4312133789062
+            ],
+            [
+              1113.868408203125,
+              1025.5748291015625
+            ],
+            [
+              1072.462646484375,
+              1036.5645751953125
+            ],
+            [
+              1029.6309814453125,
+              1035.1153564453125
+            ],
+            [
+              989.0211181640625,
+              1021.3307495117188
+            ],
+            [
+              954.1654052734375,
+              996.3807983398438
+            ],
+            [
+              927.531005859375,
+              961.548583984375
+            ],
+            [
+              912.568115234375,
+              921.4254150390625
+            ],
+            [
+              909.890869140625,
+              877.673095703125
+            ],
+            [
+              919.7969360351562,
+              835.9942016601562
+            ],
+            [
+              941.9291381835938,
+              798.1732177734375
+            ],
+            [
+              973.35693359375,
+              769.03955078125
+            ],
+            [
+              1011.8451538085938,
+              750.218994140625
+            ],
+            [
+              1054.1776123046875,
+              743.3934326171875
+            ],
+            [
+              1096.7022705078125,
+              749.0267944335938
+            ],
+            [
+              1136.60302734375,
+              767.2830810546875
+            ],
+            [
+              1168.6239013671875,
+              795.7173461914062
+            ],
+            [
+              1191.415283203125,
+              833.1319580078125
+            ],
+            [
+              1202.1209716796875,
+              874.6015625
+            ],
+            [
+              1200.2568359375,
+              918.37451171875
+            ],
+            [
+              1186.074951171875,
+              958.7803344726562
+            ],
+            [
+              1160.847900390625,
+              993.3885498046875
+            ],
+            [
+              1126.64794921875,
+              1019.1823120117188
+            ],
+            [
+              1086.43701171875,
+              1033.8895263671875
+            ],
+            [
+              1042.7034912109375,
+              1036.1922607421875
+            ],
+            [
+              1001.1478881835938,
+              1025.9620361328125
+            ],
+            [
+              963.526123046875,
+              1003.5499267578125
+            ],
+            [
+              934.650146484375,
+              971.91845703125
+            ],
+            [
+              915.794921875,
+              932.3643188476562
+            ],
+            [
+              909.3532104492188,
+              890.0153198242188
+            ],
+            [
+              915.3529052734375,
+              847.5836791992188
+            ],
+            [
+              933.3256225585938,
+              808.650390625
+            ],
+            [
+              961.8699340820312,
+              776.6556396484375
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          961.8699340820312,
+          776.6556396484375
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 15,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command15",
+        "elapsed": 55,
+        "hit": true,
+        "hit_time": 55,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1173.9549560546875,
+              716.1251831054688
+            ],
+            [
+              1135.23779296875,
+              716.1251831054688
+            ],
+            [
+              1114.2923583984375,
+              716.1259155273438
+            ],
+            [
+              1115.5203857421875,
+              716.1259155273438
+            ],
+            [
+              1122.500244140625,
+              716.1259155273438
+            ],
+            [
+              1134.180419921875,
+              716.1256103515625
+            ],
+            [
+              1150.148193359375,
+              716.1259155273438
+            ],
+            [
+              1167.702880859375,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1259155273438
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1160.8663330078125,
+              716.125244140625
+            ],
+            [
+              1119.3665771484375,
+              716.1251831054688
+            ],
+            [
+              1077.3583984375,
+              716.1251831054688
+            ],
+            [
+              1035.3502197265625,
+              716.1251831054688
+            ],
+            [
+              993.3419189453125,
+              716.1251220703125
+            ],
+            [
+              950.8253173828125,
+              713.6047973632812
+            ],
+            [
+              916.1256103515625,
+              706.0404052734375
+            ],
+            [
+              916.1259155273438,
+              693.8901977539062
+            ],
+            [
+              916.1256103515625,
+              678.1753540039062
+            ],
+            [
+              916.1259155273438,
+              660.1845092773438
+            ],
+            [
+              922.5219116210938,
+              626.6637573242188
+            ],
+            [
+              932.4970703125,
+              587.2373046875
+            ],
+            [
+              943.3150634765625,
+              548.0581665039062
+            ],
+            [
+              954.2949829101562,
+              508.9265441894531
+            ],
+            [
+              965.5353393554688,
+              468.8708190917969
+            ],
+            [
+              976.5152587890625,
+              429.7391357421875
+            ],
+            [
+              987.755615234375,
+              389.68341064453125
+            ],
+            [
+              998.7355346679688,
+              350.5517272949219
+            ],
+            [
+              1009.9758911132812,
+              310.4960021972656
+            ],
+            [
+              1020.955810546875,
+              271.36431884765625
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1020.955810546875,
+          271.36431884765625
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    }
+  },
+  "statistical_units": "One frozen donor and one fitted model; source-history queries and ordered competing target pairs, not independent training seeds.",
+  "captions": {
+    "per_goal_success": "Segments are identification bounds over every declared nontrivial source-history query for each command. Missing and unresolved terminal outcomes may lie anywhere in their bounds. A point appears only when the interval is identified. These are not confidence intervals. Declared nontrivial queries per goal: 45; each actor is shown separately.",
+    "per_goal_FIRST": "Segments bound the same competing-target FIRST event under command g minus command c, averaged over all declared competitors and matched starts. Third landmarks are allowed. These are identification bounds, not confidence intervals. Zero does not rule out reaching when an intermediate target is unavoidable; no every-pair-positive requirement applies. Declared ordered comparisons per goal: 630; per-goal counts remain in the mapping.",
+    "source_target_success": "Color is confirmed arrivals divided by all declared histories, fixed scale0\u20131. Hatching marks an interval with unresolved missing/censored histories; the mapped upper bound and separate counts remain in this JSON. Gray diagonal is initially satisfied and excluded, not failed. Cells are all capacity source-command combinations.",
+    "trajectories": "Examples use the smallest issued source at repeat0 and four evenly spaced noninitial capacity command IDs, selected without outcomes. Both actors retain the same selected queries, including missing trials. Physical axes are fixed to the canonical environment bounds. Lines connect observed positions only within the existing jump segmentation; triangles mark a last observed position before an unknown terminal successor. Pose is telemetry, not a controller input. Coordinates outside the declared bounds are counted in the mapping and are not rescaled into view."
+  },
+  "outputs": {
+    "per_goal_success.png": "9adbaad031f336cec941fa7ac8383122b303388f2857812d84c9ef20e811434f",
+    "per_goal_success.pdf": "db11d34ce246e280ca718cb76525ace611ce740eecbff7901b21227ffd5b0b30",
+    "per_goal_success.svg": "7cb1063ec77a1c68651c383dc40edfe118f3effc9d5d7cd1428b3dcd4c822a38",
+    "per_goal_FIRST.png": "2ca399d3b3f57dcb1fe1be73eac7b402b69cb7360cef25091ec0fd51aa2e8c82",
+    "per_goal_FIRST.pdf": "6cb1e0e9d71b10be30671088e477b1ee560e4c389ef67ece41388e4d9ffc47ac",
+    "per_goal_FIRST.svg": "667f3e3256b89fa6da09c0c6bddf5abc3f27dcdb932137826beee1a0a7680959",
+    "source_target_success.png": "74d3fa7cdcf4a9f6a677f60b6fc845f36399a0119103f105a386871506263eee",
+    "source_target_success.pdf": "229aa83a1986e38659c95d1eaf3ed60667744a5b5ebb3897fddbe5e6a05b7ec8",
+    "source_target_success.svg": "b8c8f33442e5fd70de313157be019f190b40c735889075e57b7c3af8ba09bda2",
+    "trajectory_source_0_command_1.png": "7e28e34c4e9703d397a41bfd29a447fffa9de27bddf22a10b2fd54a2cec85fa8",
+    "trajectory_source_0_command_1.pdf": "b4a8ffa33f29a08692905a43c84ea88bfcf9721e54e38f4478428d9ff5374639",
+    "trajectory_source_0_command_1.svg": "8ed2413e47b043bf73c0d697e4d4e60c266c8fcd651a2a664fb93e740861f8c6",
+    "trajectory_source_0_command_6.png": "4946cc6a071c0a7ae7df2ae55010190c9ec412e368b7e7e18876174f5c1a4e47",
+    "trajectory_source_0_command_6.pdf": "060bc11308174cd1cf0ee748528a4ab4bfdbd94be4f29f6285e0ae0a32c0759e",
+    "trajectory_source_0_command_6.svg": "ceddf6f8b66dc07d4acaf6b8f043216fba0602a83aaba9c7394e4dfb2cadeabf",
+    "trajectory_source_0_command_10.png": "b6adeab5394116a79348e8c506ea0d75c069d2298439231105198b31e12ddd9a",
+    "trajectory_source_0_command_10.pdf": "d3f1dfdcea5d0e747ac62d8a73fb0b62395631577105d3ae5b9f2f4a41a15779",
+    "trajectory_source_0_command_10.svg": "55c2f81127eb98b8d827468a81f42a0de3be044ee857943a85d5722d33dfca72",
+    "trajectory_source_0_command_15.png": "694fc603065e8dfec36a82d644271f4af2bb0fcd819504767a22bc390d370f52",
+    "trajectory_source_0_command_15.pdf": "2a716065e3a5c8e6735401d0492f6e0670a26242d3066df02559cd9a75c616ec",
+    "trajectory_source_0_command_15.svg": "9fe8d563c04c8fbd615a5a7e09d267be7e3850e3305d345a7bca9b2cbeb3cda1"
+  },
+  "limitations": [
+    "Own-command stopping produces different path lengths; selected paths are descriptive examples.",
+    "No new trajectories, model evaluations, thresholds or outcome-selected examples.",
+    "Source-cluster bootstrap metadata is preserved but not plotted as if it were an identification interval."
+  ]
+}

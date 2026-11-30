@@ -1,0 +1,46 @@
+{
+  "accounting": "8963684|COMPLETED|0:0|00:04:11\n8963685|COMPLETED|0:0|00:34:23\n",
+  "input_plan_sha256": "4752fac98c9dd96fb3277e0aa0615a8d8658bc55858af663f07f4b6d04ec43f2",
+  "raw_checks": {
+    "13": {
+      "trials_sha256": "14a960d7f98ca0dca71c1138aaa1115444bbeefc0db56215e5f411fd1bc880bd",
+      "matched_starts_sha256": "e21eff69722a73c05ad38ae981fbe1452b5a032887a54f5c85a7ab24d52e4e7d"
+    },
+    "14": {
+      "trials_sha256": "f0dd93170bac7f596a3b87df209cc563177950eda1945970a828e12b2414bf10",
+      "matched_starts_sha256": "e7904e1c97a0e4edaed83adcb797accd246495b2388f66947f103d84018b6d9d"
+    }
+  },
+  "files": {
+    "discovery.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/work/discovery/receipt.json",
+      "sha256": "73246f826d1ec25a998f091fad5e5642fcee6ec17d1626466d0c16d515ad432b",
+      "bytes": 750
+    },
+    "recovery_plan.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_recovery_v2_s13_s14/work/plan.json",
+      "sha256": "a63cc5ceb490c4531c1c1bc9ef0f1ffb456398a2459cc455a382787c25999a1f",
+      "bytes": 1876
+    },
+    "source_13/summary.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13/summary.json",
+      "sha256": "9ed4811894f0145d388701fd41b9336c0df8a162bc9e071681bb99e4b47e44ee",
+      "bytes": 38466
+    },
+    "source_13/recovery_receipt.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s13/recovery_receipt.json",
+      "sha256": "37d7493bade21326611b739940eab27a06db1bd2974adf82c2553f216138d9a9",
+      "bytes": 11247
+    },
+    "source_14/summary.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14/summary.json",
+      "sha256": "bd94367cac751dca6d1077babfed5937b64dab082eb9f73eaffe6ea815c462c5",
+      "bytes": 38647
+    },
+    "source_14/recovery_receipt.json": {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_recovery2_s14/recovery_receipt.json",
+      "sha256": "039f7c06d17f18efa00d44c30b8cdb588a9921225d8bf51ccd9b2f247de48b3d",
+      "bytes": 11247
+    }
+  }
+}

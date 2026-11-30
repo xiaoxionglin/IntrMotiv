@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-30T03:56:39.289169+00:00",
+  "jobs": {
+    "merge": {
+      "job_id": "8963732",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:20"
+    },
+    "candidate": {
+      "job_id": "8963733",
+      "state": "RUNNING",
+      "exit_code": "0:0",
+      "elapsed": "00:43:51"
+    },
+    "original": {
+      "job_id": "8963734",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:40"
+    },
+    "stationary": {
+      "job_id": "8963735",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    "cross_original": {
+      "job_id": "8963736",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:20"
+    },
+    "cross_stationary": {
+      "job_id": "8963737",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    "qualification": {
+      "job_id": "8963723",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:08"
+    },
+    "finalizer": {
+      "job_id": "8963685",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:34:23"
+    }
+  }
+}

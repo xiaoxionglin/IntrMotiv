@@ -1,0 +1,37 @@
+{
+  "schema": "intrmotiv/full-local-followups/v1",
+  "input_sha256": {
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/recovered_full_analysis/complete_local.py": "c44310abf26f030ddeb513866ba404c0810ec028af0e523cac03e259e171ffb8",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/recovered_successors_v2/rendered/source.sha256": "d3ff7c156af4eea91f94f8b814b3b283206777179acd97d760715a78c41d6bf3",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/recovered_successors_v2/rendered/submission.json": "d2ef3a03952853ad52fbbbdbc110de5693df870a04d6a9cf09240898c9d3f028",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/recovered_successors_v2/rendered/environment.json": "6ce67fb050eef20ab0ca8240715930d515679a61e89e6aa1ff41d54e6ed19711",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/retrieval.json": "1af6563d71ebbbdd0b4763af652119275af5eb80ca738b6b58174d4faa2ce047",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/accounting.txt": "f300c28eb2a2ac698b96fe78bc54dab7662d77e4ec09d35ebabca8a94c7070be",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/aggregate/aggregate.json": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/fields/first_events.csv.gz": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/fields/summary.json": "635016c0183f67f3ff2b9b70395d46fa915826aacaa8828e8aaf936825d14eca",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/full_original_results/recovered_source_summary.json": "22df17cef2bbf2689df721024d54a6c57036c899834b302cd8c58270aecaa078",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/native_lookup.json": "197cc844bc6fd20e926771b870fc5558168f3c6894a937ccd1617c1057ddac17",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/winner_calibration/results_8963484/summary.json": "d2a85e3ded5df35da3a5f9e3e3a9c53c47fffad67d8d70cac201f3c874f9978f",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/winner_calibration/results_8963484/parity.json": "d5fbe81d07e54be11c2346ab2e058d6b2297591c89d382f302dc5555038ed95d",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/winner_calibration/results_8963484/winner_atlas.npz": "01be819af102acb9e5c3ee71fd25daefbc993d6812a098c50f9e5cc5b5e3ebd3",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/winner_calibration/rescore_native.py": "5788b5b27dbf5c188820380e47b5b009b8022df5e4af04d72759139473a89ed3",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/winner_calibration/calibrate.py": "7116640e6d991316f9604c6e3200caf2780e16835b28aa5288fd2feb1698fa65",
+    "hpc_runs/first_hit_control/option_repertoire.py": "fd0777ce780f3796673941d417ce8c2d1f2b00532ab05594b0f79db06c173737",
+    "hpc_runs/first_hit_control/field_option_oracle.py": "e9629bdec5c5c9335418258ccd60da09742ca4d41e545a62cafec4249a5ff901",
+    "hpc_runs/first_hit_control/option_dispatch.py": "b516fe594c93a2640b578cc4b88bc698f1f63eeedeed8b71fce83c8036d9ca2d",
+    "06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/partial_main_r1.json": "f60cc60749f80863bc8f1d2f154be1c3c134e57b4b88ec932ee151ae28996c46",
+    "hpc_runs/first_hit_control/aggregate_evaluation.py": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+    "hpc_runs/first_hit_control/field_cue_lookup.py": "0bbb8dae314ac30b55edf53bce5b610cf6f165fd402059c21215d4076f07f112"
+  },
+  "output_sha256": {
+    "field_lookup.json": "ebb223d28343e19422ed95c1143d998090709c0d2db845fc09a69197810a5e06",
+    "field_oracle/start_component.csv": "06d23b0dc205215b58e0bf51e5bb4c614eda6dfb0aa03a5205e2753b583581ea",
+    "field_oracle/summary.json": "50317fdf4cf0e99df3ec61a771c5837af82e1a63af2f94467dfb1cfaa37b4834",
+    "repertoire.json": "6b0e7f2e964161cd33b3ed36376f3b7a856ddf07857c5f58581d6c21e6f062b8",
+    "winner_calibration/label_changes.csv": "3c3915145ac3f935877502f0b7bbca74779b67d5aa077906448ccb4e584ea43f",
+    "winner_calibration/per_goal.csv": "7d7ab9c282c42b394dbdcb94d3ab9ad389b0c4d329570e8b91060159830a4863",
+    "winner_calibration/summary.json": "c31a87fc51a1dc6f992bf0d7b7fbbaeb273a24ccc69f33149f7ee44e53aad582",
+    "winner_calibration/winner_components.csv": "e3de78eb77ceb5a99319f917d3b30167df76c25f2cfce9154ba1c0d49a358118"
+  }
+}
