@@ -1,0 +1,650 @@
+{
+  "design": "1be3a5a43254dc4d3f87523f59fcef4d4adec8b74569527052a8a4a584e69c34",
+  "source": "de72d07f93ab330f086bb8499f596588e38203d1afea9cccad4031d1c540827d",
+  "runtime": {
+    "custom_decoder.py": "6f4b3f3d14cf6cdf4cc669f64d0b4bd3ba70de70e87fb4b39dc8245d97da2991",
+    "action_parameterization.py": "523d54adc1ead65475d12657527bcb631dced6b4c963657b4af9239ff403967a"
+  },
+  "seeds": {
+    "8": {
+      "replay": "29dc9116503cc3b0525ac64e6ee8d31403d46f3506602880bd5ce7e570115c70",
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.1,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.1,
+        "mean_decisions_nontrivial_queries": 14.566666666666666,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.0,
+        "memoryless_competing_first_contrast": 0.0,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.13333333333333333
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.13333333333333333
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.13333333333333333
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.13333333333333333
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.1,
+          "shuffled_goal": 0.1,
+          "continuing_main": 0.1,
+          "memoryless": 0.1
+        },
+        "hits": 24,
+        "final_state_sha256": "aa14c469c8bf04d3c8c57368f0127bc210d9b7db00537cb42a6beeb6580ac56a"
+      },
+      "decoder_and_final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 1.0,
+        "worst_pair_success": 1,
+        "all_pair_gate_passed": true,
+        "shortest_success_fraction": 1.0,
+        "mean_decisions_nontrivial_queries": 2.6666666666666665,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.7619047619047619,
+        "memoryless_competing_first_contrast": 0.7619047619047619,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "1": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "2": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "3": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "4": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "5": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "6": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "7": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "8": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "9": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "10": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "11": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "12": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "14": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "15": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          }
+        },
+        "per_route_success": {
+          "first_hit": 1.0,
+          "shuffled_goal": 0.05,
+          "continuing_main": 0.16666666666666666,
+          "memoryless": 1.0
+        },
+        "hits": 240,
+        "final_state_sha256": "b4dfd17d559d9a1ada14540b84ef9f0ab7f2b4e9fe6ee9f01265c61c6326ed33"
+      }
+    },
+    "99": {
+      "replay": "d7ee8492e81f2319bdd449d962ba7c13d1b8975a5b17afdffd3b37ebf9149191",
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.15416666666666667,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.1125,
+        "mean_decisions_nontrivial_queries": 13.979166666666666,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.0035714285714285713,
+        "memoryless_competing_first_contrast": 0.015178571428571428,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.13333333333333333,
+            "shortest_success": 0.06666666666666667
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.0,
+            "shortest_success": 0.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.15416666666666667,
+          "shuffled_goal": 0.09166666666666666,
+          "continuing_main": 0.15416666666666667,
+          "memoryless": 0.11666666666666667
+        },
+        "hits": 37,
+        "final_state_sha256": "a5cc89beb7101e0eccf78e0bb8832ff569e72ecad5ae1e97b5f8038f1d25221f"
+      },
+      "decoder_and_final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 1.0,
+        "worst_pair_success": 1,
+        "all_pair_gate_passed": true,
+        "shortest_success_fraction": 1.0,
+        "mean_decisions_nontrivial_queries": 2.6666666666666665,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.7619047619047619,
+        "memoryless_competing_first_contrast": 0.7619047619047619,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "1": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "2": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "3": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "4": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "5": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "6": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "7": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "8": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "9": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "10": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "11": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "12": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "14": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "15": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          }
+        },
+        "per_route_success": {
+          "first_hit": 1.0,
+          "shuffled_goal": 0.05,
+          "continuing_main": 0.13333333333333333,
+          "memoryless": 1.0
+        },
+        "hits": 240,
+        "final_state_sha256": "1352fb7ecd9bb20b9c45359f9b3f5045df63f0ed73447cd5c91d0683dc15c634"
+      }
+    },
+    "123": {
+      "replay": "e75d4c81fca3081b1a6ec5bbd428a922ed2b92e453d97571efeef1840f9ff950",
+      "teacher_hits": 240.0,
+      "teacher_first": 0.7619047619047621,
+      "final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 0.18333333333333332,
+        "worst_pair_success": 0,
+        "all_pair_gate_passed": false,
+        "shortest_success_fraction": 0.125,
+        "mean_decisions_nontrivial_queries": 13.604166666666666,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.006547619047619048,
+        "memoryless_competing_first_contrast": 0.011904761904761904,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "1": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "2": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "3": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.06666666666666667
+          },
+          "4": {
+            "queries": 15,
+            "success": 0.06666666666666667,
+            "shortest_success": 0.0
+          },
+          "5": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "6": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "7": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "8": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.2
+          },
+          "9": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "10": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "11": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "12": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          },
+          "14": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.06666666666666667
+          },
+          "15": {
+            "queries": 15,
+            "success": 0.2,
+            "shortest_success": 0.13333333333333333
+          }
+        },
+        "per_route_success": {
+          "first_hit": 0.18333333333333332,
+          "shuffled_goal": 0.0875,
+          "continuing_main": 0.17083333333333334,
+          "memoryless": 0.10416666666666667
+        },
+        "hits": 44,
+        "final_state_sha256": "24ca84ad830a89b2af5686d951b7bb4256911c7454237383a34eeb65af25b948"
+      },
+      "decoder_and_final_layer": {
+        "n_nontrivial_pairs": 240,
+        "initially_satisfied_queries": 16,
+        "declared_queries": 256,
+        "first_hit_success": 1.0,
+        "worst_pair_success": 1,
+        "all_pair_gate_passed": true,
+        "shortest_success_fraction": 1.0,
+        "mean_decisions_nontrivial_queries": 2.6666666666666665,
+        "mean_shortest_distance": 2.6666666666666665,
+        "n_competing_comparisons": 3360,
+        "competing_first_contrast": 0.7619047619047619,
+        "memoryless_competing_first_contrast": 0.7619047619047619,
+        "per_goal": {
+          "0": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "1": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "2": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "3": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "4": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "5": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "6": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "7": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "8": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "9": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "10": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "11": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "12": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "13": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "14": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          },
+          "15": {
+            "queries": 15,
+            "success": 1.0,
+            "shortest_success": 1.0
+          }
+        },
+        "per_route_success": {
+          "first_hit": 1.0,
+          "shuffled_goal": 0.05,
+          "continuing_main": 0.16666666666666666,
+          "memoryless": 1.0
+        },
+        "hits": 240,
+        "final_state_sha256": "61c8fced8d97beb2fd257e50120fe6df013b6d8bbcbc7b17e666cd21b60d4c59"
+      }
+    }
+  },
+  "teacher_results_sha256": "c7344d4979b71daab35d4d75aa6dcbe1aab86c98ff6a0319af4a2a96894cda32"
+}
