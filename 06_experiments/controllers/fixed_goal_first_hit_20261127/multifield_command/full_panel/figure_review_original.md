@@ -1,0 +1,24 @@
+# Full-panel figure review · original PPO and finite-horizon readout
+
+All seven native PNGs matched both their figure mapping and their retrieval receipt. I inspected the 1,000-pixel-wide exports at their intended display width. The record uses a scalable DejaVu Sans font with a 30-point source minimum. [Native figure mapping and selection rule](../../runtime/full_original_results/figures/mapping.json) · [Retrieval receipt](../../runtime/full_original_results/retrieval.json)
+
+| Native display | Visual check and scientific reading |
+|---|---|
+| [Requested arrival by DG](../../runtime/full_original_results/figures/per_goal_success.png) | All 16 rows, both symbol shapes and the 0–1 scale are legible. Each point represents 45 noninitial starts. The finite-horizon policy reached DG0 on 45/45 and DG8 on 4/45. PPO reached these on 41/45 and 38/45, respectively. |
+| [Matched FIRST contrast](../../runtime/full_original_results/figures/per_goal_FIRST.png) | The right edge clips the title. The theoretical range also compresses the observed differences near zero. The [separate corrected display](ordering_original/per_goal_first.png) has a shorter title, distinct markers in the legend and a zero-centered percentage-point axis. All points, axis labels and the 630-comparison denominator are visible at 1,000 pixels. The finite-horizon contrasts range from −7.46 points at DG4 to +4.92 at DG12. PPO ranges from −0.95 points at DG10 to +0.48 at DG5. |
+| [Source-by-command arrival matrix](../../runtime/full_original_results/figures/source_target_success.png) | Both panels share one readable 0–1 color scale. Gray cells are the initially satisfied diagonal. All 240 off-diagonal cells per policy have three histories and identified outcomes. From source 0 to DG1, PPO reached 3/3 and finite horizon 0/3. From source 0 to DG15, their counts were 2/3 and 3/3. This is an empirical command matrix. The learned directed graph comparison is reported in the [pair table](tables/graph_pairs.csv). |
+
+FIRST measures the change in the probability of reaching the requested DG before its competitor when the command switches from the competitor to the requested DG on the same start. All identification bounds collapsed to observed points. The replot preserves the source estimates and reports their units in percentage points. [Editable plotting source](plot_ordering.py) · [Derived figure provenance](ordering_original/mapping.json)
+
+## Four matched trajectory pairs
+
+The selection rule fixed source 0, repeat 0, seed 41000, and commands 1, 6, 10 and 15 before consulting their outcomes. Every trace starts at $(1176.7,717.6)$ in DMLab world coordinates. All eight paths have a recorded endpoint, one contiguous segment and zero out-of-bounds observations. I checked the fixed axes, start dots, endpoint shapes, decision counts and legends on all four 1,000 × 2,100 PNGs. The examples are descriptive for this single start. [Mapped paths](../../runtime/full_original_results/figures/mapping.json) · [First-event labels](../../runtime/full_original_results/fields/first_events.csv.gz)
+
+| Requested DG | Matched outcomes and reading |
+|---|---|
+| [DG1](../../runtime/full_original_results/figures/trajectory_source_0_command_1.png) | PPO arrived at decision 18 at $(977.5,1013.8)$. Finite horizon moved toward the low-$y$ boundary and ended at $(916.1,116.1)$ at decision 256 without a DG1 hit. The open-square endpoint sits just above the plotted boundary. |
+| [DG6](../../runtime/full_original_results/figures/trajectory_source_0_command_6.png) | PPO arrived at 23 at $(926.0,823.5)$. Finite horizon ended at $(1158.4,136.8)$ at 256 without a DG6 hit. Its early path matches the DG15 finite-horizon path through all 56 observed positions of the shorter DG15 trial. |
+| [DG10](../../runtime/full_original_results/figures/trajectory_source_0_command_10.png) | PPO arrived at 33 at $(1197.5,930.3)$. Finite horizon traced a loop in the lower part of the arena and ended at $(1334.8,286.8)$ at 256 without a DG10 hit. |
+| [DG15](../../runtime/full_original_results/figures/trajectory_source_0_command_15.png) | Both policies reached the same winner identity. PPO arrived at 67 at $(961.9,776.7)$, and finite horizon at 55 at $(1021.0,271.4)$. The physical endpoints are 508.7 world units apart. PPO landed in a visited bin outside both independent half-peak masks. Finite horizon landed in component 1 of each atlas, whose component numbers are local to each atlas. |
+
+For PPO the shorter plotted path is an exact position-by-position prefix of each longer path across all four commands. Different stopping times therefore account for the visible differences in these four PPO traces. Arrival at four named DGs on this start supplies no independent evidence that the command changed this route. [Mapped example coordinates](../../runtime/full_original_results/figures/mapping.json)

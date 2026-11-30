@@ -1,0 +1,3015 @@
+{
+  "lookup_sha256": "197cc844bc6fd20e926771b870fc5558168f3c6894a937ccd1617c1057ddac17",
+  "events_sha256": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478",
+  "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "unidentified_sources": [],
+  "implementation_sha256": "0bbb8dae314ac30b55edf53bce5b610cf6f165fd402059c21215d4076f07f112",
+  "results": [
+    {
+      "policy": "source",
+      "goal": 0,
+      "mode": "identity",
+      "components": 12,
+      "declared": 540,
+      "successes": 4,
+      "rate_lower": 0.007407407407407408,
+      "rate_upper": 0.03148148148148148,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 2,
+            "hit": 2
+          },
+          "median_success_time": 10.0
+        },
+        "2": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "8": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "9": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "10": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "hit": 2,
+            "different_component": 2
+          },
+          "median_success_time": 4.5
+        },
+        "11": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "12": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 0,
+      "mode": "atlas",
+      "components": 12,
+      "declared": 540,
+      "successes": 4,
+      "rate_lower": 0.007407407407407408,
+      "rate_upper": 0.06111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 2,
+            "hit": 2
+          },
+          "median_success_time": 10.0
+        },
+        "2": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "unknown": 9,
+            "outside_half_peak": 20,
+            "absent_before_command_stop": 12,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "8": {
+          "counts": {
+            "absent_before_command_stop": 20,
+            "absent_by_deadline": 1,
+            "outside_half_peak": 15,
+            "unknown": 7,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "9": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "10": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "hit": 2,
+            "different_component": 2
+          },
+          "median_success_time": 4.5
+        },
+        "11": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "12": {
+          "counts": {
+            "unknown": 13,
+            "outside_half_peak": 24,
+            "absent_by_deadline": 4,
+            "different_component": 4
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 1,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.07777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 1,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.15,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_before_command_stop": 9,
+            "absent_by_deadline": 8,
+            "unknown": 13
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 10,
+            "unknown": 14
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 2,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 3,
+      "rate_lower": 0.03333333333333333,
+      "rate_upper": 0.17777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 23,
+            "hit": 2,
+            "absent_by_deadline": 6,
+            "unknown": 13,
+            "different_component": 1
+          },
+          "median_success_time": 54.0
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 23,
+            "different_component": 2,
+            "absent_by_deadline": 6,
+            "unknown": 13,
+            "hit": 1
+          },
+          "median_success_time": 45
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 2,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 3,
+      "rate_lower": 0.03333333333333333,
+      "rate_upper": 0.17777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 23,
+            "hit": 2,
+            "absent_by_deadline": 6,
+            "unknown": 13,
+            "different_component": 1
+          },
+          "median_success_time": 54.0
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 23,
+            "different_component": 2,
+            "absent_by_deadline": 6,
+            "unknown": 13,
+            "hit": 1
+          },
+          "median_success_time": 45
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 3,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 1,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.15555555555555556,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 25,
+            "unknown": 13,
+            "absent_by_deadline": 6,
+            "hit": 1
+          },
+          "median_success_time": 8
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 25,
+            "unknown": 13,
+            "absent_by_deadline": 6,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 3,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 1,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.15555555555555556,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 25,
+            "unknown": 13,
+            "absent_by_deadline": 6,
+            "hit": 1
+          },
+          "median_success_time": 8
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 25,
+            "unknown": 13,
+            "absent_by_deadline": 6,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 4,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.007407407407407408,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 4,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.007407407407407408,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 39,
+            "outside_half_peak": 5,
+            "unknown": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 5,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.10555555555555556,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "hit": 2
+          },
+          "median_success_time": 15.5
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 5,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.16666666666666666,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 16,
+            "absent_before_command_stop": 14,
+            "unknown": 11,
+            "absent_by_deadline": 4
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 17,
+            "unknown": 17,
+            "absent_by_deadline": 9,
+            "hit": 2
+          },
+          "median_success_time": 15.5
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 6,
+      "mode": "identity",
+      "components": 6,
+      "declared": 270,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.06296296296296296,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 6,
+      "mode": "atlas",
+      "components": 6,
+      "declared": 270,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.06666666666666667,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_before_command_stop": 36,
+            "absent_by_deadline": 5,
+            "outside_half_peak": 3,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 20,
+            "unknown": 17,
+            "absent_by_deadline": 8
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "absent_before_command_stop": 36,
+            "absent_by_deadline": 5,
+            "outside_half_peak": 3,
+            "unknown": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 7,
+      "mode": "identity",
+      "components": 5,
+      "declared": 225,
+      "successes": 1,
+      "rate_lower": 0.0044444444444444444,
+      "rate_upper": 0.04,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "hit": 1
+          },
+          "median_success_time": 12
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 7,
+      "mode": "atlas",
+      "components": 5,
+      "declared": 225,
+      "successes": 1,
+      "rate_lower": 0.0044444444444444444,
+      "rate_upper": 0.06222222222222222,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 19,
+            "absent_before_command_stop": 15,
+            "absent_by_deadline": 5,
+            "unknown": 5,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "hit": 1
+          },
+          "median_success_time": 12
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 8,
+            "absent_by_deadline": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 8,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 2,
+      "rate_lower": 0.014814814814814815,
+      "rate_upper": 0.13333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 20,
+            "hit": 1,
+            "unknown": 16,
+            "different_component": 1
+          },
+          "median_success_time": 16
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 20,
+            "different_component": 2,
+            "unknown": 16
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 20,
+            "different_component": 1,
+            "unknown": 16,
+            "hit": 1
+          },
+          "median_success_time": 13
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 8,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 2,
+      "rate_lower": 0.014814814814814815,
+      "rate_upper": 0.2,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 20,
+            "hit": 1,
+            "unknown": 16,
+            "different_component": 1
+          },
+          "median_success_time": 16
+        },
+        "2": {
+          "counts": {
+            "absent_before_command_stop": 23,
+            "outside_half_peak": 10,
+            "different_component": 2,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 20,
+            "different_component": 1,
+            "unknown": 16,
+            "hit": 1
+          },
+          "median_success_time": 13
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 9,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08888888888888889,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "absent_by_deadline": 8,
+            "unknown": 8
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "absent_by_deadline": 8,
+            "unknown": 8
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 9,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08888888888888889,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "absent_by_deadline": 8,
+            "unknown": 8
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "absent_by_deadline": 8,
+            "unknown": 8
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 10,
+      "mode": "identity",
+      "components": 1,
+      "declared": 45,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08888888888888889,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_by_deadline": 20,
+            "unknown": 4
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 10,
+      "mode": "atlas",
+      "components": 1,
+      "declared": 45,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.022222222222222223,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_before_command_stop": 30,
+            "unknown": 1,
+            "absent_by_deadline": 4,
+            "outside_half_peak": 10
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 11,
+      "mode": "identity",
+      "components": 7,
+      "declared": 315,
+      "successes": 3,
+      "rate_lower": 0.009523809523809525,
+      "rate_upper": 0.03492063492063492,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "hit": 3
+          },
+          "median_success_time": 23
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 11,
+      "mode": "atlas",
+      "components": 7,
+      "declared": 315,
+      "successes": 3,
+      "rate_lower": 0.009523809523809525,
+      "rate_upper": 0.12380952380952381,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_before_command_stop": 18,
+            "outside_half_peak": 18,
+            "unknown": 8,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_before_command_stop": 21,
+            "outside_half_peak": 17,
+            "unknown": 6,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "outside_half_peak": 27,
+            "unknown": 8,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "outside_half_peak": 15,
+            "unknown": 7,
+            "absent_before_command_stop": 18,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "outside_half_peak": 15,
+            "unknown": 7,
+            "absent_before_command_stop": 18,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "absent_before_command_stop": 18,
+            "outside_half_peak": 18,
+            "unknown": 8,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "absent_before_command_stop": 16,
+            "outside_half_peak": 19,
+            "unknown": 7,
+            "hit": 3
+          },
+          "median_success_time": 23
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 12,
+      "mode": "identity",
+      "components": 1,
+      "declared": 45,
+      "successes": 6,
+      "rate_lower": 0.13333333333333333,
+      "rate_upper": 0.26666666666666666,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 11,
+            "outside_half_peak": 22,
+            "unknown": 6,
+            "hit": 6
+          },
+          "median_success_time": 28.0
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 12,
+      "mode": "atlas",
+      "components": 1,
+      "declared": 45,
+      "successes": 6,
+      "rate_lower": 0.13333333333333333,
+      "rate_upper": 0.26666666666666666,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 11,
+            "outside_half_peak": 22,
+            "unknown": 6,
+            "hit": 6
+          },
+          "median_success_time": 28.0
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 13,
+      "mode": "identity",
+      "components": 5,
+      "declared": 225,
+      "successes": 2,
+      "rate_lower": 0.008888888888888889,
+      "rate_upper": 0.06666666666666667,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "hit": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": 26.0
+        },
+        "4": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 13,
+      "mode": "atlas",
+      "components": 5,
+      "declared": 225,
+      "successes": 2,
+      "rate_lower": 0.008888888888888889,
+      "rate_upper": 0.1111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "hit": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": 26.0
+        },
+        "4": {
+          "counts": {
+            "absent_before_command_stop": 25,
+            "unknown": 10,
+            "outside_half_peak": 10
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "absent_by_deadline": 7,
+            "different_component": 2,
+            "unknown": 13,
+            "outside_half_peak": 23
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 14,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 4,
+      "rate_lower": 0.02962962962962963,
+      "rate_upper": 0.0962962962962963,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 24,
+            "unknown": 9,
+            "hit": 1,
+            "absent_by_deadline": 8,
+            "different_component": 3
+          },
+          "median_success_time": 3
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 24,
+            "unknown": 9,
+            "different_component": 3,
+            "absent_by_deadline": 8,
+            "hit": 1
+          },
+          "median_success_time": 27
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 24,
+            "unknown": 9,
+            "different_component": 2,
+            "absent_by_deadline": 8,
+            "hit": 2
+          },
+          "median_success_time": 13.5
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 14,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 3,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.1259259259259259,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 24,
+            "unknown": 9,
+            "hit": 1,
+            "absent_by_deadline": 8,
+            "different_component": 3
+          },
+          "median_success_time": 3
+        },
+        "2": {
+          "counts": {
+            "absent_before_command_stop": 33,
+            "outside_half_peak": 4,
+            "different_component": 2,
+            "unknown": 5,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 24,
+            "unknown": 9,
+            "different_component": 2,
+            "absent_by_deadline": 8,
+            "hit": 2
+          },
+          "median_success_time": 13.5
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 15,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.07777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "source",
+      "goal": 15,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.19444444444444445,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 18,
+            "unknown": 14,
+            "absent_by_deadline": 13
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "absent_before_command_stop": 21,
+            "unknown": 9,
+            "absent_by_deadline": 2,
+            "outside_half_peak": 13
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 16,
+            "absent_before_command_stop": 6,
+            "absent_by_deadline": 11,
+            "unknown": 12
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 0,
+      "mode": "identity",
+      "components": 12,
+      "declared": 540,
+      "successes": 4,
+      "rate_lower": 0.007407407407407408,
+      "rate_upper": 0.03333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 2,
+            "hit": 2
+          },
+          "median_success_time": 25.5
+        },
+        "3": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "hit": 1,
+            "different_component": 3
+          },
+          "median_success_time": 6
+        },
+        "6": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "8": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "9": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "10": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "11": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "12": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 3,
+            "hit": 1
+          },
+          "median_success_time": 12
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 0,
+      "mode": "atlas",
+      "components": 12,
+      "declared": 540,
+      "successes": 4,
+      "rate_lower": 0.007407407407407408,
+      "rate_upper": 0.05740740740740741,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 2,
+            "hit": 2
+          },
+          "median_success_time": 25.5
+        },
+        "3": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "hit": 1,
+            "different_component": 3
+          },
+          "median_success_time": 6
+        },
+        "6": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "absent_before_command_stop": 14,
+            "outside_half_peak": 20,
+            "unknown": 6,
+            "different_component": 5
+          },
+          "median_success_time": null
+        },
+        "8": {
+          "counts": {
+            "absent_before_command_stop": 19,
+            "unknown": 7,
+            "different_component": 4,
+            "outside_half_peak": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "9": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "10": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "11": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 4
+          },
+          "median_success_time": null
+        },
+        "12": {
+          "counts": {
+            "unknown": 14,
+            "outside_half_peak": 27,
+            "different_component": 3,
+            "hit": 1
+          },
+          "median_success_time": 12
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 1,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 1,
+      "rate_lower": 0.005555555555555556,
+      "rate_upper": 0.06111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "hit": 1
+          },
+          "median_success_time": 154
+        },
+        "2": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 1,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08888888888888889,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_before_command_stop": 9,
+            "outside_half_peak": 20,
+            "absent_by_deadline": 10,
+            "unknown": 6
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 31,
+            "absent_by_deadline": 3,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 2,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.13333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 26,
+            "unknown": 12,
+            "absent_by_deadline": 7
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 26,
+            "unknown": 12,
+            "absent_by_deadline": 7
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 2,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.13333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 26,
+            "unknown": 12,
+            "absent_by_deadline": 7
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 26,
+            "unknown": 12,
+            "absent_by_deadline": 7
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 3,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 1,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.17777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "unknown": 15,
+            "outside_half_peak": 27,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "unknown": 15,
+            "outside_half_peak": 27,
+            "hit": 1
+          },
+          "median_success_time": 92
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 3,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 1,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.17777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "unknown": 15,
+            "outside_half_peak": 27,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_by_deadline": 2,
+            "unknown": 15,
+            "outside_half_peak": 27,
+            "hit": 1
+          },
+          "median_success_time": 92
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 4,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.007407407407407408,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 4,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.007407407407407408,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_by_deadline": 29,
+            "unknown": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 5,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.08333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "different_component": 1,
+            "hit": 1
+          },
+          "median_success_time": 49
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "hit": 1,
+            "different_component": 1
+          },
+          "median_success_time": 2
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 5,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.15555555555555556,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 16,
+            "unknown": 13,
+            "absent_before_command_stop": 14,
+            "different_component": 1,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "different_component": 1,
+            "hit": 1
+          },
+          "median_success_time": 49
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "hit": 1,
+            "different_component": 1
+          },
+          "median_success_time": 2
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 6,
+      "mode": "identity",
+      "components": 6,
+      "declared": 270,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.03333333333333333,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 6,
+      "mode": "atlas",
+      "components": 6,
+      "declared": 270,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.05925925925925926,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_before_command_stop": 12,
+            "unknown": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 31,
+            "absent_by_deadline": 5,
+            "unknown": 9
+          },
+          "median_success_time": null
+        },
+        "6": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_before_command_stop": 12,
+            "unknown": 7,
+            "different_component": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 7,
+      "mode": "identity",
+      "components": 5,
+      "declared": 225,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.044444444444444446,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 7,
+      "mode": "atlas",
+      "components": 5,
+      "declared": 225,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.07111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_before_command_stop": 24,
+            "unknown": 6
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 34,
+            "unknown": 10,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 8,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.06666666666666667,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 35,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 35,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 35,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 8,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.1111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 35,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "absent_before_command_stop": 20,
+            "outside_half_peak": 19,
+            "unknown": 6
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 35,
+            "unknown": 9,
+            "absent_by_deadline": 1
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 9,
+      "mode": "identity",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.1111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 33,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 33,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 9,
+      "mode": "atlas",
+      "components": 2,
+      "declared": 90,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.1111111111111111,
+      "per_component": {
+        "1": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 33,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "unknown": 10,
+            "outside_half_peak": 33,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 10,
+      "mode": "identity",
+      "components": 1,
+      "declared": 45,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.24444444444444444,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 5
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 10,
+      "mode": "atlas",
+      "components": 1,
+      "declared": 45,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.17777777777777778,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 15,
+            "absent_before_command_stop": 22,
+            "unknown": 8
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 11,
+      "mode": "identity",
+      "components": 7,
+      "declared": 315,
+      "successes": 3,
+      "rate_lower": 0.009523809523809525,
+      "rate_upper": 0.050793650793650794,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 2,
+            "hit": 1
+          },
+          "median_success_time": 6
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 2,
+            "hit": 1
+          },
+          "median_success_time": 21
+        },
+        "6": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "hit": 1,
+            "different_component": 2
+          },
+          "median_success_time": 6
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 11,
+      "mode": "atlas",
+      "components": 7,
+      "declared": 315,
+      "successes": 4,
+      "rate_lower": 0.012698412698412698,
+      "rate_upper": 0.11746031746031746,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 23,
+            "absent_before_command_stop": 15,
+            "unknown": 4,
+            "different_component": 2,
+            "hit": 1
+          },
+          "median_success_time": 6
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 26,
+            "unknown": 4,
+            "absent_before_command_stop": 12,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 13,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_before_command_stop": 13,
+            "unknown": 7,
+            "hit": 1,
+            "different_component": 3
+          },
+          "median_success_time": 39
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 21,
+            "absent_before_command_stop": 13,
+            "unknown": 7,
+            "different_component": 3,
+            "hit": 1
+          },
+          "median_success_time": 21
+        },
+        "6": {
+          "counts": {
+            "outside_half_peak": 23,
+            "absent_before_command_stop": 15,
+            "unknown": 4,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "7": {
+          "counts": {
+            "outside_half_peak": 22,
+            "absent_before_command_stop": 15,
+            "unknown": 5,
+            "hit": 1,
+            "different_component": 2
+          },
+          "median_success_time": 6
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 12,
+      "mode": "identity",
+      "components": 1,
+      "declared": 45,
+      "successes": 1,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.2222222222222222,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 32,
+            "hit": 1,
+            "absent_by_deadline": 3,
+            "unknown": 9
+          },
+          "median_success_time": 9
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 12,
+      "mode": "atlas",
+      "components": 1,
+      "declared": 45,
+      "successes": 1,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.2222222222222222,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 32,
+            "hit": 1,
+            "absent_by_deadline": 3,
+            "unknown": 9
+          },
+          "median_success_time": 9
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 13,
+      "mode": "identity",
+      "components": 5,
+      "declared": 225,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.057777777777777775,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 13,
+      "mode": "atlas",
+      "components": 5,
+      "declared": 225,
+      "successes": 0,
+      "rate_lower": 0.0,
+      "rate_upper": 0.08444444444444445,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "absent_before_command_stop": 27,
+            "outside_half_peak": 12,
+            "unknown": 6
+          },
+          "median_success_time": null
+        },
+        "5": {
+          "counts": {
+            "outside_half_peak": 30,
+            "unknown": 13,
+            "absent_by_deadline": 2
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 14,
+      "mode": "identity",
+      "components": 3,
+      "declared": 135,
+      "successes": 3,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.1037037037037037,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_by_deadline": 6,
+            "unknown": 11,
+            "hit": 3
+          },
+          "median_success_time": 43
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_by_deadline": 6,
+            "unknown": 11,
+            "different_component": 3
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_by_deadline": 6,
+            "unknown": 11,
+            "different_component": 3
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 14,
+      "mode": "atlas",
+      "components": 3,
+      "declared": 135,
+      "successes": 3,
+      "rate_lower": 0.022222222222222223,
+      "rate_upper": 0.11851851851851852,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_by_deadline": 6,
+            "unknown": 11,
+            "hit": 3
+          },
+          "median_success_time": 43
+        },
+        "2": {
+          "counts": {
+            "absent_before_command_stop": 38,
+            "unknown": 2,
+            "outside_half_peak": 5
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 25,
+            "absent_by_deadline": 6,
+            "unknown": 11,
+            "different_component": 3
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 15,
+      "mode": "identity",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.07222222222222222,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "hit": 2
+          },
+          "median_success_time": 90.0
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "different_component": 2
+          },
+          "median_success_time": null
+        }
+      }
+    },
+    {
+      "policy": "first_hit",
+      "goal": 15,
+      "mode": "atlas",
+      "components": 4,
+      "declared": 180,
+      "successes": 2,
+      "rate_lower": 0.011111111111111112,
+      "rate_upper": 0.16666666666666666,
+      "per_component": {
+        "1": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "hit": 2
+          },
+          "median_success_time": 90.0
+        },
+        "2": {
+          "counts": {
+            "outside_half_peak": 29,
+            "unknown": 11,
+            "absent_by_deadline": 3,
+            "different_component": 2
+          },
+          "median_success_time": null
+        },
+        "3": {
+          "counts": {
+            "outside_half_peak": 19,
+            "absent_before_command_stop": 17,
+            "unknown": 8,
+            "different_component": 1
+          },
+          "median_success_time": null
+        },
+        "4": {
+          "counts": {
+            "absent_before_command_stop": 7,
+            "outside_half_peak": 25,
+            "unknown": 9,
+            "absent_by_deadline": 4
+          },
+          "median_success_time": null
+        }
+      }
+    }
+  ]
+}

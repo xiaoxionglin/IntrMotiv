@@ -1,0 +1,283 @@
+{
+  "schema": "intrmotiv/evaluation-aggregation-protocol/v1",
+  "input_receipts": [
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_00",
+      "schema": "intrmotiv/reused-control-evaluation/v1",
+      "summary_sha256": "9511b40e47acc8a8ba0c400da02c7403bb9d52d2d2241f9dcf6b13a651739c9a",
+      "pre_run_manifest_sha256": "7cd4eb896510ad2fd93c3f1e576d15f45d6387a4973c48b7510ddc88bc7562cc",
+      "trials_sha256": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+      "candidate_trials_file": "candidate_trials.jsonl",
+      "imported_control": {
+        "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00",
+        "summary_sha256": "e1114cdf35092bd34e96ace4ab28d9f6ba0ea37a5325f9f803f6e8757330a0e6",
+        "pre_run_manifest_sha256": "0a7d5d0fe6188245e5656a80265725e223b250943456bb6d54420664405e3eed",
+        "trials_sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+        "matched_starts_sha256": "b8c7ad346d662c7c2b18128b2f67a737dc7349c3827830aa2fbf1e14a9e84687",
+        "archived_sources_manifest_sha256": "e0853793d81497e26dc809cab6306a9974c5518380805a3e63d5cacbe94ba956",
+        "source_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "trial_rows": 6144,
+        "trial_sources": [
+          {
+            "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl",
+            "sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+            "policies": [
+              "source",
+              "first_hit"
+            ],
+            "cohort": "original_joint_evaluation"
+          }
+        ]
+      },
+      "matched_starts_sha256": "b8c7ad346d662c7c2b18128b2f67a737dc7349c3827830aa2fbf1e14a9e84687",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "trial_rows": 6144,
+      "archived_sources_manifest_sha256": "8d395336c79125b41696772119f4dd7b335bce0f4bac74a061beb3e9c0980a51",
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl",
+          "sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+          "policies": [
+            "source"
+          ],
+          "cohort": "imported_source_control"
+        },
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_00/candidate_trials.jsonl",
+          "sha256": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+          "policies": [
+            "first_hit"
+          ],
+          "cohort": "new_stationary_candidate"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_01",
+      "schema": "intrmotiv/reused-control-evaluation/v1",
+      "summary_sha256": "7a97e2c78ab82a5265e7a21e39b0d7020d1e9d656782421f0fc76fb00c4c8c4e",
+      "pre_run_manifest_sha256": "4c70113633e87f8139c66f8d9ebba51662cab87f7ed816285d24be56f217a09b",
+      "trials_sha256": "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+      "candidate_trials_file": "candidate_trials.jsonl",
+      "imported_control": {
+        "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01",
+        "summary_sha256": "ee500aceb5869b7fe611ae7545577845b9fa91b54e060d83b5399b364a508b06",
+        "pre_run_manifest_sha256": "6f1bcb8298c0658a3613d8b430ea487f16dac4f1b16a4fecfea873a69f149647",
+        "trials_sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+        "matched_starts_sha256": "058ace07045fcb7530ce8b3e22da5611f6d4a698d329a9b32bc2ecf4f1c3269f",
+        "archived_sources_manifest_sha256": "f4c149b276cbac1b17d82551b6f15df61fc80ae01458052dc375b1c765181b5d",
+        "source_ids": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "trial_rows": 6144,
+        "trial_sources": [
+          {
+            "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl",
+            "sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+            "policies": [
+              "source",
+              "first_hit"
+            ],
+            "cohort": "original_joint_evaluation"
+          }
+        ]
+      },
+      "matched_starts_sha256": "058ace07045fcb7530ce8b3e22da5611f6d4a698d329a9b32bc2ecf4f1c3269f",
+      "source_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "trial_rows": 6144,
+      "archived_sources_manifest_sha256": "12c8531a9c6e3bbff3d4ab692eed0d838431382a9259b40d18dc6aa83eef1f94",
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl",
+          "sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+          "policies": [
+            "source"
+          ],
+          "cohort": "imported_source_control"
+        },
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_01/candidate_trials.jsonl",
+          "sha256": "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+          "policies": [
+            "first_hit"
+          ],
+          "cohort": "new_stationary_candidate"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_02",
+      "schema": "intrmotiv/reused-control-evaluation/v1",
+      "summary_sha256": "03c58869cc867de9f0cc567001fd3335cec2d32371cbb4745100149ab434b4fb",
+      "pre_run_manifest_sha256": "f2018f53bd2f9dc48ce167e578d8adc4ed63f1398385a857238a274d802dfd22",
+      "trials_sha256": "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64",
+      "candidate_trials_file": "candidate_trials.jsonl",
+      "imported_control": {
+        "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02",
+        "summary_sha256": "7cc9b228b99fe100186868893d6d67c70efbc0e649a23ec144ba67cbc35ed45b",
+        "pre_run_manifest_sha256": "bd96eebc4d238f4e5b49675c6bfae1fa777800b03d44817aea347b7bfe17637d",
+        "trials_sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+        "matched_starts_sha256": "29ce9b0229d7ae4d557907b0a218f80e37775d28ed41327628ed300c448f3380",
+        "archived_sources_manifest_sha256": "62a0ebc53d265e16b7a20ff03c5e5c961b70730a6794690f61b877653087a644",
+        "source_ids": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "trial_rows": 6144,
+        "trial_sources": [
+          {
+            "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl",
+            "sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+            "policies": [
+              "source",
+              "first_hit"
+            ],
+            "cohort": "original_joint_evaluation"
+          }
+        ]
+      },
+      "matched_starts_sha256": "29ce9b0229d7ae4d557907b0a218f80e37775d28ed41327628ed300c448f3380",
+      "source_ids": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "trial_rows": 6144,
+      "archived_sources_manifest_sha256": "555dd85df24c4a5868f489b4588da080886301348f177328f4fec45dad81cc90",
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl",
+          "sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+          "policies": [
+            "source"
+          ],
+          "cohort": "imported_source_control"
+        },
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_02/candidate_trials.jsonl",
+          "sha256": "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64",
+          "policies": [
+            "first_hit"
+          ],
+          "cohort": "new_stationary_candidate"
+        }
+      ]
+    },
+    {
+      "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2",
+      "schema": "intrmotiv/reused-control-evaluation/v1",
+      "summary_sha256": "86741aee62747f6702bad85ae0290bc46f289ef2e4150b751db5bccf292712f6",
+      "pre_run_manifest_sha256": "e500017237bf172fc210b4ff7c4313d9b1d6991b5a2acc0aab7222464e8de673",
+      "trials_sha256": "3342c49c8edc567a38b30b9aef9511d3fbd50d9771c54d9ec213ff5481ae8baf",
+      "candidate_trials_file": "candidate_trials.jsonl",
+      "imported_control": {
+        "directory": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2",
+        "summary_sha256": "22df17cef2bbf2689df721024d54a6c57036c899834b302cd8c58270aecaa078",
+        "pre_run_manifest_sha256": "98951acb0fa4d58e314f5383cf40e9230d08734b7693a0169cdd6beed59b08b0",
+        "trials_sha256": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+        "matched_starts_sha256": "a5e5d16150ee104656ccf7c2a70c5061f98bb49f80fab27a6cdc5d38ace80465",
+        "archived_sources_manifest_sha256": "9ad1cfa19399011e794cbb36a069c254bd61b426f831978e8d4c71f4a55c5154",
+        "source_ids": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "trial_rows": 6144,
+        "trial_sources": [
+          {
+            "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl",
+            "sha256": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+            "policies": [
+              "source",
+              "first_hit"
+            ],
+            "cohort": "original_joint_evaluation"
+          }
+        ]
+      },
+      "matched_starts_sha256": "a5e5d16150ee104656ccf7c2a70c5061f98bb49f80fab27a6cdc5d38ace80465",
+      "source_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "trial_rows": 6144,
+      "archived_sources_manifest_sha256": "48f4ab9991302bb66e56490b30b41fd7964f5867b313e7226ef95012c130b43b",
+      "trial_sources": [
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl",
+          "sha256": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+          "policies": [
+            "source"
+          ],
+          "cohort": "imported_source_control"
+        },
+        {
+          "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2/candidate_trials.jsonl",
+          "sha256": "3342c49c8edc567a38b30b9aef9511d3fbd50d9771c54d9ec213ff5481ae8baf",
+          "policies": [
+            "first_hit"
+          ],
+          "cohort": "new_stationary_candidate"
+        }
+      ]
+    }
+  ],
+  "source_snapshot": {
+    "schema": "intrmotiv/source-snapshot/v1",
+    "sources": [
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/aggregate_evaluation.py",
+        "snapshot_path": "sources/0000/aggregate_evaluation.py",
+        "sha256": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+        "bytes": 38635
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/dmlab_evaluate.py",
+        "snapshot_path": "sources/0001/dmlab_evaluate.py",
+        "sha256": "0c1c0d4cc267a9107cd67ee45e5cf76a7d498974c16ac66516b23b2bf1e011e1",
+        "bytes": 34372
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/provenance.py",
+        "snapshot_path": "sources/0002/provenance.py",
+        "sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+        "bytes": 4523
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/reused_control.py",
+        "snapshot_path": "sources/0003/reused_control.py",
+        "sha256": "38d7538dca5e4eb025465513ec6198747f836bb0600b3a2f4ac100c03704872d",
+        "bytes": 32426
+      }
+    ]
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 123,
+    "cluster": "source identity"
+  }
+}

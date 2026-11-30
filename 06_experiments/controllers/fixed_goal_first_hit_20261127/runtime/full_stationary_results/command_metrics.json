@@ -1,0 +1,1925 @@
+{
+  "schema": "intrmotiv/command-time-and-ordering/v1",
+  "aggregate_sha256": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069",
+  "aggregate": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/aggregate/aggregate.json",
+  "cohort_contract": "imported_source_and_new_stationary_candidate",
+  "source_checkpoint_sha256": "f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38",
+  "fitted_checkpoint_sha256": "9b6e60c899712704e133d7e5d8667970f3112391795d262344506d88adb57484",
+  "horizon": 256,
+  "implementation_sha256": {
+    "command_metrics.py": "878cc5b043b5a0e34fe7cac8caa79aa183b0319381ca3e77ca70cc75f4a71c98",
+    "aggregate_evaluation.py": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1"
+  },
+  "interpretation": [
+    "Confirmed-time medians condition on success. Restricted time counts known nonarrival at H.",
+    "A noninitial missing trial has restricted time in [1,H]. An unknown terminal gives [elapsed,H].",
+    "Negative paired time differences favor earlier candidate arrival. Positive paired FIRST differences favor greater candidate command sensitivity.",
+    "Unrequested identities retain all declared comparisons and identification intervals. Compare coverage and arrival rates in canonical per_goal.csv."
+  ],
+  "per_goal": {
+    "0": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 41,
+          "median_decisions": 6
+        },
+        "first_hit": {
+          "count": 45,
+          "median_decisions": 18
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 34.24444444444445,
+          "mean_upper_bound": 34.24444444444445,
+          "point_estimate_if_fully_identified": 34.24444444444445,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              16.23769841269841,
+              54.22261904761904
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 24.133333333333333,
+          "mean_upper_bound": 24.133333333333333,
+          "point_estimate_if_fully_identified": 24.133333333333333,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              18.791666666666668,
+              30.177777777777777
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -10.11111111111111,
+        "mean_upper_bound": -10.11111111111111,
+        "point_estimate_if_fully_identified": -10.11111111111111,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -33.33388888888889,
+            11.666666666666666
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.0380952380952381,
+        "mean_upper_bound": -0.0380952380952381,
+        "point_estimate_if_fully_identified": -0.0380952380952381,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.12797619047619047,
+            0.027210884353741496
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "1": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 35,
+          "median_decisions": 19
+        },
+        "first_hit": {
+          "count": 42,
+          "median_decisions": 44.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 79.33333333333333,
+          "mean_upper_bound": 79.33333333333333,
+          "point_estimate_if_fully_identified": 79.33333333333333,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              52.31055555555555,
+              107.11145833333333
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 72.5111111111111,
+          "mean_upper_bound": 72.5111111111111,
+          "point_estimate_if_fully_identified": 72.5111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              55.047539682539686,
+              88.53354166666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -6.822222222222222,
+        "mean_upper_bound": -6.822222222222222,
+        "point_estimate_if_fully_identified": -6.822222222222222,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -36.14317460317461,
+            23.846547619047588
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.007936507936507936,
+        "mean_upper_bound": -0.007936507936507936,
+        "point_estimate_if_fully_identified": -0.007936507936507936,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.05612244897959184,
+            0.047619047619047616
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "2": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 39,
+          "median_decisions": 40
+        },
+        "first_hit": {
+          "count": 38,
+          "median_decisions": 51.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 68.97777777777777,
+          "mean_upper_bound": 68.97777777777777,
+          "point_estimate_if_fully_identified": 68.97777777777777,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              47.91652777777777,
+              92.97833333333332
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 97.71111111111111,
+          "mean_upper_bound": 97.71111111111111,
+          "point_estimate_if_fully_identified": 97.71111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              73.89427083333334,
+              122.91819444444442
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 28.733333333333334,
+        "mean_upper_bound": 28.733333333333334,
+        "point_estimate_if_fully_identified": 28.733333333333334,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -2.9171874999999994,
+            60.91166666666666
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.05555555555555555,
+        "mean_upper_bound": -0.05555555555555555,
+        "point_estimate_if_fully_identified": -0.05555555555555555,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.1253968253968254,
+            0.023809523809523808
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "3": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 39,
+          "median_decisions": 18
+        },
+        "first_hit": {
+          "count": 43,
+          "median_decisions": 42
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 56.8,
+          "mean_upper_bound": 56.8,
+          "point_estimate_if_fully_identified": 56.8,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              32.48888888888889,
+              85.39683493589742
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 74.46666666666667,
+          "mean_upper_bound": 74.46666666666667,
+          "point_estimate_if_fully_identified": 74.46666666666667,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              52.5774358974359,
+              97.20833333333333
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 17.666666666666668,
+        "mean_upper_bound": 17.666666666666668,
+        "point_estimate_if_fully_identified": 17.666666666666668,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -10.089230769230769,
+            47.60055555555555
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.025396825396825397,
+        "mean_upper_bound": -0.025396825396825397,
+        "point_estimate_if_fully_identified": -0.025396825396825397,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.08095238095238096,
+            0.025396825396825397
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "4": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 6,
+          "median_decisions": 36.5
+        },
+        "first_hit": {
+          "count": 16,
+          "median_decisions": 79.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 227.0,
+          "mean_upper_bound": 227.0,
+          "point_estimate_if_fully_identified": 227.0,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              204.4215625,
+              246.66666666666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 202.22222222222223,
+          "mean_upper_bound": 202.22222222222223,
+          "point_estimate_if_fully_identified": 202.22222222222223,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              182.55555555555554,
+              220.8211111111111
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -24.77777777777778,
+        "mean_upper_bound": -24.77777777777778,
+        "point_estimate_if_fully_identified": -24.77777777777778,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -48.23095238095238,
+            2.9112499999999977
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.046031746031746035,
+        "mean_upper_bound": -0.046031746031746035,
+        "point_estimate_if_fully_identified": -0.046031746031746035,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.12585034013605442,
+            0.031746031746031744
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "5": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 36,
+          "median_decisions": 18.0
+        },
+        "first_hit": {
+          "count": 45,
+          "median_decisions": 34
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 69.64444444444445,
+          "mean_upper_bound": 69.64444444444445,
+          "point_estimate_if_fully_identified": 69.64444444444445,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              40.880723443223445,
+              100.8347222222222
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 46.37777777777778,
+          "mean_upper_bound": 46.37777777777778,
+          "point_estimate_if_fully_identified": 46.37777777777778,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              31.999358974358977,
+              62.54781746031746
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -23.266666666666666,
+        "mean_upper_bound": -23.266666666666666,
+        "point_estimate_if_fully_identified": -23.266666666666666,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -59.356562499999995,
+            10.595357142857141
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 0.011111111111111112,
+        "mean_upper_bound": 0.011111111111111112,
+        "point_estimate_if_fully_identified": 0.011111111111111112,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.0380952380952381,
+            0.058611111111111065
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "6": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 37,
+          "median_decisions": 23
+        },
+        "first_hit": {
+          "count": 40,
+          "median_decisions": 29.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 67.62222222222222,
+          "mean_upper_bound": 67.62222222222222,
+          "point_estimate_if_fully_identified": 67.62222222222222,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              41.6853125,
+              96.60461805555555
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 77.13333333333334,
+          "mean_upper_bound": 77.13333333333334,
+          "point_estimate_if_fully_identified": 77.13333333333334,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              55.1775,
+              97.61959706959706
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 9.511111111111111,
+        "mean_upper_bound": 9.511111111111111,
+        "point_estimate_if_fully_identified": 9.511111111111111,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -24.622738095238095,
+            38.583333333333336
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.06507936507936508,
+        "mean_upper_bound": -0.06507936507936508,
+        "point_estimate_if_fully_identified": -0.06507936507936508,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.11755952380952381,
+            -0.01282051282051282
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "7": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 38,
+          "median_decisions": 18.5
+        },
+        "first_hit": {
+          "count": 44,
+          "median_decisions": 39.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 74.5111111111111,
+          "mean_upper_bound": 74.5111111111111,
+          "point_estimate_if_fully_identified": 74.5111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              47.37976190476191,
+              104.02086805555555
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 56.422222222222224,
+          "mean_upper_bound": 56.422222222222224,
+          "point_estimate_if_fully_identified": 56.422222222222224,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              42.47909226190476,
+              71.48916666666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -18.08888888888889,
+        "mean_upper_bound": -18.08888888888889,
+        "point_estimate_if_fully_identified": -18.08888888888889,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -40.23869047619048,
+            3.5898809523809505
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.049206349206349205,
+        "mean_upper_bound": -0.049206349206349205,
+        "point_estimate_if_fully_identified": -0.049206349206349205,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.08673469387755102,
+            -0.012698412698412698
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "8": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 38,
+          "median_decisions": 18.0
+        },
+        "first_hit": {
+          "count": 44,
+          "median_decisions": 44.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 60.46666666666667,
+          "mean_upper_bound": 60.46666666666667,
+          "point_estimate_if_fully_identified": 60.46666666666667,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              40.55555555555556,
+              80.35604166666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 64.6,
+          "mean_upper_bound": 64.6,
+          "point_estimate_if_fully_identified": 64.6,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              53.0203125,
+              76.22916666666667
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 4.133333333333334,
+        "mean_upper_bound": 4.133333333333334,
+        "point_estimate_if_fully_identified": 4.133333333333334,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -17.53369047619048,
+            25.45854166666666
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 0.02857142857142857,
+        "mean_upper_bound": 0.02857142857142857,
+        "point_estimate_if_fully_identified": 0.02857142857142857,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.023809523809523808,
+            0.09682539682539683
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "9": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 37,
+          "median_decisions": 9
+        },
+        "first_hit": {
+          "count": 43,
+          "median_decisions": 27
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 58.82222222222222,
+          "mean_upper_bound": 58.82222222222222,
+          "point_estimate_if_fully_identified": 58.82222222222222,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              33.02166666666667,
+              85.82333333333332
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 46.422222222222224,
+          "mean_upper_bound": 46.422222222222224,
+          "point_estimate_if_fully_identified": 46.422222222222224,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              31.31246527777778,
+              63.395833333333336
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -12.4,
+        "mean_upper_bound": -12.4,
+        "point_estimate_if_fully_identified": -12.4,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -33.90558035714286,
+            7.9778125
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.009523809523809525,
+        "mean_upper_bound": -0.009523809523809525,
+        "point_estimate_if_fully_identified": -0.009523809523809525,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.07936507936507936,
+            0.05714285714285714
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "10": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 25,
+          "median_decisions": 27
+        },
+        "first_hit": {
+          "count": 40,
+          "median_decisions": 36.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 132.11111111111111,
+          "mean_upper_bound": 132.11111111111111,
+          "point_estimate_if_fully_identified": 132.11111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              110.61815476190476,
+              153.31011904761903
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 84.11111111111111,
+          "mean_upper_bound": 84.11111111111111,
+          "point_estimate_if_fully_identified": 84.11111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              54.285714285714285,
+              116.78773809523807
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -48.0,
+        "mean_upper_bound": -48.0,
+        "point_estimate_if_fully_identified": -48.0,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -86.53888888888888,
+            -9.18988095238096
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.014285714285714285,
+        "mean_upper_bound": -0.014285714285714285,
+        "point_estimate_if_fully_identified": -0.014285714285714285,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.08844671201814058,
+            0.056776556776556776
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "11": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 38,
+          "median_decisions": 9.0
+        },
+        "first_hit": {
+          "count": 45,
+          "median_decisions": 11
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 55.022222222222226,
+          "mean_upper_bound": 55.022222222222226,
+          "point_estimate_if_fully_identified": 55.022222222222226,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              35.07092490842491,
+              74.48916666666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 23.2,
+          "mean_upper_bound": 23.2,
+          "point_estimate_if_fully_identified": 23.2,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              17.4,
+              29.333333333333332
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -31.822222222222223,
+        "mean_upper_bound": -31.822222222222223,
+        "point_estimate_if_fully_identified": -31.822222222222223,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -56.262023809523804,
+            -6.979092261904763
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.01904761904761905,
+        "mean_upper_bound": -0.01904761904761905,
+        "point_estimate_if_fully_identified": -0.01904761904761905,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.05102040816326531,
+            0.011904761904761904
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "12": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 34,
+          "median_decisions": 17.0
+        },
+        "first_hit": {
+          "count": 42,
+          "median_decisions": 40.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 79.31111111111112,
+          "mean_upper_bound": 79.31111111111112,
+          "point_estimate_if_fully_identified": 79.31111111111112,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              51.47864583333333,
+              107.86761904761903
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 70.6,
+          "mean_upper_bound": 70.6,
+          "point_estimate_if_fully_identified": 70.6,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              52.33277777777778,
+              89.73908730158729
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -8.71111111111111,
+        "mean_upper_bound": -8.71111111111111,
+        "point_estimate_if_fully_identified": -8.71111111111111,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -47.694940476190474,
+            29.689999999999984
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.047619047619047616,
+        "mean_upper_bound": -0.047619047619047616,
+        "point_estimate_if_fully_identified": -0.047619047619047616,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.09077380952380952,
+            -0.01020408163265306
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "13": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 38,
+          "median_decisions": 19.0
+        },
+        "first_hit": {
+          "count": 43,
+          "median_decisions": 29
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 63.75555555555555,
+          "mean_upper_bound": 63.75555555555555,
+          "point_estimate_if_fully_identified": 63.75555555555555,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              40.17697916666667,
+              89.86743589743588
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 55.022222222222226,
+          "mean_upper_bound": 55.022222222222226,
+          "point_estimate_if_fully_identified": 55.022222222222226,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              35.583035714285714,
+              78.91696428571429
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -8.733333333333333,
+        "mean_upper_bound": -8.733333333333333,
+        "point_estimate_if_fully_identified": -8.733333333333333,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -41.89111111111111,
+            25.972916666666656
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.01904761904761905,
+        "mean_upper_bound": -0.01904761904761905,
+        "point_estimate_if_fully_identified": -0.01904761904761905,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.0761904761904762,
+            0.03720238095238095
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "14": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 37,
+          "median_decisions": 22
+        },
+        "first_hit": {
+          "count": 39,
+          "median_decisions": 53
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 65.66666666666667,
+          "mean_upper_bound": 65.66666666666667,
+          "point_estimate_if_fully_identified": 65.66666666666667,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              46.444270833333334,
+              84.94479166666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 105.66666666666667,
+          "mean_upper_bound": 105.66666666666667,
+          "point_estimate_if_fully_identified": 105.66666666666667,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              83.02166666666668,
+              128.23825396825396
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 40.0,
+        "mean_upper_bound": 40.0,
+        "point_estimate_if_fully_identified": 40.0,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            10.5,
+            68.92931547619047
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": 0.044444444444444446,
+        "mean_upper_bound": 0.044444444444444446,
+        "point_estimate_if_fully_identified": 0.044444444444444446,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.017857142857142856,
+            0.10119047619047619
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    },
+    "15": {
+      "goal_in_evaluated_vocabulary": true,
+      "confirmed_arrival_times": {
+        "source": {
+          "count": 32,
+          "median_decisions": 22.0
+        },
+        "first_hit": {
+          "count": 42,
+          "median_decisions": 32.5
+        }
+      },
+      "mean_restricted_arrival_time": {
+        "source": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 93.15555555555555,
+          "mean_upper_bound": 93.15555555555555,
+          "point_estimate_if_fully_identified": 93.15555555555555,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              61.68697916666667,
+              124.35604166666666
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        },
+        "first_hit": {
+          "declared_comparisons": 45,
+          "identified_comparisons": 45,
+          "unresolved_comparisons": 0,
+          "missing_comparisons": 0,
+          "censored_comparisons": 0,
+          "mean_lower_bound": 59.91111111111111,
+          "mean_upper_bound": 59.91111111111111,
+          "point_estimate_if_fully_identified": 59.91111111111111,
+          "source_cluster_bootstrap": {
+            "unit": "source identity; retain all histories/goals within each sampled source",
+            "seed": 123,
+            "replicates": 10000,
+            "declared_source_clusters": 16,
+            "clusters_with_comparisons": 15,
+            "clusters_with_identified_comparisons": 15,
+            "interval_level": 0.95,
+            "identification_endpoint_envelope": [
+              38.436681547619045,
+              86.125
+            ],
+            "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+            "bootstrap_draws_with_no_comparisons": 0,
+            "bootstrap_draws_with_no_identified_comparisons": 0
+          }
+        }
+      },
+      "candidate_minus_source_restricted_time": {
+        "declared_comparisons": 45,
+        "identified_comparisons": 45,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -33.24444444444445,
+        "mean_upper_bound": -33.24444444444445,
+        "point_estimate_if_fully_identified": -33.24444444444445,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -76.44479166666666,
+            11.64559523809522
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      },
+      "candidate_minus_source_FIRST": {
+        "declared_comparisons": 630,
+        "identified_comparisons": 630,
+        "unresolved_comparisons": 0,
+        "missing_comparisons": 0,
+        "censored_comparisons": 0,
+        "mean_lower_bound": -0.023809523809523808,
+        "mean_upper_bound": -0.023809523809523808,
+        "point_estimate_if_fully_identified": -0.023809523809523808,
+        "source_cluster_bootstrap": {
+          "unit": "source identity; retain all histories/goals within each sampled source",
+          "seed": 123,
+          "replicates": 10000,
+          "declared_source_clusters": 16,
+          "clusters_with_comparisons": 15,
+          "clusters_with_identified_comparisons": 15,
+          "interval_level": 0.95,
+          "identification_endpoint_envelope": [
+            -0.10952380952380952,
+            0.05873015873015873
+          ],
+          "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+          "bootstrap_draws_with_no_comparisons": 0,
+          "bootstrap_draws_with_no_identified_comparisons": 0
+        }
+      }
+    }
+  }
+}

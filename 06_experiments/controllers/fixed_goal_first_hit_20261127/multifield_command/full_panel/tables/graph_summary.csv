@@ -1,0 +1,13 @@
+policy,stored_class,ordered_pairs,observed_adjacent_pair_types,observed_adjacent_transitions,pairs_with_any_confirmed_arrival,pairs_with_three_confirmed_arrivals,total_commands,issued,censored,confirmed_requested
+frozen_PPO,stored_direct,15,3,317,15,6,45,45,0,32
+frozen_PPO,stored_indirect,1,0,0,1,1,3,3,0,3
+frozen_PPO,no_stored_path,224,74,5784,214,111,672,672,0,515
+frozen_PPO,all_off_diagonal,240,77,6101,230,118,720,720,0,550
+finite_horizon,stored_direct,15,5,220,6,1,45,45,0,8
+finite_horizon,stored_indirect,1,0,0,0,0,3,3,0,0
+finite_horizon,no_stored_path,224,122,3959,140,54,672,672,0,279
+finite_horizon,all_off_diagonal,240,127,4179,146,55,720,720,0,287
+stationary,stored_direct,15,4,273,15,9,45,45,0,37
+stationary,stored_indirect,1,0,0,1,0,3,3,0,2
+stationary,no_stored_path,224,139,4269,223,180,672,672,0,612
+stationary,all_off_diagonal,240,143,4542,239,189,720,720,0,651

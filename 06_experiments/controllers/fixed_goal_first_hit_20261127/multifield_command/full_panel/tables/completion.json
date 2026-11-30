@@ -1,0 +1,43 @@
+{
+  "schema": "intrmotiv/full-local-followups/v1",
+  "input_sha256": {
+    "runtime/full_original_results/aggregate/aggregate.json": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b",
+    "runtime/full_original_results/aggregate/source_target.csv": "c6675e82f847e4b3a7535220db10679f5416b04367c518d5cc09609a9c13f90c",
+    "runtime/full_original_results/command_metrics.json": "330947d2126459de5127f631e28671529989f61091e30e7f8dd7f4d7ca4c8bdc",
+    "runtime/full_original_results/traces/summary.json": "fd4c010a040b8f4eb9e90e4cf68ef18503983ba1ff497cf21a0fa27fadf9bb05",
+    "runtime/full_original_results/fields/first_events.csv.gz": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df",
+    "runtime/full_original_results/fields/summary.json": "635016c0183f67f3ff2b9b70395d46fa915826aacaa8828e8aaf936825d14eca",
+    "runtime/full_original_results/retrieval.json": "1af6563d71ebbbdd0b4763af652119275af5eb80ca738b6b58174d4faa2ce047",
+    "runtime/full_original_results/traces/spatial_graphs.npz": "345da82a7ead429c60030abeccecb72d5233847cf05d4fba8723740de200249b",
+    "runtime/full_original_results/recovered_source_summary.json": "22df17cef2bbf2689df721024d54a6c57036c899834b302cd8c58270aecaa078",
+    "multifield_command/physical_crossings/full/main_r1/summary.json": "57ad9edda584b2e733390c661047af0f2db808cb21e5fcfbdca92d7182ef2b41",
+    "multifield_command/physical_crossings/full/main_r1/matched_prefix_pairs.csv.gz": "019343ceff4dd918a117ac031d2de50c3532d44caefebf25c656077c5c065162",
+    "multifield_command/physical_crossings/full/main_r1/path_goal_entries.csv.gz": "3c7f2a82df5ef1ca930e7ef67172d22819ed73af070b241169ec4c199e6b2637",
+    "runtime/full_stationary_results/aggregate/aggregate.json": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069",
+    "runtime/full_stationary_results/aggregate/source_target.csv": "eac1da862b81111d4aafcac63da3003453374d0446565a8bd53ae09adf9ca675",
+    "runtime/full_stationary_results/command_metrics.json": "60021d8d30a2af3e3efd6d66189379a1d3725134909121c8615911eec926b2b3",
+    "runtime/full_stationary_results/traces/summary.json": "5b32ffb38241571b085f71e83c3ee99d8528fe7df47e6105ef481b96fa00b1b9",
+    "runtime/full_stationary_results/fields/first_events.csv.gz": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478",
+    "runtime/full_stationary_results/fields/summary.json": "9eaf429c8a659108a1024b12bf5a75558383381e38324ba2e5f8316cbdd96e2b",
+    "runtime/full_stationary_results/retrieval.json": "3571b97ee9c598b246cb597ef576281e8be6e8ae043788cf06746921a1a8146e",
+    "runtime/full_stationary_results/traces/spatial_graphs.npz": "e12a4471f0542b214b3a900835db7dd041e5e0cd6ae6cb5ab5915f165529e32b",
+    "runtime/full_stationary_results/recovered_source_summary.json": "86741aee62747f6702bad85ae0290bc46f289ef2e4150b751db5bccf292712f6",
+    "multifield_command/physical_crossings/full/stationary_projected_r1/summary.json": "c2e00e928bc835f2d8b3a8d9e25bdd2e409e112e78415151b8086aa6b470586a",
+    "multifield_command/physical_crossings/full/stationary_projected_r1/matched_prefix_pairs.csv.gz": "aa99ba052b843a05726e2dbd759e86ce68f9fd64b70a020a3a91db7f3ec73274",
+    "multifield_command/physical_crossings/full/stationary_projected_r1/path_goal_entries.csv.gz": "34745da469e2ccebf41ae178060c6dae197752ccb72ad8ddb5b16b80575f94b7",
+    "fields_reuse/stored_graph.csv": "8553273499ceb417f3bcd1741459a86af29ac950190bba400f4ddd9d98fc1f72",
+    "multifield_command/full_panel/report.py": "d501889a5fdb3c6b7c83138ee540d9b2fb1898209d62e214e2b32447023ae31d",
+    "multifield_command/native_lookup.json": "197cc844bc6fd20e926771b870fc5558168f3c6894a937ccd1617c1057ddac17",
+    "fields_reuse/protocol.json": "57e5ffdfe5422a1da4c2749e02ed9a6e7b3ff75af891b9c0541d8bc49be75e3a",
+    "fields_reuse/summary.json": "bf2d6ac5f7e45ca7b9dda40e7cd5d007655486e0300780bbf58d50a7f02c5bbd",
+    "runtime/field_reuse_audit.json": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc"
+  },
+  "output_sha256": {
+    "graph_pairs.csv": "bd6e7bdb8f8d0e4b0fd8290d8c51d2373b7330f285fbbf346aba5dd76028d47d",
+    "graph_summary.csv": "4b57f6015949bac6af38efb1b828c00af3364c23887832be7ac2836917c378e0",
+    "paired_changes.csv": "b0a809e1fed8d60978aa37fe1955e607ef0dee3ed98906b8a9f3ca703ef34b53",
+    "physical_fields.csv": "772f5d95425dc903c9b02cdd2160eb81ecfda45a99d41791091a29e82650b40b",
+    "trace_totals.csv": "5023f3c6eefb9847808979cdf8bd947f9e72234fd7974e4b77ce863c7d51bdb9",
+    "winner_control.csv": "8daff8da886b10ecffed3706f7b475a397e6d7252a7f371726ce69be3b8c8394"
+  }
+}

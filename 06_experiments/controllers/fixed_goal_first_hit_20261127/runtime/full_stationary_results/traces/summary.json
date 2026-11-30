@@ -1,0 +1,202 @@
+{
+  "schema": "intrmotiv/first-hit-trace-analysis/v1",
+  "input_hashes": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/aggregate/aggregate.json": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/complete_panel_recovery_v2/field_reuse_audit.json": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/cosyne27_checkpoint_20261011/common_panel/raw/COS27_C05_TEMPORAL_TEMPORAL_S99__00_COS27_C05_TEMPORAL_TEMPORAL_S99__COS27_C05_TEMPORAL_TEMPORAL__s99__f100007936/place_fields.npz": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_00/candidate_trials.jsonl": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_01/candidate_trials.jsonl": "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_02/candidate_trials.jsonl": "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2/candidate_trials.jsonl": "3342c49c8edc567a38b30b9aef9511d3fbd50d9771c54d9ec213ff5481ae8baf"
+  },
+  "source_snapshot": {
+    "schema": "intrmotiv/source-snapshot/v1",
+    "sources": [
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/trace_analysis.py",
+        "snapshot_path": "sources/0000/trace_analysis.py",
+        "sha256": "5c9b9aab0248ce415d087a8f997f9ef95027027cd3a08d735b75ae5dbaf5a915",
+        "bytes": 17119
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/aggregate_evaluation.py",
+        "snapshot_path": "sources/0001/aggregate_evaluation.py",
+        "sha256": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+        "bytes": 38635
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/detectors.py",
+        "snapshot_path": "sources/0002/detectors.py",
+        "sha256": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+        "bytes": 1124
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/targets.py",
+        "snapshot_path": "sources/0003/targets.py",
+        "sha256": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+        "bytes": 5491
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/provenance.py",
+        "snapshot_path": "sources/0004/provenance.py",
+        "sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+        "bytes": 4523
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/intrmotiv_study/spatial_contract.py",
+        "snapshot_path": "sources/0005/spatial_contract.py",
+        "sha256": "b4c8b637e9cf94fda5f6afe1dd4ed952baa53fd81b4b0886e1757a300ca96dbc",
+        "bytes": 50882
+      }
+    ]
+  },
+  "source_audit": {
+    "schema": "intrmotiv/source-snapshot/v1",
+    "archive_valid": true,
+    "current_sources_unchanged": true,
+    "sources": [
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/trace_analysis.py",
+        "snapshot_path": "sources/0000/trace_analysis.py",
+        "expected_sha256": "5c9b9aab0248ce415d087a8f997f9ef95027027cd3a08d735b75ae5dbaf5a915",
+        "snapshot_sha256": "5c9b9aab0248ce415d087a8f997f9ef95027027cd3a08d735b75ae5dbaf5a915",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "5c9b9aab0248ce415d087a8f997f9ef95027027cd3a08d735b75ae5dbaf5a915",
+        "current_matches_snapshot": true
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/aggregate_evaluation.py",
+        "snapshot_path": "sources/0001/aggregate_evaluation.py",
+        "expected_sha256": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+        "snapshot_sha256": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "c5cf9357646aa7d16e3694507cc8931d38f540b4874618156459b9204a598cf1",
+        "current_matches_snapshot": true
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/detectors.py",
+        "snapshot_path": "sources/0002/detectors.py",
+        "expected_sha256": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+        "snapshot_sha256": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+        "current_matches_snapshot": true
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/targets.py",
+        "snapshot_path": "sources/0003/targets.py",
+        "expected_sha256": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+        "snapshot_sha256": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+        "current_matches_snapshot": true
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/provenance.py",
+        "snapshot_path": "sources/0004/provenance.py",
+        "expected_sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+        "snapshot_sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+        "current_matches_snapshot": true
+      },
+      {
+        "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/intrmotiv_study/spatial_contract.py",
+        "snapshot_path": "sources/0005/spatial_contract.py",
+        "expected_sha256": "b4c8b637e9cf94fda5f6afe1dd4ed952baa53fd81b4b0886e1757a300ca96dbc",
+        "snapshot_sha256": "b4c8b637e9cf94fda5f6afe1dd4ed952baa53fd81b4b0886e1757a300ca96dbc",
+        "snapshot_valid": true,
+        "current_exists": true,
+        "current_sha256": "b4c8b637e9cf94fda5f6afe1dd4ed952baa53fd81b4b0886e1757a300ca96dbc",
+        "current_matches_snapshot": true
+      }
+    ]
+  },
+  "declared_command_rows": 1536,
+  "policies": {
+    "source": {
+      "observed_nontrivial_path_samples": 58610,
+      "issued_nontrivial_commands": 720,
+      "executed_nontrivial_decisions": 57890,
+      "samples_outside_bounds": 0,
+      "visited_bins": 230,
+      "total_bins": 361,
+      "observed_adjacent_winner_pairs": 57890
+    },
+    "first_hit": {
+      "observed_nontrivial_path_samples": 52943,
+      "issued_nontrivial_commands": 720,
+      "executed_nontrivial_decisions": 52223,
+      "samples_outside_bounds": 0,
+      "visited_bins": 318,
+      "total_bins": 361,
+      "observed_adjacent_winner_pairs": 52223
+    }
+  },
+  "bounds": {
+    "x_min": 100.0,
+    "x_max": 2000.0,
+    "y_min": 100.0,
+    "y_max": 2000.0
+  },
+  "grain": 19,
+  "goal_capacity_status": {
+    "0": "observed_and_declared",
+    "1": "observed_and_declared",
+    "2": "observed_and_declared",
+    "3": "observed_and_declared",
+    "4": "observed_and_declared",
+    "5": "observed_and_declared",
+    "6": "observed_and_declared",
+    "7": "observed_and_declared",
+    "8": "observed_and_declared",
+    "9": "observed_and_declared",
+    "10": "observed_and_declared",
+    "11": "observed_and_declared",
+    "12": "observed_and_declared",
+    "13": "observed_and_declared",
+    "14": "observed_and_declared",
+    "15": "observed_and_declared"
+  },
+  "map_axes": [
+    "DG_identity",
+    "y_bin",
+    "x_bin"
+  ],
+  "occupancy_axes": [
+    "y_bin",
+    "x_bin"
+  ],
+  "winner_transition_axes": [
+    "current_winner_or_silent",
+    "next_winner_or_silent"
+  ],
+  "silent_index": 16,
+  "trajectory_segmentation": {
+    "maximum_contiguous_jump": 250.0,
+    "stationary_distance": 1.0,
+    "source": "reusable_place_field_telemetry.md descriptive jump convention; does not filter detector edges"
+  },
+  "interpretation": [
+    "Own-command-stopped occupancy is exposure weighted and not a matched-time exploration comparison.",
+    "Maps count t0 and every known successor observation, including observed endpoints; they do not count decisions. Unvisited bins are zero-filled and must be masked by occupancy.",
+    "Winner transition counts are observed adjacent events, not goal-conditioned control probabilities.",
+    "Unknown terminal successors never create detector edges; observed large jumps remain factual detector edges but are excluded from spatial line lengths.",
+    "Initial-satisfied rows and missing commands are retained; neither enters behavior maps.",
+    "Half-peak continuous-map membership is a secondary physical descriptor, not the winner detector or unique destination.",
+    "Censored final poses are last observed positions, never certified physical endpoints."
+  ],
+  "outputs": {
+    "per_trial.csv": "6ede646a6ced74a740e3e593da41c941e7421dcc07f0a3698a3a86d595bad02c",
+    "spatial_graphs.npz": "e12a4471f0542b214b3a900835db7dd041e5e0cd6ae6cb5ab5915f165529e32b"
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "schema": "intrmotiv/prospective-option-dispatch/v1",
+  "aggregate_sha256": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069",
+  "events_sha256": "48c616c91193c76d8387206eeaf0be70443ed7669cd126775fa3490c30276963",
+  "compressed_events_sha256": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478",
+  "frozen_sha256": "998325b8ddbbd395f9b3644cddd65959f9b31532dfc7bcc910d99413b7e3cfd9",
+  "recovered_summary_sha256": "86741aee62747f6702bad85ae0290bc46f289ef2e4150b751db5bccf292712f6",
+  "sources": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "assessment_seeds": [
+    41000,
+    41001,
+    41002,
+    41003,
+    41004,
+    41007
+  ],
+  "shared_training_seeds": [
+    41000,
+    41001,
+    41002,
+    41003,
+    41004,
+    41007
+  ],
+  "direct": {
+    "declared_noninitial": 180,
+    "confirmed": 161,
+    "counts": {
+      "hit": 161,
+      "absent_by_deadline": 19,
+      "initial_request_stop": 12
+    },
+    "arrival_lower": 0.8944444444444445,
+    "arrival_upper": 0.8944444444444445,
+    "FIRST_pairs": 2520,
+    "FIRST_lower": -0.013492063492063493,
+    "FIRST_upper": -0.013492063492063493,
+    "per_goal": [
+      {
+        "goal": 0,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 22.5,
+        "restricted_mean_time_lower": 24.083333333333332,
+        "restricted_mean_time_upper": 24.083333333333332,
+        "first_winner_field_counts": {
+          "outside_half_peak": 11,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -20,
+        "FIRST_sum_upper": -20,
+        "FIRST_lower": -0.11904761904761904,
+        "FIRST_upper": -0.11904761904761904
+      },
+      {
+        "goal": 1,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 48.0,
+        "restricted_mean_time_lower": 83.5,
+        "restricted_mean_time_upper": 83.5,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 1,
+          "1": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 0,
+        "FIRST_sum_upper": 0,
+        "FIRST_lower": 0.0,
+        "FIRST_upper": 0.0
+      },
+      {
+        "goal": 2,
+        "declared_noninitial": 12,
+        "confirmed": 10,
+        "arrival_lower": 0.8333333333333334,
+        "arrival_upper": 0.8333333333333334,
+        "counts": {
+          "hit": 10,
+          "absent_by_deadline": 2
+        },
+        "median_confirmed_decisions": 52.5,
+        "restricted_mean_time_lower": 92.16666666666667,
+        "restricted_mean_time_upper": 92.16666666666667,
+        "first_winner_field_counts": {
+          "unmapped_bin": 2,
+          "outside_half_peak": 8
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -9,
+        "FIRST_sum_upper": -9,
+        "FIRST_lower": -0.05357142857142857,
+        "FIRST_upper": -0.05357142857142857
+      },
+      {
+        "goal": 3,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 40.5,
+        "restricted_mean_time_lower": 69.08333333333333,
+        "restricted_mean_time_upper": 69.08333333333333,
+        "first_winner_field_counts": {
+          "outside_half_peak": 8,
+          "unmapped_bin": 3,
+          "2": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 3,
+        "FIRST_sum_upper": 3,
+        "FIRST_lower": 0.017857142857142856,
+        "FIRST_upper": 0.017857142857142856
+      },
+      {
+        "goal": 4,
+        "declared_noninitial": 12,
+        "confirmed": 4,
+        "arrival_lower": 0.3333333333333333,
+        "arrival_upper": 0.3333333333333333,
+        "counts": {
+          "absent_by_deadline": 8,
+          "hit": 4
+        },
+        "median_confirmed_decisions": 165.0,
+        "restricted_mean_time_lower": 221.16666666666666,
+        "restricted_mean_time_upper": 221.16666666666666,
+        "first_winner_field_counts": {
+          "outside_half_peak": 4
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -3,
+        "FIRST_sum_upper": -3,
+        "FIRST_lower": -0.017857142857142856,
+        "FIRST_upper": -0.017857142857142856
+      },
+      {
+        "goal": 5,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 38.0,
+        "restricted_mean_time_lower": 44.5,
+        "restricted_mean_time_upper": 44.5,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 8,
+          "3": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 11,
+        "FIRST_sum_upper": 11,
+        "FIRST_lower": 0.06547619047619048,
+        "FIRST_upper": 0.06547619047619048
+      },
+      {
+        "goal": 6,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 77.0,
+        "restricted_mean_time_lower": 89.58333333333333,
+        "restricted_mean_time_upper": 89.58333333333333,
+        "first_winner_field_counts": {
+          "outside_half_peak": 10,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -15,
+        "FIRST_sum_upper": -15,
+        "FIRST_lower": -0.08928571428571429,
+        "FIRST_upper": -0.08928571428571429
+      },
+      {
+        "goal": 7,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 38.0,
+        "restricted_mean_time_lower": 65.25,
+        "restricted_mean_time_upper": 65.25,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 2
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -6,
+        "FIRST_sum_upper": -6,
+        "FIRST_lower": -0.03571428571428571,
+        "FIRST_upper": -0.03571428571428571
+      },
+      {
+        "goal": 8,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 44.5,
+        "restricted_mean_time_lower": 58.916666666666664,
+        "restricted_mean_time_upper": 58.916666666666664,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 3
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 16,
+        "FIRST_sum_upper": 16,
+        "FIRST_lower": 0.09523809523809523,
+        "FIRST_upper": 0.09523809523809523
+      },
+      {
+        "goal": 9,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 11
+        },
+        "median_confirmed_decisions": 29.0,
+        "restricted_mean_time_lower": 58.416666666666664,
+        "restricted_mean_time_upper": 58.416666666666664,
+        "first_winner_field_counts": {
+          "unmapped_bin": 1,
+          "outside_half_peak": 10
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -9,
+        "FIRST_sum_upper": -9,
+        "FIRST_lower": -0.05357142857142857,
+        "FIRST_upper": -0.05357142857142857
+      },
+      {
+        "goal": 10,
+        "declared_noninitial": 12,
+        "confirmed": 10,
+        "arrival_lower": 0.8333333333333334,
+        "arrival_upper": 0.8333333333333334,
+        "counts": {
+          "hit": 10,
+          "absent_by_deadline": 2
+        },
+        "median_confirmed_decisions": 19.5,
+        "restricted_mean_time_lower": 75.0,
+        "restricted_mean_time_upper": 75.0,
+        "first_winner_field_counts": {
+          "unmapped_bin": 1,
+          "outside_half_peak": 9
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 1,
+        "FIRST_sum_upper": 1,
+        "FIRST_lower": 0.005952380952380952,
+        "FIRST_upper": 0.005952380952380952
+      },
+      {
+        "goal": 11,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 9.0,
+        "restricted_mean_time_lower": 16.5,
+        "restricted_mean_time_upper": 16.5,
+        "first_winner_field_counts": {
+          "outside_half_peak": 11,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -2,
+        "FIRST_sum_upper": -2,
+        "FIRST_lower": -0.011904761904761904,
+        "FIRST_upper": -0.011904761904761904
+      },
+      {
+        "goal": 12,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "initial_request_stop": 3,
+          "hit": 8,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 57.0,
+        "restricted_mean_time_lower": 81.66666666666667,
+        "restricted_mean_time_upper": 81.66666666666667,
+        "first_winner_field_counts": {
+          "outside_half_peak": 6,
+          "unmapped_bin": 2
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": -18,
+        "FIRST_sum_upper": -18,
+        "FIRST_lower": -0.14285714285714285,
+        "FIRST_upper": -0.14285714285714285
+      },
+      {
+        "goal": 13,
+        "declared_noninitial": 9,
+        "confirmed": 9,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 9,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 30.0,
+        "restricted_mean_time_lower": 29.88888888888889,
+        "restricted_mean_time_upper": 29.88888888888889,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 6
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": 4,
+        "FIRST_sum_upper": 4,
+        "FIRST_lower": 0.031746031746031744,
+        "FIRST_upper": 0.031746031746031744
+      },
+      {
+        "goal": 14,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 8,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 25.0,
+        "restricted_mean_time_lower": 89.77777777777777,
+        "restricted_mean_time_upper": 89.77777777777777,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 4,
+          "1": 1
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": 17,
+        "FIRST_sum_upper": 17,
+        "FIRST_lower": 0.1349206349206349,
+        "FIRST_upper": 0.1349206349206349
+      },
+      {
+        "goal": 15,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 8,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 32.0,
+        "restricted_mean_time_lower": 64.77777777777777,
+        "restricted_mean_time_upper": 64.77777777777777,
+        "first_winner_field_counts": {
+          "outside_half_peak": 8
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": -4,
+        "FIRST_sum_upper": -4,
+        "FIRST_lower": -0.031746031746031744,
+        "FIRST_upper": -0.031746031746031744
+      }
+    ]
+  },
+  "calibrated": {
+    "declared_noninitial": 180,
+    "confirmed": 161,
+    "counts": {
+      "hit": 161,
+      "absent_by_deadline": 19,
+      "initial_request_stop": 12
+    },
+    "arrival_lower": 0.8944444444444445,
+    "arrival_upper": 0.8944444444444445,
+    "FIRST_pairs": 2520,
+    "FIRST_lower": -0.013492063492063493,
+    "FIRST_upper": -0.013492063492063493,
+    "per_goal": [
+      {
+        "goal": 0,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 22.5,
+        "restricted_mean_time_lower": 24.083333333333332,
+        "restricted_mean_time_upper": 24.083333333333332,
+        "first_winner_field_counts": {
+          "outside_half_peak": 11,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -20,
+        "FIRST_sum_upper": -20,
+        "FIRST_lower": -0.11904761904761904,
+        "FIRST_upper": -0.11904761904761904
+      },
+      {
+        "goal": 1,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 48.0,
+        "restricted_mean_time_lower": 83.5,
+        "restricted_mean_time_upper": 83.5,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 1,
+          "1": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 0,
+        "FIRST_sum_upper": 0,
+        "FIRST_lower": 0.0,
+        "FIRST_upper": 0.0
+      },
+      {
+        "goal": 2,
+        "declared_noninitial": 12,
+        "confirmed": 10,
+        "arrival_lower": 0.8333333333333334,
+        "arrival_upper": 0.8333333333333334,
+        "counts": {
+          "hit": 10,
+          "absent_by_deadline": 2
+        },
+        "median_confirmed_decisions": 52.5,
+        "restricted_mean_time_lower": 92.16666666666667,
+        "restricted_mean_time_upper": 92.16666666666667,
+        "first_winner_field_counts": {
+          "unmapped_bin": 2,
+          "outside_half_peak": 8
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -9,
+        "FIRST_sum_upper": -9,
+        "FIRST_lower": -0.05357142857142857,
+        "FIRST_upper": -0.05357142857142857
+      },
+      {
+        "goal": 3,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 40.5,
+        "restricted_mean_time_lower": 69.08333333333333,
+        "restricted_mean_time_upper": 69.08333333333333,
+        "first_winner_field_counts": {
+          "outside_half_peak": 8,
+          "unmapped_bin": 3,
+          "2": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 3,
+        "FIRST_sum_upper": 3,
+        "FIRST_lower": 0.017857142857142856,
+        "FIRST_upper": 0.017857142857142856
+      },
+      {
+        "goal": 4,
+        "declared_noninitial": 12,
+        "confirmed": 4,
+        "arrival_lower": 0.3333333333333333,
+        "arrival_upper": 0.3333333333333333,
+        "counts": {
+          "absent_by_deadline": 8,
+          "hit": 4
+        },
+        "median_confirmed_decisions": 165.0,
+        "restricted_mean_time_lower": 221.16666666666666,
+        "restricted_mean_time_upper": 221.16666666666666,
+        "first_winner_field_counts": {
+          "outside_half_peak": 4
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -3,
+        "FIRST_sum_upper": -3,
+        "FIRST_lower": -0.017857142857142856,
+        "FIRST_upper": -0.017857142857142856
+      },
+      {
+        "goal": 5,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 38.0,
+        "restricted_mean_time_lower": 44.5,
+        "restricted_mean_time_upper": 44.5,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 8,
+          "3": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 11,
+        "FIRST_sum_upper": 11,
+        "FIRST_lower": 0.06547619047619048,
+        "FIRST_upper": 0.06547619047619048
+      },
+      {
+        "goal": 6,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 77.0,
+        "restricted_mean_time_lower": 89.58333333333333,
+        "restricted_mean_time_upper": 89.58333333333333,
+        "first_winner_field_counts": {
+          "outside_half_peak": 10,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -15,
+        "FIRST_sum_upper": -15,
+        "FIRST_lower": -0.08928571428571429,
+        "FIRST_upper": -0.08928571428571429
+      },
+      {
+        "goal": 7,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "hit": 11,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 38.0,
+        "restricted_mean_time_lower": 65.25,
+        "restricted_mean_time_upper": 65.25,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 2
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -6,
+        "FIRST_sum_upper": -6,
+        "FIRST_lower": -0.03571428571428571,
+        "FIRST_upper": -0.03571428571428571
+      },
+      {
+        "goal": 8,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 44.5,
+        "restricted_mean_time_lower": 58.916666666666664,
+        "restricted_mean_time_upper": 58.916666666666664,
+        "first_winner_field_counts": {
+          "outside_half_peak": 9,
+          "unmapped_bin": 3
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 16,
+        "FIRST_sum_upper": 16,
+        "FIRST_lower": 0.09523809523809523,
+        "FIRST_upper": 0.09523809523809523
+      },
+      {
+        "goal": 9,
+        "declared_noninitial": 12,
+        "confirmed": 11,
+        "arrival_lower": 0.9166666666666666,
+        "arrival_upper": 0.9166666666666666,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 11
+        },
+        "median_confirmed_decisions": 29.0,
+        "restricted_mean_time_lower": 58.416666666666664,
+        "restricted_mean_time_upper": 58.416666666666664,
+        "first_winner_field_counts": {
+          "unmapped_bin": 1,
+          "outside_half_peak": 10
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -9,
+        "FIRST_sum_upper": -9,
+        "FIRST_lower": -0.05357142857142857,
+        "FIRST_upper": -0.05357142857142857
+      },
+      {
+        "goal": 10,
+        "declared_noninitial": 12,
+        "confirmed": 10,
+        "arrival_lower": 0.8333333333333334,
+        "arrival_upper": 0.8333333333333334,
+        "counts": {
+          "hit": 10,
+          "absent_by_deadline": 2
+        },
+        "median_confirmed_decisions": 19.5,
+        "restricted_mean_time_lower": 75.0,
+        "restricted_mean_time_upper": 75.0,
+        "first_winner_field_counts": {
+          "unmapped_bin": 1,
+          "outside_half_peak": 9
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": 1,
+        "FIRST_sum_upper": 1,
+        "FIRST_lower": 0.005952380952380952,
+        "FIRST_upper": 0.005952380952380952
+      },
+      {
+        "goal": 11,
+        "declared_noninitial": 12,
+        "confirmed": 12,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 12
+        },
+        "median_confirmed_decisions": 9.0,
+        "restricted_mean_time_lower": 16.5,
+        "restricted_mean_time_upper": 16.5,
+        "first_winner_field_counts": {
+          "outside_half_peak": 11,
+          "unmapped_bin": 1
+        },
+        "FIRST_pairs": 168,
+        "FIRST_sum_lower": -2,
+        "FIRST_sum_upper": -2,
+        "FIRST_lower": -0.011904761904761904,
+        "FIRST_upper": -0.011904761904761904
+      },
+      {
+        "goal": 12,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "initial_request_stop": 3,
+          "hit": 8,
+          "absent_by_deadline": 1
+        },
+        "median_confirmed_decisions": 57.0,
+        "restricted_mean_time_lower": 81.66666666666667,
+        "restricted_mean_time_upper": 81.66666666666667,
+        "first_winner_field_counts": {
+          "outside_half_peak": 6,
+          "unmapped_bin": 2
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": -18,
+        "FIRST_sum_upper": -18,
+        "FIRST_lower": -0.14285714285714285,
+        "FIRST_upper": -0.14285714285714285
+      },
+      {
+        "goal": 13,
+        "declared_noninitial": 9,
+        "confirmed": 9,
+        "arrival_lower": 1.0,
+        "arrival_upper": 1.0,
+        "counts": {
+          "hit": 9,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 30.0,
+        "restricted_mean_time_lower": 29.88888888888889,
+        "restricted_mean_time_upper": 29.88888888888889,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 6
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": 4,
+        "FIRST_sum_upper": 4,
+        "FIRST_lower": 0.031746031746031744,
+        "FIRST_upper": 0.031746031746031744
+      },
+      {
+        "goal": 14,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 8,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 25.0,
+        "restricted_mean_time_lower": 89.77777777777777,
+        "restricted_mean_time_upper": 89.77777777777777,
+        "first_winner_field_counts": {
+          "unmapped_bin": 3,
+          "outside_half_peak": 4,
+          "1": 1
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": 17,
+        "FIRST_sum_upper": 17,
+        "FIRST_lower": 0.1349206349206349,
+        "FIRST_upper": 0.1349206349206349
+      },
+      {
+        "goal": 15,
+        "declared_noninitial": 9,
+        "confirmed": 8,
+        "arrival_lower": 0.8888888888888888,
+        "arrival_upper": 0.8888888888888888,
+        "counts": {
+          "absent_by_deadline": 1,
+          "hit": 8,
+          "initial_request_stop": 3
+        },
+        "median_confirmed_decisions": 32.0,
+        "restricted_mean_time_lower": 64.77777777777777,
+        "restricted_mean_time_upper": 64.77777777777777,
+        "first_winner_field_counts": {
+          "outside_half_peak": 8
+        },
+        "FIRST_pairs": 126,
+        "FIRST_sum_lower": -4,
+        "FIRST_sum_upper": -4,
+        "FIRST_lower": -0.031746031746031744,
+        "FIRST_upper": -0.031746031746031744
+      }
+    ]
+  }
+}

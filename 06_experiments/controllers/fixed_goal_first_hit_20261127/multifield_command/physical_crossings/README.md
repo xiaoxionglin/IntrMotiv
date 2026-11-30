@@ -1,5 +1,9 @@
 # Physical field visits under each DG command
 
+On the completed 16-source panel, the requested DG winner appeared on 651/720 stationary commands. A sampled pose visited a mapped field of the requested unit on 161/720. Of the 516 stationary winner-hit paths with no observed field visit, 112 stayed within surveyed bins for the entire path. The other 404 included at least one unsurveyed pose. The corresponding observed visit counts were 92/720 for PPO and 181/720 for the finite-horizon design. [Complete physical-field table](../full_panel/tables/physical_fields.csv) · [Full stationary route analysis](full/stationary_projected_r1/summary.json) · [Full original route analysis](full/main_r1/summary.json)
+
+## Initial 12-source analysis
+
 The stationary controller produced the requested DG winner on **490/540** noninitial commands. A saved pose entered at least one independently mapped half-peak component of the requested identity on **116/540** commands. Of those entries, 96 occurred before the requested winner, two first occurred at the winner, and 18 occurred on a route that never produced the requested winner. The 392 winner hits with no observed field visit include **74 trajectories whose every saved pose was in a surveyed atlas bin**. The other 318 encountered at least one unsurveyed bin. Source identities 0–11 supplied 36 matched start histories. All 16 command identities were assessed. Coordinates were available only to the scorer. [Design](design.md) · [Stationary summaries and per-goal results](partial/stationary_projected_r1/summary.json)
 
 | Controller | Requested winner | Visited a mapped field | Fields visited across all own requests, of 64 components | Median first visit, decisions | Physical FIRST on equal observation time | Bounds allowing unknown membership |

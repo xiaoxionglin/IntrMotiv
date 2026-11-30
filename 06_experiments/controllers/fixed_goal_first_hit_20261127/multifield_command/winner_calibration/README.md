@@ -14,6 +14,10 @@ For each change of winner identity, we used the last distinct non-silent winner 
 
 ## Native requested events
 
+In the complete 16-source panel the winner-probability atlas classified 36/550 PPO winner hits, 18/287 finite-horizon hits and 24/651 stationary hits inside a target component. The original activity atlas classified 28/550, 17/287 and 17/651, respectively. [Full original rescoring](../../runtime/full_local_followups/original/winner_calibration/per_goal.csv) · [Full stationary rescoring](../../runtime/full_local_followups/stationary/winner_calibration/per_goal.csv)
+
+### Initial 12-source result
+
 The original half-peak amplitude map and independent half-peak winner-probability map were evaluated at identical first requested winner positions. This panel contains sources 0–11, all 16 goals and three repeats. Each controller has 540 requested noninitial trials. The table conditions on the observed first requested hits among those trials. Source 12–15 outcomes are outside this comparison.
 
 | Policy | Observed requested hits | In amplitude component | In winner component | Occupied, outside winner component | Bin absent from independent panel |

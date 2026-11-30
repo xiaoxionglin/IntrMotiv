@@ -1,0 +1,5572 @@
+{
+  "schema": "intrmotiv/first-hit-evaluation-figures/v1",
+  "inputs": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/aggregate/aggregate.json": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/traces/summary.json": "5b32ffb38241571b085f71e83c3ee99d8528fe7df47e6105ef481b96fa00b1b9",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/aggregate/source_target.csv": "eac1da862b81111d4aafcac63da3003453374d0446565a8bd53ae09adf9ca675",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/full_analysis_recovery_v2/traces/per_trial.csv": "6ede646a6ced74a740e3e593da41c941e7421dcc07f0a3698a3a86d595bad02c",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_00/candidate_trials.jsonl": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_01/candidate_trials.jsonl": "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_02/candidate_trials.jsonl": "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2/candidate_trials.jsonl": "3342c49c8edc567a38b30b9aef9511d3fbd50d9771c54d9ec213ff5481ae8baf"
+  },
+  "sources": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/plot_evaluation.py": "548bfc36b0d783b6fa1827c7a025b61861f50c4d858cd02506fcb696e3e87360",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/intrmotiv_study/spatial.py": "822b0165e6ea7e99d66f84bbb2806e2c46ac7c8bb67b979b95a33fc59340fe85"
+  },
+  "font": {
+    "path": "/home/fr/fr_xl1014/.conda/envs/SFgit/lib/python3.10/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
+    "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "minimum_points": 30,
+    "minimum_display_pixels": 41.7,
+    "canvas_width_px": 1000,
+    "intended_display_ppi": 220
+  },
+  "matplotlib_version": "3.10.9",
+  "per_goal": [
+    {
+      "goal": 0,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.9111111111111111,
+        0.9111111111111111
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 0,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        1.0,
+        1.0
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0380952380952381,
+        -0.0380952380952381
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.12797619047619047,
+          0.027210884353741496
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 1,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7777777777777778,
+        0.7777777777777778
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0031746031746031746,
+        0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.007936507936507936
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 1,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.004761904761904762,
+        -0.004761904761904762
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.05396825396825397,
+          0.05272108843537415
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 2,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8666666666666667,
+        0.8666666666666667
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.007936507936507936,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 2,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.05873015873015873,
+        -0.05873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.12897534013605444,
+          0.022222222222222223
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 3,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8666666666666667,
+        0.8666666666666667
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.006349206349206349,
+        -0.006349206349206349
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.01746031746031746,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 3,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9555555555555556,
+        0.9555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.031746031746031744,
+        -0.031746031746031744
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.08888888888888889,
+          0.020634920634920634
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 4,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.13333333333333333,
+        0.13333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0015873015873015873,
+        -0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.00510204081632653,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 4,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.35555555555555557,
+        0.35555555555555557
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.047619047619047616,
+        -0.047619047619047616
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.12755102040816327,
+          0.030612244897959183
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 5,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8,
+        0.8
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.004761904761904762,
+        0.004761904761904762
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.015306122448979591
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 5,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        1.0,
+        1.0
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.015873015873015872,
+        0.015873015873015872
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.03231292517006803,
+          0.06190476190476191
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 6,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 6,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.8888888888888888,
+        0.8888888888888888
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.06507936507936508,
+        -0.06507936507936508
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.11755952380952381,
+          -0.01282051282051282
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 7,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.00510204081632653
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 7,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9777777777777777,
+        0.9777777777777777
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.047619047619047616,
+        -0.047619047619047616
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.08482142857142858,
+          -0.011904761904761904
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 8,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.004761904761904762,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 8,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9777777777777777,
+        0.9777777777777777
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.02857142857142857,
+        0.02857142857142857
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.023809523809523808,
+          0.09682539682539683
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 9,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.00510204081632653
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 9,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9555555555555556,
+        0.9555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.007936507936507936,
+        -0.007936507936507936
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.0782312925170068,
+          0.05874999999999971
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 10,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.009523809523809525,
+        -0.009523809523809525
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.03482142857142855,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 10,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.8888888888888888,
+        0.8888888888888888
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.023809523809523808,
+        -0.023809523809523808
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.09375,
+          0.044642857142857144
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 11,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.01020408163265306,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 11,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        1.0,
+        1.0
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.022222222222222223,
+        -0.022222222222222223
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.05311355311355311,
+          0.007936507936507936
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 12,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7555555555555555,
+        0.7555555555555555
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0015873015873015873,
+        -0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.00510204081632653,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 12,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.049206349206349205,
+        -0.049206349206349205
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.09184240362811791,
+          -0.011904761904761904
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 13,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8444444444444444,
+        0.8444444444444444
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.0031746031746031746,
+        -0.0031746031746031746
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.014285714285714285,
+          0.004464285714285714
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 13,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9555555555555556,
+        0.9555555555555556
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.022222222222222223,
+        -0.022222222222222223
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.0761904761904762,
+          0.030612244897959183
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 14,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.8222222222222222,
+        0.8222222222222222
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0015873015873015873,
+        0.0015873015873015873
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.004464285714285714,
+          0.009523809523809525
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 14,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.8666666666666667,
+        0.8666666666666667
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.046031746031746035,
+        0.046031746031746035
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.01746031746031746,
+          0.10374149659863946
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 15,
+      "policy": "source",
+      "observed": true,
+      "arrival": [
+        0.7111111111111111,
+        0.7111111111111111
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        0.0,
+        0.0
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          0.0,
+          0.0
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    },
+    {
+      "goal": 15,
+      "policy": "first_hit",
+      "observed": true,
+      "arrival": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "arrival_declared": 45,
+      "arrival_missing": 0,
+      "arrival_censored": 0,
+      "FIRST": [
+        -0.023809523809523808,
+        -0.023809523809523808
+      ],
+      "FIRST_declared": 630,
+      "FIRST_identified": 630,
+      "FIRST_bootstrap": {
+        "unit": "source identity; retain all histories/goals within each sampled source",
+        "seed": 123,
+        "replicates": 10000,
+        "declared_source_clusters": 16,
+        "clusters_with_comparisons": 15,
+        "clusters_with_identified_comparisons": 15,
+        "interval_level": 0.95,
+        "identification_endpoint_envelope": [
+          -0.10952380952380952,
+          0.05873015873015873
+        ],
+        "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+        "bootstrap_draws_with_no_comparisons": 0,
+        "bootstrap_draws_with_no_identified_comparisons": 0
+      }
+    }
+  ],
+  "matrices": {
+    "source": {
+      "lower": [
+        [
+          null,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null
+        ]
+      ],
+      "upper": [
+        [
+          null,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          null,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          null,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null
+        ]
+      ],
+      "missing": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "censored": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "histories": [
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      ]
+    },
+    "first_hit": {
+      "lower": [
+        [
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null
+        ]
+      ],
+      "upper": [
+        [
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          null,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          null,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          null,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          null,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          0.3333333333333333,
+          1.0,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          null
+        ]
+      ],
+      "missing": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "censored": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "histories": [
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ]
+      ]
+    }
+  },
+  "evaluation_config": {
+    "horizon": 256,
+    "discovery_episodes": 0,
+    "prefix_cap": 512,
+    "repeats": 3,
+    "max_sources": 4,
+    "discovery_seed": 41000,
+    "phase": "full",
+    "preflight_targets": []
+  },
+  "trajectory_selection": {
+    "source": 0,
+    "repeat": 0,
+    "commands": [
+      1,
+      6,
+      10,
+      15
+    ],
+    "rule": "Minimum issued source at repeat0; round(linspace(0,N-1,min(4,N))) over sorted noninitial capacity IDs; no outcome selection"
+  },
+  "trajectories": {
+    "1": {
+      "source": {
+        "policy": "source",
+        "command": 1,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command1",
+        "elapsed": 18,
+        "hit": true,
+        "hit_time": 18,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          977.4867553710938,
+          1013.7503662109375
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 1,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command1",
+        "elapsed": 101,
+        "hit": true,
+        "hit_time": 101,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.8662109375,
+              716.1259155273438
+            ],
+            [
+              1182.5869140625,
+              716.1258544921875
+            ],
+            [
+              1158.5003662109375,
+              723.370361328125
+            ],
+            [
+              1119.659912109375,
+              735.3319702148438
+            ],
+            [
+              1080.8182373046875,
+              747.28955078125
+            ],
+            [
+              1045.0589599609375,
+              733.24072265625
+            ],
+            [
+              1013.5646362304688,
+              716.1253662109375
+            ],
+            [
+              971.3590087890625,
+              715.4918823242188
+            ],
+            [
+              931.6387329101562,
+              710.4833374023438
+            ],
+            [
+              916.1259155273438,
+              708.460693359375
+            ],
+            [
+              916.1257934570312,
+              713.8392944335938
+            ],
+            [
+              900.8457641601562,
+              735.0890502929688
+            ],
+            [
+              874.2910766601562,
+              766.1900634765625
+            ],
+            [
+              852.6897583007812,
+              801.8472900390625
+            ],
+            [
+              839.7711181640625,
+              843.1055908203125
+            ],
+            [
+              838.384521484375,
+              885.6134643554688
+            ],
+            [
+              849.1552734375,
+              927.9929809570312
+            ],
+            [
+              870.5046997070312,
+              963.9285278320312
+            ],
+            [
+              902.8546752929688,
+              993.5210571289062
+            ],
+            [
+              941.5369262695312,
+              1011.8986206054688
+            ],
+            [
+              984.878662109375,
+              1018.3357543945312
+            ],
+            [
+              1028.5364990234375,
+              1016.1255493164062
+            ],
+            [
+              1076.1055908203125,
+              1016.12548828125
+            ],
+            [
+              1119.74169921875,
+              1016.1258544921875
+            ],
+            [
+              1150.3990478515625,
+              993.4854736328125
+            ],
+            [
+              1165.6431884765625,
+              950.6942749023438
+            ],
+            [
+              1165.3612060546875,
+              907.2197265625
+            ],
+            [
+              1154.3427734375,
+              866.8312377929688
+            ],
+            [
+              1138.5693359375,
+              829.0948486328125
+            ],
+            [
+              1118.6329345703125,
+              793.0221557617188
+            ],
+            [
+              1103.899169921875,
+              756.6018676757812
+            ],
+            [
+              1070.665283203125,
+              727.6802368164062
+            ],
+            [
+              1029.8094482421875,
+              716.330078125
+            ],
+            [
+              988.7327270507812,
+              720.5565795898438
+            ],
+            [
+              947.8386840820312,
+              733.8449096679688
+            ],
+            [
+              912.0953369140625,
+              756.786376953125
+            ],
+            [
+              883.8343505859375,
+              788.7816772460938
+            ],
+            [
+              865.7559204101562,
+              827.5838623046875
+            ],
+            [
+              859.5619506835938,
+              869.9570922851562
+            ],
+            [
+              866.0884399414062,
+              913.3084716796875
+            ],
+            [
+              884.5226440429688,
+              951.9535522460938
+            ],
+            [
+              914.0932006835938,
+              984.3096923828125
+            ],
+            [
+              950.9360961914062,
+              1006.124755859375
+            ],
+            [
+              984.8740844726562,
+              1016.2880859375
+            ],
+            [
+              1006.1642456054688,
+              1016.1254272460938
+            ],
+            [
+              1046.8367919921875,
+              1016.1254272460938
+            ],
+            [
+              1089.055419921875,
+              1016.1258544921875
+            ],
+            [
+              1122.866943359375,
+              1013.9234619140625
+            ],
+            [
+              1142.743896484375,
+              981.8558349609375
+            ],
+            [
+              1146.5802001953125,
+              938.52490234375
+            ],
+            [
+              1139.052734375,
+              896.345947265625
+            ],
+            [
+              1126.6102294921875,
+              857.4025268554688
+            ],
+            [
+              1116.1253662109375,
+              817.582275390625
+            ],
+            [
+              1115.511962890625,
+              774.0365600585938
+            ],
+            [
+              1107.6416015625,
+              733.0606079101562
+            ],
+            [
+              1093.6864013671875,
+              716.1258544921875
+            ],
+            [
+              1069.965576171875,
+              716.12548828125
+            ],
+            [
+              1032.5821533203125,
+              716.12548828125
+            ],
+            [
+              989.30712890625,
+              716.1251220703125
+            ],
+            [
+              947.4527587890625,
+              714.9036254882812
+            ],
+            [
+              915.1258544921875,
+              716.4029541015625
+            ],
+            [
+              893.3452758789062,
+              729.1160278320312
+            ],
+            [
+              859.7916259765625,
+              753.0035400390625
+            ],
+            [
+              831.1281127929688,
+              783.6295166015625
+            ],
+            [
+              810.7705078125,
+              820.8496704101562
+            ],
+            [
+              801.2748413085938,
+              862.4503173828125
+            ],
+            [
+              804.2664184570312,
+              906.0570068359375
+            ],
+            [
+              819.331787109375,
+              946.0844116210938
+            ],
+            [
+              845.9553833007812,
+              980.8316650390625
+            ],
+            [
+              880.7388305664062,
+              1005.7389526367188
+            ],
+            [
+              922.2146606445312,
+              1019.8416748046875
+            ],
+            [
+              964.98193359375,
+              1021.2198486328125
+            ],
+            [
+              1007.5592651367188,
+              1016.1254272460938
+            ],
+            [
+              1053.0382080078125,
+              1016.1257934570312
+            ],
+            [
+              1089.9791259765625,
+              1016.1256103515625
+            ],
+            [
+              1115.1051025390625,
+              1016.1259155273438
+            ],
+            [
+              1122.6787109375,
+              993.0189208984375
+            ],
+            [
+              1116.12548828125,
+              950.7838745117188
+            ],
+            [
+              1116.125732421875,
+              906.1148681640625
+            ],
+            [
+              1116.1256103515625,
+              865.1613159179688
+            ],
+            [
+              1116.1259765625,
+              835.0787353515625
+            ],
+            [
+              1116.1256103515625,
+              821.9267578125
+            ],
+            [
+              1116.1258544921875,
+              826.8739013671875
+            ],
+            [
+              1116.1253662109375,
+              847.4973754882812
+            ],
+            [
+              1116.1253662109375,
+              886.331787109375
+            ],
+            [
+              1116.1251220703125,
+              928.5274658203125
+            ],
+            [
+              1116.44580078125,
+              970.23095703125
+            ],
+            [
+              1121.220458984375,
+              1011.2894287109375
+            ],
+            [
+              1134.6710205078125,
+              1051.1475830078125
+            ],
+            [
+              1158.7069091796875,
+              1087.3681640625
+            ],
+            [
+              1191.18017578125,
+              1115.0379638671875
+            ],
+            [
+              1231.2060546875,
+              1132.6876220703125
+            ],
+            [
+              1272.680419921875,
+              1138.0205078125
+            ],
+            [
+              1315.9698486328125,
+              1130.8199462890625
+            ],
+            [
+              1354.541748046875,
+              1116.125732421875
+            ],
+            [
+              1391.127197265625,
+              1116.1258544921875
+            ],
+            [
+              1417.808349609375,
+              1115.202392578125
+            ],
+            [
+              1429.833251953125,
+              1087.4017333984375
+            ],
+            [
+              1426.467041015625,
+              1043.818603515625
+            ],
+            [
+              1416.12548828125,
+              1003.431884765625
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1416.12548828125,
+          1003.431884765625
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "6": {
+      "source": {
+        "policy": "source",
+        "command": 6,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command6",
+        "elapsed": 23,
+        "hit": true,
+        "hit_time": 23,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          925.951904296875,
+          823.4783325195312
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 6,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command6",
+        "elapsed": 26,
+        "hit": true,
+        "hit_time": 26,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.8662109375,
+              716.1259155273438
+            ],
+            [
+              1182.5869140625,
+              716.1258544921875
+            ],
+            [
+              1158.5003662109375,
+              723.370361328125
+            ],
+            [
+              1119.659912109375,
+              735.3319702148438
+            ],
+            [
+              1080.8182373046875,
+              747.28955078125
+            ],
+            [
+              1045.0589599609375,
+              733.24072265625
+            ],
+            [
+              1013.5646362304688,
+              716.1253662109375
+            ],
+            [
+              971.3590087890625,
+              715.4918823242188
+            ],
+            [
+              931.6387329101562,
+              710.4833374023438
+            ],
+            [
+              916.1259155273438,
+              708.460693359375
+            ],
+            [
+              916.1257934570312,
+              713.8392944335938
+            ],
+            [
+              900.8457641601562,
+              735.0890502929688
+            ],
+            [
+              874.2910766601562,
+              766.1900634765625
+            ],
+            [
+              851.3839111328125,
+              800.0924682617188
+            ],
+            [
+              831.8091430664062,
+              837.4715576171875
+            ],
+            [
+              820.2376098632812,
+              877.824462890625
+            ],
+            [
+              819.2026977539062,
+              921.245849609375
+            ],
+            [
+              829.5338134765625,
+              961.6222534179688
+            ],
+            [
+              849.3627319335938,
+              999.3289184570312
+            ],
+            [
+              874.6759033203125,
+              1032.258544921875
+            ],
+            [
+              908.113037109375,
+              1059.509033203125
+            ],
+            [
+              946.9407348632812,
+              1076.8065185546875
+            ],
+            [
+              989.2076416015625,
+              1082.83740234375
+            ],
+            [
+              1032.447021484375,
+              1076.245361328125
+            ],
+            [
+              1071.10302734375,
+              1057.9366455078125
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1071.10302734375,
+          1057.9366455078125
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "10": {
+      "source": {
+        "policy": "source",
+        "command": 10,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command10",
+        "elapsed": 33,
+        "hit": true,
+        "hit_time": 33,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ],
+            [
+              950.756103515625,
+              788.5546264648438
+            ],
+            [
+              985.4661865234375,
+              761.7863159179688
+            ],
+            [
+              1025.50390625,
+              746.685546875
+            ],
+            [
+              1069.2099609375,
+              743.8590087890625
+            ],
+            [
+              1110.884521484375,
+              753.6364135742188
+            ],
+            [
+              1147.9373779296875,
+              775.1065063476562
+            ],
+            [
+              1177.2603759765625,
+              806.3534545898438
+            ],
+            [
+              1196.2222900390625,
+              844.740966796875
+            ],
+            [
+              1203.2474365234375,
+              887.9470825195312
+            ],
+            [
+              1197.5374755859375,
+              930.3407592773438
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          1197.5374755859375,
+          930.3407592773438
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 10,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command10",
+        "elapsed": 37,
+        "hit": true,
+        "hit_time": 37,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.8662109375,
+              716.1259155273438
+            ],
+            [
+              1182.5869140625,
+              716.1258544921875
+            ],
+            [
+              1158.5003662109375,
+              723.370361328125
+            ],
+            [
+              1119.659912109375,
+              735.3319702148438
+            ],
+            [
+              1080.8182373046875,
+              747.28955078125
+            ],
+            [
+              1045.0589599609375,
+              733.24072265625
+            ],
+            [
+              1013.5646362304688,
+              716.1253662109375
+            ],
+            [
+              971.3590087890625,
+              715.4918823242188
+            ],
+            [
+              931.6387329101562,
+              710.4833374023438
+            ],
+            [
+              916.1259155273438,
+              708.460693359375
+            ],
+            [
+              916.1257934570312,
+              713.8392944335938
+            ],
+            [
+              900.8457641601562,
+              735.0890502929688
+            ],
+            [
+              874.2910766601562,
+              766.1900634765625
+            ],
+            [
+              852.6897583007812,
+              801.8472900390625
+            ],
+            [
+              839.7711181640625,
+              843.1055908203125
+            ],
+            [
+              838.384521484375,
+              885.6134643554688
+            ],
+            [
+              849.1552734375,
+              927.9929809570312
+            ],
+            [
+              870.5046997070312,
+              963.9285278320312
+            ],
+            [
+              902.8546752929688,
+              993.5210571289062
+            ],
+            [
+              941.5369262695312,
+              1011.8986206054688
+            ],
+            [
+              984.878662109375,
+              1018.3357543945312
+            ],
+            [
+              1028.5364990234375,
+              1016.1255493164062
+            ],
+            [
+              1076.1055908203125,
+              1016.12548828125
+            ],
+            [
+              1119.74169921875,
+              1016.1258544921875
+            ],
+            [
+              1150.3990478515625,
+              993.4854736328125
+            ],
+            [
+              1165.6431884765625,
+              950.6942749023438
+            ],
+            [
+              1165.3612060546875,
+              907.2197265625
+            ],
+            [
+              1154.3427734375,
+              866.8312377929688
+            ],
+            [
+              1136.262451171875,
+              829.3118896484375
+            ],
+            [
+              1116.1256103515625,
+              796.427734375
+            ],
+            [
+              1105.942626953125,
+              767.9432373046875
+            ],
+            [
+              1067.7066650390625,
+              750.9627685546875
+            ],
+            [
+              1025.1597900390625,
+              745.3910522460938
+            ],
+            [
+              983.5496826171875,
+              747.6329956054688
+            ],
+            [
+              942.118896484375,
+              760.0623779296875
+            ],
+            [
+              906.1991577148438,
+              782.83642578125
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          906.1991577148438,
+          782.83642578125
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    },
+    "15": {
+      "source": {
+        "policy": "source",
+        "command": 15,
+        "issued": true,
+        "trajectory_id": "source:seed41000:source0:repeat0:command15",
+        "elapsed": 67,
+        "hit": true,
+        "hit_time": 67,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1255493164062
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.875,
+              716.1253662109375
+            ],
+            [
+              1183.875,
+              716.1251220703125
+            ],
+            [
+              1183.8741455078125,
+              716.6032104492188
+            ],
+            [
+              1183.8743896484375,
+              721.2794189453125
+            ],
+            [
+              1183.8743896484375,
+              741.1207275390625
+            ],
+            [
+              1183.874755859375,
+              777.4275512695312
+            ],
+            [
+              1183.9822998046875,
+              821.0559692382812
+            ],
+            [
+              1185.431884765625,
+              860.8327026367188
+            ],
+            [
+              1182.518310546875,
+              903.0652465820312
+            ],
+            [
+              1170.724365234375,
+              943.460693359375
+            ],
+            [
+              1148.2032470703125,
+              980.64794921875
+            ],
+            [
+              1116.8624267578125,
+              1009.6019287109375
+            ],
+            [
+              1101.5770263671875,
+              1029.439697265625
+            ],
+            [
+              1059.996337890625,
+              1036.985107421875
+            ],
+            [
+              1017.5145263671875,
+              1031.6337890625
+            ],
+            [
+              977.4867553710938,
+              1013.7503662109375
+            ],
+            [
+              945.82568359375,
+              986.3971557617188
+            ],
+            [
+              922.396240234375,
+              949.3012084960938
+            ],
+            [
+              911.0643920898438,
+              907.9512329101562
+            ],
+            [
+              912.3095703125,
+              864.09375
+            ],
+            [
+              925.951904296875,
+              823.4783325195312
+            ],
+            [
+              950.756103515625,
+              788.5546264648438
+            ],
+            [
+              985.4661865234375,
+              761.7863159179688
+            ],
+            [
+              1025.50390625,
+              746.685546875
+            ],
+            [
+              1069.2099609375,
+              743.8590087890625
+            ],
+            [
+              1110.884521484375,
+              753.6364135742188
+            ],
+            [
+              1147.9373779296875,
+              775.1065063476562
+            ],
+            [
+              1177.2603759765625,
+              806.3534545898438
+            ],
+            [
+              1196.2222900390625,
+              844.740966796875
+            ],
+            [
+              1203.2474365234375,
+              887.9470825195312
+            ],
+            [
+              1197.5374755859375,
+              930.3407592773438
+            ],
+            [
+              1179.3818359375,
+              970.2335815429688
+            ],
+            [
+              1151.120849609375,
+              1002.4312133789062
+            ],
+            [
+              1113.868408203125,
+              1025.5748291015625
+            ],
+            [
+              1072.462646484375,
+              1036.5645751953125
+            ],
+            [
+              1029.6309814453125,
+              1035.1153564453125
+            ],
+            [
+              989.0211181640625,
+              1021.3307495117188
+            ],
+            [
+              954.1654052734375,
+              996.3807983398438
+            ],
+            [
+              927.531005859375,
+              961.548583984375
+            ],
+            [
+              912.568115234375,
+              921.4254150390625
+            ],
+            [
+              909.890869140625,
+              877.673095703125
+            ],
+            [
+              919.7969360351562,
+              835.9942016601562
+            ],
+            [
+              941.9291381835938,
+              798.1732177734375
+            ],
+            [
+              973.35693359375,
+              769.03955078125
+            ],
+            [
+              1011.8451538085938,
+              750.218994140625
+            ],
+            [
+              1054.1776123046875,
+              743.3934326171875
+            ],
+            [
+              1096.7022705078125,
+              749.0267944335938
+            ],
+            [
+              1136.60302734375,
+              767.2830810546875
+            ],
+            [
+              1168.6239013671875,
+              795.7173461914062
+            ],
+            [
+              1191.415283203125,
+              833.1319580078125
+            ],
+            [
+              1202.1209716796875,
+              874.6015625
+            ],
+            [
+              1200.2568359375,
+              918.37451171875
+            ],
+            [
+              1186.074951171875,
+              958.7803344726562
+            ],
+            [
+              1160.847900390625,
+              993.3885498046875
+            ],
+            [
+              1126.64794921875,
+              1019.1823120117188
+            ],
+            [
+              1086.43701171875,
+              1033.8895263671875
+            ],
+            [
+              1042.7034912109375,
+              1036.1922607421875
+            ],
+            [
+              1001.1478881835938,
+              1025.9620361328125
+            ],
+            [
+              963.526123046875,
+              1003.5499267578125
+            ],
+            [
+              934.650146484375,
+              971.91845703125
+            ],
+            [
+              915.794921875,
+              932.3643188476562
+            ],
+            [
+              909.3532104492188,
+              890.0153198242188
+            ],
+            [
+              915.3529052734375,
+              847.5836791992188
+            ],
+            [
+              933.3256225585938,
+              808.650390625
+            ],
+            [
+              961.8699340820312,
+              776.6556396484375
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          961.8699340820312,
+          776.6556396484375
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      },
+      "first_hit": {
+        "policy": "first_hit",
+        "command": 15,
+        "issued": true,
+        "trajectory_id": "first_hit:seed41000:source0:repeat0:command15",
+        "elapsed": 9,
+        "hit": true,
+        "hit_time": 9,
+        "endpoint_observed": true,
+        "segments": [
+          [
+            [
+              1176.6590576171875,
+              717.59619140625
+            ],
+            [
+              1183.875,
+              716.1256103515625
+            ],
+            [
+              1183.8662109375,
+              716.1259155273438
+            ],
+            [
+              1182.5869140625,
+              716.1258544921875
+            ],
+            [
+              1158.5003662109375,
+              723.370361328125
+            ],
+            [
+              1119.659912109375,
+              735.3319702148438
+            ],
+            [
+              1080.8182373046875,
+              747.28955078125
+            ],
+            [
+              1045.0589599609375,
+              733.24072265625
+            ],
+            [
+              1013.5646362304688,
+              716.1253662109375
+            ],
+            [
+              971.3590087890625,
+              715.4918823242188
+            ]
+          ]
+        ],
+        "initial": [
+          1176.6590576171875,
+          717.59619140625
+        ],
+        "last_observed": [
+          971.3590087890625,
+          715.4918823242188
+        ],
+        "out_of_bounds_samples": 0,
+        "omitted_unknown_terminal_steps": 0
+      }
+    }
+  },
+  "statistical_units": "One frozen donor and one fitted model; source-history queries and ordered competing target pairs, not independent training seeds.",
+  "captions": {
+    "per_goal_success": "Segments are identification bounds over every declared nontrivial source-history query for each command. Missing and unresolved terminal outcomes may lie anywhere in their bounds. A point appears only when the interval is identified. These are not confidence intervals. Declared nontrivial queries per goal: 45; each actor is shown separately.",
+    "per_goal_FIRST": "Segments bound the same competing-target FIRST event under command g minus command c, averaged over all declared competitors and matched starts. Third landmarks are allowed. These are identification bounds, not confidence intervals. Zero does not rule out reaching when an intermediate target is unavoidable; no every-pair-positive requirement applies. Declared ordered comparisons per goal: 630; per-goal counts remain in the mapping.",
+    "source_target_success": "Color is confirmed arrivals divided by all declared histories, fixed scale0\u20131. Hatching marks an interval with unresolved missing/censored histories; the mapped upper bound and separate counts remain in this JSON. Gray diagonal is initially satisfied and excluded, not failed. Cells are all capacity source-command combinations.",
+    "trajectories": "Examples use the smallest issued source at repeat0 and four evenly spaced noninitial capacity command IDs, selected without outcomes. Both actors retain the same selected queries, including missing trials. Physical axes are fixed to the canonical environment bounds. Lines connect observed positions only within the existing jump segmentation; triangles mark a last observed position before an unknown terminal successor. Pose is telemetry, not a controller input. Coordinates outside the declared bounds are counted in the mapping and are not rescaled into view."
+  },
+  "outputs": {
+    "per_goal_success.png": "2e4a6892e09150a90f857408fae0f84efcb2ecf0764ca5c9358ff7db698b8ff0",
+    "per_goal_success.pdf": "f9afaa79770cc7e8a5824de63ebc6224b8fa3fbc97de87e4510f2710e0056275",
+    "per_goal_success.svg": "dab1002f3bae345cf39363128ce0ab668c9d38b2d3c04320b2a4125578bd73f7",
+    "per_goal_FIRST.png": "91e0e81e9dc16bc4d2341c297b351fe6636a2cccaf4aa99bc5714d1850add237",
+    "per_goal_FIRST.pdf": "35d8bd948510985e1424c981b86b518036441d5e2f813187ee39ea7f5e0a32ab",
+    "per_goal_FIRST.svg": "67a4bf15030cc309be46cb109713e1f347e18378149db668c8ddfb82fc37e8c2",
+    "source_target_success.png": "37bf5a02eba2c949870613a5dc8b6bc8474c8afa2b19b1d02bee5849570a2c4c",
+    "source_target_success.pdf": "fbd5e33f25ed5eb6cdfb3664649eb0e995cd3b635570f752ff831c8e6fb31793",
+    "source_target_success.svg": "859088314e66d856ffe04acfc57c4c6bb76b2f2e4949bec7de553286e27018aa",
+    "trajectory_source_0_command_1.png": "45c69cc89d6d9dcff84eb2f6d55c16d70e72c286170b57f5c9f647022e59ff76",
+    "trajectory_source_0_command_1.pdf": "ba4687101bc36657600e65491f2ce8911a1059ced103da8ccc3e1695d39c1723",
+    "trajectory_source_0_command_1.svg": "4636d033ba7918e1ee1fd1f300670bbfdd8a29649dd5bf564ed235758af40a76",
+    "trajectory_source_0_command_6.png": "4728f566c3bee11be9f1ff5882e7e717bbc504dd2b4577842a97a58071347dcf",
+    "trajectory_source_0_command_6.pdf": "2362ccc46f46846e4d7d0d7b245aea9d24b878a0e92b62eb86320e950bdf0cf0",
+    "trajectory_source_0_command_6.svg": "2abc30dec177a86902f6f4cb35bcd8e18d8736b31b88e5125b0b6cb8c7ccc877",
+    "trajectory_source_0_command_10.png": "ae558720cfe4b4718904290c12278dbb9a6e4906df7ba7c336ff25867ae8ea72",
+    "trajectory_source_0_command_10.pdf": "bdf7ead3b0e24ac2314b22f2095e81d7f3c3d259ca14e08cae918d7d46bc4cf6",
+    "trajectory_source_0_command_10.svg": "fd87e89978ee00ca7a8229cdbdda8cf788e12597d18178cb76fc71dd91f2588c",
+    "trajectory_source_0_command_15.png": "1821979243d8502679b7b11abe253a6668b4660a5d520e1d041a013508f6d2a8",
+    "trajectory_source_0_command_15.pdf": "f8be422f8224ecfeb1915fe09e61fb7995d62587dc9cced7af9814586910ae4b",
+    "trajectory_source_0_command_15.svg": "52eb203c5faf52c68ada2d68b2beeed2d2e244ee94dac99145ea977a031ce4fa"
+  },
+  "limitations": [
+    "Own-command stopping produces different path lengths; selected paths are descriptive examples.",
+    "No new trajectories, model evaluations, thresholds or outcome-selected examples.",
+    "Source-cluster bootstrap metadata is preserved but not plotted as if it were an identification interval."
+  ]
+}

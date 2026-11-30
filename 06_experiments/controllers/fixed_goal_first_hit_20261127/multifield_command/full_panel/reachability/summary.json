@@ -1,0 +1,28 @@
+{
+  "schema": "intrmotiv/empirical-exact-start-reachability/v1",
+  "input_event_hashes": {
+    "original": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df",
+    "stationary": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478"
+  },
+  "source_sha256": "990cd855625f48bfd04db6e41fba94b9b666cdaddcc455e7e721d97d9b063d3a",
+  "table_sha256": "831289f258bf15b85d3cac5c0c527f911ce0151c121ebd4ab3cd303680484d98",
+  "totals": {
+    "initial": 48,
+    "declared_noninitial": 720,
+    "any_witness": 720,
+    "other_command_witness": 720,
+    "only_own_command_witness": 0,
+    "unwitnessed_on_all_recorded_paths": 0,
+    "unwitnessed_with_incomplete_trace": 0,
+    "ppo_own_hits": 550,
+    "ppo_own_hits_with_other_witness": 550,
+    "ppo_own_misses_with_a_witness": 170,
+    "finite_own_hits": 287,
+    "finite_own_hits_with_other_witness": 287,
+    "finite_own_misses_with_a_witness": 433,
+    "stationary_own_hits": 651,
+    "stationary_own_hits_with_other_witness": 651,
+    "stationary_own_misses_with_a_witness": 69
+  },
+  "scope": "Positive witness within the observed 256-decision route from that exact start; an unwitnessed request has unknown physical reachability. Other-command witnesses exclude all paths commanded to the target itself across all three controllers."
+}
