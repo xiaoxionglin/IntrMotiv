@@ -44,9 +44,18 @@ def own_record(base, key):
             or (row["hit"] and row["hit_time"]!=row["elapsed"])
             or (not row["hit"] and not row["censored"] and row["elapsed"]!=256)):
         raise ValueError("Native stop timing or own request outcome is inconsistent")
+    ordered = sorted(rows,key=lambda r:r["target"])
+    first_winner_times = [r["hit_time"] for r in ordered]
+    known = [t for t in first_winner_times if t is not None]
+    if (first_winner_times[source] != 0 or len(set(known)) != len(known)
+            or any(t<0 or t>row["elapsed"] for t in known)
+            or any(bool(q["hit"]) != (q["hit_time"] is not None) or q["elapsed"]!=row["elapsed"]
+                   for q in rows)):
+        raise ValueError("Inconsistent native first-occurrence times on a command path")
     return dict(source=source,repeat=repeat,policy=policy,goal=goal,seed=row["prefix_seed"],
                 decision_start=len(row["prefix_actions"]),elapsed=row["elapsed"],
-                hit_time=row["hit_time"],censored=row["censored"],receipt_sha256=sha(receipt_bytes))
+                hit_time=row["hit_time"],censored=row["censored"],first_winner_times=first_winner_times,
+                receipt_sha256=sha(receipt_bytes))
 
 
 def extract(base, pilot_only):

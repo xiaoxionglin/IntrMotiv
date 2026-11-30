@@ -1,0 +1,21 @@
+{
+  "job": "8969713",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=cpu",
+    "--ntasks=1",
+    "--cpus-per-task=1",
+    "--mem=4G",
+    "--time=00:30:00",
+    "--dependency=afterok:8969693",
+    "--kill-on-invalid-dep=yes",
+    "--job-name=dg_fresh_command_times",
+    "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/matched_fresh_command_times_20261130_r1",
+    "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/matched_fresh_command_times_20261130_r1/slurm/%j.out",
+    "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/matched_fresh_command_times_20261130_r1/slurm/%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/matched_fresh_command_times_20261130_r1/run.sh"
+  ],
+  "utc": "2026-11-30T17:08:06.308664+00:00",
+  "extractor_sha256": "047cb6996fa36b3b665ae7f7b1d606fe9c9f9fb748324c9fc88d13fe72e4d64a"
+}

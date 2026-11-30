@@ -1,0 +1,1511 @@
+{
+  "schema": "intrmotiv/sealed-uniform-score/v1",
+  "scope": "native",
+  "starts_sha256": "a17dd1623d05c49510acbfcd934f6a2a8b50d3add172a15e6bfe1724f6960a35",
+  "native": {
+    "job": "8969700",
+    "node": "n3103",
+    "decisions": 3770,
+    "episodes": [
+      {
+        "seed": 51000,
+        "decisions": 559,
+        "physical_terminal": false
+      },
+      {
+        "seed": 51001,
+        "decisions": 693,
+        "physical_terminal": false
+      },
+      {
+        "seed": 51002,
+        "decisions": 375,
+        "physical_terminal": false
+      },
+      {
+        "seed": 51003,
+        "decisions": 710,
+        "physical_terminal": false
+      },
+      {
+        "seed": 51004,
+        "decisions": 718,
+        "physical_terminal": false
+      },
+      {
+        "seed": 51005,
+        "decisions": 715,
+        "physical_terminal": false
+      }
+    ],
+    "result_sha256": "a7523ab4bcc1f122052d8a96bbf3f6da92d2cd0d926c82e92d2cbc93cf37ed79",
+    "receipt_sha256": "7a81e92eedbb6fcceeb750c36f175c9b823b752eaa132811567a6ac36466b334"
+  },
+  "seed_bootstrap": {
+    "unit": "entire discovery seed",
+    "draws": 10000,
+    "seed": 417,
+    "level": 0.95
+  },
+  "panels": {
+    "all": {
+      "seeds": [
+        51000,
+        51001,
+        51002,
+        51003,
+        51004,
+        51005
+      ],
+      "histories": 48,
+      "initially_satisfied": 48,
+      "declared_directed_comparisons": 10080,
+      "structural_matched_FIRST": 0,
+      "noninitial_requests": 720,
+      "hits": 395,
+      "known_misses": 325,
+      "unknown": 0,
+      "arrival_rate_bounds": [
+        0.5486111111111112,
+        0.5486111111111112
+      ],
+      "restricted_decision_mean_bounds": [
+        153.86388888888888,
+        153.86388888888888
+      ],
+      "seed_bootstrap_envelope": {
+        "arrival_bounds": [
+          0.4666666666666667,
+          0.6333333333333333
+        ],
+        "time_bounds": [
+          139.16119402985075,
+          170.24871794871794
+        ],
+        "valid_seed_draws": 10000,
+        "total_seed_draws": 10000
+      },
+      "per_goal": {
+        "0": {
+          "noninitial_requests": 45,
+          "hits": 45,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            15.333333333333334,
+            15.333333333333334
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              10.875,
+              24.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "1": {
+          "noninitial_requests": 45,
+          "hits": 21,
+          "known_misses": 24,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4666666666666667,
+            0.4666666666666667
+          ],
+          "restricted_decision_mean_bounds": [
+            187.0888888888889,
+            187.0888888888889
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.15384615384615385,
+              0.7692307692307693
+            ],
+            "time_bounds": [
+              119.78048780487805,
+              233.3015873015873
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "2": {
+          "noninitial_requests": 45,
+          "hits": 27,
+          "known_misses": 18,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.6,
+            0.6
+          ],
+          "restricted_decision_mean_bounds": [
+            165.88888888888889,
+            165.88888888888889
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.24242424242424243,
+              0.8571428571428571
+            ],
+            "time_bounds": [
+              131.79166666666666,
+              215.93023255813952
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "3": {
+          "noninitial_requests": 45,
+          "hits": 18,
+          "known_misses": 27,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4,
+            0.4
+          ],
+          "restricted_decision_mean_bounds": [
+            220.37777777777777,
+            220.37777777777777
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.02702702702702703,
+              0.7142857142857143
+            ],
+            "time_bounds": [
+              199.828125,
+              251.3783783783784
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "4": {
+          "noninitial_requests": 45,
+          "hits": 20,
+          "known_misses": 25,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4444444444444444,
+            0.4444444444444444
+          ],
+          "restricted_decision_mean_bounds": [
+            214.88888888888889,
+            214.88888888888889
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.05660377358490566,
+              0.8809523809523809
+            ],
+            "time_bounds": [
+              173.95238095238096,
+              251.20754716981133
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "5": {
+          "noninitial_requests": 45,
+          "hits": 19,
+          "known_misses": 26,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4222222222222222,
+            0.4222222222222222
+          ],
+          "restricted_decision_mean_bounds": [
+            202.93333333333334,
+            202.93333333333334
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.1320754716981132,
+              0.72
+            ],
+            "time_bounds": [
+              163.35135135135135,
+              240.53488372093022
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "6": {
+          "noninitial_requests": 45,
+          "hits": 18,
+          "known_misses": 27,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4,
+            0.4
+          ],
+          "restricted_decision_mean_bounds": [
+            177.84444444444443,
+            177.84444444444443
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.08,
+              0.75
+            ],
+            "time_bounds": [
+              115.75,
+              238.625
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "7": {
+          "noninitial_requests": 45,
+          "hits": 21,
+          "known_misses": 24,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4666666666666667,
+            0.4666666666666667
+          ],
+          "restricted_decision_mean_bounds": [
+            180.53333333333333,
+            180.53333333333333
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.18181818181818182,
+              0.8
+            ],
+            "time_bounds": [
+              96.68571428571428,
+              229.6984126984127
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "8": {
+          "noninitial_requests": 45,
+          "hits": 20,
+          "known_misses": 25,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4444444444444444,
+            0.4444444444444444
+          ],
+          "restricted_decision_mean_bounds": [
+            177.86666666666667,
+            177.86666666666667
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.08695652173913043,
+              0.8444444444444444
+            ],
+            "time_bounds": [
+              101.96296296296296,
+              245.92307692307693
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "9": {
+          "noninitial_requests": 45,
+          "hits": 41,
+          "known_misses": 4,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.9111111111111111,
+            0.9111111111111111
+          ],
+          "restricted_decision_mean_bounds": [
+            54.46666666666667,
+            54.46666666666667
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.8253968253968254,
+              1.0
+            ],
+            "time_bounds": [
+              25.5,
+              77.6875
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "10": {
+          "noninitial_requests": 45,
+          "hits": 6,
+          "known_misses": 39,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.13333333333333333,
+            0.13333333333333333
+          ],
+          "restricted_decision_mean_bounds": [
+            231.66666666666666,
+            231.66666666666666
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.0,
+              0.3902439024390244
+            ],
+            "time_bounds": [
+              183.0,
+              256.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "11": {
+          "noninitial_requests": 45,
+          "hits": 45,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            20.977777777777778,
+            20.977777777777778
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              12.214285714285714,
+              29.189655172413794
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "12": {
+          "noninitial_requests": 45,
+          "hits": 4,
+          "known_misses": 41,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.08888888888888889,
+            0.08888888888888889
+          ],
+          "restricted_decision_mean_bounds": [
+            241.4,
+            241.4
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.0,
+              0.2857142857142857
+            ],
+            "time_bounds": [
+              205.76315789473685,
+              256.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "13": {
+          "noninitial_requests": 45,
+          "hits": 20,
+          "known_misses": 25,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4444444444444444,
+            0.4444444444444444
+          ],
+          "restricted_decision_mean_bounds": [
+            182.06666666666666,
+            182.06666666666666
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.07317073170731707,
+              0.8285714285714286
+            ],
+            "time_bounds": [
+              115.71794871794872,
+              250.5581395348837
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "14": {
+          "noninitial_requests": 45,
+          "hits": 25,
+          "known_misses": 20,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5555555555555556,
+            0.5555555555555556
+          ],
+          "restricted_decision_mean_bounds": [
+            142.42222222222222,
+            142.42222222222222
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.125,
+              0.8958333333333334
+            ],
+            "time_bounds": [
+              75.39583333333333,
+              231.8235294117647
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "15": {
+          "noninitial_requests": 45,
+          "hits": 45,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            46.06666666666667,
+            46.06666666666667
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              25.94871794871795,
+              76.70212765957447
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        }
+      },
+      "third_command_observed_orders_among_unordered_pairs": {
+        "both": 0,
+        "one": 3991,
+        "neither": 1049
+      }
+    },
+    "pilot_seed_disjoint": {
+      "seeds": [
+        51001,
+        51002,
+        51003,
+        51004,
+        51005
+      ],
+      "histories": 34,
+      "initially_satisfied": 34,
+      "declared_directed_comparisons": 7140,
+      "structural_matched_FIRST": 0,
+      "noninitial_requests": 510,
+      "hits": 254,
+      "known_misses": 256,
+      "unknown": 0,
+      "arrival_rate_bounds": [
+        0.4980392156862745,
+        0.4980392156862745
+      ],
+      "restricted_decision_mean_bounds": [
+        161.9764705882353,
+        161.9764705882353
+      ],
+      "seed_bootstrap_envelope": {
+        "arrival_bounds": [
+          0.4505050505050505,
+          0.5625
+        ],
+        "time_bounds": [
+          147.1179487179487,
+          173.2905982905983
+        ],
+        "valid_seed_draws": 10000,
+        "total_seed_draws": 10000
+      },
+      "per_goal": {
+        "0": {
+          "noninitial_requests": 32,
+          "hits": 32,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            16.125,
+            16.125
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              10.176470588235293,
+              27.25
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "1": {
+          "noninitial_requests": 32,
+          "hits": 13,
+          "known_misses": 19,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.40625,
+            0.40625
+          ],
+          "restricted_decision_mean_bounds": [
+            179.8125,
+            179.8125
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.09090909090909091,
+              0.8125
+            ],
+            "time_bounds": [
+              102.47368421052632,
+              243.9375
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "2": {
+          "noninitial_requests": 32,
+          "hits": 18,
+          "known_misses": 14,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5625,
+            0.5625
+          ],
+          "restricted_decision_mean_bounds": [
+            176.5,
+            176.5
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.11538461538461539,
+              0.90625
+            ],
+            "time_bounds": [
+              126.3103448275862,
+              233.19444444444446
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "3": {
+          "noninitial_requests": 32,
+          "hits": 11,
+          "known_misses": 21,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.34375,
+            0.34375
+          ],
+          "restricted_decision_mean_bounds": [
+            228.4375,
+            228.4375
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.0,
+              0.7894736842105263
+            ],
+            "time_bounds": [
+              199.75,
+              256.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "4": {
+          "noninitial_requests": 32,
+          "hits": 20,
+          "known_misses": 12,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.625,
+            0.625
+          ],
+          "restricted_decision_mean_bounds": [
+            198.1875,
+            198.1875
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.125,
+              0.925
+            ],
+            "time_bounds": [
+              164.77777777777777,
+              245.41666666666666
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "5": {
+          "noninitial_requests": 32,
+          "hits": 9,
+          "known_misses": 23,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.28125,
+            0.28125
+          ],
+          "restricted_decision_mean_bounds": [
+            215.8125,
+            215.8125
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.075,
+              0.631578947368421
+            ],
+            "time_bounds": [
+              159.08333333333334,
+              249.85
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "6": {
+          "noninitial_requests": 32,
+          "hits": 5,
+          "known_misses": 27,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.15625,
+            0.15625
+          ],
+          "restricted_decision_mean_bounds": [
+            221.0,
+            221.0
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.038461538461538464,
+              0.2571428571428571
+            ],
+            "time_bounds": [
+              199.79310344827587,
+              246.19230769230768
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "7": {
+          "noninitial_requests": 32,
+          "hits": 14,
+          "known_misses": 18,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.4375,
+            0.4375
+          ],
+          "restricted_decision_mean_bounds": [
+            164.59375,
+            164.59375
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.10714285714285714,
+              0.8846153846153846
+            ],
+            "time_bounds": [
+              68.79166666666667,
+              233.8181818181818
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "8": {
+          "noninitial_requests": 32,
+          "hits": 7,
+          "known_misses": 25,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.21875,
+            0.21875
+          ],
+          "restricted_decision_mean_bounds": [
+            225.9375,
+            225.9375
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.027777777777777776,
+              0.55
+            ],
+            "time_bounds": [
+              188.25,
+              254.19444444444446
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "9": {
+          "noninitial_requests": 32,
+          "hits": 31,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.96875,
+            0.96875
+          ],
+          "restricted_decision_mean_bounds": [
+            43.375,
+            43.375
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.9117647058823529,
+              1.0
+            ],
+            "time_bounds": [
+              21.958333333333332,
+              70.55555555555556
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "10": {
+          "noninitial_requests": 31,
+          "hits": 6,
+          "known_misses": 25,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.1935483870967742,
+            0.1935483870967742
+          ],
+          "restricted_decision_mean_bounds": [
+            220.67741935483872,
+            220.67741935483872
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.0,
+              0.5217391304347826
+            ],
+            "time_bounds": [
+              160.7826086956522,
+              256.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "11": {
+          "noninitial_requests": 32,
+          "hits": 32,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            19.59375,
+            19.59375
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              10.681818181818182,
+              31.25
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "12": {
+          "noninitial_requests": 31,
+          "hits": 4,
+          "known_misses": 27,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.12903225806451613,
+            0.12903225806451613
+          ],
+          "restricted_decision_mean_bounds": [
+            234.80645161290323,
+            234.80645161290323
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.0,
+              0.38095238095238093
+            ],
+            "time_bounds": [
+              190.10526315789474,
+              256.0
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "13": {
+          "noninitial_requests": 32,
+          "hits": 8,
+          "known_misses": 24,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.25,
+            0.25
+          ],
+          "restricted_decision_mean_bounds": [
+            219.875,
+            219.875
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.023809523809523808,
+              0.6818181818181818
+            ],
+            "time_bounds": [
+              153.76190476190476,
+              254.35714285714286
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "14": {
+          "noninitial_requests": 32,
+          "hits": 12,
+          "known_misses": 20,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.375,
+            0.375
+          ],
+          "restricted_decision_mean_bounds": [
+            178.53125,
+            178.53125
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              0.041666666666666664,
+              0.75
+            ],
+            "time_bounds": [
+              97.61111111111111,
+              252.20833333333334
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        },
+        "15": {
+          "noninitial_requests": 32,
+          "hits": 32,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            52.46875,
+            52.46875
+          ],
+          "seed_bootstrap_envelope": {
+            "arrival_bounds": [
+              1.0,
+              1.0
+            ],
+            "time_bounds": [
+              23.76923076923077,
+              86.725
+            ],
+            "valid_seed_draws": 10000,
+            "total_seed_draws": 10000
+          }
+        }
+      },
+      "third_command_observed_orders_among_unordered_pairs": {
+        "both": 0,
+        "one": 2666,
+        "neither": 904
+      }
+    },
+    "same_pilot_seed": {
+      "seeds": [
+        51000
+      ],
+      "histories": 14,
+      "initially_satisfied": 14,
+      "declared_directed_comparisons": 2940,
+      "structural_matched_FIRST": 0,
+      "noninitial_requests": 210,
+      "hits": 141,
+      "known_misses": 69,
+      "unknown": 0,
+      "arrival_rate_bounds": [
+        0.6714285714285714,
+        0.6714285714285714
+      ],
+      "restricted_decision_mean_bounds": [
+        134.16190476190476,
+        134.16190476190476
+      ],
+      "seed_bootstrap_envelope": null,
+      "per_goal": {
+        "0": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            13.384615384615385,
+            13.384615384615385
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "1": {
+          "noninitial_requests": 13,
+          "hits": 8,
+          "known_misses": 5,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.6153846153846154,
+            0.6153846153846154
+          ],
+          "restricted_decision_mean_bounds": [
+            205.0,
+            205.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "2": {
+          "noninitial_requests": 13,
+          "hits": 9,
+          "known_misses": 4,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.6923076923076923,
+            0.6923076923076923
+          ],
+          "restricted_decision_mean_bounds": [
+            139.76923076923077,
+            139.76923076923077
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "3": {
+          "noninitial_requests": 13,
+          "hits": 7,
+          "known_misses": 6,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5384615384615384,
+            0.5384615384615384
+          ],
+          "restricted_decision_mean_bounds": [
+            200.53846153846155,
+            200.53846153846155
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "4": {
+          "noninitial_requests": 13,
+          "hits": 0,
+          "known_misses": 13,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "5": {
+          "noninitial_requests": 13,
+          "hits": 10,
+          "known_misses": 3,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.7692307692307693,
+            0.7692307692307693
+          ],
+          "restricted_decision_mean_bounds": [
+            171.23076923076923,
+            171.23076923076923
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "6": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            71.61538461538461,
+            71.61538461538461
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "7": {
+          "noninitial_requests": 13,
+          "hits": 7,
+          "known_misses": 6,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5384615384615384,
+            0.5384615384615384
+          ],
+          "restricted_decision_mean_bounds": [
+            219.76923076923077,
+            219.76923076923077
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "8": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            59.53846153846154,
+            59.53846153846154
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "9": {
+          "noninitial_requests": 13,
+          "hits": 10,
+          "known_misses": 3,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.7692307692307693,
+            0.7692307692307693
+          ],
+          "restricted_decision_mean_bounds": [
+            81.76923076923077,
+            81.76923076923077
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "10": {
+          "noninitial_requests": 14,
+          "hits": 0,
+          "known_misses": 14,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "11": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            24.384615384615383,
+            24.384615384615383
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "12": {
+          "noninitial_requests": 14,
+          "hits": 0,
+          "known_misses": 14,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "13": {
+          "noninitial_requests": 13,
+          "hits": 12,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.9230769230769231,
+            0.9230769230769231
+          ],
+          "restricted_decision_mean_bounds": [
+            89.0,
+            89.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "14": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            53.53846153846154,
+            53.53846153846154
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "15": {
+          "noninitial_requests": 13,
+          "hits": 13,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            30.307692307692307,
+            30.307692307692307
+          ],
+          "seed_bootstrap_envelope": null
+        }
+      },
+      "third_command_observed_orders_among_unordered_pairs": {
+        "both": 0,
+        "one": 1325,
+        "neither": 145
+      }
+    },
+    "two_pilot_histories": {
+      "seeds": [
+        51000
+      ],
+      "histories": 2,
+      "initially_satisfied": 2,
+      "declared_directed_comparisons": 420,
+      "structural_matched_FIRST": 0,
+      "noninitial_requests": 30,
+      "hits": 19,
+      "known_misses": 11,
+      "unknown": 0,
+      "arrival_rate_bounds": [
+        0.6333333333333333,
+        0.6333333333333333
+      ],
+      "restricted_decision_mean_bounds": [
+        142.26666666666668,
+        142.26666666666668
+      ],
+      "seed_bootstrap_envelope": null,
+      "per_goal": {
+        "0": {
+          "noninitial_requests": 1,
+          "hits": 1,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            11.0,
+            11.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "1": {
+          "noninitial_requests": 2,
+          "hits": 1,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5,
+            0.5
+          ],
+          "restricted_decision_mean_bounds": [
+            224.5,
+            224.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "2": {
+          "noninitial_requests": 2,
+          "hits": 1,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5,
+            0.5
+          ],
+          "restricted_decision_mean_bounds": [
+            143.5,
+            143.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "3": {
+          "noninitial_requests": 2,
+          "hits": 1,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5,
+            0.5
+          ],
+          "restricted_decision_mean_bounds": [
+            236.5,
+            236.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "4": {
+          "noninitial_requests": 2,
+          "hits": 0,
+          "known_misses": 2,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "5": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            141.5,
+            141.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "6": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            67.5,
+            67.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "7": {
+          "noninitial_requests": 2,
+          "hits": 1,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5,
+            0.5
+          ],
+          "restricted_decision_mean_bounds": [
+            220.5,
+            220.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "8": {
+          "noninitial_requests": 1,
+          "hits": 1,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            83.0,
+            83.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "9": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            23.0,
+            23.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "10": {
+          "noninitial_requests": 2,
+          "hits": 0,
+          "known_misses": 2,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "11": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            7.5,
+            7.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "12": {
+          "noninitial_requests": 2,
+          "hits": 0,
+          "known_misses": 2,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.0,
+            0.0
+          ],
+          "restricted_decision_mean_bounds": [
+            256.0,
+            256.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "13": {
+          "noninitial_requests": 2,
+          "hits": 1,
+          "known_misses": 1,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            0.5,
+            0.5
+          ],
+          "restricted_decision_mean_bounds": [
+            160.0,
+            160.0
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "14": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            55.5,
+            55.5
+          ],
+          "seed_bootstrap_envelope": null
+        },
+        "15": {
+          "noninitial_requests": 2,
+          "hits": 2,
+          "known_misses": 0,
+          "unknown": 0,
+          "arrival_rate_bounds": [
+            1.0,
+            1.0
+          ],
+          "restricted_decision_mean_bounds": [
+            39.0,
+            39.0
+          ],
+          "seed_bootstrap_envelope": null
+        }
+      },
+      "third_command_observed_orders_among_unordered_pairs": {
+        "both": 0,
+        "one": 185,
+        "neither": 25
+      }
+    }
+  }
+}
