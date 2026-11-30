@@ -1,0 +1,86 @@
+{
+  "student_fresh": {
+    "job": "8969694",
+    "command": [
+      "sbatch",
+      "--dependency=afterok:8969693",
+      "--kill-on-invalid-dep=yes",
+      "--parsable",
+      "--partition=cpu",
+      "--cpus-per-task=2",
+      "--mem=6G",
+      "--time=00:40:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1",
+      "--job-name=dg_path_student_fresh",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.err",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/run.sh",
+      "student",
+      "fresh"
+    ],
+    "scoring_job": "8969693"
+  },
+  "student_original": {
+    "job": "8969699",
+    "command": [
+      "sbatch",
+      "--dependency=afterok:8969698",
+      "--kill-on-invalid-dep=yes",
+      "--parsable",
+      "--partition=cpu",
+      "--cpus-per-task=2",
+      "--mem=6G",
+      "--time=00:40:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1",
+      "--job-name=dg_path_student_original",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.err",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/run.sh",
+      "student",
+      "original"
+    ],
+    "scoring_job": "8969698"
+  },
+  "table_fresh": {
+    "job": "8969691",
+    "command": [
+      "sbatch",
+      "--dependency=afterok:8969690",
+      "--kill-on-invalid-dep=yes",
+      "--parsable",
+      "--partition=cpu",
+      "--cpus-per-task=2",
+      "--mem=6G",
+      "--time=00:40:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1",
+      "--job-name=dg_path_table_fresh",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.err",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/run.sh",
+      "table",
+      "fresh"
+    ],
+    "scoring_job": "8969690"
+  },
+  "table_original": {
+    "job": "8969696",
+    "command": [
+      "sbatch",
+      "--dependency=afterok:8969695",
+      "--kill-on-invalid-dep=yes",
+      "--parsable",
+      "--partition=cpu",
+      "--cpus-per-task=2",
+      "--mem=6G",
+      "--time=00:40:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1",
+      "--job-name=dg_path_table_original",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/slurm/%j.err",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_paths_20261130_r1/run.sh",
+      "table",
+      "original"
+    ],
+    "scoring_job": "8969695"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "job_id": "8969701",
+  "utc": "2026-11-30T17:02:23.939121+00:00",
+  "archive_sha256": "acf72cca4f238ab4cfced347123055c7be26b0b55bda24d38de14df7e0564ff4",
+  "files_sha256": "47ea358a3a01e044287270145e63055ed62852d2d9dc060ae4394372fa160cc0",
+  "preflight": "verified source and dependency",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=cpu",
+    "--cpus-per-task=2",
+    "--mem=8G",
+    "--time=01:00:00",
+    "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_disjoint_fields_20261130_r1",
+    "--job-name=dg_disjoint_field",
+    "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_disjoint_fields_20261130_r1/slurm/%j.out",
+    "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_disjoint_fields_20261130_r1/slurm/%j.err",
+    "--dependency=afterok:8969691",
+    "--kill-on-invalid-dep=yes",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/command_disjoint_fields_20261130_r1/run_disjoint_fields.sh"
+  ]
+}
