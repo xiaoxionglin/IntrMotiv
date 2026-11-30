@@ -1,0 +1,44 @@
+{
+  "frozen_ppo": {
+    "issued_noninitial": 720,
+    "all_hits": 550,
+    "one_decision_hits": 13,
+    "translated_xy": 13,
+    "unchanged_xy_changed_yaw": 0,
+    "unchanged_xy_and_yaw": 0,
+    "first_step_inside_known_component": 0,
+    "first_step_field_status": {
+      "outside_half_peak": 8,
+      "unmapped_bin": 5
+    },
+    "archive_sha256": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df"
+  },
+  "finite_horizon": {
+    "issued_noninitial": 720,
+    "all_hits": 287,
+    "one_decision_hits": 7,
+    "translated_xy": 7,
+    "unchanged_xy_changed_yaw": 0,
+    "unchanged_xy_and_yaw": 0,
+    "first_step_inside_known_component": 0,
+    "first_step_field_status": {
+      "outside_half_peak": 6,
+      "unmapped_bin": 1
+    },
+    "archive_sha256": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df"
+  },
+  "stationary": {
+    "issued_noninitial": 720,
+    "all_hits": 651,
+    "one_decision_hits": 13,
+    "translated_xy": 13,
+    "unchanged_xy_changed_yaw": 0,
+    "unchanged_xy_and_yaw": 0,
+    "first_step_inside_known_component": 0,
+    "first_step_field_status": {
+      "unmapped_bin": 3,
+      "outside_half_peak": 10
+    },
+    "archive_sha256": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478"
+  }
+}

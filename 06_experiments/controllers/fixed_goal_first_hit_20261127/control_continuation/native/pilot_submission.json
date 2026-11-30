@@ -1,0 +1,69 @@
+[
+  {
+    "stage": "discover",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--partition=cpu",
+      "--ntasks=1",
+      "--cpus-per-task=8",
+      "--mem=32G",
+      "--time=04:00:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1",
+      "--job-name=gcrl_discover",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/discover_%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/discover_%j.err",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/run.sh",
+      "discover"
+    ],
+    "job": "8967780"
+  },
+  {
+    "stage": "pilot_fresh_0",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--partition=cpu",
+      "--ntasks=1",
+      "--cpus-per-task=8",
+      "--mem=32G",
+      "--time=04:00:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1",
+      "--job-name=gcrl_pilot_fresh_0",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/pilot_fresh_0_%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/pilot_fresh_0_%j.err",
+      "--dependency=afterok:8967780",
+      "--kill-on-invalid-dep=yes",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/run.sh",
+      "run",
+      "fresh",
+      "0",
+      "pilot"
+    ],
+    "job": "8967781"
+  },
+  {
+    "stage": "pilot_fresh_8",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--partition=cpu",
+      "--ntasks=1",
+      "--cpus-per-task=8",
+      "--mem=32G",
+      "--time=04:00:00",
+      "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1",
+      "--job-name=gcrl_pilot_fresh_8",
+      "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/pilot_fresh_8_%j.out",
+      "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/slurm/pilot_fresh_8_%j.err",
+      "--dependency=afterok:8967780",
+      "--kill-on-invalid-dep=yes",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1/run.sh",
+      "run",
+      "fresh",
+      "8",
+      "pilot"
+    ],
+    "job": "8967782"
+  }
+]
