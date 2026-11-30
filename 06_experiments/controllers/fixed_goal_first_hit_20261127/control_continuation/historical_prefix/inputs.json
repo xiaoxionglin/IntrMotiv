@@ -1,0 +1,106 @@
+{
+  "starts": [
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/matched_starts.pt",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "b8c7ad346d662c7c2b18128b2f67a737dc7349c3827830aa2fbf1e14a9e84687"
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/matched_starts.pt",
+      "sources": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "sha256": "058ace07045fcb7530ce8b3e22da5611f6d4a698d329a9b32bc2ecf4f1c3269f"
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/matched_starts.pt",
+      "sources": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sha256": "29ce9b0229d7ae4d557907b0a218f80e37775d28ed41327628ed300c448f3380"
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/matched_starts.pt",
+      "sources": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "sha256": "a5e5d16150ee104656ccf7c2a70c5061f98bb49f80fab27a6cdc5d38ace80465"
+    }
+  ],
+  "traces": [
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00/trials.jsonl",
+      "sha256": "2c527c86246998b206216bd411dce4c91275c93a0b6ad683b1abd2df6b7ca50a",
+      "policies": {
+        "source": "ppo",
+        "first_hit": "finite"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/trials.jsonl",
+      "sha256": "d8f6d0dd40c45879eb310c0e0540f58870efebd8a3a12bc8b36f7c38a0f8305c",
+      "policies": {
+        "source": "ppo",
+        "first_hit": "finite"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_02/trials.jsonl",
+      "sha256": "d5f4733d27a181fe9cace5fa9f82034c8a15b06947bf602e4f6451c3e4e70ed6",
+      "policies": {
+        "source": "ppo",
+        "first_hit": "finite"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_03_union_v2/trials.jsonl",
+      "sha256": "37f090b7d19f0a32fdd72d2c0e887bfea71f313a0028383d9fced9090b75a719",
+      "policies": {
+        "source": "ppo",
+        "first_hit": "finite"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_00/candidate_trials.jsonl",
+      "sha256": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+      "policies": {
+        "first_hit": "stationary"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_01/candidate_trials.jsonl",
+      "sha256": "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+      "policies": {
+        "first_hit": "stationary"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_02/candidate_trials.jsonl",
+      "sha256": "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64",
+      "policies": {
+        "first_hit": "stationary"
+      }
+    },
+    {
+      "path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/stationary_projected_r1/evaluation_sources_03_union_v2/candidate_trials.jsonl",
+      "sha256": "3342c49c8edc567a38b30b9aef9511d3fbd50d9771c54d9ec213ff5481ae8baf",
+      "policies": {
+        "first_hit": "stationary"
+      }
+    }
+  ]
+}

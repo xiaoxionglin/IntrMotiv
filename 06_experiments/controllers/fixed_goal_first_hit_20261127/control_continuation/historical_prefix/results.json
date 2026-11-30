@@ -1,0 +1,128 @@
+{
+  "schema": "intrmotiv/historical-planned-action-prefix/v1",
+  "extraction_sha256": "18b5053e74df73f790a0eebf7f9c7f2e17ae47f1c367bbbe40141b6e0fa93366",
+  "policy_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "replay_parity": {
+    "transitions": 100000,
+    "verified_successor_transitions": 100000,
+    "matching_float32_elements": 113600000,
+    "state_mismatches": 0,
+    "detail_code_mismatches": 0,
+    "sha256": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73"
+  },
+  "archived_paths": 2304,
+  "shards": 8,
+  "starts": 48,
+  "initially_satisfied": 48,
+  "noninitial_requests": 720,
+  "historical_physical_terminals": 0,
+  "duplicate_factual_dg_vectors_checked": 92500,
+  "duplicate_first_successor_poses_checked": 1997,
+  "counts": {
+    "hit": 61,
+    "timeout": 0,
+    "unknown": 659
+  },
+  "by_goal": {
+    "0": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    },
+    "1": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    },
+    "2": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    },
+    "3": {
+      "hit": 7,
+      "timeout": 0,
+      "unknown": 38
+    },
+    "4": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    },
+    "5": {
+      "hit": 10,
+      "timeout": 0,
+      "unknown": 35
+    },
+    "6": {
+      "hit": 3,
+      "timeout": 0,
+      "unknown": 42
+    },
+    "7": {
+      "hit": 4,
+      "timeout": 0,
+      "unknown": 41
+    },
+    "8": {
+      "hit": 8,
+      "timeout": 0,
+      "unknown": 37
+    },
+    "9": {
+      "hit": 6,
+      "timeout": 0,
+      "unknown": 39
+    },
+    "10": {
+      "hit": 3,
+      "timeout": 0,
+      "unknown": 42
+    },
+    "11": {
+      "hit": 2,
+      "timeout": 0,
+      "unknown": 43
+    },
+    "12": {
+      "hit": 2,
+      "timeout": 0,
+      "unknown": 43
+    },
+    "13": {
+      "hit": 10,
+      "timeout": 0,
+      "unknown": 35
+    },
+    "14": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    },
+    "15": {
+      "hit": 1,
+      "timeout": 0,
+      "unknown": 44
+    }
+  },
+  "observed_decisions_reached": {
+    "1": 566,
+    "2": 318,
+    "4": 143,
+    "8": 44,
+    "16": 5,
+    "64": 1,
+    "256": 0
+  },
+  "outcome_known_by_deadline": {
+    "1": 566,
+    "2": 326,
+    "4": 174,
+    "8": 92,
+    "16": 66,
+    "64": 62,
+    "256": 61
+  },
+  "matched_decisions_median": 1.0,
+  "matched_decisions_max": 66
+}
