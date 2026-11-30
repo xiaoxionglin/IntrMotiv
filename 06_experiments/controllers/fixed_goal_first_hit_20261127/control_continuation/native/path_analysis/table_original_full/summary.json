@@ -1,0 +1,362 @@
+{
+  "schema": "intrmotiv/native-observed-paths/v1",
+  "phase": "full",
+  "cohort": "original",
+  "family": "table",
+  "field_sha256": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7",
+  "field_audit_sha256": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc",
+  "bounds": {
+    "x_min": 100.0,
+    "x_max": 2000.0,
+    "y_min": 100.0,
+    "y_max": 2000.0
+  },
+  "starts_sha256": "f79194bf0da307bbe5ae6195f6c58e5411382fe0a628a8cbe684f252e82b44e1",
+  "policy_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "packet_receipt_aggregate": "c9c0b2bca100e2c5d963316cfc77015142b8d129786674e1d90e60210d4feec0",
+  "retained_pilot_seeds": [
+    51000
+  ],
+  "trajectory_analysis_sha256": "5c9b9aab0248ce415d087a8f997f9ef95027027cd3a08d735b75ae5dbaf5a915",
+  "summary": {
+    "all": {
+      "blind": {
+        "histories": 48,
+        "issued_initial": 48,
+        "noninitial_declared": 720,
+        "noninitial_issued": 720,
+        "hits": 360,
+        "timeouts": 360,
+        "censored": 0,
+        "observed_samples": 103298,
+        "observed_adjacent_pairs": 102578,
+        "active_identities": 16,
+        "silent_samples": 50047,
+        "non_silent_ordered_distinct_edges": 79,
+        "non_silent_distinct_edge_traversals": 3182,
+        "non_silent_self_traversals": 8755,
+        "winner_to_silent": 40795,
+        "silent_to_winner": 40594,
+        "silent_to_silent": 9252,
+        "stationary_step_pairs": 68446,
+        "large_relocations": 27,
+        "bins_visited": 298,
+        "in_bounds_samples": 103298,
+        "outside_samples": 0,
+        "field_unknown_samples": 9620,
+        "hit_endpoint_in_command_field": 11,
+        "hit_endpoint_outside_command_field": 241,
+        "hit_endpoint_field_unknown": 108,
+        "no_witness": 360,
+        "any_witness": 360,
+        "another_command_witness": 360,
+        "motion_by_outcome": {
+          "hit": {
+            "paths": 360,
+            "any_xy": 360,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 45,
+            "one_visited_bin_no_outside": 10,
+            "path_length_quartiles": [
+              276.63973427134954,
+              684.1838584485344,
+              1253.884186734515
+            ],
+            "max_xy_excursion_quartiles": [
+              242.98032967554587,
+              433.95139471934806,
+              683.7700334723835
+            ],
+            "net_xy_displacement_quartiles": [
+              177.65506367646455,
+              339.51626803277236,
+              606.0286130553982
+            ],
+            "visited_bins_quartiles": [
+              4.0,
+              8.0,
+              13.25
+            ],
+            "distinct_winners_quartiles": [
+              3.0,
+              6.0,
+              8.0
+            ]
+          },
+          "timeout": {
+            "paths": 360,
+            "any_xy": 360,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 0,
+            "one_visited_bin_no_outside": 15,
+            "path_length_quartiles": [
+              1034.3926926255062,
+              1612.3809806043168,
+              2630.4907121221754
+            ],
+            "max_xy_excursion_quartiles": [
+              667.2060881552716,
+              941.4141634951502,
+              1177.0988661533427
+            ],
+            "net_xy_displacement_quartiles": [
+              538.6570789507743,
+              749.6642213622503,
+              1049.1041701849556
+            ],
+            "visited_bins_quartiles": [
+              11.0,
+              15.0,
+              21.0
+            ],
+            "distinct_winners_quartiles": [
+              4.0,
+              7.0,
+              9.0
+            ]
+          },
+          "censored": {
+            "paths": 0,
+            "any_xy": 0,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 0,
+            "one_visited_bin_no_outside": 0,
+            "path_length_quartiles": null,
+            "max_xy_excursion_quartiles": null,
+            "net_xy_displacement_quartiles": null,
+            "visited_bins_quartiles": null,
+            "distinct_winners_quartiles": null
+          }
+        }
+      },
+      "one_step": {
+        "histories": 48,
+        "issued_initial": 48,
+        "noninitial_declared": 720,
+        "noninitial_issued": 720,
+        "hits": 437,
+        "timeouts": 283,
+        "censored": 0,
+        "observed_samples": 101403,
+        "observed_adjacent_pairs": 100683,
+        "active_identities": 16,
+        "silent_samples": 36945,
+        "non_silent_ordered_distinct_edges": 129,
+        "non_silent_distinct_edge_traversals": 4299,
+        "non_silent_self_traversals": 50395,
+        "winner_to_silent": 9135,
+        "silent_to_winner": 9044,
+        "silent_to_silent": 27810,
+        "stationary_step_pairs": 43696,
+        "large_relocations": 19,
+        "bins_visited": 318,
+        "in_bounds_samples": 101403,
+        "outside_samples": 0,
+        "field_unknown_samples": 13626,
+        "hit_endpoint_in_command_field": 15,
+        "hit_endpoint_outside_command_field": 342,
+        "hit_endpoint_field_unknown": 80,
+        "no_witness": 31,
+        "any_witness": 689,
+        "another_command_witness": 670,
+        "motion_by_outcome": {
+          "hit": {
+            "paths": 437,
+            "any_xy": 437,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 35,
+            "one_visited_bin_no_outside": 18,
+            "path_length_quartiles": [
+              409.5617879089009,
+              1038.2114599559725,
+              2514.674967673566
+            ],
+            "max_xy_excursion_quartiles": [
+              316.9261313056602,
+              689.9229976619786,
+              1138.4962924770928
+            ],
+            "net_xy_displacement_quartiles": [
+              256.64403889506355,
+              530.8801061436797,
+              911.3192830602155
+            ],
+            "visited_bins_quartiles": [
+              5.0,
+              11.0,
+              25.0
+            ],
+            "distinct_winners_quartiles": [
+              3.0,
+              5.0,
+              8.0
+            ]
+          },
+          "timeout": {
+            "paths": 283,
+            "any_xy": 283,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 2,
+            "one_visited_bin_no_outside": 3,
+            "path_length_quartiles": [
+              2819.2287307489,
+              4471.80740059682,
+              5794.1368301766215
+            ],
+            "max_xy_excursion_quartiles": [
+              1012.4116805541673,
+              1421.83847255752,
+              1680.4528612052018
+            ],
+            "net_xy_displacement_quartiles": [
+              619.518466614293,
+              1005.8030232560576,
+              1454.442937358942
+            ],
+            "visited_bins_quartiles": [
+              21.5,
+              36.0,
+              51.5
+            ],
+            "distinct_winners_quartiles": [
+              6.0,
+              7.0,
+              9.0
+            ]
+          },
+          "censored": {
+            "paths": 0,
+            "any_xy": 0,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 0,
+            "one_visited_bin_no_outside": 0,
+            "path_length_quartiles": null,
+            "max_xy_excursion_quartiles": null,
+            "net_xy_displacement_quartiles": null,
+            "visited_bins_quartiles": null,
+            "distinct_winners_quartiles": null
+          }
+        }
+      },
+      "planned": {
+        "histories": 48,
+        "issued_initial": 48,
+        "noninitial_declared": 720,
+        "noninitial_issued": 720,
+        "hits": 539,
+        "timeouts": 181,
+        "censored": 0,
+        "observed_samples": 74137,
+        "observed_adjacent_pairs": 73417,
+        "active_identities": 16,
+        "silent_samples": 34414,
+        "non_silent_ordered_distinct_edges": 131,
+        "non_silent_distinct_edge_traversals": 3358,
+        "non_silent_self_traversals": 15507,
+        "winner_to_silent": 20214,
+        "silent_to_winner": 20138,
+        "silent_to_silent": 14200,
+        "stationary_step_pairs": 37944,
+        "large_relocations": 24,
+        "bins_visited": 318,
+        "in_bounds_samples": 74137,
+        "outside_samples": 0,
+        "field_unknown_samples": 12545,
+        "hit_endpoint_in_command_field": 26,
+        "hit_endpoint_outside_command_field": 360,
+        "hit_endpoint_field_unknown": 153,
+        "no_witness": 25,
+        "any_witness": 695,
+        "another_command_witness": 672,
+        "motion_by_outcome": {
+          "hit": {
+            "paths": 539,
+            "any_xy": 539,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 74,
+            "one_visited_bin_no_outside": 19,
+            "path_length_quartiles": [
+              370.571324322241,
+              837.2129469237186,
+              1847.54027754884
+            ],
+            "max_xy_excursion_quartiles": [
+              266.2728744932315,
+              498.0776415095418,
+              872.6433933648989
+            ],
+            "net_xy_displacement_quartiles": [
+              214.68920234778886,
+              397.05498713688814,
+              700.9536022839668
+            ],
+            "visited_bins_quartiles": [
+              4.0,
+              9.0,
+              18.0
+            ],
+            "distinct_winners_quartiles": [
+              3.0,
+              6.0,
+              9.0
+            ]
+          },
+          "timeout": {
+            "paths": 181,
+            "any_xy": 181,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 0,
+            "one_visited_bin_no_outside": 3,
+            "path_length_quartiles": [
+              922.0103529454516,
+              1777.003816497589,
+              3213.1873306860343
+            ],
+            "max_xy_excursion_quartiles": [
+              538.6574672582324,
+              905.5770728577493,
+              1296.6987424422489
+            ],
+            "net_xy_displacement_quartiles": [
+              392.2694007392015,
+              743.783329823484,
+              1039.4441642106442
+            ],
+            "visited_bins_quartiles": [
+              9.0,
+              15.0,
+              28.0
+            ],
+            "distinct_winners_quartiles": [
+              4.0,
+              5.0,
+              8.0
+            ]
+          },
+          "censored": {
+            "paths": 0,
+            "any_xy": 0,
+            "yaw_without_xy": 0,
+            "unchanged_xy_and_yaw": 0,
+            "single_action": 0,
+            "one_visited_bin_no_outside": 0,
+            "path_length_quartiles": null,
+            "max_xy_excursion_quartiles": null,
+            "net_xy_displacement_quartiles": null,
+            "visited_bins_quartiles": null,
+            "distinct_winners_quartiles": null
+          }
+        }
+      }
+    }
+  },
+  "counts_sha256": "0d1ed098c0114f17e10081cdaa0a486084c81df15488365c7583cac24b5dda67"
+}

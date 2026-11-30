@@ -1,5 +1,7 @@
 # Observed DG transitions and movement under native commands
 
+Full original and fresh results are available for both the tables and the trained actor. Each bundle includes movement, occupancy, observed DG transitions and command-specific coverage. [Fresh table paths](table_fresh_full/summary.json) · [Fresh actor paths](student_fresh_full/summary.json) · [Historical tables](table_original_full/summary.json) · [Historical actor](student_original_full/summary.json) · [Full matched outcome report](../full_results/README.md)
+
 On the two screened fresh starts, every noninitial target was observed somewhere among the 15 command-conditioned trajectories under each of the three goal-dependent policies. Giving the target's own command produced 19 of 30 hits for the one-step table, 21 for the planner and 27 for the distilled student. The command-blind policy observed only 13 of these 30 source/target combinations. It reached all 13 on their own command. The matched command-intervention test remains the measure of steering. These counts describe exposure and arrival on the stopped paths. [Table pilot](table_fresh_pilot/summary.json) · [Student pilot](student_fresh_pilot/summary.json)
 
 | Fresh pilot policy | Own hits / issued | Target observed under another command | Distinct adjacent DG-to-DG edges | Silent / observed samples | Visited bins / 361 | Moved in XY on timeout | Median bins per timeout |

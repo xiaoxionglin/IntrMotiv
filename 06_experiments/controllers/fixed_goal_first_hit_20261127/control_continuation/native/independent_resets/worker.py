@@ -74,8 +74,7 @@ def run(block):
         subprocess.run([sys.executable,__file__,str(block),"--group",policy,str(first)],check=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(invoke,[(p,f) for p in POLICIES for f in (0,8)]))
-    sys.path[:0]=[str(HERE/"metrics"),str(TABLE)]
-    from metrics_v2 import blind_prefixes
+    from blind_checks import blind_prefixes
     outputs=[]
     for policy in POLICIES:
         paths=[]
