@@ -1,6 +1,6 @@
 # Minimal control change after reward-free exploration
 
-**Full native DMLab evaluation completed on November 30, 2026.** Retraining the original action head for discounted first arrival added no inference parameters and reached every goal in the controlled GeoMem grid. Across all 720 reachable noninitial requests in DMLab it raised DG winner arrivals from 550 to 651, with a −2.20 percentage-point mean command effect on which landmark came first. The smallest successful native change remains unidentified. [Full command, timing and field results](multifield_command/README.md)
+**The initial native DMLab comparison finished on November 30, 2026. The research goal remains open.** Retraining the original action head for discounted first arrival added no inference parameters and reached every goal in the controlled GeoMem grid. Across all 720 reachable noninitial requests in DMLab it raised DG winner arrivals from 550 to 651, with a −2.20 percentage-point mean command effect on which landmark came first. The next study measures the consequences of randomized primitive actions before testing new controllers on matched routes. [Full results of the initial comparison](multifield_command/README.md) · [Ongoing steering experiments](control_continuation/README.md)
 
 ## Question and candidate
 

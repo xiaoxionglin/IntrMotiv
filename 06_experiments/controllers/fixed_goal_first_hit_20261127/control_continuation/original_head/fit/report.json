@@ -1,0 +1,160 @@
+{
+  "replay_inputs": {
+    "replay.npz": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+    "metadata.json": "abd0f3900f45b7f302fd53de3a6fac13c7ea25e6fa08d884b57e4893e7f5bbd3",
+    "decoder_state.pt": "7c53550a4596f9a4cae9868268f01e1bfdba48c7cd451fab2ee0b625810ec560"
+  },
+  "training_rows": 13318,
+  "test_rows": 6718,
+  "models": {
+    "donor_unchanged": {
+      "own": 0.025057973514249026,
+      "alternate": 0.025057973514249026,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "per_goal_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_goal_denominators": [
+        6027,
+        6549,
+        6557,
+        6528,
+        6705,
+        6507,
+        6552,
+        6571,
+        6562,
+        6553,
+        6595,
+        6463,
+        6583,
+        6544,
+        6567,
+        6495
+      ]
+    },
+    "final_layer": {
+      "own": 0.024866325533260507,
+      "alternate": 0.02481248157669707,
+      "difference": 5.3843956563441364e-05,
+      "interval": [
+        -0.00017254385213637873,
+        0.00027380147845441796
+      ],
+      "per_goal_difference": [
+        0.00011456382785402183,
+        -5.089835598310174e-05,
+        -0.0004466328242445369,
+        -5.1062091503268016e-05,
+        0.0,
+        -0.00020490753547461706,
+        0.00015625908483051326,
+        5.068740030247253e-20,
+        -5.079752108097119e-05,
+        0.0005595401597232818,
+        -0.000758150113722517,
+        0.0011530838546156507,
+        0.00015552324529994282,
+        -5.45756199790429e-05,
+        -5.0758844728694014e-05,
+        0.0004179038821071151
+      ],
+      "per_goal_denominators": [
+        6027,
+        6549,
+        6557,
+        6528,
+        6705,
+        6507,
+        6552,
+        6571,
+        6562,
+        6553,
+        6595,
+        6463,
+        6583,
+        6544,
+        6567,
+        6495
+      ],
+      "weights_sha256": "5ca3b0e928d537f3b9edcc9839aaa4a04340b6f8d63b11212aa204842af80682"
+    },
+    "decoder_and_final_layer": {
+      "own": 0.026686981352651448,
+      "alternate": 0.025498307565805983,
+      "difference": 0.0011886737868454652,
+      "interval": [
+        0.00019026958936758657,
+        0.002119520894205622
+      ],
+      "per_goal_difference": [
+        0.006672355353291147,
+        0.0003744664761613913,
+        0.0006318220440532474,
+        0.00010212418300653606,
+        0.0,
+        0.0010245376773730854,
+        0.0020313681027966744,
+        0.00177547811089129,
+        0.0007692196049404218,
+        -0.001257148670547114,
+        -0.0017473555001985635,
+        0.001937770311590518,
+        0.001139298192313535,
+        0.001131534520898824,
+        -0.001301601804114367,
+        0.006275889878661243
+      ],
+      "per_goal_denominators": [
+        6027,
+        6549,
+        6557,
+        6528,
+        6705,
+        6507,
+        6552,
+        6571,
+        6562,
+        6553,
+        6595,
+        6463,
+        6583,
+        6544,
+        6567,
+        6495
+      ],
+      "weights_sha256": "2c05d2b2de5f7b176c9e00682cfe54cf2ab44ec0c159cb31fa53416a15456e62"
+    }
+  },
+  "protocol_sha256": "a24077c4c24ef2525f7afa0f9b0dceb60cc481d7b6a80f4c2e4e8b694c5ce341",
+  "code_sha256": "82a552f65d3a84d8790f1acbdab7658326be71bd3dfb9c36baffe5b0b8d8f850",
+  "evaluator_sha256": "450b59d6946c68fc301ae0a7fa19f971ff39b131d4902dabfb7b91888978379c",
+  "runtime_sha256": {
+    "sf_working_directories/IntrMotiv/dmlab/custom_core.py": "3097169ab58a48d5068d8fafb0892619de7c872f42e00666729a3f6eed3c7ca8",
+    "sf_working_directories/IntrMotiv/dmlab/custom_decoder.py": "6f4b3f3d14cf6cdf4cc669f64d0b4bd3ba70de70e87fb4b39dc8245d97da2991",
+    "sample_factory/model/action_parameterization.py": "523d54adc1ead65475d12657527bcb631dced6b4c963657b4af9239ff403967a",
+    "sample_factory/algo/utils/action_distributions.py": "f096752ffb074957efbe17f81773c9605b3b0048fe05ef37de47b315f180d1b9",
+    "sample_factory/model/model_utils.py": "cb1c17d3c4d9a84282be32375e649b6a47d7aba56b026c15839d1444a8ca658d",
+    "sample_factory/model/decoder.py": "20233be9613603cde2482022a85da5bee2537052c8fee512266ccc616d7b5b4d",
+    "sample_factory/algo/utils/torch_utils.py": "f21112cdc0c8caeb6f775720321d00dfe86363afded5a9d10aab22ea6adce528"
+  }
+}

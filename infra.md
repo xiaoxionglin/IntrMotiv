@@ -635,6 +635,8 @@ use this log for the infrastructure needed to resolve them.
 
 ### Intervention outcome setting should be checked against the analysis question — 2026-10-07
 
+- **November 30 randomized-action follow-up.** The original controller replay stores a uniform random override flag for 20,036 of 100,000 transitions. Pooling all actions would entangle action choice with the collector's state-dependent policy. The new [replay probe](hpc_runs/first_hit_control/randomized_action_probe.py) estimates requested-versus-alternate one-action effects on these identified interventions before scheduling more native rollouts. Its known-positive, reversed-action, blind-policy, terminal and missing-support tests pass. A held-out action effect qualifies the local choice. Long-range claims require the [closed-loop matched-start evaluation](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/README.md).
+
 - **Evidence:** The odor/CA3 plan required first-distinct DG outcomes and
   ordinary target-hit rates. Its immutable StudySpec requested the canonical
   intervention protocol but omitted

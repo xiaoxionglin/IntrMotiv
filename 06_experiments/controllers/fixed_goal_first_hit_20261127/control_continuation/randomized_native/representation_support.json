@@ -1,0 +1,54 @@
+{
+  "schema": "intrmotiv/c05-randomized-state-support/v1",
+  "dataset_sha256": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+  "training_random_decisions": 13318,
+  "held_out_random_decisions": 6718,
+  "split": "whole episodes; fraction 1/3; seed 99; no successor or outcome data used",
+  "representations": {
+    "current_winner": {
+      "distinct_training_states": 17,
+      "distinct_test_states": 17,
+      "test_rows": 6718,
+      "observed_in_training": 6718,
+      "every_action_at_least_once": 6718,
+      "every_action_at_least_five_times": 6705,
+      "prior_count_for_taken_action_nonzero": 6718
+    },
+    "current_and_preceding_distinct": {
+      "distinct_training_states": 193,
+      "distinct_test_states": 191,
+      "test_rows": 6718,
+      "observed_in_training": 6711,
+      "every_action_at_least_once": 6502,
+      "every_action_at_least_five_times": 5700,
+      "prior_count_for_taken_action_nonzero": 6646
+    },
+    "all_slot_winners": {
+      "distinct_training_states": 13266,
+      "distinct_test_states": 6697,
+      "test_rows": 6718,
+      "observed_in_training": 33,
+      "every_action_at_least_once": 0,
+      "every_action_at_least_five_times": 0,
+      "prior_count_for_taken_action_nonzero": 18
+    },
+    "exact_ca3_float32": {
+      "distinct_training_states": 13318,
+      "distinct_test_states": 6718,
+      "test_rows": 6718,
+      "observed_in_training": 0,
+      "every_action_at_least_once": 0,
+      "every_action_at_least_five_times": 0,
+      "prior_count_for_taken_action_nonzero": 0
+    },
+    "exact_ca3_and_bypass_float32": {
+      "distinct_training_states": 13318,
+      "distinct_test_states": 6718,
+      "test_rows": 6718,
+      "observed_in_training": 0,
+      "every_action_at_least_once": 0,
+      "every_action_at_least_five_times": 0,
+      "prior_count_for_taken_action_nonzero": 0
+    }
+  }
+}
