@@ -1,0 +1,36 @@
+{
+  "schema": "intrmotiv/physical-crossing-execution/v1",
+  "remote_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/physical_crossings_1130_r1",
+  "release_tar_sha256": "fa647f6d8abc319a73775c84ff8e67d6f8d7d6c0cd3b03e1a404ad3d075b9b6a",
+  "partial_job": {
+    "id": "8963485",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:33",
+    "grid_tests": "4 passed in 2.67s",
+    "cohorts": [
+      "main_r1",
+      "stationary_projected_r1"
+    ]
+  },
+  "full_jobs": [
+    {
+      "id": "8963490",
+      "cohort": "main_r1",
+      "dependency": "afterok:8963449"
+    },
+    {
+      "id": "8963491",
+      "cohort": "stationary_projected_r1",
+      "dependency": "afterok:8963450"
+    }
+  ],
+  "retrieved": {
+    "partial/main_r1/matched_prefix_pairs.csv.gz": "a428e55bb9ccda1391d5d2accd01cae61b74742dc4a6a3c626fc0ed2a19761fe",
+    "partial/main_r1/path_goal_entries.csv.gz": "3c370e630df903e07eb8891b58496e366aa5d56a50dd32c5f3082a17fb41095c",
+    "partial/main_r1/summary.json": "412678d8b7158b3ec676c87cef70e5d5f596f4ec3a7aef21095b7a7c5d6fcb8f",
+    "partial/stationary_projected_r1/matched_prefix_pairs.csv.gz": "114c7c02dcd52e96cf08a2de89485e9641837c4b79147999c9b289e1c90b678d",
+    "partial/stationary_projected_r1/path_goal_entries.csv.gz": "b625afc10247bb7828048fe44598e725bf99f00927d7505c0ecc2ff441b9020d",
+    "partial/stationary_projected_r1/summary.json": "935ba292beaaf812681216297f4374016dcb0498f5993d049e1ffb43b361c392"
+  }
+}

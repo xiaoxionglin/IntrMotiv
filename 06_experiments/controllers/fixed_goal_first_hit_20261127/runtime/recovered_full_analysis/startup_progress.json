@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-30T01:05:21.535284+00:00",
+  "jobs": {
+    "8963433": {
+      "source": 12,
+      "prerun": true,
+      "summary": false,
+      "partial_block_journal": false,
+      "stdout_map_log_lines": 44,
+      "action_set_log_lines": 42,
+      "first": "\u001b[37m\u001b[1m[2026-11-30 01:44:54,351][925925] using reduced action set!\u001b[0m",
+      "last": "\u001b[37m\u001b[1m[2026-11-30 02:05:19,797][925925] using reduced action set!\u001b[0m",
+      "error_signal": false,
+      "log_bytes": 26266
+    },
+    "8963434": {
+      "source": 13,
+      "prerun": true,
+      "summary": false,
+      "partial_block_journal": false,
+      "stdout_map_log_lines": 41,
+      "action_set_log_lines": 39,
+      "first": "\u001b[37m\u001b[1m[2026-11-30 01:44:55,796][925924] using reduced action set!\u001b[0m",
+      "last": "\u001b[37m\u001b[1m[2026-11-30 02:05:10,863][925924] using reduced action set!\u001b[0m",
+      "error_signal": false,
+      "log_bytes": 25219
+    },
+    "8963435": {
+      "source": 14,
+      "prerun": true,
+      "summary": false,
+      "partial_block_journal": false,
+      "stdout_map_log_lines": 43,
+      "action_set_log_lines": 41,
+      "first": "\u001b[37m\u001b[1m[2026-11-30 01:44:55,045][925926] using reduced action set!\u001b[0m",
+      "last": "\u001b[37m\u001b[1m[2026-11-30 02:05:10,833][925926] using reduced action set!\u001b[0m",
+      "error_signal": false,
+      "log_bytes": 26193
+    },
+    "8963436": {
+      "source": 15,
+      "prerun": true,
+      "summary": false,
+      "partial_block_journal": false,
+      "stdout_map_log_lines": 34,
+      "action_set_log_lines": 32,
+      "first": "\u001b[37m\u001b[1m[2026-11-30 01:45:02,299][1003685] using reduced action set!\u001b[0m",
+      "last": "\u001b[37m\u001b[1m[2026-11-30 02:04:45,463][1003685] using reduced action set!\u001b[0m",
+      "error_signal": false,
+      "log_bytes": 22046
+    }
+  },
+  "scope": "Repeated time-stamped native log messages indicate work through this observation. The original evaluator has no durable per-block journal before completion. Counts cannot determine completed trials or fraction."
+}

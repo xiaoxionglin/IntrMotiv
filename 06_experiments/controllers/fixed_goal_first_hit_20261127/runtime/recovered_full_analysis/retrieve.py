@@ -45,6 +45,13 @@ def main():
                 subprocess.run(ssh+[f"cat {root / name}"],stdout=stream,check=True)
             if dest.stat().st_size != info["bytes"] or sha(dest.read_bytes()) != info["sha256"]:
                 raise ValueError(f"Changed remote artifact: {name}")
+        # The held-out source 12–15 analysis needs its exact matched start
+        # signatures. The production receipt hashes all four input summaries.
+        union_dir = root.parent/"evaluation_sources_03_union_v1"
+        union_bytes = subprocess.check_output(ssh+[f"cat {union_dir}/summary.json"])
+        if sha(union_bytes) != receipt["input_summaries"][str(union_dir)]:
+            raise ValueError("Recovered fourth-source summary differs from the aggregate input")
+        (directory/"recovered_source_summary.json").write_bytes(union_bytes)
         directory.rename(args.output)
 
 if __name__ == "__main__":

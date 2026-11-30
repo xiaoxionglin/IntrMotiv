@@ -1,0 +1,4975 @@
+{
+  "schema": "intrmotiv/physical-crossing-comparison/v1",
+  "scope": "partial",
+  "implementation_sha256": "bdef0aafe7cb5b746509b316028fb8238383a8392ddf0971ec33169429449668",
+  "included_sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "goal_vocabulary": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "issued_goal_panel": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "excluded_sources": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "input_sha256": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/partial_sources_00_11_1130/results_8963432/stationary_projected_r1/report.json": "85e64433c668061f88c814b5a367a444866593f2e053c6b40d7aa4abda807c00",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/field_reuse_audit.json": "292e90a402fba6c072bf040b884ace07d866a4ef0d9253519cf6d4c39488e7dc",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/cosyne27_checkpoint_20261011/common_panel/raw/COS27_C05_TEMPORAL_TEMPORAL_S99__00_COS27_C05_TEMPORAL_TEMPORAL_S99__COS27_C05_TEMPORAL_TEMPORAL__s99__f100007936/place_fields.npz": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7"
+  },
+  "source_trial_sha256": [
+    "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+    "6015a59b855d7ee6fc2b25d4cf71edbd8a79b8a454d38114ab67fb477f3511b9",
+    "912038c0ae6078352ee73621a75eb22b4e944c541f8cced783f0853887c5ad64"
+  ],
+  "atlas": {
+    "bins": 361,
+    "visited_bins": 242,
+    "observations": 10001,
+    "occupied_bin_count_quantiles": [
+      1.0,
+      3.0,
+      7.0,
+      72.5,
+      449.0
+    ],
+    "bins_with_one_observation": 19,
+    "units_with_components": 16
+  },
+  "policies": {
+    "source": {
+      "all_nontrivial_own": {
+        "counts": {
+          "declared": 540,
+          "issued": 540,
+          "unknown_terminal": 0,
+          "unknown_pose_samples": 12631,
+          "out_of_bounds_samples": 0,
+          "in_bounds_unmapped_samples": 12631,
+          "observed_pose_samples": 44943,
+          "winner_arrivals": 407,
+          "initial_unknown": 150,
+          "winner_without_observed_field": 347,
+          "no_entry_with_unknown": 359,
+          "neither_event_observed": 122,
+          "observed_field_entry": 71,
+          "multiple_components_visited": 0,
+          "initial_inside": 8,
+          "unknown_before_observed_entry": 43,
+          "field_at_winner": 5,
+          "field_before_winner": 55,
+          "field_without_winner": 11
+        },
+        "first_component_counts": {
+          "0:10": 2,
+          "0:3": 1,
+          "0:1": 1,
+          "0:11": 1,
+          "2:1": 3,
+          "3:1": 1,
+          "4:3": 1,
+          "5:1": 2,
+          "5:2": 5,
+          "5:4": 1,
+          "6:1": 3,
+          "6:5": 1,
+          "7:1": 2,
+          "7:4": 2,
+          "7:5": 1,
+          "8:1": 2,
+          "8:3": 2,
+          "8:2": 1,
+          "11:3": 2,
+          "11:6": 1,
+          "11:7": 3,
+          "11:1": 1,
+          "12:1": 7,
+          "13:3": 5,
+          "13:4": 3,
+          "14:2": 6,
+          "14:1": 2,
+          "14:3": 2,
+          "15:1": 4,
+          "15:4": 2,
+          "15:2": 1
+        },
+        "observed_entry_time": {
+          "n": 71,
+          "mean": 14.845070422535212,
+          "median": 12.0
+        },
+        "positive_entry_time": {
+          "n": 63,
+          "mean": 16.73015873015873,
+          "median": 13.0
+        },
+        "occupancy_at_first_observed_entry": {
+          "n": 71,
+          "mean": 19.929577464788732,
+          "median": 3.0
+        }
+      },
+      "initial_winner_rows": {
+        "counts": {
+          "declared": 36,
+          "issued": 36,
+          "unknown_terminal": 0,
+          "unknown_pose_samples": 10,
+          "out_of_bounds_samples": 0,
+          "in_bounds_unmapped_samples": 10,
+          "observed_pose_samples": 36,
+          "winner_arrivals": 36,
+          "initial_unknown": 10,
+          "winner_without_observed_field": 34,
+          "no_entry_with_unknown": 10,
+          "observed_field_entry": 2,
+          "multiple_components_visited": 0,
+          "initial_inside": 2,
+          "unknown_before_observed_entry": 0,
+          "field_at_winner": 2
+        },
+        "first_component_counts": {
+          "6:1": 1,
+          "7:4": 1
+        },
+        "observed_entry_time": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "positive_entry_time": {
+          "n": 0,
+          "mean": null,
+          "median": null
+        },
+        "occupancy_at_first_observed_entry": {
+          "n": 2,
+          "mean": 39.0,
+          "median": 39.0
+        }
+      },
+      "paired": {
+        "first": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 7560,
+            "identified_comparisons": 7426,
+            "unresolved_comparisons": 134,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.017724867724867723,
+            "mean_upper_bound": 0.017724867724867723,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.05,
+                0.05
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 7560,
+            "mean": -0.00013227513227513228,
+            "median": 0.0
+          }
+        },
+        "target_entry": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 7560,
+            "identified_comparisons": 7431,
+            "unresolved_comparisons": 129,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.016931216931216932,
+            "mean_upper_bound": 0.0167989417989418,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.04814814814814815,
+                0.04775132275132275
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 7560,
+            "mean": -0.00013227513227513228,
+            "median": 0.0
+          }
+        },
+        "initial_strata": {
+          "initial_neither": 5238,
+          "initial_atlas_unknown": 2100,
+          "initial_rival": 110,
+          "initial_target": 110,
+          "initial_both": 2
+        },
+        "common_cutoff": {
+          "n": 7560,
+          "mean": 34.99047619047619,
+          "median": 15.0
+        },
+        "unequal_stops": 6986,
+        "identical_xy_prefixes": 7426,
+        "own_order": {
+          "neither": 6219,
+          "rival_first": 664,
+          "target_first": 663,
+          "tie": 14
+        },
+        "competitor_order": {
+          "neither": 6219,
+          "rival_first": 663,
+          "target_first": 664,
+          "tie": 14
+        }
+      },
+      "neither_initially_inside": {
+        "first": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 5238,
+            "identified_comparisons": 5186,
+            "unresolved_comparisons": 52,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.009927453226422299,
+            "mean_upper_bound": 0.009927453226422299,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.028889806025588115,
+                0.028889806025588115
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 5238,
+            "mean": 0.0,
+            "median": 0.0
+          }
+        },
+        "target_entry": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 5238,
+            "identified_comparisons": 5190,
+            "unresolved_comparisons": 48,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.009163802978235968,
+            "mean_upper_bound": 0.009163802978235968,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.028072045786107058,
+                0.02807204578610703
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 5238,
+            "mean": 0.0,
+            "median": 0.0
+          }
+        },
+        "initial_strata": {
+          "initial_neither": 5238
+        },
+        "common_cutoff": {
+          "n": 5238,
+          "mean": 36.046200840015274,
+          "median": 15.0
+        },
+        "unequal_stops": 4832,
+        "identical_xy_prefixes": 5186,
+        "own_order": {
+          "neither": 4382,
+          "rival_first": 424,
+          "target_first": 424,
+          "tie": 8
+        },
+        "competitor_order": {
+          "neither": 4382,
+          "rival_first": 424,
+          "target_first": 424,
+          "tie": 8
+        }
+      },
+      "per_goal": {
+        "0": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 418,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 418,
+              "observed_pose_samples": 1227,
+              "winner_arrivals": 30,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 17,
+              "neither_event_observed": 3,
+              "observed_field_entry": 5,
+              "multiple_components_visited": 0,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 2,
+              "field_at_winner": 1,
+              "field_before_winner": 4
+            },
+            "first_component_counts": {
+              "0:10": 2,
+              "0:3": 1,
+              "0:1": 1,
+              "0:11": 1
+            },
+            "observed_entry_time": {
+              "n": 5,
+              "mean": 12.6,
+              "median": 4.0
+            },
+            "positive_entry_time": {
+              "n": 3,
+              "mean": 21.0,
+              "median": 5.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 5,
+              "mean": 80.4,
+              "median": 82.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 458,
+                "unresolved_comparisons": 4,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.008658008658008658,
+                "mean_upper_bound": 0.008658008658008658,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.025974025974025976,
+                    0.025974025974025976
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 458,
+                "unresolved_comparisons": 4,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.008658008658008658,
+                "mean_upper_bound": 0.008658008658008658,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.025974025974025976,
+                    0.025974025974025976
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 288,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 6,
+              "initial_target": 28
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 15.095238095238095,
+              "median": 6.0
+            },
+            "unequal_stops": 450,
+            "identical_xy_prefixes": 458,
+            "own_order": {
+              "neither": 379,
+              "rival_first": 28,
+              "target_first": 55
+            },
+            "competitor_order": {
+              "neither": 379,
+              "rival_first": 28,
+              "target_first": 55
+            }
+          }
+        },
+        "1": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 822,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 822,
+              "observed_pose_samples": 2946,
+              "winner_arrivals": 25,
+              "initial_unknown": 8,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 27,
+              "neither_event_observed": 8
+            },
+            "first_component_counts": {},
+            "observed_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "positive_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 454,
+                "unresolved_comparisons": 8,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.017316017316017316,
+                "mean_upper_bound": 0.017316017316017316,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.045454545454545456,
+                    0.045454545454545456
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 454,
+                "unresolved_comparisons": 8,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.017316017316017316,
+                "mean_upper_bound": 0.017316017316017316,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.045454545454545456,
+                    0.045454545454545456
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 342,
+              "initial_atlas_unknown": 112,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 44.004329004329,
+              "median": 18.0
+            },
+            "unequal_stops": 416,
+            "identical_xy_prefixes": 454,
+            "own_order": {
+              "neither": 412,
+              "rival_first": 50
+            },
+            "competitor_order": {
+              "neither": 412,
+              "rival_first": 50
+            }
+          }
+        },
+        "2": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 604,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 604,
+              "observed_pose_samples": 2476,
+              "winner_arrivals": 28,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 26,
+              "observed_field_entry": 3,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 3,
+              "field_before_winner": 3,
+              "neither_event_observed": 5
+            },
+            "first_component_counts": {
+              "2:1": 3
+            },
+            "observed_entry_time": {
+              "n": 3,
+              "mean": 17.0,
+              "median": 12.0
+            },
+            "positive_entry_time": {
+              "n": 3,
+              "mean": 17.0,
+              "median": 12.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 3,
+              "mean": 2.0,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 455,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.015151515151515152,
+                "mean_upper_bound": 0.015151515151515152,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04329004329004329,
+                    0.04329004329004329
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 455,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.015151515151515152,
+                "mean_upper_bound": 0.015151515151515152,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04329004329004329,
+                    0.04329004329004329
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 38.374458874458874,
+              "median": 22.0
+            },
+            "unequal_stops": 431,
+            "identical_xy_prefixes": 455,
+            "own_order": {
+              "neither": 381,
+              "rival_first": 57,
+              "target_first": 22,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 381,
+              "rival_first": 57,
+              "target_first": 22,
+              "tie": 2
+            }
+          }
+        },
+        "3": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 578,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 578,
+              "observed_pose_samples": 1882,
+              "winner_arrivals": 28,
+              "initial_unknown": 8,
+              "winner_without_observed_field": 27,
+              "no_entry_with_unknown": 19,
+              "neither_event_observed": 5,
+              "observed_field_entry": 1,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 1,
+              "field_before_winner": 1
+            },
+            "first_component_counts": {
+              "3:1": 1
+            },
+            "observed_entry_time": {
+              "n": 1,
+              "mean": 7.0,
+              "median": 7.0
+            },
+            "positive_entry_time": {
+              "n": 1,
+              "mean": 7.0,
+              "median": 7.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 1,
+              "mean": 1.0,
+              "median": 1.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 456,
+                "unresolved_comparisons": 6,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.012987012987012988,
+                "mean_upper_bound": 0.012987012987012988,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04285714285714286,
+                    0.04285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 456,
+                "unresolved_comparisons": 6,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.012987012987012988,
+                "mean_upper_bound": 0.012987012987012988,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04285714285714286,
+                    0.04285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 343,
+              "initial_atlas_unknown": 112,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 31.774891774891774,
+              "median": 14.0
+            },
+            "unequal_stops": 429,
+            "identical_xy_prefixes": 456,
+            "own_order": {
+              "neither": 419,
+              "rival_first": 32,
+              "target_first": 11
+            },
+            "competitor_order": {
+              "neither": 419,
+              "rival_first": 32,
+              "target_first": 11
+            }
+          }
+        },
+        "4": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 2251,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 2251,
+              "observed_pose_samples": 7545,
+              "winner_arrivals": 4,
+              "initial_unknown": 9,
+              "neither_event_observed": 28,
+              "no_entry_with_unknown": 26,
+              "winner_without_observed_field": 4,
+              "observed_field_entry": 1,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 1,
+              "field_without_winner": 1
+            },
+            "first_component_counts": {
+              "4:3": 1
+            },
+            "observed_entry_time": {
+              "n": 1,
+              "mean": 23.0,
+              "median": 23.0
+            },
+            "positive_entry_time": {
+              "n": 1,
+              "mean": 23.0,
+              "median": 23.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 1,
+              "mean": 2.0,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 431,
+                "unresolved_comparisons": 31,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.0670995670995671,
+                "mean_upper_bound": 0.0670995670995671,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.17532467532467533,
+                    0.17532467532467533
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 435,
+                "unresolved_comparisons": 27,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.05844155844155844,
+                "mean_upper_bound": 0.05844155844155844,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.16666666666666666,
+                    0.16666666666666666
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 68.79004329004329,
+              "median": 21.0
+            },
+            "unequal_stops": 371,
+            "identical_xy_prefixes": 431,
+            "own_order": {
+              "neither": 397,
+              "rival_first": 56,
+              "target_first": 8,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 397,
+              "rival_first": 56,
+              "target_first": 8,
+              "tie": 1
+            }
+          }
+        },
+        "5": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 687,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 687,
+              "observed_pose_samples": 2626,
+              "winner_arrivals": 25,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 19,
+              "no_entry_with_unknown": 23,
+              "neither_event_observed": 6,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 0,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 5,
+              "field_before_winner": 6,
+              "field_without_winner": 2
+            },
+            "first_component_counts": {
+              "5:1": 2,
+              "5:2": 5,
+              "5:4": 1
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 11.875,
+              "median": 10.0
+            },
+            "positive_entry_time": {
+              "n": 6,
+              "mean": 15.833333333333334,
+              "median": 16.5
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 3.875,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 462,
+                "unresolved_comparisons": 0,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": 0.0,
+                "mean_upper_bound": 0.0,
+                "point_estimate_if_fully_identified": 0.0,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    0.0,
+                    0.0
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 462,
+                "unresolved_comparisons": 0,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": 0.0,
+                "mean_upper_bound": 0.0,
+                "point_estimate_if_fully_identified": 0.0,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    0.0,
+                    0.0
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 302,
+              "initial_atlas_unknown": 126,
+              "initial_target": 28,
+              "initial_rival": 6
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 38.435064935064936,
+              "median": 14.0
+            },
+            "unequal_stops": 419,
+            "identical_xy_prefixes": 462,
+            "own_order": {
+              "neither": 343,
+              "rival_first": 39,
+              "target_first": 78,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 343,
+              "rival_first": 39,
+              "target_first": 78,
+              "tie": 2
+            }
+          }
+        },
+        "6": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 571,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 571,
+              "observed_pose_samples": 2282,
+              "winner_arrivals": 27,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 21,
+              "observed_field_entry": 4,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 2,
+              "field_before_winner": 2,
+              "neither_event_observed": 4,
+              "field_without_winner": 2
+            },
+            "first_component_counts": {
+              "6:1": 3,
+              "6:5": 1
+            },
+            "observed_entry_time": {
+              "n": 4,
+              "mean": 6.5,
+              "median": 7.0
+            },
+            "positive_entry_time": {
+              "n": 4,
+              "mean": 6.5,
+              "median": 7.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 4,
+              "mean": 2.25,
+              "median": 2.5
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 456,
+                "unresolved_comparisons": 6,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.012987012987012988,
+                "mean_upper_bound": 0.012987012987012988,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04285714285714286,
+                    0.04285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 456,
+                "unresolved_comparisons": 6,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.012987012987012988,
+                "mean_upper_bound": 0.012987012987012988,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04285714285714286,
+                    0.04285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 37.66017316017316,
+              "median": 16.0
+            },
+            "unequal_stops": 423,
+            "identical_xy_prefixes": 456,
+            "own_order": {
+              "neither": 375,
+              "rival_first": 42,
+              "target_first": 45
+            },
+            "competitor_order": {
+              "neither": 375,
+              "rival_first": 42,
+              "target_first": 45
+            }
+          }
+        },
+        "7": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 841,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 841,
+              "observed_pose_samples": 2510,
+              "winner_arrivals": 28,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 23,
+              "no_entry_with_unknown": 17,
+              "neither_event_observed": 5,
+              "observed_field_entry": 5,
+              "multiple_components_visited": 0,
+              "initial_inside": 1,
+              "unknown_before_observed_entry": 3,
+              "field_before_winner": 5
+            },
+            "first_component_counts": {
+              "7:1": 2,
+              "7:4": 2,
+              "7:5": 1
+            },
+            "observed_entry_time": {
+              "n": 5,
+              "mean": 14.8,
+              "median": 13.0
+            },
+            "positive_entry_time": {
+              "n": 4,
+              "mean": 18.5,
+              "median": 19.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 5,
+              "mean": 45.2,
+              "median": 62.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 455,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.015151515151515152,
+                "mean_upper_bound": 0.015151515151515152,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.04329004329004329,
+                    0.04329004329004329
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 456,
+                "unresolved_comparisons": 6,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.010822510822510822,
+                "mean_upper_bound": 0.010822510822510822,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.030303030303030304,
+                    0.030303030303030304
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 303,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 5,
+              "initial_target": 13,
+              "initial_both": 1
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 33.099567099567096,
+              "median": 15.0
+            },
+            "unequal_stops": 436,
+            "identical_xy_prefixes": 455,
+            "own_order": {
+              "neither": 379,
+              "rival_first": 37,
+              "target_first": 44,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 379,
+              "rival_first": 37,
+              "target_first": 44,
+              "tie": 2
+            }
+          }
+        },
+        "8": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 428,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 428,
+              "observed_pose_samples": 2057,
+              "winner_arrivals": 28,
+              "initial_unknown": 9,
+              "neither_event_observed": 5,
+              "no_entry_with_unknown": 24,
+              "winner_without_observed_field": 23,
+              "observed_field_entry": 5,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 1,
+              "field_before_winner": 5
+            },
+            "first_component_counts": {
+              "8:1": 2,
+              "8:3": 2,
+              "8:2": 1
+            },
+            "observed_entry_time": {
+              "n": 5,
+              "mean": 10.4,
+              "median": 11.0
+            },
+            "positive_entry_time": {
+              "n": 5,
+              "mean": 10.4,
+              "median": 11.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 5,
+              "mean": 9.8,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 449,
+                "unresolved_comparisons": 13,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.02813852813852814,
+                "mean_upper_bound": 0.02813852813852814,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.09285714285714286,
+                    0.09285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 449,
+                "unresolved_comparisons": 13,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.02813852813852814,
+                "mean_upper_bound": 0.02813852813852814,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.09285714285714286,
+                    0.09285714285714286
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 329,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 28.461038961038962,
+              "median": 16.0
+            },
+            "unequal_stops": 440,
+            "identical_xy_prefixes": 449,
+            "own_order": {
+              "neither": 370,
+              "rival_first": 38,
+              "target_first": 52,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 370,
+              "rival_first": 38,
+              "target_first": 52,
+              "tie": 2
+            }
+          }
+        },
+        "9": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 723,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 723,
+              "observed_pose_samples": 1908,
+              "winner_arrivals": 27,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 27,
+              "no_entry_with_unknown": 22,
+              "neither_event_observed": 6
+            },
+            "first_component_counts": {},
+            "observed_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "positive_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 451,
+                "unresolved_comparisons": 11,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.023809523809523808,
+                "mean_upper_bound": 0.023809523809523808,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.07482993197278912,
+                    0.07482993197278912
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 451,
+                "unresolved_comparisons": 11,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.023809523809523808,
+                "mean_upper_bound": 0.023809523809523808,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.07482993197278912,
+                    0.07482993197278912
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 317,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 5
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 21.313852813852815,
+              "median": 9.0
+            },
+            "unequal_stops": 444,
+            "identical_xy_prefixes": 451,
+            "own_order": {
+              "neither": 424,
+              "rival_first": 38
+            },
+            "competitor_order": {
+              "neither": 424,
+              "rival_first": 38
+            }
+          }
+        },
+        "10": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 1223,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 1223,
+              "observed_pose_samples": 4746,
+              "winner_arrivals": 16,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 16,
+              "no_entry_with_unknown": 26,
+              "neither_event_observed": 17
+            },
+            "first_component_counts": {},
+            "observed_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "positive_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 439,
+                "unresolved_comparisons": 23,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.049783549783549784,
+                "mean_upper_bound": 0.049783549783549784,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.15,
+                    0.15
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 439,
+                "unresolved_comparisons": 23,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.049783549783549784,
+                "mean_upper_bound": 0.049783549783549784,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.15,
+                    0.15
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 329,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 52.37012987012987,
+              "median": 18.0
+            },
+            "unequal_stops": 396,
+            "identical_xy_prefixes": 439,
+            "own_order": {
+              "neither": 412,
+              "rival_first": 50
+            },
+            "competitor_order": {
+              "neither": 413,
+              "rival_first": 49
+            }
+          }
+        },
+        "11": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 462,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 462,
+              "observed_pose_samples": 1746,
+              "winner_arrivals": 28,
+              "initial_unknown": 10,
+              "observed_field_entry": 7,
+              "multiple_components_visited": 0,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 2,
+              "field_without_winner": 2,
+              "winner_without_observed_field": 23,
+              "no_entry_with_unknown": 20,
+              "neither_event_observed": 3,
+              "field_before_winner": 4,
+              "field_at_winner": 1
+            },
+            "first_component_counts": {
+              "11:3": 2,
+              "11:6": 1,
+              "11:7": 3,
+              "11:1": 1
+            },
+            "observed_entry_time": {
+              "n": 7,
+              "mean": 5.857142857142857,
+              "median": 4.0
+            },
+            "positive_entry_time": {
+              "n": 5,
+              "mean": 8.2,
+              "median": 5.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 7,
+              "mean": 49.0,
+              "median": 76.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 462,
+                "unresolved_comparisons": 0,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": 0.0,
+                "mean_upper_bound": 0.0,
+                "point_estimate_if_fully_identified": 0.0,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    0.0,
+                    0.0
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 462,
+                "unresolved_comparisons": 0,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": 0.0,
+                "mean_upper_bound": 0.0,
+                "point_estimate_if_fully_identified": 0.0,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    0.0,
+                    0.0
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 290,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 4,
+              "initial_target": 27,
+              "initial_both": 1
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 21.253246753246753,
+              "median": 9.0
+            },
+            "unequal_stops": 443,
+            "identical_xy_prefixes": 462,
+            "own_order": {
+              "target_first": 85,
+              "neither": 348,
+              "rival_first": 28,
+              "tie": 1
+            },
+            "competitor_order": {
+              "target_first": 85,
+              "neither": 348,
+              "rival_first": 28,
+              "tie": 1
+            }
+          }
+        },
+        "12": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 743,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 743,
+              "observed_pose_samples": 2962,
+              "winner_arrivals": 27,
+              "initial_unknown": 10,
+              "neither_event_observed": 9,
+              "no_entry_with_unknown": 22,
+              "winner_without_observed_field": 20,
+              "observed_field_entry": 7,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 6,
+              "field_before_winner": 7
+            },
+            "first_component_counts": {
+              "12:1": 7
+            },
+            "observed_entry_time": {
+              "n": 7,
+              "mean": 20.285714285714285,
+              "median": 26.0
+            },
+            "positive_entry_time": {
+              "n": 7,
+              "mean": 20.285714285714285,
+              "median": 26.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 7,
+              "mean": 1.7142857142857142,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 497,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.013888888888888888,
+                "mean_upper_bound": 0.013888888888888888,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.037698412698412696,
+                    0.037698412698412696
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": -0.001984126984126984,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 497,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.013888888888888888,
+                "mean_upper_bound": 0.011904761904761904,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.037698412698412696,
+                    0.031746031746031744
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": -0.001984126984126984,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 34.54365079365079,
+              "median": 15.0
+            },
+            "unequal_stops": 467,
+            "identical_xy_prefixes": 497,
+            "own_order": {
+              "neither": 407,
+              "rival_first": 46,
+              "target_first": 51
+            },
+            "competitor_order": {
+              "neither": 406,
+              "rival_first": 46,
+              "target_first": 52
+            }
+          }
+        },
+        "13": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 455,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 455,
+              "observed_pose_samples": 2209,
+              "winner_arrivals": 31,
+              "initial_unknown": 10,
+              "neither_event_observed": 4,
+              "no_entry_with_unknown": 22,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 7,
+              "field_at_winner": 2,
+              "field_without_winner": 1,
+              "winner_without_observed_field": 24,
+              "field_before_winner": 5
+            },
+            "first_component_counts": {
+              "13:3": 5,
+              "13:4": 3
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 23.875,
+              "median": 22.5
+            },
+            "positive_entry_time": {
+              "n": 8,
+              "mean": 23.875,
+              "median": 22.5
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 2.25,
+              "median": 1.5
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 497,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.013888888888888888,
+                "mean_upper_bound": 0.013888888888888888,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.037698412698412696,
+                    0.037698412698412696
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 497,
+                "unresolved_comparisons": 7,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.013888888888888888,
+                "mean_upper_bound": 0.013888888888888888,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.037698412698412696,
+                    0.037698412698412696
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 30.311507936507937,
+              "median": 15.0
+            },
+            "unequal_stops": 478,
+            "identical_xy_prefixes": 497,
+            "own_order": {
+              "neither": 404,
+              "rival_first": 42,
+              "target_first": 56,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 404,
+              "rival_first": 42,
+              "target_first": 56,
+              "tie": 2
+            }
+          }
+        },
+        "14": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 686,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 686,
+              "observed_pose_samples": 2465,
+              "winner_arrivals": 29,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 21,
+              "no_entry_with_unknown": 24,
+              "observed_field_entry": 10,
+              "multiple_components_visited": 0,
+              "initial_inside": 1,
+              "unknown_before_observed_entry": 4,
+              "field_before_winner": 7,
+              "field_without_winner": 2,
+              "neither_event_observed": 5,
+              "field_at_winner": 1
+            },
+            "first_component_counts": {
+              "14:2": 6,
+              "14:1": 2,
+              "14:3": 2
+            },
+            "observed_entry_time": {
+              "n": 10,
+              "mean": 10.5,
+              "median": 6.0
+            },
+            "positive_entry_time": {
+              "n": 9,
+              "mean": 11.666666666666666,
+              "median": 7.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 10,
+              "mean": 10.0,
+              "median": 5.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 502,
+                "unresolved_comparisons": 2,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.003968253968253968,
+                "mean_upper_bound": 0.003968253968253968,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.011904761904761904,
+                    0.011904761904761904
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 502,
+                "unresolved_comparisons": 2,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.003968253968253968,
+                "mean_upper_bound": 0.003968253968253968,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.011904761904761904,
+                    0.011904761904761904
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 343,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 7,
+              "initial_target": 14
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 31.40674603174603,
+              "median": 15.0
+            },
+            "unequal_stops": 471,
+            "identical_xy_prefixes": 502,
+            "own_order": {
+              "neither": 366,
+              "rival_first": 29,
+              "target_first": 108,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 366,
+              "rival_first": 29,
+              "target_first": 108,
+              "tie": 1
+            }
+          }
+        },
+        "15": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 1139,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 1139,
+              "observed_pose_samples": 3356,
+              "winner_arrivals": 26,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 20,
+              "no_entry_with_unknown": 23,
+              "observed_field_entry": 7,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 6,
+              "field_before_winner": 6,
+              "field_without_winner": 1,
+              "neither_event_observed": 9
+            },
+            "first_component_counts": {
+              "15:1": 4,
+              "15:4": 2,
+              "15:2": 1
+            },
+            "observed_entry_time": {
+              "n": 7,
+              "mean": 26.285714285714285,
+              "median": 23.0
+            },
+            "positive_entry_time": {
+              "n": 7,
+              "mean": 26.285714285714285,
+              "median": 23.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 7,
+              "mean": 30.857142857142858,
+              "median": 52.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 502,
+                "unresolved_comparisons": 2,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.003968253968253968,
+                "mean_upper_bound": 0.003968253968253968,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.011904761904761904,
+                    0.011904761904761904
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 502,
+                "unresolved_comparisons": 2,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.003968253968253968,
+                "mean_upper_bound": 0.003968253968253968,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.011904761904761904,
+                    0.011904761904761904
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 33.84920634920635,
+              "median": 15.0
+            },
+            "unequal_stops": 472,
+            "identical_xy_prefixes": 502,
+            "own_order": {
+              "neither": 403,
+              "rival_first": 52,
+              "target_first": 48,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 403,
+              "rival_first": 52,
+              "target_first": 48,
+              "tie": 1
+            }
+          }
+        }
+      }
+    },
+    "first_hit": {
+      "all_nontrivial_own": {
+        "counts": {
+          "declared": 540,
+          "issued": 540,
+          "unknown_terminal": 0,
+          "unknown_pose_samples": 9441,
+          "out_of_bounds_samples": 0,
+          "in_bounds_unmapped_samples": 9441,
+          "observed_pose_samples": 39590,
+          "winner_arrivals": 490,
+          "initial_unknown": 150,
+          "winner_without_observed_field": 392,
+          "no_entry_with_unknown": 346,
+          "observed_field_entry": 116,
+          "multiple_components_visited": 12,
+          "initial_inside": 8,
+          "unknown_before_observed_entry": 74,
+          "field_before_winner": 96,
+          "neither_event_observed": 32,
+          "field_without_winner": 18,
+          "field_at_winner": 2
+        },
+        "first_component_counts": {
+          "0:3": 1,
+          "0:6": 1,
+          "0:5": 1,
+          "0:12": 1,
+          "0:11": 1,
+          "0:10": 1,
+          "0:1": 1,
+          "0:2": 1,
+          "1:4": 2,
+          "1:1": 2,
+          "2:1": 3,
+          "2:2": 2,
+          "3:1": 2,
+          "3:2": 2,
+          "4:1": 5,
+          "4:2": 5,
+          "4:3": 2,
+          "5:4": 4,
+          "5:2": 4,
+          "5:1": 2,
+          "6:1": 3,
+          "6:3": 1,
+          "6:2": 2,
+          "6:5": 1,
+          "6:6": 1,
+          "7:1": 3,
+          "7:4": 1,
+          "7:5": 2,
+          "8:1": 9,
+          "10:1": 3,
+          "11:5": 2,
+          "11:4": 1,
+          "11:7": 3,
+          "11:6": 1,
+          "11:1": 1,
+          "12:1": 5,
+          "13:3": 5,
+          "13:1": 3,
+          "13:2": 1,
+          "14:2": 7,
+          "14:1": 8,
+          "14:3": 2,
+          "15:1": 4,
+          "15:2": 2,
+          "15:4": 1,
+          "15:3": 1
+        },
+        "observed_entry_time": {
+          "n": 116,
+          "mean": 47.241379310344826,
+          "median": 21.5
+        },
+        "positive_entry_time": {
+          "n": 108,
+          "mean": 50.74074074074074,
+          "median": 24.5
+        },
+        "occupancy_at_first_observed_entry": {
+          "n": 116,
+          "mean": 23.525862068965516,
+          "median": 5.0
+        }
+      },
+      "initial_winner_rows": {
+        "counts": {
+          "declared": 36,
+          "issued": 36,
+          "unknown_terminal": 0,
+          "unknown_pose_samples": 10,
+          "out_of_bounds_samples": 0,
+          "in_bounds_unmapped_samples": 10,
+          "observed_pose_samples": 36,
+          "winner_arrivals": 36,
+          "initial_unknown": 10,
+          "winner_without_observed_field": 34,
+          "no_entry_with_unknown": 10,
+          "observed_field_entry": 2,
+          "multiple_components_visited": 0,
+          "initial_inside": 2,
+          "unknown_before_observed_entry": 0,
+          "field_at_winner": 2
+        },
+        "first_component_counts": {
+          "6:1": 1,
+          "7:4": 1
+        },
+        "observed_entry_time": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "positive_entry_time": {
+          "n": 0,
+          "mean": null,
+          "median": null
+        },
+        "occupancy_at_first_observed_entry": {
+          "n": 2,
+          "mean": 39.0,
+          "median": 39.0
+        }
+      },
+      "paired": {
+        "first": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 7560,
+            "identified_comparisons": 3542,
+            "unresolved_comparisons": 4018,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.4873015873015873,
+            "mean_upper_bound": 0.5,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.5767195767195767,
+                0.580952380952381
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 7560,
+            "mean": -0.005291005291005291,
+            "median": 0.0
+          }
+        },
+        "target_entry": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 7560,
+            "identified_comparisons": 3714,
+            "unresolved_comparisons": 3846,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.45066137566137565,
+            "mean_upper_bound": 0.45105820105820105,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.5313525132275132,
+                0.5224867724867724
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 7560,
+            "mean": -0.0035714285714285713,
+            "median": 0.0
+          }
+        },
+        "initial_strata": {
+          "initial_neither": 5238,
+          "initial_atlas_unknown": 2100,
+          "initial_rival": 110,
+          "initial_target": 110,
+          "initial_both": 2
+        },
+        "common_cutoff": {
+          "n": 7560,
+          "mean": 31.962169312169312,
+          "median": 18.0
+        },
+        "unequal_stops": 7472,
+        "identical_xy_prefixes": 2482,
+        "own_order": {
+          "neither": 5741,
+          "rival_first": 918,
+          "target_first": 878,
+          "tie": 23
+        },
+        "competitor_order": {
+          "neither": 5741,
+          "target_first": 918,
+          "rival_first": 878,
+          "tie": 23
+        }
+      },
+      "neither_initially_inside": {
+        "first": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 5238,
+            "identified_comparisons": 2790,
+            "unresolved_comparisons": 2448,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.4035891561664757,
+            "mean_upper_bound": 0.4219167621229477,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.4928390795529886,
+                0.5010766037326716
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 5238,
+            "mean": -0.009354715540282551,
+            "median": 0.0
+          }
+        },
+        "target_entry": {
+          "atlas_uncertainty": {
+            "declared_comparisons": 5238,
+            "identified_comparisons": 2813,
+            "unresolved_comparisons": 2425,
+            "missing_comparisons": 0,
+            "censored_comparisons": 0,
+            "mean_lower_bound": -0.39786177930507827,
+            "mean_upper_bound": 0.39461626575028635,
+            "point_estimate_if_fully_identified": null,
+            "source_cluster_bootstrap": {
+              "unit": "source identity; retain all histories/goals within each sampled source",
+              "seed": 123,
+              "replicates": 10000,
+              "declared_source_clusters": 12,
+              "clusters_with_comparisons": 12,
+              "clusters_with_identified_comparisons": 12,
+              "interval_level": 0.95,
+              "identification_endpoint_envelope": [
+                -0.4877631053642757,
+                0.4678167044595616
+              ],
+              "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+              "bootstrap_draws_with_no_comparisons": 0,
+              "bootstrap_draws_with_no_identified_comparisons": 0
+            }
+          },
+          "sampled_observed_difference": {
+            "n": 5238,
+            "mean": -0.00859106529209622,
+            "median": 0.0
+          }
+        },
+        "initial_strata": {
+          "initial_neither": 5238
+        },
+        "common_cutoff": {
+          "n": 5238,
+          "mean": 32.39900725467736,
+          "median": 17.0
+        },
+        "unequal_stops": 5168,
+        "identical_xy_prefixes": 1826,
+        "own_order": {
+          "neither": 4110,
+          "rival_first": 580,
+          "target_first": 531,
+          "tie": 17
+        },
+        "competitor_order": {
+          "neither": 4110,
+          "target_first": 580,
+          "rival_first": 531,
+          "tie": 17
+        }
+      },
+      "per_goal": {
+        "0": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 270,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 270,
+              "observed_pose_samples": 830,
+              "winner_arrivals": 33,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 19,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 1,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 2,
+              "field_before_winner": 8
+            },
+            "first_component_counts": {
+              "0:3": 1,
+              "0:6": 1,
+              "0:5": 1,
+              "0:12": 1,
+              "0:11": 1,
+              "0:10": 1,
+              "0:1": 1,
+              "0:2": 1
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 16.125,
+              "median": 7.5
+            },
+            "positive_entry_time": {
+              "n": 6,
+              "mean": 21.5,
+              "median": 11.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 148.0,
+              "median": 94.5
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 231,
+                "unresolved_comparisons": 231,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4393939393939394,
+                "mean_upper_bound": 0.4935064935064935,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5952380952380952,
+                    0.6091369047619045
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.0367965367965368,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 241,
+                "unresolved_comparisons": 221,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4264069264069264,
+                "mean_upper_bound": 0.3874458874458874,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5873214285714285,
+                    0.45454545454545453
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.04329004329004329,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 288,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 6,
+              "initial_target": 28
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 15.70995670995671,
+              "median": 11.0
+            },
+            "unequal_stops": 462,
+            "identical_xy_prefixes": 140,
+            "own_order": {
+              "rival_first": 45,
+              "neither": 333,
+              "target_first": 84
+            },
+            "competitor_order": {
+              "neither": 320,
+              "target_first": 101,
+              "rival_first": 41
+            }
+          }
+        },
+        "1": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 520,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 520,
+              "observed_pose_samples": 2294,
+              "winner_arrivals": 31,
+              "initial_unknown": 8,
+              "winner_without_observed_field": 27,
+              "no_entry_with_unknown": 23,
+              "neither_event_observed": 2,
+              "observed_field_entry": 4,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 4,
+              "field_before_winner": 4
+            },
+            "first_component_counts": {
+              "1:4": 2,
+              "1:1": 2
+            },
+            "observed_entry_time": {
+              "n": 4,
+              "mean": 47.5,
+              "median": 36.0
+            },
+            "positive_entry_time": {
+              "n": 4,
+              "mean": 47.5,
+              "median": 36.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 4,
+              "mean": 2.75,
+              "median": 3.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 219,
+                "unresolved_comparisons": 243,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.48917748917748916,
+                "mean_upper_bound": 0.49567099567099565,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6023809523809524,
+                    0.6341991341991342
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.004329004329004329,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 235,
+                "unresolved_comparisons": 227,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.43722943722943725,
+                "mean_upper_bound": 0.45021645021645024,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5694444444444444,
+                    0.5694940476190469
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 342,
+              "initial_atlas_unknown": 112,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 34.17965367965368,
+              "median": 15.5
+            },
+            "unequal_stops": 457,
+            "identical_xy_prefixes": 164,
+            "own_order": {
+              "neither": 372,
+              "rival_first": 59,
+              "target_first": 29,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 375,
+              "target_first": 31,
+              "rival_first": 56
+            }
+          }
+        },
+        "2": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 833,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 833,
+              "observed_pose_samples": 3324,
+              "winner_arrivals": 28,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 27,
+              "neither_event_observed": 3,
+              "observed_field_entry": 5,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 2,
+              "field_without_winner": 2,
+              "field_before_winner": 3
+            },
+            "first_component_counts": {
+              "2:1": 3,
+              "2:2": 2
+            },
+            "observed_entry_time": {
+              "n": 5,
+              "mean": 77.8,
+              "median": 22.0
+            },
+            "positive_entry_time": {
+              "n": 5,
+              "mean": 77.8,
+              "median": 22.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 5,
+              "mean": 4.0,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 171,
+                "unresolved_comparisons": 291,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5714285714285714,
+                "mean_upper_bound": 0.5757575757575758,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.7083333333333334,
+                    0.6640277777777778
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.047619047619047616,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 165,
+                "unresolved_comparisons": 297,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5887445887445888,
+                "mean_upper_bound": 0.5541125541125541,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 10,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.7316017316017316,
+                    0.6333333333333333
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.049783549783549784,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 36.91991341991342,
+              "median": 22.0
+            },
+            "unequal_stops": 456,
+            "identical_xy_prefixes": 99,
+            "own_order": {
+              "neither": 370,
+              "rival_first": 59,
+              "target_first": 31,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 337,
+              "rival_first": 70,
+              "target_first": 53,
+              "tie": 2
+            }
+          }
+        },
+        "3": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 567,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 567,
+              "observed_pose_samples": 2555,
+              "winner_arrivals": 31,
+              "initial_unknown": 8,
+              "neither_event_observed": 2,
+              "no_entry_with_unknown": 24,
+              "winner_without_observed_field": 27,
+              "observed_field_entry": 4,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 3,
+              "field_before_winner": 4
+            },
+            "first_component_counts": {
+              "3:1": 2,
+              "3:2": 2
+            },
+            "observed_entry_time": {
+              "n": 4,
+              "mean": 44.0,
+              "median": 12.0
+            },
+            "positive_entry_time": {
+              "n": 4,
+              "mean": 44.0,
+              "median": 12.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 4,
+              "mean": 1.75,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 216,
+                "unresolved_comparisons": 246,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.47186147186147187,
+                "mean_upper_bound": 0.49567099567099565,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6147186147186147,
+                    0.6408730158730159
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.012987012987012988,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 230,
+                "unresolved_comparisons": 232,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.43506493506493504,
+                "mean_upper_bound": 0.47186147186147187,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6060876623376623,
+                    0.6
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.01948051948051948,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 343,
+              "initial_atlas_unknown": 112,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 36.595238095238095,
+              "median": 21.0
+            },
+            "unequal_stops": 459,
+            "identical_xy_prefixes": 162,
+            "own_order": {
+              "neither": 366,
+              "rival_first": 61,
+              "target_first": 35
+            },
+            "competitor_order": {
+              "neither": 377,
+              "rival_first": 55,
+              "target_first": 29,
+              "tie": 1
+            }
+          }
+        },
+        "4": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 1331,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 1331,
+              "observed_pose_samples": 6479,
+              "winner_arrivals": 12,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 8,
+              "no_entry_with_unknown": 18,
+              "observed_field_entry": 12,
+              "multiple_components_visited": 2,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 12,
+              "field_without_winner": 8,
+              "neither_event_observed": 13,
+              "field_before_winner": 4
+            },
+            "first_component_counts": {
+              "4:1": 5,
+              "4:2": 5,
+              "4:3": 2
+            },
+            "observed_entry_time": {
+              "n": 12,
+              "mean": 121.58333333333333,
+              "median": 117.0
+            },
+            "positive_entry_time": {
+              "n": 12,
+              "mean": 121.58333333333333,
+              "median": 117.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 12,
+              "mean": 4.083333333333333,
+              "median": 4.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 128,
+                "unresolved_comparisons": 334,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.6341991341991342,
+                "mean_upper_bound": 0.6623376623376623,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.7238095238095238,
+                    0.7896915584415583
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.006493506493506494,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 138,
+                "unresolved_comparisons": 324,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5974025974025974,
+                "mean_upper_bound": 0.6125541125541125,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6991341991341992,
+                    0.7420634920634921
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.006493506493506494,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 55.62987012987013,
+              "median": 33.0
+            },
+            "unequal_stops": 442,
+            "identical_xy_prefixes": 71,
+            "own_order": {
+              "neither": 350,
+              "target_first": 23,
+              "rival_first": 87,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 348,
+              "rival_first": 87,
+              "target_first": 26,
+              "tie": 1
+            }
+          }
+        },
+        "5": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 426,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 426,
+              "observed_pose_samples": 1586,
+              "winner_arrivals": 33,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 23,
+              "no_entry_with_unknown": 18,
+              "observed_field_entry": 10,
+              "multiple_components_visited": 0,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 6,
+              "field_before_winner": 10
+            },
+            "first_component_counts": {
+              "5:4": 4,
+              "5:2": 4,
+              "5:1": 2
+            },
+            "observed_entry_time": {
+              "n": 10,
+              "mean": 46.8,
+              "median": 17.0
+            },
+            "positive_entry_time": {
+              "n": 8,
+              "mean": 58.5,
+              "median": 22.5
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 10,
+              "mean": 5.5,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 245,
+                "unresolved_comparisons": 217,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4393939393939394,
+                "mean_upper_bound": 0.4458874458874459,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5844215969215969,
+                    0.5779383116883114
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.0021645021645021645,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 254,
+                "unresolved_comparisons": 208,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.3852813852813853,
+                "mean_upper_bound": 0.4025974025974026,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5376984126984127,
+                    0.5277867965367964
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.004329004329004329,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 302,
+              "initial_atlas_unknown": 126,
+              "initial_target": 28,
+              "initial_rival": 6
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 26.71212121212121,
+              "median": 17.0
+            },
+            "unequal_stops": 461,
+            "identical_xy_prefixes": 181,
+            "own_order": {
+              "neither": 336,
+              "rival_first": 40,
+              "target_first": 83,
+              "tie": 3
+            },
+            "competitor_order": {
+              "neither": 336,
+              "rival_first": 40,
+              "target_first": 84,
+              "tie": 2
+            }
+          }
+        },
+        "6": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 567,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 567,
+              "observed_pose_samples": 2429,
+              "winner_arrivals": 29,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 24,
+              "no_entry_with_unknown": 19,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 3,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 5,
+              "field_without_winner": 3,
+              "field_before_winner": 5,
+              "neither_event_observed": 1
+            },
+            "first_component_counts": {
+              "6:1": 3,
+              "6:3": 1,
+              "6:2": 2,
+              "6:5": 1,
+              "6:6": 1
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 75.125,
+              "median": 29.0
+            },
+            "positive_entry_time": {
+              "n": 8,
+              "mean": 75.125,
+              "median": 29.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 13.0,
+              "median": 3.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 266,
+                "unresolved_comparisons": 196,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.38095238095238093,
+                "mean_upper_bound": 0.39826839826839827,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.4935200216450216,
+                    0.5064935064935064
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.0,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 279,
+                "unresolved_comparisons": 183,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.34415584415584416,
+                "mean_upper_bound": 0.354978354978355,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.430952380952381,
+                    0.44155844155844154
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.008658008658008658,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 328,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 31.71861471861472,
+              "median": 17.5
+            },
+            "unequal_stops": 456,
+            "identical_xy_prefixes": 194,
+            "own_order": {
+              "neither": 355,
+              "rival_first": 52,
+              "target_first": 53,
+              "tie": 2
+            },
+            "competitor_order": {
+              "neither": 356,
+              "rival_first": 52,
+              "target_first": 53,
+              "tie": 1
+            }
+          }
+        },
+        "7": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 349,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 349,
+              "observed_pose_samples": 1789,
+              "winner_arrivals": 33,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 27,
+              "no_entry_with_unknown": 20,
+              "observed_field_entry": 6,
+              "multiple_components_visited": 1,
+              "initial_inside": 1,
+              "unknown_before_observed_entry": 4,
+              "field_before_winner": 6
+            },
+            "first_component_counts": {
+              "7:1": 3,
+              "7:4": 1,
+              "7:5": 2
+            },
+            "observed_entry_time": {
+              "n": 6,
+              "mean": 47.833333333333336,
+              "median": 46.0
+            },
+            "positive_entry_time": {
+              "n": 5,
+              "mean": 57.4,
+              "median": 49.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 6,
+              "mean": 35.833333333333336,
+              "median": 34.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 234,
+                "unresolved_comparisons": 228,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4805194805194805,
+                "mean_upper_bound": 0.4523809523809524,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5928571428571429,
+                    0.5822510822510822
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.015151515151515152,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 241,
+                "unresolved_comparisons": 221,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.44805194805194803,
+                "mean_upper_bound": 0.3961038961038961,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5541125541125541,
+                    0.5238095238095238
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.015151515151515152,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 303,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 5,
+              "initial_target": 13,
+              "initial_both": 1
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 29.103896103896105,
+              "median": 15.0
+            },
+            "unequal_stops": 460,
+            "identical_xy_prefixes": 181,
+            "own_order": {
+              "neither": 359,
+              "rival_first": 60,
+              "target_first": 42,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 359,
+              "target_first": 49,
+              "rival_first": 51,
+              "tie": 3
+            }
+          }
+        },
+        "8": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 426,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 426,
+              "observed_pose_samples": 2233,
+              "winner_arrivals": 32,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 24,
+              "no_entry_with_unknown": 20,
+              "observed_field_entry": 9,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 7,
+              "field_without_winner": 1,
+              "field_before_winner": 8
+            },
+            "first_component_counts": {
+              "8:1": 9
+            },
+            "observed_entry_time": {
+              "n": 9,
+              "mean": 26.11111111111111,
+              "median": 16.0
+            },
+            "positive_entry_time": {
+              "n": 9,
+              "mean": 26.11111111111111,
+              "median": 16.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 9,
+              "mean": 11.0,
+              "median": 3.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 225,
+                "unresolved_comparisons": 237,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.48268398268398266,
+                "mean_upper_bound": 0.45670995670995673,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5785912698412699,
+                    0.5615079365079365
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.03896103896103896,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 261,
+                "unresolved_comparisons": 201,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.3939393939393939,
+                "mean_upper_bound": 0.3398268398268398,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5218253968253969,
+                    0.4603174603174603
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.045454545454545456,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 329,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 34.400432900432904,
+              "median": 21.0
+            },
+            "unequal_stops": 460,
+            "identical_xy_prefixes": 176,
+            "own_order": {
+              "rival_first": 54,
+              "neither": 330,
+              "target_first": 74,
+              "tie": 4
+            },
+            "competitor_order": {
+              "neither": 312,
+              "target_first": 92,
+              "rival_first": 54,
+              "tie": 4
+            }
+          }
+        },
+        "9": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 459,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 459,
+              "observed_pose_samples": 1421,
+              "winner_arrivals": 32,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 32,
+              "no_entry_with_unknown": 28,
+              "neither_event_observed": 1
+            },
+            "first_component_counts": {},
+            "observed_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "positive_entry_time": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 0,
+              "mean": null,
+              "median": null
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 207,
+                "unresolved_comparisons": 255,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5194805194805194,
+                "mean_upper_bound": 0.5411255411255411,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6047718253968254,
+                    0.623015873015873
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.015151515151515152,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 197,
+                "unresolved_comparisons": 265,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5432900432900433,
+                "mean_upper_bound": 0.5454545454545454,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.628968253968254,
+                    0.6255411255411255
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": -0.017316017316017316,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 317,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 5
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 24.00865800865801,
+              "median": 15.0
+            },
+            "unequal_stops": 455,
+            "identical_xy_prefixes": 173,
+            "own_order": {
+              "neither": 404,
+              "rival_first": 58
+            },
+            "competitor_order": {
+              "neither": 405,
+              "rival_first": 50,
+              "target_first": 7
+            }
+          }
+        },
+        "10": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 780,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 780,
+              "observed_pose_samples": 2918,
+              "winner_arrivals": 30,
+              "initial_unknown": 9,
+              "winner_without_observed_field": 27,
+              "no_entry_with_unknown": 25,
+              "neither_event_observed": 3,
+              "observed_field_entry": 3,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 2,
+              "field_before_winner": 3
+            },
+            "first_component_counts": {
+              "10:1": 3
+            },
+            "observed_entry_time": {
+              "n": 3,
+              "mean": 93.0,
+              "median": 91.0
+            },
+            "positive_entry_time": {
+              "n": 3,
+              "mean": 93.0,
+              "median": 91.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 3,
+              "mean": 1.0,
+              "median": 1.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 211,
+                "unresolved_comparisons": 251,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5043290043290043,
+                "mean_upper_bound": 0.5173160173160173,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6471861471861472,
+                    0.6471969696969696
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.015151515151515152,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 202,
+                "unresolved_comparisons": 260,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.5086580086580087,
+                "mean_upper_bound": 0.5367965367965368,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6587301587301587,
+                    0.6626984126984127
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.015151515151515152,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 329,
+              "initial_atlas_unknown": 126,
+              "initial_rival": 7
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 35.794372294372295,
+              "median": 21.0
+            },
+            "unequal_stops": 458,
+            "identical_xy_prefixes": 142,
+            "own_order": {
+              "neither": 383,
+              "rival_first": 65,
+              "target_first": 14
+            },
+            "competitor_order": {
+              "neither": 392,
+              "rival_first": 61,
+              "tie": 2,
+              "target_first": 7
+            }
+          }
+        },
+        "11": {
+          "own": {
+            "counts": {
+              "declared": 33,
+              "issued": 33,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 217,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 217,
+              "observed_pose_samples": 879,
+              "winner_arrivals": 33,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 20,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 1,
+              "initial_inside": 2,
+              "unknown_before_observed_entry": 3,
+              "field_before_winner": 8
+            },
+            "first_component_counts": {
+              "11:5": 2,
+              "11:4": 1,
+              "11:7": 3,
+              "11:6": 1,
+              "11:1": 1
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 12.875,
+              "median": 5.0
+            },
+            "positive_entry_time": {
+              "n": 6,
+              "mean": 17.166666666666668,
+              "median": 12.5
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 32.875,
+              "median": 7.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 218,
+                "unresolved_comparisons": 244,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.49783549783549785,
+                "mean_upper_bound": 0.525974025974026,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6404816017316016,
+                    0.6666666666666666
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.021645021645021644,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 462,
+                "identified_comparisons": 237,
+                "unresolved_comparisons": 225,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.44155844155844154,
+                "mean_upper_bound": 0.474025974025974,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 11,
+                  "clusters_with_identified_comparisons": 11,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5952380952380952,
+                    0.611904761904762
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 462,
+                "mean": 0.025974025974025976,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 290,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 4,
+              "initial_target": 27,
+              "initial_both": 1
+            },
+            "common_cutoff": {
+              "n": 462,
+              "mean": 17.638528138528137,
+              "median": 9.0
+            },
+            "unequal_stops": 459,
+            "identical_xy_prefixes": 141,
+            "own_order": {
+              "neither": 341,
+              "rival_first": 32,
+              "target_first": 88,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 352,
+              "rival_first": 31,
+              "target_first": 78,
+              "tie": 1
+            }
+          }
+        },
+        "12": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 487,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 487,
+              "observed_pose_samples": 2478,
+              "winner_arrivals": 34,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 29,
+              "no_entry_with_unknown": 24,
+              "observed_field_entry": 5,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 4,
+              "field_at_winner": 1,
+              "neither_event_observed": 2,
+              "field_before_winner": 4
+            },
+            "first_component_counts": {
+              "12:1": 5
+            },
+            "observed_entry_time": {
+              "n": 5,
+              "mean": 33.0,
+              "median": 28.0
+            },
+            "positive_entry_time": {
+              "n": 5,
+              "mean": 33.0,
+              "median": 28.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 5,
+              "mean": 1.8,
+              "median": 2.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 248,
+                "unresolved_comparisons": 256,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.49404761904761907,
+                "mean_upper_bound": 0.44841269841269843,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6011904761904762,
+                    0.5595238095238095
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.021825396825396824,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 237,
+                "unresolved_comparisons": 267,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.47023809523809523,
+                "mean_upper_bound": 0.4583333333333333,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5873015873015873,
+                    0.5674603174603174
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.021825396825396824,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 33.11309523809524,
+              "median": 19.0
+            },
+            "unequal_stops": 498,
+            "identical_xy_prefixes": 187,
+            "own_order": {
+              "neither": 396,
+              "target_first": 35,
+              "rival_first": 73
+            },
+            "competitor_order": {
+              "neither": 407,
+              "target_first": 24,
+              "rival_first": 73
+            }
+          }
+        },
+        "13": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 480,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 480,
+              "observed_pose_samples": 2243,
+              "winner_arrivals": 34,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 25,
+              "no_entry_with_unknown": 21,
+              "observed_field_entry": 9,
+              "multiple_components_visited": 1,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 4,
+              "field_before_winner": 9,
+              "neither_event_observed": 2
+            },
+            "first_component_counts": {
+              "13:3": 5,
+              "13:1": 3,
+              "13:2": 1
+            },
+            "observed_entry_time": {
+              "n": 9,
+              "mean": 14.555555555555555,
+              "median": 8.0
+            },
+            "positive_entry_time": {
+              "n": 9,
+              "mean": 14.555555555555555,
+              "median": 8.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 9,
+              "mean": 37.22222222222222,
+              "median": 16.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 259,
+                "unresolved_comparisons": 245,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4226190476190476,
+                "mean_upper_bound": 0.4603174603174603,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.6032242063492063,
+                    0.6011904761904762
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": -0.023809523809523808,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 287,
+                "unresolved_comparisons": 217,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.36706349206349204,
+                "mean_upper_bound": 0.34523809523809523,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5158730158730159,
+                    0.4444444444444444
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": -0.027777777777777776,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 28.398809523809526,
+              "median": 19.0
+            },
+            "unequal_stops": 500,
+            "identical_xy_prefixes": 169,
+            "own_order": {
+              "neither": 365,
+              "target_first": 87,
+              "tie": 2,
+              "rival_first": 50
+            },
+            "competitor_order": {
+              "neither": 356,
+              "target_first": 99,
+              "rival_first": 47,
+              "tie": 2
+            }
+          }
+        },
+        "14": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 1144,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 1144,
+              "observed_pose_samples": 3983,
+              "winner_arrivals": 31,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 18,
+              "no_entry_with_unknown": 17,
+              "observed_field_entry": 17,
+              "multiple_components_visited": 3,
+              "initial_inside": 1,
+              "unknown_before_observed_entry": 10,
+              "field_before_winner": 13,
+              "field_without_winner": 4,
+              "neither_event_observed": 1
+            },
+            "first_component_counts": {
+              "14:2": 7,
+              "14:1": 8,
+              "14:3": 2
+            },
+            "observed_entry_time": {
+              "n": 17,
+              "mean": 34.11764705882353,
+              "median": 35.0
+            },
+            "positive_entry_time": {
+              "n": 16,
+              "mean": 36.25,
+              "median": 35.0
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 17,
+              "mean": 16.88235294117647,
+              "median": 5.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 236,
+                "unresolved_comparisons": 268,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4781746031746032,
+                "mean_upper_bound": 0.5138888888888888,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5813492063492064,
+                    0.5972222222222222
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.027777777777777776,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 251,
+                "unresolved_comparisons": 253,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.40476190476190477,
+                "mean_upper_bound": 0.4503968253968254,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.49206349206349204,
+                    0.5317956349206342
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.02976190476190476,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 343,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 7,
+              "initial_target": 14
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 41.79563492063492,
+              "median": 23.0
+            },
+            "unequal_stops": 492,
+            "identical_xy_prefixes": 132,
+            "own_order": {
+              "neither": 308,
+              "rival_first": 62,
+              "target_first": 133,
+              "tie": 1
+            },
+            "competitor_order": {
+              "neither": 335,
+              "target_first": 119,
+              "rival_first": 49,
+              "tie": 1
+            }
+          }
+        },
+        "15": {
+          "own": {
+            "counts": {
+              "declared": 36,
+              "issued": 36,
+              "unknown_terminal": 0,
+              "unknown_pose_samples": 585,
+              "out_of_bounds_samples": 0,
+              "in_bounds_unmapped_samples": 585,
+              "observed_pose_samples": 2149,
+              "winner_arrivals": 34,
+              "initial_unknown": 10,
+              "winner_without_observed_field": 26,
+              "no_entry_with_unknown": 23,
+              "observed_field_entry": 8,
+              "multiple_components_visited": 0,
+              "initial_inside": 0,
+              "unknown_before_observed_entry": 6,
+              "field_before_winner": 7,
+              "neither_event_observed": 2,
+              "field_at_winner": 1
+            },
+            "first_component_counts": {
+              "15:1": 4,
+              "15:2": 2,
+              "15:4": 1,
+              "15:3": 1
+            },
+            "observed_entry_time": {
+              "n": 8,
+              "mean": 36.0,
+              "median": 18.5
+            },
+            "positive_entry_time": {
+              "n": 8,
+              "mean": 36.0,
+              "median": 18.5
+            },
+            "occupancy_at_first_observed_entry": {
+              "n": 8,
+              "mean": 11.0,
+              "median": 6.0
+            }
+          },
+          "paired": {
+            "first": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 228,
+                "unresolved_comparisons": 276,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.49603174603174605,
+                "mean_upper_bound": 0.5218253968253969,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5813492063492064,
+                    0.5972222222222222
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.001984126984126984,
+                "median": 0.0
+              }
+            },
+            "target_entry": {
+              "atlas_uncertainty": {
+                "declared_comparisons": 504,
+                "identified_comparisons": 259,
+                "unresolved_comparisons": 245,
+                "missing_comparisons": 0,
+                "censored_comparisons": 0,
+                "mean_lower_bound": -0.4305555555555556,
+                "mean_upper_bound": 0.44642857142857145,
+                "point_estimate_if_fully_identified": null,
+                "source_cluster_bootstrap": {
+                  "unit": "source identity; retain all histories/goals within each sampled source",
+                  "seed": 123,
+                  "replicates": 10000,
+                  "declared_source_clusters": 12,
+                  "clusters_with_comparisons": 12,
+                  "clusters_with_identified_comparisons": 12,
+                  "interval_level": 0.95,
+                  "identification_endpoint_envelope": [
+                    -0.5515873015873016,
+                    0.5496031746031746
+                  ],
+                  "interpretation": "Descriptive source-cluster intervals conditional on one frozen donor, one fit, and this start protocol; no replicated training evidence. Every declared comparison stays in the bounds; per-goal intervals are unadjusted descriptive intervals.",
+                  "bootstrap_draws_with_no_comparisons": 0,
+                  "bootstrap_draws_with_no_identified_comparisons": 0
+                }
+              },
+              "sampled_observed_difference": {
+                "n": 504,
+                "mean": 0.005952380952380952,
+                "median": 0.0
+              }
+            },
+            "initial_strata": {
+              "initial_neither": 356,
+              "initial_atlas_unknown": 140,
+              "initial_rival": 8
+            },
+            "common_cutoff": {
+              "n": 504,
+              "mean": 29.248015873015873,
+              "median": 17.0
+            },
+            "unequal_stops": 497,
+            "identical_xy_prefixes": 170,
+            "own_order": {
+              "neither": 373,
+              "rival_first": 61,
+              "target_first": 67,
+              "tie": 3
+            },
+            "competitor_order": {
+              "neither": 374,
+              "rival_first": 61,
+              "target_first": 66,
+              "tie": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "output_sha256": {
+    "path_goal_entries.csv.gz": "b625afc10247bb7828048fe44598e725bf99f00927d7505c0ecc2ff441b9020d",
+    "matched_prefix_pairs.csv.gz": "114c7c02dcd52e96cf08a2de89485e9641837c4b79147999c9b289e1c90b678d"
+  }
+}

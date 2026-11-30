@@ -1,0 +1,2295 @@
+{
+  "schema": "intrmotiv/source-conditioned-option-selection/v1",
+  "phase": "partial",
+  "design_sha256": "803d795336a27500bf6290cf69d3f0b123d5acc83c4bd66b60225d149af570a7",
+  "source_sha256": {
+    "source_conditioned_option.py": "f3fa860fcdcac235c823da57dcf8948db7ad7c663ca7bcbdda68f75321e5b851",
+    "option_repertoire.py": "fd0777ce780f3796673941d417ce8c2d1f2b00532ab05594b0f79db06c173737",
+    "option_dispatch.py": "b516fe594c93a2640b578cc4b88bc698f1f63eeedeed8b71fce83c8036d9ca2d"
+  },
+  "events_sha256": "5981a17e96e6d541973b6e3f79610a70f1b36b3f4ed3ecd6389bdb5e3946efb6",
+  "included_sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "control": {
+    "folds": [
+      {
+        "held_out_fold": 41000,
+        "test_histories": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "0": 2,
+          "1": 2,
+          "3": 2,
+          "4": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "11": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "0": [
+            0,
+            3,
+            4,
+            4,
+            13,
+            3,
+            9,
+            3,
+            14,
+            2,
+            3,
+            13,
+            8,
+            4,
+            14,
+            4
+          ],
+          "1": [
+            2,
+            1,
+            2,
+            5,
+            2,
+            5,
+            4,
+            3,
+            12,
+            9,
+            14,
+            13,
+            6,
+            13,
+            10,
+            15
+          ],
+          "3": [
+            2,
+            1,
+            12,
+            3,
+            2,
+            5,
+            6,
+            0,
+            2,
+            2,
+            9,
+            8,
+            0,
+            13,
+            7,
+            2
+          ],
+          "4": [
+            0,
+            10,
+            3,
+            3,
+            4,
+            3,
+            14,
+            1,
+            2,
+            14,
+            14,
+            11,
+            14,
+            14,
+            14,
+            14
+          ],
+          "6": [
+            2,
+            1,
+            9,
+            3,
+            6,
+            9,
+            6,
+            0,
+            2,
+            4,
+            9,
+            2,
+            13,
+            2,
+            8,
+            15
+          ],
+          "7": [
+            4,
+            4,
+            2,
+            3,
+            12,
+            1,
+            14,
+            7,
+            14,
+            15,
+            8,
+            0,
+            2,
+            13,
+            15,
+            12
+          ],
+          "8": [
+            3,
+            1,
+            10,
+            3,
+            6,
+            4,
+            1,
+            7,
+            8,
+            9,
+            14,
+            3,
+            2,
+            4,
+            10,
+            2
+          ],
+          "9": [
+            0,
+            12,
+            0,
+            2,
+            4,
+            5,
+            6,
+            4,
+            8,
+            9,
+            10,
+            2,
+            12,
+            13,
+            4,
+            15
+          ],
+          "11": [
+            8,
+            1,
+            12,
+            3,
+            13,
+            5,
+            9,
+            3,
+            8,
+            2,
+            12,
+            11,
+            2,
+            2,
+            14,
+            15
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41001,
+        "test_histories": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "0": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "6": 2,
+          "7": 2,
+          "9": 2,
+          "11": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "0": [
+            0,
+            3,
+            6,
+            12,
+            11,
+            3,
+            7,
+            3,
+            6,
+            4,
+            7,
+            1,
+            8,
+            9,
+            14,
+            3
+          ],
+          "2": [
+            0,
+            9,
+            2,
+            3,
+            11,
+            9,
+            6,
+            3,
+            8,
+            4,
+            3,
+            3,
+            4,
+            13,
+            12,
+            1
+          ],
+          "3": [
+            2,
+            14,
+            7,
+            3,
+            14,
+            2,
+            6,
+            6,
+            8,
+            9,
+            2,
+            2,
+            5,
+            13,
+            7,
+            15
+          ],
+          "4": [
+            2,
+            10,
+            3,
+            3,
+            4,
+            3,
+            11,
+            1,
+            11,
+            14,
+            10,
+            2,
+            14,
+            1,
+            14,
+            11
+          ],
+          "6": [
+            0,
+            1,
+            9,
+            3,
+            4,
+            9,
+            6,
+            7,
+            9,
+            9,
+            9,
+            11,
+            5,
+            14,
+            2,
+            15
+          ],
+          "7": [
+            4,
+            10,
+            2,
+            3,
+            12,
+            5,
+            10,
+            7,
+            1,
+            9,
+            10,
+            13,
+            2,
+            10,
+            15,
+            2
+          ],
+          "9": [
+            0,
+            8,
+            11,
+            2,
+            3,
+            2,
+            2,
+            4,
+            3,
+            9,
+            10,
+            1,
+            14,
+            2,
+            4,
+            8
+          ],
+          "11": [
+            8,
+            1,
+            4,
+            3,
+            6,
+            5,
+            7,
+            3,
+            8,
+            9,
+            8,
+            11,
+            8,
+            7,
+            14,
+            0
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41002,
+        "test_histories": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "0": 2,
+          "2": 2,
+          "4": 2,
+          "5": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "0": [
+            0,
+            1,
+            6,
+            4,
+            13,
+            5,
+            6,
+            2,
+            8,
+            2,
+            10,
+            13,
+            12,
+            9,
+            14,
+            13
+          ],
+          "2": [
+            4,
+            5,
+            2,
+            3,
+            11,
+            1,
+            6,
+            4,
+            6,
+            0,
+            3,
+            3,
+            8,
+            13,
+            0,
+            4
+          ],
+          "4": [
+            2,
+            10,
+            3,
+            14,
+            4,
+            1,
+            14,
+            7,
+            2,
+            9,
+            2,
+            5,
+            12,
+            1,
+            2,
+            13
+          ],
+          "5": [
+            4,
+            8,
+            3,
+            8,
+            5,
+            5,
+            2,
+            4,
+            3,
+            7,
+            4,
+            4,
+            1,
+            13,
+            12,
+            10
+          ],
+          "7": [
+            4,
+            1,
+            2,
+            3,
+            12,
+            5,
+            6,
+            7,
+            8,
+            15,
+            2,
+            0,
+            2,
+            13,
+            15,
+            2
+          ],
+          "8": [
+            15,
+            5,
+            7,
+            1,
+            15,
+            10,
+            6,
+            5,
+            8,
+            4,
+            2,
+            4,
+            15,
+            3,
+            7,
+            4
+          ],
+          "9": [
+            0,
+            8,
+            14,
+            8,
+            4,
+            8,
+            6,
+            7,
+            8,
+            9,
+            10,
+            1,
+            14,
+            13,
+            14,
+            4
+          ],
+          "10": [
+            6,
+            13,
+            4,
+            7,
+            13,
+            5,
+            3,
+            6,
+            4,
+            9,
+            10,
+            11,
+            8,
+            2,
+            1,
+            15
+          ],
+          "11": [
+            1,
+            1,
+            6,
+            2,
+            0,
+            5,
+            9,
+            3,
+            8,
+            4,
+            10,
+            11,
+            6,
+            7,
+            15,
+            7
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41003,
+        "test_histories": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "1": 2,
+          "3": 2,
+          "5": 2,
+          "6": 2,
+          "8": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "1": [
+            13,
+            1,
+            2,
+            5,
+            13,
+            5,
+            10,
+            10,
+            8,
+            4,
+            14,
+            0,
+            14,
+            4,
+            6,
+            15
+          ],
+          "3": [
+            2,
+            14,
+            13,
+            3,
+            2,
+            2,
+            12,
+            6,
+            8,
+            7,
+            8,
+            13,
+            5,
+            13,
+            7,
+            8
+          ],
+          "5": [
+            13,
+            12,
+            10,
+            14,
+            7,
+            5,
+            7,
+            4,
+            3,
+            1,
+            11,
+            13,
+            4,
+            2,
+            2,
+            11
+          ],
+          "6": [
+            2,
+            1,
+            9,
+            3,
+            4,
+            9,
+            6,
+            0,
+            2,
+            2,
+            10,
+            2,
+            0,
+            13,
+            14,
+            2
+          ],
+          "8": [
+            3,
+            4,
+            3,
+            5,
+            4,
+            0,
+            1,
+            10,
+            8,
+            9,
+            14,
+            4,
+            10,
+            3,
+            4,
+            3
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41004,
+        "test_histories": [
+          [
+            5,
+            2
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "5": 2,
+          "10": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "5": [
+            4,
+            7,
+            10,
+            7,
+            7,
+            5,
+            0,
+            10,
+            0,
+            9,
+            10,
+            4,
+            4,
+            10,
+            14,
+            11
+          ],
+          "10": [
+            8,
+            12,
+            1,
+            1,
+            4,
+            0,
+            1,
+            13,
+            4,
+            6,
+            10,
+            0,
+            6,
+            3,
+            3,
+            15
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41005,
+        "test_histories": [
+          [
+            1,
+            2
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "1": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "1": [
+            12,
+            1,
+            2,
+            7,
+            13,
+            5,
+            3,
+            6,
+            3,
+            4,
+            10,
+            0,
+            0,
+            12,
+            10,
+            15
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41007,
+        "test_histories": [
+          [
+            10,
+            2
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "10": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "10": [
+            1,
+            13,
+            8,
+            2,
+            10,
+            0,
+            4,
+            2,
+            4,
+            4,
+            10,
+            2,
+            8,
+            3,
+            14,
+            4
+          ]
+        }
+      },
+      {
+        "held_out_fold": 41008,
+        "test_histories": [
+          [
+            2,
+            2
+          ]
+        ],
+        "training_starts_per_test_source": {
+          "2": 2
+        },
+        "goal_only_options": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "source_conditioned_options": {
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            5,
+            6,
+            5,
+            6,
+            4,
+            3,
+            11,
+            12,
+            13,
+            4,
+            15
+          ]
+        }
+      }
+    ],
+    "direct": {
+      "declared_noninitial": 540,
+      "confirmed": 490,
+      "counts": {
+        "initial_request_stop": 36,
+        "hit": 490,
+        "absent_by_deadline": 50
+      },
+      "arrival_lower": 0.9074074074074074,
+      "arrival_upper": 0.9074074074074074,
+      "FIRST_pairs": 7560,
+      "FIRST_lower": -0.02486772486772487,
+      "FIRST_upper": -0.02486772486772487,
+      "per_goal": [
+        {
+          "goal": 0,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "initial_request_stop": 3,
+            "hit": 33
+          },
+          "median_confirmed_decisions": 12.0,
+          "restricted_mean_time_lower": 24.151515151515152,
+          "restricted_mean_time_upper": 24.151515151515152,
+          "first_winner_field_counts": {
+            "unmapped_bin": 13,
+            "outside_half_peak": 16,
+            "5": 1,
+            "12": 1,
+            "2": 2
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -4,
+          "FIRST_sum_upper": -4,
+          "FIRST_lower": -0.008658008658008658,
+          "FIRST_upper": -0.008658008658008658
+        },
+        {
+          "goal": 1,
+          "declared_noninitial": 33,
+          "confirmed": 31,
+          "arrival_lower": 0.9393939393939394,
+          "arrival_upper": 0.9393939393939394,
+          "counts": {
+            "hit": 31,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 41.0,
+          "restricted_mean_time_lower": 68.51515151515152,
+          "restricted_mean_time_upper": 68.51515151515152,
+          "first_winner_field_counts": {
+            "unmapped_bin": 9,
+            "outside_half_peak": 22
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -3,
+          "FIRST_sum_upper": -3,
+          "FIRST_lower": -0.006493506493506494,
+          "FIRST_upper": -0.006493506493506494
+        },
+        {
+          "goal": 2,
+          "declared_noninitial": 33,
+          "confirmed": 28,
+          "arrival_lower": 0.8484848484848485,
+          "arrival_upper": 0.8484848484848485,
+          "counts": {
+            "hit": 28,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 5
+          },
+          "median_confirmed_decisions": 51.5,
+          "restricted_mean_time_lower": 99.72727272727273,
+          "restricted_mean_time_upper": 99.72727272727273,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -28,
+          "FIRST_sum_upper": -28,
+          "FIRST_lower": -0.06060606060606061,
+          "FIRST_upper": -0.06060606060606061
+        },
+        {
+          "goal": 3,
+          "declared_noninitial": 33,
+          "confirmed": 31,
+          "arrival_lower": 0.9393939393939394,
+          "arrival_upper": 0.9393939393939394,
+          "counts": {
+            "absent_by_deadline": 2,
+            "hit": 31,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 42.0,
+          "restricted_mean_time_lower": 76.42424242424242,
+          "restricted_mean_time_upper": 76.42424242424242,
+          "first_winner_field_counts": {
+            "unmapped_bin": 12,
+            "outside_half_peak": 19
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -23,
+          "FIRST_sum_upper": -23,
+          "FIRST_lower": -0.049783549783549784,
+          "FIRST_upper": -0.049783549783549784
+        },
+        {
+          "goal": 4,
+          "declared_noninitial": 33,
+          "confirmed": 12,
+          "arrival_lower": 0.36363636363636365,
+          "arrival_upper": 0.36363636363636365,
+          "counts": {
+            "hit": 12,
+            "absent_by_deadline": 21,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 71.0,
+          "restricted_mean_time_lower": 195.33333333333334,
+          "restricted_mean_time_upper": 195.33333333333334,
+          "first_winner_field_counts": {
+            "outside_half_peak": 11,
+            "unmapped_bin": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -27,
+          "FIRST_sum_upper": -27,
+          "FIRST_lower": -0.05844155844155844,
+          "FIRST_upper": -0.05844155844155844
+        },
+        {
+          "goal": 5,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 34.0,
+          "restricted_mean_time_lower": 47.06060606060606,
+          "restricted_mean_time_upper": 47.06060606060606,
+          "first_winner_field_counts": {
+            "outside_half_peak": 22,
+            "unmapped_bin": 10,
+            "4": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -1,
+          "FIRST_sum_upper": -1,
+          "FIRST_lower": -0.0021645021645021645,
+          "FIRST_upper": -0.0021645021645021645
+        },
+        {
+          "goal": 6,
+          "declared_noninitial": 33,
+          "confirmed": 29,
+          "arrival_lower": 0.8787878787878788,
+          "arrival_upper": 0.8787878787878788,
+          "counts": {
+            "hit": 29,
+            "absent_by_deadline": 4,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 23.0,
+          "restricted_mean_time_lower": 72.60606060606061,
+          "restricted_mean_time_upper": 72.60606060606061,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 8
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -26,
+          "FIRST_sum_upper": -26,
+          "FIRST_lower": -0.05627705627705628,
+          "FIRST_upper": -0.05627705627705628
+        },
+        {
+          "goal": 7,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 40.0,
+          "restricted_mean_time_lower": 53.21212121212121,
+          "restricted_mean_time_upper": 53.21212121212121,
+          "first_winner_field_counts": {
+            "outside_half_peak": 25,
+            "unmapped_bin": 8
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -24,
+          "FIRST_sum_upper": -24,
+          "FIRST_lower": -0.05194805194805195,
+          "FIRST_upper": -0.05194805194805195
+        },
+        {
+          "goal": 8,
+          "declared_noninitial": 33,
+          "confirmed": 32,
+          "arrival_lower": 0.9696969696969697,
+          "arrival_upper": 0.9696969696969697,
+          "counts": {
+            "hit": 32,
+            "absent_by_deadline": 1,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 45.0,
+          "restricted_mean_time_lower": 66.66666666666667,
+          "restricted_mean_time_upper": 66.66666666666667,
+          "first_winner_field_counts": {
+            "outside_half_peak": 26,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 2,
+          "FIRST_sum_upper": 2,
+          "FIRST_lower": 0.004329004329004329,
+          "FIRST_upper": 0.004329004329004329
+        },
+        {
+          "goal": 9,
+          "declared_noninitial": 33,
+          "confirmed": 32,
+          "arrival_lower": 0.9696969696969697,
+          "arrival_upper": 0.9696969696969697,
+          "counts": {
+            "hit": 32,
+            "absent_by_deadline": 1,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 26.5,
+          "restricted_mean_time_lower": 42.06060606060606,
+          "restricted_mean_time_upper": 42.06060606060606,
+          "first_winner_field_counts": {
+            "unmapped_bin": 9,
+            "outside_half_peak": 23
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 4,
+          "FIRST_sum_upper": 4,
+          "FIRST_lower": 0.008658008658008658,
+          "FIRST_upper": 0.008658008658008658
+        },
+        {
+          "goal": 10,
+          "declared_noninitial": 33,
+          "confirmed": 30,
+          "arrival_lower": 0.9090909090909091,
+          "arrival_upper": 0.9090909090909091,
+          "counts": {
+            "hit": 30,
+            "absent_by_deadline": 3,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 37.5,
+          "restricted_mean_time_lower": 87.42424242424242,
+          "restricted_mean_time_upper": 87.42424242424242,
+          "first_winner_field_counts": {
+            "outside_half_peak": 20,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -16,
+          "FIRST_sum_upper": -16,
+          "FIRST_lower": -0.03463203463203463,
+          "FIRST_upper": -0.03463203463203463
+        },
+        {
+          "goal": 11,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 11.0,
+          "restricted_mean_time_lower": 25.636363636363637,
+          "restricted_mean_time_upper": 25.636363636363637,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 12,
+            "7": 1,
+            "1": 1,
+            "5": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -12,
+          "FIRST_sum_upper": -12,
+          "FIRST_lower": -0.025974025974025976,
+          "FIRST_upper": -0.025974025974025976
+        },
+        {
+          "goal": 12,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 38.0,
+          "restricted_mean_time_lower": 67.83333333333333,
+          "restricted_mean_time_upper": 67.83333333333333,
+          "first_winner_field_counts": {
+            "outside_half_peak": 26,
+            "1": 1,
+            "unmapped_bin": 7
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -13,
+          "FIRST_sum_upper": -13,
+          "FIRST_lower": -0.025793650793650792,
+          "FIRST_upper": -0.025793650793650792
+        },
+        {
+          "goal": 13,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 28.5,
+          "restricted_mean_time_lower": 61.30555555555556,
+          "restricted_mean_time_upper": 61.30555555555556,
+          "first_winner_field_counts": {
+            "outside_half_peak": 24,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -18,
+          "FIRST_sum_upper": -18,
+          "FIRST_lower": -0.03571428571428571,
+          "FIRST_upper": -0.03571428571428571
+        },
+        {
+          "goal": 14,
+          "declared_noninitial": 36,
+          "confirmed": 31,
+          "arrival_lower": 0.8611111111111112,
+          "arrival_upper": 0.8611111111111112,
+          "counts": {
+            "hit": 31,
+            "absent_by_deadline": 5
+          },
+          "median_confirmed_decisions": 56.0,
+          "restricted_mean_time_lower": 109.63888888888889,
+          "restricted_mean_time_upper": 109.63888888888889,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 8,
+            "1": 2
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": 12,
+          "FIRST_sum_upper": 12,
+          "FIRST_lower": 0.023809523809523808,
+          "FIRST_upper": 0.023809523809523808
+        },
+        {
+          "goal": 15,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 32.5,
+          "restricted_mean_time_lower": 58.69444444444444,
+          "restricted_mean_time_upper": 58.69444444444444,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 11,
+            "1": 2
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -11,
+          "FIRST_sum_upper": -11,
+          "FIRST_lower": -0.021825396825396824,
+          "FIRST_upper": -0.021825396825396824
+        }
+      ]
+    },
+    "goal_only": {
+      "declared_noninitial": 540,
+      "confirmed": 490,
+      "counts": {
+        "initial_request_stop": 36,
+        "hit": 490,
+        "absent_by_deadline": 50
+      },
+      "arrival_lower": 0.9074074074074074,
+      "arrival_upper": 0.9074074074074074,
+      "FIRST_pairs": 7560,
+      "FIRST_lower": -0.02486772486772487,
+      "FIRST_upper": -0.02486772486772487,
+      "per_goal": [
+        {
+          "goal": 0,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "initial_request_stop": 3,
+            "hit": 33
+          },
+          "median_confirmed_decisions": 12.0,
+          "restricted_mean_time_lower": 24.151515151515152,
+          "restricted_mean_time_upper": 24.151515151515152,
+          "first_winner_field_counts": {
+            "unmapped_bin": 13,
+            "outside_half_peak": 16,
+            "2": 2,
+            "12": 1,
+            "5": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -4,
+          "FIRST_sum_upper": -4,
+          "FIRST_lower": -0.008658008658008658,
+          "FIRST_upper": -0.008658008658008658
+        },
+        {
+          "goal": 1,
+          "declared_noninitial": 33,
+          "confirmed": 31,
+          "arrival_lower": 0.9393939393939394,
+          "arrival_upper": 0.9393939393939394,
+          "counts": {
+            "hit": 31,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 41.0,
+          "restricted_mean_time_lower": 68.51515151515152,
+          "restricted_mean_time_upper": 68.51515151515152,
+          "first_winner_field_counts": {
+            "unmapped_bin": 9,
+            "outside_half_peak": 22
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -3,
+          "FIRST_sum_upper": -3,
+          "FIRST_lower": -0.006493506493506494,
+          "FIRST_upper": -0.006493506493506494
+        },
+        {
+          "goal": 2,
+          "declared_noninitial": 33,
+          "confirmed": 28,
+          "arrival_lower": 0.8484848484848485,
+          "arrival_upper": 0.8484848484848485,
+          "counts": {
+            "hit": 28,
+            "absent_by_deadline": 5,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 51.5,
+          "restricted_mean_time_lower": 99.72727272727273,
+          "restricted_mean_time_upper": 99.72727272727273,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -28,
+          "FIRST_sum_upper": -28,
+          "FIRST_lower": -0.06060606060606061,
+          "FIRST_upper": -0.06060606060606061
+        },
+        {
+          "goal": 3,
+          "declared_noninitial": 33,
+          "confirmed": 31,
+          "arrival_lower": 0.9393939393939394,
+          "arrival_upper": 0.9393939393939394,
+          "counts": {
+            "absent_by_deadline": 2,
+            "hit": 31,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 42.0,
+          "restricted_mean_time_lower": 76.42424242424242,
+          "restricted_mean_time_upper": 76.42424242424242,
+          "first_winner_field_counts": {
+            "outside_half_peak": 19,
+            "unmapped_bin": 12
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -23,
+          "FIRST_sum_upper": -23,
+          "FIRST_lower": -0.049783549783549784,
+          "FIRST_upper": -0.049783549783549784
+        },
+        {
+          "goal": 4,
+          "declared_noninitial": 33,
+          "confirmed": 12,
+          "arrival_lower": 0.36363636363636365,
+          "arrival_upper": 0.36363636363636365,
+          "counts": {
+            "hit": 12,
+            "absent_by_deadline": 21,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 71.0,
+          "restricted_mean_time_lower": 195.33333333333334,
+          "restricted_mean_time_upper": 195.33333333333334,
+          "first_winner_field_counts": {
+            "outside_half_peak": 11,
+            "unmapped_bin": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -27,
+          "FIRST_sum_upper": -27,
+          "FIRST_lower": -0.05844155844155844,
+          "FIRST_upper": -0.05844155844155844
+        },
+        {
+          "goal": 5,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 34.0,
+          "restricted_mean_time_lower": 47.06060606060606,
+          "restricted_mean_time_upper": 47.06060606060606,
+          "first_winner_field_counts": {
+            "outside_half_peak": 22,
+            "unmapped_bin": 10,
+            "4": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -1,
+          "FIRST_sum_upper": -1,
+          "FIRST_lower": -0.0021645021645021645,
+          "FIRST_upper": -0.0021645021645021645
+        },
+        {
+          "goal": 6,
+          "declared_noninitial": 33,
+          "confirmed": 29,
+          "arrival_lower": 0.8787878787878788,
+          "arrival_upper": 0.8787878787878788,
+          "counts": {
+            "hit": 29,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 4
+          },
+          "median_confirmed_decisions": 23.0,
+          "restricted_mean_time_lower": 72.60606060606061,
+          "restricted_mean_time_upper": 72.60606060606061,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 8
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -26,
+          "FIRST_sum_upper": -26,
+          "FIRST_lower": -0.05627705627705628,
+          "FIRST_upper": -0.05627705627705628
+        },
+        {
+          "goal": 7,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 40.0,
+          "restricted_mean_time_lower": 53.21212121212121,
+          "restricted_mean_time_upper": 53.21212121212121,
+          "first_winner_field_counts": {
+            "outside_half_peak": 25,
+            "unmapped_bin": 8
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -24,
+          "FIRST_sum_upper": -24,
+          "FIRST_lower": -0.05194805194805195,
+          "FIRST_upper": -0.05194805194805195
+        },
+        {
+          "goal": 8,
+          "declared_noninitial": 33,
+          "confirmed": 32,
+          "arrival_lower": 0.9696969696969697,
+          "arrival_upper": 0.9696969696969697,
+          "counts": {
+            "hit": 32,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 1
+          },
+          "median_confirmed_decisions": 45.0,
+          "restricted_mean_time_lower": 66.66666666666667,
+          "restricted_mean_time_upper": 66.66666666666667,
+          "first_winner_field_counts": {
+            "outside_half_peak": 26,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 2,
+          "FIRST_sum_upper": 2,
+          "FIRST_lower": 0.004329004329004329,
+          "FIRST_upper": 0.004329004329004329
+        },
+        {
+          "goal": 9,
+          "declared_noninitial": 33,
+          "confirmed": 32,
+          "arrival_lower": 0.9696969696969697,
+          "arrival_upper": 0.9696969696969697,
+          "counts": {
+            "hit": 32,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 1
+          },
+          "median_confirmed_decisions": 26.5,
+          "restricted_mean_time_lower": 42.06060606060606,
+          "restricted_mean_time_upper": 42.06060606060606,
+          "first_winner_field_counts": {
+            "unmapped_bin": 9,
+            "outside_half_peak": 23
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 4,
+          "FIRST_sum_upper": 4,
+          "FIRST_lower": 0.008658008658008658,
+          "FIRST_upper": 0.008658008658008658
+        },
+        {
+          "goal": 10,
+          "declared_noninitial": 33,
+          "confirmed": 30,
+          "arrival_lower": 0.9090909090909091,
+          "arrival_upper": 0.9090909090909091,
+          "counts": {
+            "hit": 30,
+            "absent_by_deadline": 3,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 37.5,
+          "restricted_mean_time_lower": 87.42424242424242,
+          "restricted_mean_time_upper": 87.42424242424242,
+          "first_winner_field_counts": {
+            "outside_half_peak": 20,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -16,
+          "FIRST_sum_upper": -16,
+          "FIRST_lower": -0.03463203463203463,
+          "FIRST_upper": -0.03463203463203463
+        },
+        {
+          "goal": 11,
+          "declared_noninitial": 33,
+          "confirmed": 33,
+          "arrival_lower": 1.0,
+          "arrival_upper": 1.0,
+          "counts": {
+            "hit": 33,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 11.0,
+          "restricted_mean_time_lower": 25.636363636363637,
+          "restricted_mean_time_upper": 25.636363636363637,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 12,
+            "7": 1,
+            "1": 1,
+            "5": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -12,
+          "FIRST_sum_upper": -12,
+          "FIRST_lower": -0.025974025974025976,
+          "FIRST_upper": -0.025974025974025976
+        },
+        {
+          "goal": 12,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 38.0,
+          "restricted_mean_time_lower": 67.83333333333333,
+          "restricted_mean_time_upper": 67.83333333333333,
+          "first_winner_field_counts": {
+            "outside_half_peak": 26,
+            "unmapped_bin": 7,
+            "1": 1
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -13,
+          "FIRST_sum_upper": -13,
+          "FIRST_lower": -0.025793650793650792,
+          "FIRST_upper": -0.025793650793650792
+        },
+        {
+          "goal": 13,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 28.5,
+          "restricted_mean_time_lower": 61.30555555555556,
+          "restricted_mean_time_upper": 61.30555555555556,
+          "first_winner_field_counts": {
+            "outside_half_peak": 24,
+            "unmapped_bin": 10
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -18,
+          "FIRST_sum_upper": -18,
+          "FIRST_lower": -0.03571428571428571,
+          "FIRST_upper": -0.03571428571428571
+        },
+        {
+          "goal": 14,
+          "declared_noninitial": 36,
+          "confirmed": 31,
+          "arrival_lower": 0.8611111111111112,
+          "arrival_upper": 0.8611111111111112,
+          "counts": {
+            "hit": 31,
+            "absent_by_deadline": 5
+          },
+          "median_confirmed_decisions": 56.0,
+          "restricted_mean_time_lower": 109.63888888888889,
+          "restricted_mean_time_upper": 109.63888888888889,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 8,
+            "1": 2
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": 12,
+          "FIRST_sum_upper": 12,
+          "FIRST_lower": 0.023809523809523808,
+          "FIRST_upper": 0.023809523809523808
+        },
+        {
+          "goal": 15,
+          "declared_noninitial": 36,
+          "confirmed": 34,
+          "arrival_lower": 0.9444444444444444,
+          "arrival_upper": 0.9444444444444444,
+          "counts": {
+            "hit": 34,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 32.5,
+          "restricted_mean_time_lower": 58.69444444444444,
+          "restricted_mean_time_upper": 58.69444444444444,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 11,
+            "1": 2
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -11,
+          "FIRST_sum_upper": -11,
+          "FIRST_lower": -0.021825396825396824,
+          "FIRST_upper": -0.021825396825396824
+        }
+      ]
+    },
+    "source_and_goal": {
+      "declared_noninitial": 540,
+      "confirmed": 374,
+      "counts": {
+        "initial_request_stop": 36,
+        "hit": 374,
+        "absent_before_command_stop": 145,
+        "absent_by_deadline": 21
+      },
+      "arrival_lower": 0.6925925925925925,
+      "arrival_upper": 0.6925925925925925,
+      "FIRST_pairs": 7560,
+      "FIRST_lower": 0.010185185185185186,
+      "FIRST_upper": 0.010185185185185186,
+      "per_goal": [
+        {
+          "goal": 0,
+          "declared_noninitial": 33,
+          "confirmed": 30,
+          "arrival_lower": 0.9090909090909091,
+          "arrival_upper": 0.9090909090909091,
+          "counts": {
+            "initial_request_stop": 3,
+            "hit": 30,
+            "absent_before_command_stop": 3
+          },
+          "median_confirmed_decisions": 11.0,
+          "restricted_mean_time_lower": 46.96969696969697,
+          "restricted_mean_time_upper": 46.96969696969697,
+          "first_winner_field_counts": {
+            "unmapped_bin": 9,
+            "outside_half_peak": 17,
+            "2": 2,
+            "1": 1,
+            "5": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 21,
+          "FIRST_sum_upper": 21,
+          "FIRST_lower": 0.045454545454545456,
+          "FIRST_upper": 0.045454545454545456
+        },
+        {
+          "goal": 1,
+          "declared_noninitial": 33,
+          "confirmed": 23,
+          "arrival_lower": 0.696969696969697,
+          "arrival_upper": 0.696969696969697,
+          "counts": {
+            "hit": 23,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 3,
+            "absent_before_command_stop": 7
+          },
+          "median_confirmed_decisions": 29.0,
+          "restricted_mean_time_lower": 111.9090909090909,
+          "restricted_mean_time_upper": 111.9090909090909,
+          "first_winner_field_counts": {
+            "2": 1,
+            "outside_half_peak": 15,
+            "unmapped_bin": 7
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 20,
+          "FIRST_sum_upper": 20,
+          "FIRST_lower": 0.04329004329004329,
+          "FIRST_upper": 0.04329004329004329
+        },
+        {
+          "goal": 2,
+          "declared_noninitial": 33,
+          "confirmed": 22,
+          "arrival_lower": 0.6666666666666666,
+          "arrival_upper": 0.6666666666666666,
+          "counts": {
+            "absent_before_command_stop": 11,
+            "hit": 22,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 37.5,
+          "restricted_mean_time_lower": 125.24242424242425,
+          "restricted_mean_time_upper": 125.24242424242425,
+          "first_winner_field_counts": {
+            "outside_half_peak": 15,
+            "unmapped_bin": 7
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 14,
+          "FIRST_sum_upper": 14,
+          "FIRST_lower": 0.030303030303030304,
+          "FIRST_upper": 0.030303030303030304
+        },
+        {
+          "goal": 3,
+          "declared_noninitial": 33,
+          "confirmed": 24,
+          "arrival_lower": 0.7272727272727273,
+          "arrival_upper": 0.7272727272727273,
+          "counts": {
+            "absent_before_command_stop": 9,
+            "hit": 24,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 42.5,
+          "restricted_mean_time_lower": 110.03030303030303,
+          "restricted_mean_time_upper": 110.03030303030303,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 5,
+          "FIRST_sum_upper": 5,
+          "FIRST_lower": 0.010822510822510822,
+          "FIRST_upper": 0.010822510822510822
+        },
+        {
+          "goal": 4,
+          "declared_noninitial": 33,
+          "confirmed": 8,
+          "arrival_lower": 0.24242424242424243,
+          "arrival_upper": 0.24242424242424243,
+          "counts": {
+            "hit": 8,
+            "absent_before_command_stop": 19,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 6
+          },
+          "median_confirmed_decisions": 35.5,
+          "restricted_mean_time_lower": 205.5151515151515,
+          "restricted_mean_time_upper": 205.5151515151515,
+          "first_winner_field_counts": {
+            "outside_half_peak": 5,
+            "unmapped_bin": 3
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -10,
+          "FIRST_sum_upper": -10,
+          "FIRST_lower": -0.021645021645021644,
+          "FIRST_upper": -0.021645021645021644
+        },
+        {
+          "goal": 5,
+          "declared_noninitial": 33,
+          "confirmed": 27,
+          "arrival_lower": 0.8181818181818182,
+          "arrival_upper": 0.8181818181818182,
+          "counts": {
+            "hit": 27,
+            "absent_before_command_stop": 6,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 21.0,
+          "restricted_mean_time_lower": 81.63636363636364,
+          "restricted_mean_time_upper": 81.63636363636364,
+          "first_winner_field_counts": {
+            "outside_half_peak": 20,
+            "unmapped_bin": 6,
+            "4": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 33,
+          "FIRST_sum_upper": 33,
+          "FIRST_lower": 0.07142857142857142,
+          "FIRST_upper": 0.07142857142857142
+        },
+        {
+          "goal": 6,
+          "declared_noninitial": 33,
+          "confirmed": 17,
+          "arrival_lower": 0.5151515151515151,
+          "arrival_upper": 0.5151515151515151,
+          "counts": {
+            "absent_before_command_stop": 14,
+            "hit": 17,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 25.0,
+          "restricted_mean_time_lower": 142.87878787878788,
+          "restricted_mean_time_upper": 142.87878787878788,
+          "first_winner_field_counts": {
+            "outside_half_peak": 11,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": -34,
+          "FIRST_sum_upper": -34,
+          "FIRST_lower": -0.0735930735930736,
+          "FIRST_upper": -0.0735930735930736
+        },
+        {
+          "goal": 7,
+          "declared_noninitial": 33,
+          "confirmed": 29,
+          "arrival_lower": 0.8787878787878788,
+          "arrival_upper": 0.8787878787878788,
+          "counts": {
+            "hit": 29,
+            "absent_before_command_stop": 4,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 15.0,
+          "restricted_mean_time_lower": 71.51515151515152,
+          "restricted_mean_time_upper": 71.51515151515152,
+          "first_winner_field_counts": {
+            "outside_half_peak": 22,
+            "unmapped_bin": 6,
+            "2": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 24,
+          "FIRST_sum_upper": 24,
+          "FIRST_lower": 0.05194805194805195,
+          "FIRST_upper": 0.05194805194805195
+        },
+        {
+          "goal": 8,
+          "declared_noninitial": 33,
+          "confirmed": 24,
+          "arrival_lower": 0.7272727272727273,
+          "arrival_upper": 0.7272727272727273,
+          "counts": {
+            "absent_before_command_stop": 7,
+            "absent_by_deadline": 2,
+            "hit": 24,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 29.5,
+          "restricted_mean_time_lower": 110.06060606060606,
+          "restricted_mean_time_upper": 110.06060606060606,
+          "first_winner_field_counts": {
+            "outside_half_peak": 18,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 17,
+          "FIRST_sum_upper": 17,
+          "FIRST_lower": 0.0367965367965368,
+          "FIRST_upper": 0.0367965367965368
+        },
+        {
+          "goal": 9,
+          "declared_noninitial": 33,
+          "confirmed": 26,
+          "arrival_lower": 0.7878787878787878,
+          "arrival_upper": 0.7878787878787878,
+          "counts": {
+            "hit": 26,
+            "absent_before_command_stop": 6,
+            "initial_request_stop": 3,
+            "absent_by_deadline": 1
+          },
+          "median_confirmed_decisions": 29.5,
+          "restricted_mean_time_lower": 81.48484848484848,
+          "restricted_mean_time_upper": 81.48484848484848,
+          "first_winner_field_counts": {
+            "outside_half_peak": 20,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 11,
+          "FIRST_sum_upper": 11,
+          "FIRST_lower": 0.023809523809523808,
+          "FIRST_upper": 0.023809523809523808
+        },
+        {
+          "goal": 10,
+          "declared_noninitial": 33,
+          "confirmed": 20,
+          "arrival_lower": 0.6060606060606061,
+          "arrival_upper": 0.6060606060606061,
+          "counts": {
+            "hit": 20,
+            "absent_before_command_stop": 11,
+            "absent_by_deadline": 2,
+            "initial_request_stop": 3
+          },
+          "median_confirmed_decisions": 29.0,
+          "restricted_mean_time_lower": 129.24242424242425,
+          "restricted_mean_time_upper": 129.24242424242425,
+          "first_winner_field_counts": {
+            "outside_half_peak": 11,
+            "unmapped_bin": 9
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 3,
+          "FIRST_sum_upper": 3,
+          "FIRST_lower": 0.006493506493506494,
+          "FIRST_upper": 0.006493506493506494
+        },
+        {
+          "goal": 11,
+          "declared_noninitial": 33,
+          "confirmed": 29,
+          "arrival_lower": 0.8787878787878788,
+          "arrival_upper": 0.8787878787878788,
+          "counts": {
+            "hit": 29,
+            "initial_request_stop": 3,
+            "absent_before_command_stop": 4
+          },
+          "median_confirmed_decisions": 14.0,
+          "restricted_mean_time_lower": 50.36363636363637,
+          "restricted_mean_time_upper": 50.36363636363637,
+          "first_winner_field_counts": {
+            "outside_half_peak": 15,
+            "unmapped_bin": 11,
+            "6": 1,
+            "7": 1,
+            "1": 1
+          },
+          "FIRST_pairs": 462,
+          "FIRST_sum_lower": 16,
+          "FIRST_sum_upper": 16,
+          "FIRST_lower": 0.03463203463203463,
+          "FIRST_upper": 0.03463203463203463
+        },
+        {
+          "goal": 12,
+          "declared_noninitial": 36,
+          "confirmed": 26,
+          "arrival_lower": 0.7222222222222222,
+          "arrival_upper": 0.7222222222222222,
+          "counts": {
+            "hit": 26,
+            "absent_before_command_stop": 9,
+            "absent_by_deadline": 1
+          },
+          "median_confirmed_decisions": 20.5,
+          "restricted_mean_time_lower": 110.27777777777777,
+          "restricted_mean_time_upper": 110.27777777777777,
+          "first_winner_field_counts": {
+            "outside_half_peak": 22,
+            "unmapped_bin": 3,
+            "1": 1
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": 0,
+          "FIRST_sum_upper": 0,
+          "FIRST_lower": 0.0,
+          "FIRST_upper": 0.0
+        },
+        {
+          "goal": 13,
+          "declared_noninitial": 36,
+          "confirmed": 27,
+          "arrival_lower": 0.75,
+          "arrival_upper": 0.75,
+          "counts": {
+            "absent_before_command_stop": 8,
+            "absent_by_deadline": 1,
+            "hit": 27
+          },
+          "median_confirmed_decisions": 22.0,
+          "restricted_mean_time_lower": 93.38888888888889,
+          "restricted_mean_time_upper": 93.38888888888889,
+          "first_winner_field_counts": {
+            "outside_half_peak": 21,
+            "unmapped_bin": 6
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -11,
+          "FIRST_sum_upper": -11,
+          "FIRST_lower": -0.021825396825396824,
+          "FIRST_upper": -0.021825396825396824
+        },
+        {
+          "goal": 14,
+          "declared_noninitial": 36,
+          "confirmed": 23,
+          "arrival_lower": 0.6388888888888888,
+          "arrival_upper": 0.6388888888888888,
+          "counts": {
+            "hit": 23,
+            "absent_before_command_stop": 11,
+            "absent_by_deadline": 2
+          },
+          "median_confirmed_decisions": 49.0,
+          "restricted_mean_time_lower": 139.94444444444446,
+          "restricted_mean_time_upper": 139.94444444444446,
+          "first_winner_field_counts": {
+            "outside_half_peak": 20,
+            "unmapped_bin": 2,
+            "1": 1
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": 15,
+          "FIRST_sum_upper": 15,
+          "FIRST_lower": 0.02976190476190476,
+          "FIRST_upper": 0.02976190476190476
+        },
+        {
+          "goal": 15,
+          "declared_noninitial": 36,
+          "confirmed": 19,
+          "arrival_lower": 0.5277777777777778,
+          "arrival_upper": 0.5277777777777778,
+          "counts": {
+            "absent_before_command_stop": 16,
+            "hit": 19,
+            "absent_by_deadline": 1
+          },
+          "median_confirmed_decisions": 28.0,
+          "restricted_mean_time_lower": 140.55555555555554,
+          "restricted_mean_time_upper": 140.55555555555554,
+          "first_winner_field_counts": {
+            "unmapped_bin": 6,
+            "outside_half_peak": 13
+          },
+          "FIRST_pairs": 504,
+          "FIRST_sum_lower": -47,
+          "FIRST_sum_upper": -47,
+          "FIRST_lower": -0.09325396825396826,
+          "FIRST_upper": -0.09325396825396826
+        }
+      ]
+    }
+  }
+}

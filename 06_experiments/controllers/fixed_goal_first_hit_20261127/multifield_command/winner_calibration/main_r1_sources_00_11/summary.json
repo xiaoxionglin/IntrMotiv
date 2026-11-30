@@ -1,0 +1,135 @@
+{
+  "schema": "intrmotiv/reclassify-native-first-winner-events/v1",
+  "event_sha256": "33737077ae2cde4f9500e058772220a4d63141d34c09b0cc42a4fbecf797cde6",
+  "native_report_sha256": "1c39aad319528f5a8b67ac2b9960eb3f6ed94d88a6ea064ba6b5d63d6e70e367",
+  "native_receipt_sha256": "adb46788802889059c7bef9051ae4039319a2091d7265636902905bdd47f27e9",
+  "panel": "partial_established_shards",
+  "calibration_sha256": "d2a85e3ded5df35da3a5f9e3e3a9c53c47fffad67d8d70cac201f3c874f9978f",
+  "atlas_sha256": "01be819af102acb9e5c3ee71fd25daefbc993d6812a098c50f9e5cc5b5e3ebd3",
+  "script_sha256": "5788b5b27dbf5c188820380e47b5b009b8022df5e4af04d72759139473a89ed3",
+  "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "path_goal_outcomes": [
+    {
+      "policy": "first_hit",
+      "outcome": "absent_before_command_stop",
+      "count": 2925
+    },
+    {
+      "policy": "first_hit",
+      "outcome": "absent_by_deadline",
+      "count": 3091
+    },
+    {
+      "policy": "first_hit",
+      "outcome": "hit",
+      "count": 2624
+    },
+    {
+      "policy": "first_hit",
+      "outcome": "initial",
+      "count": 576
+    },
+    {
+      "policy": "source",
+      "outcome": "absent_before_command_stop",
+      "count": 4036
+    },
+    {
+      "policy": "source",
+      "outcome": "absent_by_deadline",
+      "count": 701
+    },
+    {
+      "policy": "source",
+      "outcome": "hit",
+      "count": 3903
+    },
+    {
+      "policy": "source",
+      "outcome": "initial",
+      "count": 576
+    }
+  ],
+  "totals": [
+    {
+      "policy": "first_hit",
+      "category": "requested_noninitial",
+      "events": 225,
+      "frozen_amplitude_mapped": 14,
+      "mapped_component": 15,
+      "outside_half_peak": 165,
+      "ineligible_goal": 0,
+      "unmapped_bin": 45,
+      "out_of_bounds": 0
+    },
+    {
+      "policy": "first_hit",
+      "category": "incidental_noninitial",
+      "events": 2399,
+      "frozen_amplitude_mapped": 196,
+      "mapped_component": 203,
+      "outside_half_peak": 1768,
+      "ineligible_goal": 0,
+      "unmapped_bin": 428,
+      "out_of_bounds": 0
+    },
+    {
+      "policy": "first_hit",
+      "category": "initial",
+      "events": 576,
+      "frozen_amplitude_mapped": 32,
+      "mapped_component": 32,
+      "outside_half_peak": 384,
+      "ineligible_goal": 0,
+      "unmapped_bin": 160,
+      "out_of_bounds": 0
+    },
+    {
+      "policy": "source",
+      "category": "requested_noninitial",
+      "events": 407,
+      "frozen_amplitude_mapped": 22,
+      "mapped_component": 28,
+      "outside_half_peak": 246,
+      "ineligible_goal": 0,
+      "unmapped_bin": 133,
+      "out_of_bounds": 0
+    },
+    {
+      "policy": "source",
+      "category": "incidental_noninitial",
+      "events": 3496,
+      "frozen_amplitude_mapped": 191,
+      "mapped_component": 247,
+      "outside_half_peak": 2128,
+      "ineligible_goal": 0,
+      "unmapped_bin": 1121,
+      "out_of_bounds": 0
+    },
+    {
+      "policy": "source",
+      "category": "initial",
+      "events": 576,
+      "frozen_amplitude_mapped": 32,
+      "mapped_component": 32,
+      "outside_half_peak": 384,
+      "ineligible_goal": 0,
+      "unmapped_bin": 160,
+      "out_of_bounds": 0
+    }
+  ],
+  "scope": "First observed goal-specific event on each saved command-stopped path. Requested, incidental and time-zero outcomes are kept distinct."
+}

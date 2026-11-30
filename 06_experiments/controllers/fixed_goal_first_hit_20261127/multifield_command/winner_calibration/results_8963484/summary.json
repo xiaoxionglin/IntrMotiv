@@ -1,0 +1,48 @@
+{
+  "schema": "intrmotiv/independent-winner-calibration/v1",
+  "parity_sha256": "d5fbe81d07e54be11c2346ab2e058d6b2297591c89d382f302dc5555038ed95d",
+  "series_sha256": "23a00d0e42cadc7ff5086cdc0b02023d12e772450a7815c5a899d0f6d4eaa6da",
+  "atlas_sha256": "01be819af102acb9e5c3ee71fd25daefbc993d6812a098c50f9e5cc5b5e3ebd3",
+  "protocol_sha256": "e10ed37aa56c15b092e87c325bda2852a34a75bc8f8c8851897d3ba9cd5d34b0",
+  "code_sha256": "7116640e6d991316f9604c6e3200caf2780e16835b28aa5288fd2feb1698fa65",
+  "spatial_source_sha256": "b4c8b637e9cf94fda5f6afe1dd4ed952baa53fd81b4b0886e1757a300ca96dbc",
+  "recognition": {
+    "coverage": {
+      "train": {
+        "outside_half_peak": 766,
+        "mapped_component": 403,
+        "ineligible_goal": 19
+      },
+      "test": {
+        "outside_half_peak": 631,
+        "unmapped_bin": 72,
+        "mapped_component": 282,
+        "ineligible_goal": 10
+      }
+    },
+    "counts": {
+      "all_odd_entries": 995,
+      "mapped_test_entries": 282,
+      "goal_without_training_labels": 0,
+      "evaluable": 282,
+      "goal_correct": 91,
+      "cue_correct": 121,
+      "cue_helps": 35,
+      "cue_hurts": 5,
+      "missing_predecessor": 0,
+      "unseen_cue_pair": 8,
+      "single_entry_training_cue_pair": 11,
+      "unseen_goal_component": 0
+    }
+  },
+  "n_episodes": 12,
+  "n_observations": 10001,
+  "n_positive_observations": 4747,
+  "n_entries": 2183,
+  "vocabulary_size": 16,
+  "visited_bins": {
+    "full": 242,
+    "even": 191,
+    "odd": 183
+  }
+}

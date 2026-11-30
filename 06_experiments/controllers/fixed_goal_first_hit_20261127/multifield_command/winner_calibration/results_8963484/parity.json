@@ -1,0 +1,61 @@
+{
+  "actor_before": "0092566c1881681915a51073dd90be8ee1550e38ed7beddac3202990e248685e",
+  "actor_after": "0092566c1881681915a51073dd90be8ee1550e38ed7beddac3202990e248685e",
+  "graph_before": "b14b816ca36685d81dfedb87ff98cccced075e10d07b51a7febc78d848135c48",
+  "graph_after": "b14b816ca36685d81dfedb87ff98cccced075e10d07b51a7febc78d848135c48",
+  "inputs": {
+    "checkpoint": "f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38",
+    "source_config": "a18da40ae1fbbd428e8c61c8cefcb79827fd66fa3d1f8646ba7201369df563fd",
+    "common_panel_observations": "14e977ff526c71d04822dde8903e4d1eeda8ed44d16b8eb1a9b7d69b426fc54d",
+    "common_panel_fields": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7"
+  },
+  "processed_dg_shape": [
+    10001,
+    16
+  ],
+  "episodes": 12,
+  "observation_panel_source_sha256": "0e566c2afe296ac7754b05a132557ce70ff393f4b7100aeef753641bcc82fe71",
+  "source_file": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/evaluation/observation_panel.py",
+  "series_sha256": "23a00d0e42cadc7ff5086cdc0b02023d12e772450a7815c5a899d0f6d4eaa6da",
+  "checks": {
+    "occupancy": {
+      "shape": [
+        19,
+        19
+      ],
+      "max_abs": 0.0,
+      "passed": true
+    },
+    "rate_maps": {
+      "shape": [
+        19,
+        19,
+        16
+      ],
+      "max_abs": 0.0,
+      "passed": true
+    },
+    "active_fraction": {
+      "shape": [
+        16
+      ],
+      "max_abs": 0.0,
+      "passed": true
+    },
+    "pre_threshold_rate_maps": {
+      "shape": [
+        19,
+        19,
+        16
+      ],
+      "max_abs": 0.0,
+      "passed": true
+    },
+    "post_inhibition_rate_maps": {
+      "max_abs": 1.5894571969710114e-07,
+      "passed": true
+    }
+  },
+  "all_pass": true,
+  "post_input_hashes_equal": true
+}
