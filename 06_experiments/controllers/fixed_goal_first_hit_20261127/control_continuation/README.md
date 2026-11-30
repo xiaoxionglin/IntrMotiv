@@ -6,6 +6,8 @@ The previous native study ended with a negative command intervention. The resear
 
 The earlier native failure includes immediate action choices. In 18 of 720 archived start–target requests, two independent witness controllers had demonstrated both an action that triggered the requested winner in one decision and an action that avoided it. The old stationary controller chose a successful action on 2/18 direct requests and on 42/252 alternate requests at the same starts. The witnesses cover seven landmarks and were selected retrospectively. [One-decision diagnosis](witnessed_choices.md)
 
+Keeping all starts and target pairs fixed across deadlines shows how the two native failures differ. Frozen PPO changed the 256-decision target-before-rival outcome in 34 of 10,080 directed comparisons. The stationary policy changed it in 2,372, with 1,075 favorable and 1,297 adverse changes. Its commands affected many outcomes but supplied poor direction. [Matched command effects over time](witnessed_choices.md#how-often-did-changing-the-command-actually-change-the-outcome)
+
 The empirical transition model reached 240/240 goals by shortest paths in each of three GeoMem grid seeds. The previous neural readout reached the same 240 goals with longer paths. In a constructed T-maze the same visible junction required opposite turns for the same command depending on an earlier cue. Under 15% turn reversal, supplying the cue increased intended-first arrivals from 50% to 85%. This identifies when current-state aliasing can eliminate a usable action effect. Its native relevance needs a direct test. [GeoMem mechanism tests](action_model_grid/README.md)
 
 ### A randomized intervention on one native action

@@ -1,0 +1,4317 @@
+{
+  "schema": "intrmotiv/native-fixed-panel-deadlines/v1",
+  "inputs": {
+    "original": {
+      "events": "653cc27f7f13258c2e47540cb0288f05b5333301f8eedffec65ae9a48b63f3df",
+      "aggregate": "bd2d7cbec20cf967dd7c4ad552ba45062d53b2dc6820dcb4c12392cd8c07c16b"
+    },
+    "stationary": {
+      "events": "796c175a1060369f053f70ac924872fa32ba63fcdc214e5cedf86f22c2e27478",
+      "aggregate": "a68d9254abc4cd22b1d870bdec1d531a6f7f3601ddeeda4c7091e3376b585069"
+    }
+  },
+  "analysis_sha256": "c14b6b10adbbe8ea02e307d2809dc73df701e0bc438cb339096f01d735faaf3c",
+  "histories": 48,
+  "noninitial_commands_per_policy": 720,
+  "policies": {
+    "ppo": {
+      "1": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 0,
+        "unchanged": 10080,
+        "unresolved": 0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "source_cluster_95": [
+          0.0,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "2": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 0,
+        "unchanged": 10080,
+        "unresolved": 0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "source_cluster_95": [
+          0.0,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "4": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 0,
+        "unchanged": 10080,
+        "unresolved": 0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "source_cluster_95": [
+          0.0,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "8": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 0,
+        "unchanged": 10080,
+        "unresolved": 0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "source_cluster_95": [
+          0.0,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "16": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 10,
+        "unchanged": 10070,
+        "unresolved": 0,
+        "lower": -0.000992063492063492,
+        "upper": -0.000992063492063492,
+        "source_cluster_95": [
+          -0.002976190476190476,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 7,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          }
+        }
+      },
+      "32": {
+        "pairs": 10080,
+        "favorable": 5,
+        "adverse": 2,
+        "unchanged": 10073,
+        "unresolved": 0,
+        "lower": 0.00029761904761904765,
+        "upper": 0.00029761904761904765,
+        "source_cluster_95": [
+          -0.00029761904761904765,
+          0.0011904761904761906
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 0,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "64": {
+        "pairs": 10080,
+        "favorable": 6,
+        "adverse": 5,
+        "unchanged": 10069,
+        "unresolved": 0,
+        "lower": 9.92063492063492e-05,
+        "upper": 9.92063492063492e-05,
+        "source_cluster_95": [
+          0.0,
+          0.00029761904761904765
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 1,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "128": {
+        "pairs": 10080,
+        "favorable": 11,
+        "adverse": 21,
+        "unchanged": 10048,
+        "unresolved": 0,
+        "lower": -0.000992063492063492,
+        "upper": -0.000992063492063492,
+        "source_cluster_95": [
+          -0.0035714285714285713,
+          0.0003968253968253968
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 0,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 6,
+            "unchanged": 624,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 1,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 7,
+            "unchanged": 622,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 1,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 1,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "256": {
+        "pairs": 10080,
+        "favorable": 12,
+        "adverse": 22,
+        "unchanged": 10046,
+        "unresolved": 0,
+        "lower": -0.000992063492063492,
+        "upper": -0.000992063492063492,
+        "source_cluster_95": [
+          -0.0035714285714285713,
+          0.0005952380952380953
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 0,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 4,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": -0.006349206349206349,
+            "upper": -0.006349206349206349
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 1,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 7,
+            "unchanged": 622,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 3,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 1,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      }
+    },
+    "original": {
+      "1": {
+        "pairs": 10080,
+        "favorable": 14,
+        "adverse": 1,
+        "unchanged": 10065,
+        "unresolved": 0,
+        "lower": 0.0012896825396825397,
+        "upper": 0.0012896825396825397,
+        "source_cluster_95": [
+          -0.00029761904761904765,
+          0.004166666666666667
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 14,
+            "adverse": 1,
+            "unchanged": 615,
+            "unresolved": 0,
+            "lower": 0.020634920634920634,
+            "upper": 0.020634920634920634
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "2": {
+        "pairs": 10080,
+        "favorable": 0,
+        "adverse": 4,
+        "unchanged": 10076,
+        "unresolved": 0,
+        "lower": -0.0003968253968253968,
+        "upper": -0.0003968253968253968,
+        "source_cluster_95": [
+          -0.0008928571428571428,
+          0.0
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "4": {
+        "pairs": 10080,
+        "favorable": 2,
+        "adverse": 5,
+        "unchanged": 10073,
+        "unresolved": 0,
+        "lower": -0.00029761904761904765,
+        "upper": -0.00029761904761904765,
+        "source_cluster_95": [
+          -0.0008928571428571428,
+          0.0003968253968253968
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 1,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "8": {
+        "pairs": 10080,
+        "favorable": 18,
+        "adverse": 45,
+        "unchanged": 10017,
+        "unresolved": 0,
+        "lower": -0.0026785714285714286,
+        "upper": -0.0026785714285714286,
+        "source_cluster_95": [
+          -0.007938988095238093,
+          0.001488095238095238
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 11,
+            "adverse": 33,
+            "unchanged": 586,
+            "unresolved": 0,
+            "lower": -0.03492063492063492,
+            "upper": -0.03492063492063492
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 6,
+            "unchanged": 624,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 7,
+            "adverse": 2,
+            "unchanged": 621,
+            "unresolved": 0,
+            "lower": 0.007936507936507936,
+            "upper": 0.007936507936507936
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "16": {
+        "pairs": 10080,
+        "favorable": 65,
+        "adverse": 152,
+        "unchanged": 9863,
+        "unresolved": 0,
+        "lower": -0.008630952380952382,
+        "upper": -0.008630952380952382,
+        "source_cluster_95": [
+          -0.020535714285714286,
+          0.000496031746031746
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 15,
+            "adverse": 75,
+            "unchanged": 540,
+            "unresolved": 0,
+            "lower": -0.09523809523809523,
+            "upper": -0.09523809523809523
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 4,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": -0.006349206349206349,
+            "upper": -0.006349206349206349
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 24,
+            "unchanged": 605,
+            "unresolved": 0,
+            "lower": -0.03650793650793651,
+            "upper": -0.03650793650793651
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 7,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 27,
+            "adverse": 16,
+            "unchanged": 587,
+            "unresolved": 0,
+            "lower": 0.01746031746031746,
+            "upper": 0.01746031746031746
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 11,
+            "adverse": 11,
+            "unchanged": 608,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 11,
+            "adverse": 13,
+            "unchanged": 606,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          }
+        }
+      },
+      "32": {
+        "pairs": 10080,
+        "favorable": 140,
+        "adverse": 209,
+        "unchanged": 9731,
+        "unresolved": 0,
+        "lower": -0.006845238095238095,
+        "upper": -0.006845238095238095,
+        "source_cluster_95": [
+          -0.021626984126984126,
+          0.00496031746031746
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 66,
+            "adverse": 51,
+            "unchanged": 513,
+            "unresolved": 0,
+            "lower": 0.023809523809523808,
+            "upper": 0.023809523809523808
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 8,
+            "unchanged": 622,
+            "unresolved": 0,
+            "lower": -0.012698412698412698,
+            "upper": -0.012698412698412698
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 15,
+            "unchanged": 612,
+            "unresolved": 0,
+            "lower": -0.01904761904761905,
+            "upper": -0.01904761904761905
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 7,
+            "adverse": 29,
+            "unchanged": 594,
+            "unresolved": 0,
+            "lower": -0.03492063492063492,
+            "upper": -0.03492063492063492
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 7,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 22,
+            "adverse": 35,
+            "unchanged": 573,
+            "unresolved": 0,
+            "lower": -0.020634920634920634,
+            "upper": -0.020634920634920634
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 8,
+            "adverse": 4,
+            "unchanged": 618,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 24,
+            "unchanged": 597,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 24,
+            "adverse": 35,
+            "unchanged": 571,
+            "unresolved": 0,
+            "lower": -0.01746031746031746,
+            "upper": -0.01746031746031746
+          }
+        }
+      },
+      "64": {
+        "pairs": 10080,
+        "favorable": 158,
+        "adverse": 236,
+        "unchanged": 9686,
+        "unresolved": 0,
+        "lower": -0.007738095238095238,
+        "upper": -0.007738095238095238,
+        "source_cluster_95": [
+          -0.017261904761904763,
+          0.0007936507936507937
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 19,
+            "adverse": 26,
+            "unchanged": 585,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 4,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 10,
+            "unchanged": 620,
+            "unresolved": 0,
+            "lower": -0.015873015873015872,
+            "upper": -0.015873015873015872
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 5,
+            "unchanged": 622,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 39,
+            "unchanged": 582,
+            "unresolved": 0,
+            "lower": -0.047619047619047616,
+            "upper": -0.047619047619047616
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 7,
+            "unchanged": 622,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 2,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 4,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": -0.006349206349206349,
+            "upper": -0.006349206349206349
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 40,
+            "unchanged": 581,
+            "unresolved": 0,
+            "lower": -0.049206349206349205,
+            "upper": -0.049206349206349205
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 10,
+            "unchanged": 620,
+            "unresolved": 0,
+            "lower": -0.015873015873015872,
+            "upper": -0.015873015873015872
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 38,
+            "adverse": 13,
+            "unchanged": 579,
+            "unresolved": 0,
+            "lower": 0.03968253968253968,
+            "upper": 0.03968253968253968
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 1,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 15,
+            "adverse": 6,
+            "unchanged": 609,
+            "unresolved": 0,
+            "lower": 0.014285714285714285,
+            "upper": 0.014285714285714285
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 34,
+            "unchanged": 587,
+            "unresolved": 0,
+            "lower": -0.03968253968253968,
+            "upper": -0.03968253968253968
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 48,
+            "adverse": 33,
+            "unchanged": 549,
+            "unresolved": 0,
+            "lower": 0.023809523809523808,
+            "upper": 0.023809523809523808
+          }
+        }
+      },
+      "128": {
+        "pairs": 10080,
+        "favorable": 228,
+        "adverse": 372,
+        "unchanged": 9480,
+        "unresolved": 0,
+        "lower": -0.014285714285714285,
+        "upper": -0.014285714285714285,
+        "source_cluster_95": [
+          -0.027976190476190477,
+          -0.0015873015873015873
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 25,
+            "unchanged": 596,
+            "unresolved": 0,
+            "lower": -0.025396825396825397,
+            "upper": -0.025396825396825397
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 10,
+            "unchanged": 617,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 18,
+            "unchanged": 612,
+            "unresolved": 0,
+            "lower": -0.02857142857142857,
+            "upper": -0.02857142857142857
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 9,
+            "unchanged": 618,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 26,
+            "adverse": 89,
+            "unchanged": 515,
+            "unresolved": 0,
+            "lower": -0.1,
+            "upper": -0.1
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 19,
+            "adverse": 19,
+            "unchanged": 592,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 6,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.007936507936507936,
+            "upper": -0.007936507936507936
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 38,
+            "adverse": 12,
+            "unchanged": 580,
+            "unresolved": 0,
+            "lower": 0.04126984126984127,
+            "upper": 0.04126984126984127
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 14,
+            "adverse": 9,
+            "unchanged": 607,
+            "unresolved": 0,
+            "lower": 0.007936507936507936,
+            "upper": 0.007936507936507936
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 15,
+            "adverse": 45,
+            "unchanged": 570,
+            "unresolved": 0,
+            "lower": -0.047619047619047616,
+            "upper": -0.047619047619047616
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 7,
+            "adverse": 13,
+            "unchanged": 610,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 29,
+            "adverse": 18,
+            "unchanged": 583,
+            "unresolved": 0,
+            "lower": 0.01746031746031746,
+            "upper": 0.01746031746031746
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 11,
+            "unchanged": 616,
+            "unresolved": 0,
+            "lower": -0.012698412698412698,
+            "upper": -0.012698412698412698
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 12,
+            "adverse": 16,
+            "unchanged": 602,
+            "unresolved": 0,
+            "lower": -0.006349206349206349,
+            "upper": -0.006349206349206349
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 36,
+            "unchanged": 585,
+            "unresolved": 0,
+            "lower": -0.04285714285714286,
+            "upper": -0.04285714285714286
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 40,
+            "adverse": 36,
+            "unchanged": 554,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          }
+        }
+      },
+      "256": {
+        "pairs": 10080,
+        "favorable": 770,
+        "adverse": 904,
+        "unchanged": 8406,
+        "unresolved": 0,
+        "lower": -0.013293650793650793,
+        "upper": -0.013293650793650793,
+        "source_cluster_95": [
+          -0.03611111111111111,
+          0.008234126984126984
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 6,
+            "adverse": 25,
+            "unchanged": 599,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 30,
+            "adverse": 55,
+            "unchanged": 545,
+            "unresolved": 0,
+            "lower": -0.03968253968253968,
+            "upper": -0.03968253968253968
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 50,
+            "adverse": 50,
+            "unchanged": 530,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 22,
+            "adverse": 44,
+            "unchanged": 564,
+            "unresolved": 0,
+            "lower": -0.03492063492063492,
+            "upper": -0.03492063492063492
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 84,
+            "adverse": 131,
+            "unchanged": 415,
+            "unresolved": 0,
+            "lower": -0.0746031746031746,
+            "upper": -0.0746031746031746
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 62,
+            "adverse": 73,
+            "unchanged": 495,
+            "unresolved": 0,
+            "lower": -0.01746031746031746,
+            "upper": -0.01746031746031746
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 41,
+            "adverse": 43,
+            "unchanged": 546,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 80,
+            "adverse": 59,
+            "unchanged": 491,
+            "unresolved": 0,
+            "lower": 0.03333333333333333,
+            "upper": 0.03333333333333333
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 23,
+            "adverse": 43,
+            "unchanged": 564,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 65,
+            "adverse": 65,
+            "unchanged": 500,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 39,
+            "adverse": 46,
+            "unchanged": 545,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 20,
+            "adverse": 24,
+            "unchanged": 586,
+            "unresolved": 0,
+            "lower": -0.006349206349206349,
+            "upper": -0.006349206349206349
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 85,
+            "adverse": 54,
+            "unchanged": 491,
+            "unresolved": 0,
+            "lower": 0.049206349206349205,
+            "upper": 0.049206349206349205
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 46,
+            "adverse": 82,
+            "unchanged": 502,
+            "unresolved": 0,
+            "lower": -0.05714285714285714,
+            "upper": -0.05714285714285714
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 48,
+            "adverse": 69,
+            "unchanged": 513,
+            "unresolved": 0,
+            "lower": -0.03333333333333333,
+            "upper": -0.03333333333333333
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 69,
+            "adverse": 41,
+            "unchanged": 520,
+            "unresolved": 0,
+            "lower": 0.044444444444444446,
+            "upper": 0.044444444444444446
+          }
+        }
+      }
+    },
+    "stationary": {
+      "1": {
+        "pairs": 10080,
+        "favorable": 20,
+        "adverse": 27,
+        "unchanged": 10033,
+        "unresolved": 0,
+        "lower": -0.0006944444444444445,
+        "upper": -0.0006944444444444445,
+        "source_cluster_95": [
+          -0.003968253968253968,
+          0.001488095238095238
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 15,
+            "unchanged": 615,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 4,
+            "adverse": 0,
+            "unchanged": 626,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 0,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 1,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 11,
+            "unchanged": 617,
+            "unresolved": 0,
+            "lower": -0.014285714285714285,
+            "upper": -0.014285714285714285
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 11,
+            "adverse": 0,
+            "unchanged": 619,
+            "unresolved": 0,
+            "lower": 0.01746031746031746,
+            "upper": 0.01746031746031746
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "2": {
+        "pairs": 10080,
+        "favorable": 30,
+        "adverse": 69,
+        "unchanged": 9981,
+        "unresolved": 0,
+        "lower": -0.003869047619047619,
+        "upper": -0.003869047619047619,
+        "source_cluster_95": [
+          -0.009325396825396825,
+          0.0006944444444444445
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 30,
+            "unchanged": 599,
+            "unresolved": 0,
+            "lower": -0.046031746031746035,
+            "upper": -0.046031746031746035
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 4,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 6,
+            "adverse": 0,
+            "unchanged": 624,
+            "unresolved": 0,
+            "lower": 0.009523809523809525,
+            "upper": 0.009523809523809525
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 0,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 1,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 5,
+            "unchanged": 625,
+            "unresolved": 0,
+            "lower": -0.007936507936507936,
+            "upper": -0.007936507936507936
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 2,
+            "adverse": 12,
+            "unchanged": 616,
+            "unresolved": 0,
+            "lower": -0.015873015873015872,
+            "upper": -0.015873015873015872
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 11,
+            "adverse": 11,
+            "unchanged": 608,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 3,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": -0.004761904761904762,
+            "upper": -0.004761904761904762
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 3,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": -0.004761904761904762,
+            "upper": -0.004761904761904762
+          }
+        }
+      },
+      "4": {
+        "pairs": 10080,
+        "favorable": 82,
+        "adverse": 113,
+        "unchanged": 9885,
+        "unresolved": 0,
+        "lower": -0.0030753968253968253,
+        "upper": -0.0030753968253968253,
+        "source_cluster_95": [
+          -0.01001984126984127,
+          0.003472222222222222
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 26,
+            "unchanged": 603,
+            "unresolved": 0,
+            "lower": -0.03968253968253968,
+            "upper": -0.03968253968253968
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 4,
+            "adverse": 5,
+            "unchanged": 621,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 0,
+            "unchanged": 629,
+            "unresolved": 0,
+            "lower": 0.0015873015873015873,
+            "upper": 0.0015873015873015873
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 4,
+            "unchanged": 625,
+            "unresolved": 0,
+            "lower": -0.004761904761904762,
+            "upper": -0.004761904761904762
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 15,
+            "unchanged": 615,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 10,
+            "adverse": 1,
+            "unchanged": 619,
+            "unresolved": 0,
+            "lower": 0.014285714285714285,
+            "upper": 0.014285714285714285
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 6,
+            "adverse": 3,
+            "unchanged": 621,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 2,
+            "unchanged": 628,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 12,
+            "adverse": 0,
+            "unchanged": 618,
+            "unresolved": 0,
+            "lower": 0.01904761904761905,
+            "upper": 0.01904761904761905
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 5,
+            "adverse": 22,
+            "unchanged": 603,
+            "unresolved": 0,
+            "lower": -0.026984126984126985,
+            "upper": -0.026984126984126985
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 6,
+            "adverse": 22,
+            "unchanged": 602,
+            "unresolved": 0,
+            "lower": -0.025396825396825397,
+            "upper": -0.025396825396825397
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 0,
+            "adverse": 0,
+            "unchanged": 630,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 29,
+            "adverse": 7,
+            "unchanged": 594,
+            "unresolved": 0,
+            "lower": 0.03492063492063492,
+            "upper": 0.03492063492063492
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 6,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.007936507936507936,
+            "upper": -0.007936507936507936
+          }
+        }
+      },
+      "8": {
+        "pairs": 10080,
+        "favorable": 235,
+        "adverse": 275,
+        "unchanged": 9570,
+        "unresolved": 0,
+        "lower": -0.003968253968253968,
+        "upper": -0.003968253968253968,
+        "source_cluster_95": [
+          -0.014087301587301588,
+          0.004662698412698413
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 13,
+            "adverse": 50,
+            "unchanged": 567,
+            "unresolved": 0,
+            "lower": -0.05873015873015873,
+            "upper": -0.05873015873015873
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 7,
+            "adverse": 5,
+            "unchanged": 618,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 18,
+            "unchanged": 611,
+            "unresolved": 0,
+            "lower": -0.026984126984126985,
+            "upper": -0.026984126984126985
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 11,
+            "unchanged": 618,
+            "unresolved": 0,
+            "lower": -0.015873015873015872,
+            "upper": -0.015873015873015872
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 12,
+            "adverse": 28,
+            "unchanged": 590,
+            "unresolved": 0,
+            "lower": -0.025396825396825397,
+            "upper": -0.025396825396825397
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 16,
+            "adverse": 0,
+            "unchanged": 614,
+            "unresolved": 0,
+            "lower": 0.025396825396825397,
+            "upper": 0.025396825396825397
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 13,
+            "adverse": 4,
+            "unchanged": 613,
+            "unresolved": 0,
+            "lower": 0.014285714285714285,
+            "upper": 0.014285714285714285
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 8,
+            "adverse": 15,
+            "unchanged": 607,
+            "unresolved": 0,
+            "lower": -0.011111111111111112,
+            "upper": -0.011111111111111112
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 14,
+            "adverse": 4,
+            "unchanged": 612,
+            "unresolved": 0,
+            "lower": 0.015873015873015872,
+            "upper": 0.015873015873015872
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 33,
+            "adverse": 39,
+            "unchanged": 558,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 3,
+            "adverse": 0,
+            "unchanged": 627,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 37,
+            "adverse": 43,
+            "unchanged": 550,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 1,
+            "adverse": 6,
+            "unchanged": 623,
+            "unresolved": 0,
+            "lower": -0.007936507936507936,
+            "upper": -0.007936507936507936
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 5,
+            "unchanged": 616,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 38,
+            "adverse": 10,
+            "unchanged": 582,
+            "unresolved": 0,
+            "lower": 0.044444444444444446,
+            "upper": 0.044444444444444446
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 29,
+            "adverse": 37,
+            "unchanged": 564,
+            "unresolved": 0,
+            "lower": -0.012698412698412698,
+            "upper": -0.012698412698412698
+          }
+        }
+      },
+      "16": {
+        "pairs": 10080,
+        "favorable": 507,
+        "adverse": 487,
+        "unchanged": 9086,
+        "unresolved": 0,
+        "lower": 0.001984126984126984,
+        "upper": 0.001984126984126984,
+        "source_cluster_95": [
+          -0.014484126984126985,
+          0.01895089285714282
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 39,
+            "adverse": 84,
+            "unchanged": 507,
+            "unresolved": 0,
+            "lower": -0.07142857142857142,
+            "upper": -0.07142857142857142
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 35,
+            "adverse": 16,
+            "unchanged": 579,
+            "unresolved": 0,
+            "lower": 0.03015873015873016,
+            "upper": 0.03015873015873016
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 10,
+            "adverse": 29,
+            "unchanged": 591,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 15,
+            "adverse": 27,
+            "unchanged": 588,
+            "unresolved": 0,
+            "lower": -0.01904761904761905,
+            "upper": -0.01904761904761905
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 26,
+            "adverse": 32,
+            "unchanged": 572,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 30,
+            "adverse": 14,
+            "unchanged": 586,
+            "unresolved": 0,
+            "lower": 0.025396825396825397,
+            "upper": 0.025396825396825397
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 9,
+            "adverse": 29,
+            "unchanged": 592,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 31,
+            "adverse": 37,
+            "unchanged": 562,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 24,
+            "adverse": 8,
+            "unchanged": 598,
+            "unresolved": 0,
+            "lower": 0.025396825396825397,
+            "upper": 0.025396825396825397
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 60,
+            "adverse": 43,
+            "unchanged": 527,
+            "unresolved": 0,
+            "lower": 0.026984126984126985,
+            "upper": 0.026984126984126985
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 25,
+            "adverse": 6,
+            "unchanged": 599,
+            "unresolved": 0,
+            "lower": 0.03015873015873016,
+            "upper": 0.03015873015873016
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 83,
+            "adverse": 28,
+            "unchanged": 519,
+            "unresolved": 0,
+            "lower": 0.0873015873015873,
+            "upper": 0.0873015873015873
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 21,
+            "adverse": 23,
+            "unchanged": 586,
+            "unresolved": 0,
+            "lower": -0.0031746031746031746,
+            "upper": -0.0031746031746031746
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 10,
+            "adverse": 26,
+            "unchanged": 594,
+            "unresolved": 0,
+            "lower": -0.025396825396825397,
+            "upper": -0.025396825396825397
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 42,
+            "adverse": 18,
+            "unchanged": 570,
+            "unresolved": 0,
+            "lower": 0.0380952380952381,
+            "upper": 0.0380952380952381
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 47,
+            "adverse": 67,
+            "unchanged": 516,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          }
+        }
+      },
+      "32": {
+        "pairs": 10080,
+        "favorable": 801,
+        "adverse": 932,
+        "unchanged": 8347,
+        "unresolved": 0,
+        "lower": -0.012996031746031747,
+        "upper": -0.012996031746031747,
+        "source_cluster_95": [
+          -0.033435019841269835,
+          0.007142857142857143
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 58,
+            "adverse": 83,
+            "unchanged": 489,
+            "unresolved": 0,
+            "lower": -0.03968253968253968,
+            "upper": -0.03968253968253968
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 40,
+            "adverse": 37,
+            "unchanged": 553,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 34,
+            "adverse": 70,
+            "unchanged": 526,
+            "unresolved": 0,
+            "lower": -0.05714285714285714,
+            "upper": -0.05714285714285714
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 57,
+            "adverse": 42,
+            "unchanged": 531,
+            "unresolved": 0,
+            "lower": 0.023809523809523808,
+            "upper": 0.023809523809523808
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 25,
+            "adverse": 45,
+            "unchanged": 560,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 42,
+            "adverse": 40,
+            "unchanged": 548,
+            "unresolved": 0,
+            "lower": 0.0031746031746031746,
+            "upper": 0.0031746031746031746
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 27,
+            "adverse": 55,
+            "unchanged": 548,
+            "unresolved": 0,
+            "lower": -0.044444444444444446,
+            "upper": -0.044444444444444446
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 29,
+            "adverse": 76,
+            "unchanged": 525,
+            "unresolved": 0,
+            "lower": -0.0746031746031746,
+            "upper": -0.0746031746031746
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 62,
+            "adverse": 30,
+            "unchanged": 538,
+            "unresolved": 0,
+            "lower": 0.050793650793650794,
+            "upper": 0.050793650793650794
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 84,
+            "adverse": 76,
+            "unchanged": 470,
+            "unresolved": 0,
+            "lower": 0.012698412698412698,
+            "upper": 0.012698412698412698
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 47,
+            "adverse": 43,
+            "unchanged": 540,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 61,
+            "adverse": 67,
+            "unchanged": 502,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 23,
+            "adverse": 52,
+            "unchanged": 555,
+            "unresolved": 0,
+            "lower": -0.046031746031746035,
+            "upper": -0.046031746031746035
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 51,
+            "adverse": 66,
+            "unchanged": 513,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 78,
+            "adverse": 52,
+            "unchanged": 500,
+            "unresolved": 0,
+            "lower": 0.04126984126984127,
+            "upper": 0.04126984126984127
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 83,
+            "adverse": 98,
+            "unchanged": 449,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          }
+        }
+      },
+      "64": {
+        "pairs": 10080,
+        "favorable": 1012,
+        "adverse": 1169,
+        "unchanged": 7899,
+        "unresolved": 0,
+        "lower": -0.015575396825396826,
+        "upper": -0.015575396825396826,
+        "source_cluster_95": [
+          -0.03740079365079365,
+          0.006054067460317425
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 58,
+            "adverse": 78,
+            "unchanged": 494,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 59,
+            "adverse": 60,
+            "unchanged": 511,
+            "unresolved": 0,
+            "lower": -0.0015873015873015873,
+            "upper": -0.0015873015873015873
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 63,
+            "adverse": 105,
+            "unchanged": 462,
+            "unresolved": 0,
+            "lower": -0.06666666666666667,
+            "upper": -0.06666666666666667
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 71,
+            "adverse": 68,
+            "unchanged": 491,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 37,
+            "adverse": 56,
+            "unchanged": 537,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 68,
+            "adverse": 62,
+            "unchanged": 500,
+            "unresolved": 0,
+            "lower": 0.009523809523809525,
+            "upper": 0.009523809523809525
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 38,
+            "adverse": 73,
+            "unchanged": 519,
+            "unresolved": 0,
+            "lower": -0.05555555555555555,
+            "upper": -0.05555555555555555
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 62,
+            "adverse": 96,
+            "unchanged": 472,
+            "unresolved": 0,
+            "lower": -0.05396825396825397,
+            "upper": -0.05396825396825397
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 76,
+            "adverse": 55,
+            "unchanged": 499,
+            "unresolved": 0,
+            "lower": 0.03333333333333333,
+            "upper": 0.03333333333333333
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 80,
+            "adverse": 77,
+            "unchanged": 473,
+            "unresolved": 0,
+            "lower": 0.004761904761904762,
+            "upper": 0.004761904761904762
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 52,
+            "adverse": 73,
+            "unchanged": 505,
+            "unresolved": 0,
+            "lower": -0.03333333333333333,
+            "upper": -0.03333333333333333
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 50,
+            "adverse": 56,
+            "unchanged": 524,
+            "unresolved": 0,
+            "lower": -0.009523809523809525,
+            "upper": -0.009523809523809525
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 37,
+            "adverse": 75,
+            "unchanged": 518,
+            "unresolved": 0,
+            "lower": -0.06031746031746032,
+            "upper": -0.06031746031746032
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 61,
+            "adverse": 80,
+            "unchanged": 489,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 112,
+            "adverse": 58,
+            "unchanged": 460,
+            "unresolved": 0,
+            "lower": 0.08571428571428572,
+            "upper": 0.08571428571428572
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 88,
+            "adverse": 97,
+            "unchanged": 445,
+            "unresolved": 0,
+            "lower": -0.014285714285714285,
+            "upper": -0.014285714285714285
+          }
+        }
+      },
+      "128": {
+        "pairs": 10080,
+        "favorable": 1118,
+        "adverse": 1266,
+        "unchanged": 7696,
+        "unresolved": 0,
+        "lower": -0.014682539682539682,
+        "upper": -0.014682539682539682,
+        "source_cluster_95": [
+          -0.035716765873015865,
+          0.006252480158730123
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 53,
+            "adverse": 72,
+            "unchanged": 505,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 78,
+            "adverse": 74,
+            "unchanged": 478,
+            "unresolved": 0,
+            "lower": 0.006349206349206349,
+            "upper": 0.006349206349206349
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 81,
+            "adverse": 107,
+            "unchanged": 442,
+            "unresolved": 0,
+            "lower": -0.04126984126984127,
+            "upper": -0.04126984126984127
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 75,
+            "adverse": 93,
+            "unchanged": 462,
+            "unresolved": 0,
+            "lower": -0.02857142857142857,
+            "upper": -0.02857142857142857
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 61,
+            "adverse": 81,
+            "unchanged": 488,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 70,
+            "adverse": 62,
+            "unchanged": 498,
+            "unresolved": 0,
+            "lower": 0.012698412698412698,
+            "upper": 0.012698412698412698
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 49,
+            "adverse": 89,
+            "unchanged": 492,
+            "unresolved": 0,
+            "lower": -0.06349206349206349,
+            "upper": -0.06349206349206349
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 66,
+            "adverse": 89,
+            "unchanged": 475,
+            "unresolved": 0,
+            "lower": -0.03650793650793651,
+            "upper": -0.03650793650793651
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 82,
+            "adverse": 63,
+            "unchanged": 485,
+            "unresolved": 0,
+            "lower": 0.03015873015873016,
+            "upper": 0.03015873015873016
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 75,
+            "adverse": 75,
+            "unchanged": 480,
+            "unresolved": 0,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 70,
+            "adverse": 82,
+            "unchanged": 478,
+            "unresolved": 0,
+            "lower": -0.01904761904761905,
+            "upper": -0.01904761904761905
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 42,
+            "adverse": 54,
+            "unchanged": 534,
+            "unresolved": 0,
+            "lower": -0.01904761904761905,
+            "upper": -0.01904761904761905
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 58,
+            "adverse": 80,
+            "unchanged": 492,
+            "unresolved": 0,
+            "lower": -0.03492063492063492,
+            "upper": -0.03492063492063492
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 62,
+            "adverse": 81,
+            "unchanged": 487,
+            "unresolved": 0,
+            "lower": -0.03015873015873016,
+            "upper": -0.03015873015873016
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 114,
+            "adverse": 72,
+            "unchanged": 444,
+            "unresolved": 0,
+            "lower": 0.06666666666666667,
+            "upper": 0.06666666666666667
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 82,
+            "adverse": 92,
+            "unchanged": 456,
+            "unresolved": 0,
+            "lower": -0.015873015873015872,
+            "upper": -0.015873015873015872
+          }
+        }
+      },
+      "256": {
+        "pairs": 10080,
+        "favorable": 1075,
+        "adverse": 1297,
+        "unchanged": 7708,
+        "unresolved": 0,
+        "lower": -0.022023809523809525,
+        "upper": -0.022023809523809525,
+        "source_cluster_95": [
+          -0.0441468253968254,
+          -0.0001984126984126984
+        ],
+        "by_goal": {
+          "0": {
+            "pairs": 630,
+            "favorable": 48,
+            "adverse": 72,
+            "unchanged": 510,
+            "unresolved": 0,
+            "lower": -0.0380952380952381,
+            "upper": -0.0380952380952381
+          },
+          "1": {
+            "pairs": 630,
+            "favorable": 74,
+            "adverse": 77,
+            "unchanged": 479,
+            "unresolved": 0,
+            "lower": -0.004761904761904762,
+            "upper": -0.004761904761904762
+          },
+          "2": {
+            "pairs": 630,
+            "favorable": 74,
+            "adverse": 111,
+            "unchanged": 445,
+            "unresolved": 0,
+            "lower": -0.05873015873015873,
+            "upper": -0.05873015873015873
+          },
+          "3": {
+            "pairs": 630,
+            "favorable": 73,
+            "adverse": 93,
+            "unchanged": 464,
+            "unresolved": 0,
+            "lower": -0.031746031746031744,
+            "upper": -0.031746031746031744
+          },
+          "4": {
+            "pairs": 630,
+            "favorable": 65,
+            "adverse": 95,
+            "unchanged": 470,
+            "unresolved": 0,
+            "lower": -0.047619047619047616,
+            "upper": -0.047619047619047616
+          },
+          "5": {
+            "pairs": 630,
+            "favorable": 69,
+            "adverse": 59,
+            "unchanged": 502,
+            "unresolved": 0,
+            "lower": 0.015873015873015872,
+            "upper": 0.015873015873015872
+          },
+          "6": {
+            "pairs": 630,
+            "favorable": 52,
+            "adverse": 93,
+            "unchanged": 485,
+            "unresolved": 0,
+            "lower": -0.06507936507936508,
+            "upper": -0.06507936507936508
+          },
+          "7": {
+            "pairs": 630,
+            "favorable": 58,
+            "adverse": 88,
+            "unchanged": 484,
+            "unresolved": 0,
+            "lower": -0.047619047619047616,
+            "upper": -0.047619047619047616
+          },
+          "8": {
+            "pairs": 630,
+            "favorable": 87,
+            "adverse": 69,
+            "unchanged": 474,
+            "unresolved": 0,
+            "lower": 0.02857142857142857,
+            "upper": 0.02857142857142857
+          },
+          "9": {
+            "pairs": 630,
+            "favorable": 73,
+            "adverse": 78,
+            "unchanged": 479,
+            "unresolved": 0,
+            "lower": -0.007936507936507936,
+            "upper": -0.007936507936507936
+          },
+          "10": {
+            "pairs": 630,
+            "favorable": 69,
+            "adverse": 84,
+            "unchanged": 477,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          },
+          "11": {
+            "pairs": 630,
+            "favorable": 42,
+            "adverse": 56,
+            "unchanged": 532,
+            "unresolved": 0,
+            "lower": -0.022222222222222223,
+            "upper": -0.022222222222222223
+          },
+          "12": {
+            "pairs": 630,
+            "favorable": 49,
+            "adverse": 80,
+            "unchanged": 501,
+            "unresolved": 0,
+            "lower": -0.049206349206349205,
+            "upper": -0.049206349206349205
+          },
+          "13": {
+            "pairs": 630,
+            "favorable": 61,
+            "adverse": 75,
+            "unchanged": 494,
+            "unresolved": 0,
+            "lower": -0.022222222222222223,
+            "upper": -0.022222222222222223
+          },
+          "14": {
+            "pairs": 630,
+            "favorable": 105,
+            "adverse": 76,
+            "unchanged": 449,
+            "unresolved": 0,
+            "lower": 0.046031746031746035,
+            "upper": 0.046031746031746035
+          },
+          "15": {
+            "pairs": 630,
+            "favorable": 76,
+            "adverse": 91,
+            "unchanged": 463,
+            "unresolved": 0,
+            "lower": -0.023809523809523808,
+            "upper": -0.023809523809523808
+          }
+        }
+      }
+    }
+  }
+}

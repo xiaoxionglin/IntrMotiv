@@ -28,4 +28,18 @@ For each of 5,040 unordered pairs of absent identities at matched starts, the tw
 
 The pairs differ across deadlines and many comparisons share a starting history. At eight decisions the 98 pairs span 29 histories and all 16 target identities. Weak steering persists even in these short, demonstrably reversible encounter orders. The existing [full-panel analysis](../multifield_command/full_panel/README.md) covers all requests, place fields, paths and graph structure.
 
+## How often did changing the command actually change the outcome?
+
+We rescored the same 10,080 directed comparisons at every deadline, including all 48 histories, all 720 initially absent target requests, and 14 rival commands per request. A change is favorable when the target beat its rival only under its own command. A change is adverse when the target beat its rival only under the rival command. Either command can stop on reaching its requested landmark because that already determines which member of the pair appeared first. All historical outcomes are identified. The counts describe paired outcomes and do not count independent episodes.
+
+| Controller | Favorable / adverse at 2 decisions | At 16 decisions | At 256 decisions | Net effect at 256, pp (95% source-cluster interval) |
+| --- | ---: | ---: | ---: | ---: |
+| Frozen PPO | 0 / 0 | 0 / 10 | 12 / 22 | −0.10 [−0.36, +0.06] |
+| Finite-horizon first arrival | 0 / 4 | 65 / 152 | 770 / 904 | −1.33 [−3.61, +0.82] |
+| Stationary first arrival | 30 / 69 | 507 / 487 | 1,075 / 1,297 | −2.20 [−4.41, −0.02] |
+
+At 256 decisions the stationary policy changed the requested-before-rival outcome in 23.5% of comparisons. Those changes favored the rival more often than the target. Frozen PPO changed the outcome in 0.34%. Through eight decisions, every measured PPO ordering indicator stayed identical under the paired commands. This experiment identifies directional effects of a command. It does not establish a random action distribution. With the stationary policy, the only positive pooled point estimate among the nine deadlines was +0.20 pp at 16 decisions, with a source-cluster interval of −1.45 to +1.90 pp. These exploratory timing comparisons use one frozen donor and the same histories throughout.
+
+The [deadline analysis](deadline_profile.py) accepts the native evaluator's checked row index and preserves missing or terminal-unknown outcomes as bounds. Its [historical results](deadline_profile.json) include all 16 landmarks. At 256 decisions all three overall effects and every per-landmark effect reproduce the certified full-scale evaluations.
+
 To reproduce from the repository root, run `PYTHONPATH=. /home/xiaoxiong/miniforge3/envs/SF_git/bin/python 06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/witnessed_choices.py`. The [complete output](witnessed_choices.json) records archive hashes and the 18 individual requests.
