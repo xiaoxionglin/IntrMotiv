@@ -1,0 +1,19 @@
+{
+  "tar_sha256": "47608a73e596643981f3dd445840fff6f4ff8f18f98262172fef7b6ce98254a4",
+  "manifest_sha256": "fa37b58e1e5d36ce6d411548ab88aa199de9ba52e10dbec7b319085adcf6f4e4",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=cpu",
+    "--constraint=milan",
+    "--ntasks=1",
+    "--cpus-per-task=2",
+    "--mem=12G",
+    "--time=00:45:00",
+    "--job-name=dg_uniform_fresh",
+    "--chdir=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/fresh_uniform_reference_20261130_r1",
+    "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/fresh_uniform_reference_20261130_r1/slurm/%j.out",
+    "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/fresh_uniform_reference_20261130_r1/slurm/%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/fresh_uniform_reference_20261130_r1/run.sh"
+  ]
+}
