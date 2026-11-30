@@ -1,0 +1,50 @@
+{
+  "schema": "intrmotiv/native-student-startup-recovery/v1",
+  "remote_release": "native_student_certificate_20261130_r1",
+  "error": "The native R3 eligibility module lacks the validation helper imported by the frozen stationary adapter.",
+  "original_accounting": {
+    "8969019": [
+      "FAILED",
+      "1:0"
+    ],
+    "8969020": [
+      "FAILED",
+      "1:0"
+    ],
+    "8969021": [
+      "CANCELLED",
+      "0:0"
+    ],
+    "8969022": [
+      "CANCELLED",
+      "0:0"
+    ]
+  },
+  "sealed_trajectories_in_failed_attempt": 0,
+  "unchanged_weight_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+  "native_parity": {
+    "weight_sha256": "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+    "parity_rows": 256,
+    "max_abs_error": 1.9073486328125e-06,
+    "all_argmax_match": true,
+    "active_validator": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/hpc_runs/first_hit_control/eligibility.py"
+  },
+  "original_eligibility_sha256": "5d7d91b767b30a1e00f4fd461277dc53d40cb92b4096371de935ca2bdeee8a90",
+  "fit_validator_module_sha256": "fdd297a62f6b40194d1d81686427e40db0afdeb14be7a0cde5044c117e4aa51d",
+  "evidence_sha256": {
+    "parity.json": "d7f236fef5f2b1c7eb4bcd2e04f3f79b7a6f279f9b3971cb1b916a27fb5af58e",
+    "original.json": "9b2f96fb31aa60c989285cfad296a6ddf48a91b1a8fa22581e8b7d8c1413b67f",
+    "replacement.json": "a7853a4236ba2c49ba5e3cb495c0bb4348c00e7035320213450b840c9c5d73c0"
+  },
+  "corrective_source_sha256": {
+    "usercustomize.py": "c26e7efa26ab2275153fe188534add5734326e980b2965d850458b71a19f76ba",
+    "replace_empty_student.py": "7ead948a9ad320cb65131a8b373046750a1ef5e48e766f66530567ff1f911c58",
+    "qualify.py": "fa2ec828d5b338ee3af96cfeb88d044b1db491bb9e45e4aedd62e1dcc11354cd"
+  },
+  "registered": {
+    "source_0": "8969591",
+    "source_8": "8969592",
+    "score": "8969593",
+    "dispatcher": "8969594"
+  }
+}
