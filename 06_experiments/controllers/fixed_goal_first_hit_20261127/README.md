@@ -1,6 +1,6 @@
 # Minimal control change after reward-free exploration
 
-Date: 2026-11-27. Owner: this report. Scope confirmed by the user: every reachable learned DG landmark. **The first completed DMLab partition rules out both the frozen PPO policy and the finite-horizon readout under the declared all-landmark criterion. The stationary original-head candidate remains unresolved.** The user requests GeoMem-style controlled simulations first and DMLab execution on NEMO. No DMLab installation was performed locally.
+Date: 2026-11-27. Owner: this report. Scope confirmed by the user: every reachable learned DG landmark. **The stationary readout reached 490/540 requested identities on matched native starts from sources 0–11. Its mean competing-target FIRST contrast was −2.49 percentage points. See the [refined command and physical-field study](multifield_command/README.md) for per-landmark rates, arrival times, ordering and the experiment with a field-specific cue.** The user requests GeoMem-style controlled simulations first and DMLab execution on NEMO. No DMLab installation was performed locally.
 
 ## Question and candidate
 
@@ -165,26 +165,24 @@ Fit **8951059 completed successfully** in 20m53s, with all 30,000 updates and ex
 
 The [matched-sampling audit](runtime/stationary_sampling_audit.json) verifies all 3,840,000 factual draws, consumed deadline draws and whole-episode train/holdout split hashes. The original hashes are reconstructed from its exact saved sampler source and seed; the stationary hashes were observed during fitting. Both use the same 90,100 training and 9,900 holdout rows. Goal-label masks intentionally differ. No fitting or native execution was repeated for this NumPy-only check.
 
-[Pure analysis job **8951341**](runtime/stationary_analysis_launch/analysis_submission.json) is queued after all four candidate evaluations. It uses the certified separate-cohort readers, original field archive and existing aggregate/trajectory/figure adapters; it executes no actor or environment. No all-goal native result is available yet.
+[Pure analysis job **8951341**](runtime/stationary_analysis_launch/analysis_submission.json) is queued after all four candidate evaluations. It uses the certified separate-cohort readers, original field archive and existing aggregate/trajectory/figure adapters; it executes no actor or environment. The dependency chain for the missing partition is superseded by the recovery documented in the refined study.
 
 Full candidate-only evaluations reuse every original source history and requested goal. Original-actor paths are imported by immutable reference, with their provenance kept separate from new candidate paths. Unissued or missing original blocks remain missing. No discovery or original-control rollout is repeated. The source release and this experiment's results remain separate from the running finite-horizon study.
 
 The original PPO actor receives no budget-matched offline refit. Relative to that actor, additional optimization, all-goal labels, the first-hit objective, current-goal masking and acting-value selection change jointly. The native comparison tests this complete readout procedure on a frozen representation; it cannot isolate the causal effect of objective or routing alone. The paired local projected-versus-unprojected tests isolate bootstrap projection under their synthetic task conditions.
 
-## Native arrival results from sources 0–3
+## Native navigation results
 
-Each controller received all 16 commands from three histories for each of four starting landmarks. Excluding 12 commands already satisfied at the start leaves 180 trials per controller. All 180 were issued and had known outcomes. The frozen PPO readout reached the requested winner in 130/180 trials (72.2%). The finite-horizon readout reached it in 62/180 (34.4%). [Completed shard summary](runtime/main_results/evaluation_sources_00/summary.json)
-
-The full panel contains 45 noninitial trials per target (15 other sources times three histories). Passing 90% requires at least 41 successes per target. PPO already missed goal 4 in 10 of 12 trials, so its best possible full-panel result for that goal is 35/45. The finite-horizon readout missed goal 8 in all 12 trials, leaving at most 33/45 for that goal. Both therefore fail the declared criterion regardless of the remaining outcomes. Full-panel rates, competing-target ordering and the stationary candidate's performance require the remaining artifacts.
+The [refined command and field study](multifield_command/README.md) owns the native results. Its primary endpoint is command-dependent navigation, and the historical 90%-per-landmark criterion is a secondary reliability check. The complete trials already rule out the secondary criterion for all three controllers. Results so far span all 16 commands from 12 of the 16 declared starting landmarks.
 
 ## Required full-scale evidence
 
 | Component | Required result | Current status |
 | --- | --- | --- |
 | Place fields | Frozen 10k-decision checkpoint maps, pre-threshold activity, silent units, information and peak diversity, with complete unit/occupancy denominators | Exact-checkpoint panels audited; all-unit table and readable selected maps completed |
-| Trajectories | Matched-command paths, occupancy, first requested-hit latency, failures and censoring | Requires executed frozen interventions |
+| Trajectories | Matched-command paths, occupancy, first requested-hit latency, failures and censoring | Per-source trajectories available for sources 0–11, four source identities in recovery |
 | Graphs | Stored support distinguished from prospectively executed command outcomes; unattempted edges retained | Frozen graph and replay exposure audited; executed command graphs pending |
-| Goal control | Every eligible DG identity, identical-start alternative commands, fixed deadlines, detector versus physical arrival, worst-goal success and complete denominator | Open; primary completion gate |
+| Goal control | Every eligible DG identity, identical-start alternative commands, fixed deadlines, detector versus physical arrival, worst-goal success and complete denominator | Per-goal partial results and field-specific controls available, full matched panel pending |
 
 The historical canonical evaluator's headline lift filters censored trials. The new analysis retains them explicitly, reports success per issued trial and censoring separately, and preserves missing starts. Primary command selectivity is the matched difference in reaching $g$ before competing target $c$ under commands $g$ and $c$, with both absent initially. A command-blind deterministic path gives zero under this contrast even when its stopped-task lift is positive. Third landmarks may be crossed; zero does not refute reaching when landmark order is unavoidable. The [timestamped addendum](runtime/command_contrast_addendum.md) was registered before main efficacy outcomes. In DMLab an unobserved landmark or action is not thereby proved unreachable; it remains outside the identified support, with that denominator reported. Only the finite systems have an exhaustive reachability oracle.
 

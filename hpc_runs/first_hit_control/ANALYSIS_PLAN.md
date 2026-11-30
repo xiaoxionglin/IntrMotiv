@@ -75,6 +75,24 @@ It retains missing and censored comparisons as identification bounds. Its
 competing-target FIRST contrast is separate from ordinary own-stop arrival
 lift, which can be positive for identical goal-blind action paths.
 
+Both cohorts use aggregate schema `intrmotiv/first-hit-evaluation-aggregate/v1`.
+The writer marks a joint evaluation `validated_completed_shards` and the
+stationary comparison `validated_completed_reused_control_shards`. The trace
+and figure readers check the matching cohort, identity and shard receipts.
+The early joint format omits the explicit cohort label.
+
+If accounting and the saved log show that a stationary analysis stopped at
+the former trace reader's “Run canonical completed-shard aggregation first”
+error, inspect the existing `aggregate_v1/aggregate.json`, verify its
+protocol, source audit, input receipts and output hashes, and retain the
+failed-job record. Stage the corrected analysis readers as a separate release
+and run the aggregate, reused-control, trace, plot and trial-source tests
+there. Use the trace and plot commands above in an analysis-only CPU job
+with that completed aggregate, its original field audit and exact field NPZ.
+Choose fresh trace and figure output paths in the allocated workspace. Record
+the parent aggregate hash, recovery source hashes, job ID and resulting
+artifact hashes. This recovery requires no new exploration, fit or rollout.
+
 The trace adapter reads each issued own-command path once and reuses canonical
 spatial binning. It checks detector/action/time alignment, preserves missing
 rows and unobserved goal capacity, and keeps terminal successors unknown when

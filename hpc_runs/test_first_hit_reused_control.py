@@ -323,3 +323,36 @@ def test_callback_journals_only_completed_blocks_and_releases_heavy_rows(tmp_pat
     assert status["completed_blocks"] == [[0,0],[1,0]] and status["status"] == "partial"
     persisted = [json.loads(line) for line in journal.partial.read_text().splitlines()]
     assert any("trajectory" in row for row in persisted)
+
+
+@pytest.mark.parametrize("reused", [False, True])
+def test_aggregate_to_plots_uses_writer_cohort_contract(artifacts, reused, monkeypatch):
+    from hpc_runs.first_hit_control import plot_evaluation, trace_analysis
+    from hpc_runs.first_hit_control.aggregate_evaluation import validate_completed_aggregate
+
+    root = artifacts.root
+    directories = [reused_artifact(artifacts, i) if reused else artifacts.shard(i) for i in range(4)]
+    result = aggregate(directories, root / "aggregate", bootstrap_replicates=20)
+    aggregate_path = root / "aggregate/aggregate.json"
+    trace_analysis.analyze(aggregate_path, root / "traces")
+    # The render entry still loads, hash-verifies and maps every table and
+    # selected trajectory. Skip only font setup and raster/vector generation.
+    monkeypatch.setattr(plot_evaluation, "_runtime", lambda: (None, artifacts.source))
+    for name in ("plot_goal_intervals", "plot_matrices", "plot_trajectory_pair"):
+        monkeypatch.setattr(plot_evaluation, name, lambda *args: [])
+    figures = plot_evaluation.render(aggregate_path, root / "traces/summary.json", root / "figures")
+    assert len(figures["per_goal"]) == 8
+    assert figures["trajectory_selection"]["source"] == 0
+    assert figures["trajectories"]
+    # A top-level status alone cannot override the recorded cohort or its
+    # actual trajectory sources.
+    alternate = "validated_completed_shards" if reused else "validated_completed_reused_control_shards"
+    with pytest.raises(ValueError, match="status"):
+        validate_completed_aggregate(dict(result, status=alternate))
+    if reused:
+        old = dict(result, cohort_contract="joint_fresh_source_and_first_hit", status=alternate)
+        with pytest.raises(ValueError, match="identity"):
+            validate_completed_aggregate(old)
+        old["identities"] = dict(result["identities"], cohort_contract=old["cohort_contract"])
+        with pytest.raises(ValueError, match="receipt"):
+            validate_completed_aggregate(old)

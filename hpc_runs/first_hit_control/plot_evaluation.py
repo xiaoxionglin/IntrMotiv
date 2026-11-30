@@ -18,7 +18,7 @@ import numpy as np
 
 from hpc_runs.intrmotiv_study.spatial import _figure_runtime
 from .aggregate_evaluation import (POLICIES, certified_trial_sources, file_hash,
-                                   iter_certified_trial_rows)
+                                   iter_certified_trial_rows, validate_completed_aggregate)
 
 
 LABELS = {"source": "Original actor", "first_hit": "First-hit actor"}
@@ -287,9 +287,8 @@ def render(aggregate_path, trace_path, output):
     from hpc_runs.intrmotiv_study import spatial
     sources = {str(p): file_hash(p) for p in (Path(__file__).resolve(), Path(spatial.__file__).resolve())}
     aggregate, traces = json.loads(aggregate_path.read_text()), json.loads(trace_path.read_text())
-    if (aggregate.get("schema") != "intrmotiv/first-hit-evaluation-aggregate/v1"
-            or aggregate.get("status") != "validated_completed_shards"
-            or traces.get("schema") != "intrmotiv/first-hit-trace-analysis/v1"):
+    validate_completed_aggregate(aggregate)
+    if traces.get("schema") != "intrmotiv/first-hit-trace-analysis/v1":
         raise ValueError("Require completed canonical aggregate and trace analysis")
     if file_hash(aggregate_path) not in traces["input_hashes"].values():
         raise ValueError("Trace analysis is not bound to this aggregate")

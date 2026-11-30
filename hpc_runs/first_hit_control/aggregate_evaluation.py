@@ -24,12 +24,41 @@ from .provenance import audit_source_snapshots, snapshot_sources
 
 
 POLICIES = ("source", "first_hit")
+AGGREGATE_SCHEMA = "intrmotiv/first-hit-evaluation-aggregate/v1"
+JOINT_COHORT = "joint_fresh_source_and_first_hit"
+REUSED_COHORT = "imported_source_and_new_stationary_candidate"
+COMPLETED_STATUS = {
+    JOINT_COHORT: "validated_completed_shards",
+    REUSED_COHORT: "validated_completed_reused_control_shards",
+}
 LIGHT_FIELDS = {
     "policy", "source", "repeat", "command", "target", "commanded", "issued", "missing", "missing_reason",
     "prefix_seed", "exact_start_verified", "horizon", "elapsed", "hit", "hit_time", "exclusive_hit",
     "exclusive_hit_time", "initially_at_target", "initially_at_command", "command_hit", "physical_done",
     "successor_unknown", "censored", "timeout", "first_distinct", "initial_scores", "stopped_at_other_command",
 }
+
+
+def validate_completed_aggregate(aggregate):
+    """Check the writer's completion marker against its shard provenance.
+
+    Early v1 joint aggregates predate explicit cohort labels. A reused
+    aggregate always carries the cohort in both its header and its identity.
+    The trial readers independently verify the source bytes when traversed.
+    """
+    if aggregate.get("schema") != AGGREGATE_SCHEMA:
+        raise ValueError("Require canonical first-hit evaluation aggregate v1")
+    cohort = aggregate.get("cohort_contract", JOINT_COHORT)
+    status = COMPLETED_STATUS.get(cohort)
+    if status is None or aggregate.get("status") != status:
+        raise ValueError("Aggregate status does not certify the declared cohort")
+    if aggregate["identities"].get("cohort_contract", JOINT_COHORT) != cohort:
+        raise ValueError("Aggregate identity disagrees with its declared cohort")
+    for receipt in aggregate["input_receipts"]:
+        reused = receipt.get("schema") == "intrmotiv/reused-control-evaluation/v1"
+        if reused != (cohort == REUSED_COHORT) or reused != ("imported_control" in receipt):
+            raise ValueError("Shard receipt disagrees with the declared aggregate cohort")
+    return cohort
 
 
 def file_hash(path):
@@ -530,9 +559,8 @@ def aggregate(shard_directories, output, *, bootstrap_replicates=10000, bootstra
     first = {policy: dict(overall=contrast_summary(records, sources, **settings),
                          per_goal=_per_goal_contrasts(records, goals, sources, settings))
              for policy, records in competing.items()}
-    cohort = identity.get("cohort_contract", "joint_fresh_source_and_first_hit")
-    result = dict(schema="intrmotiv/first-hit-evaluation-aggregate/v1",
-        status="validated_completed_reused_control_shards" if cohort == "imported_source_and_new_stationary_candidate" else "validated_completed_shards",
+    cohort = identity.get("cohort_contract", JOINT_COHORT)
+    result = dict(schema=AGGREGATE_SCHEMA, status=COMPLETED_STATUS[cohort],
         cohort_contract=cohort,
         identities=identity, input_receipts=[shard.receipt for shard in shards],
         source_partition=[shard.summary["source_panel"] for shard in shards], retained_light_trial_rows=len(rows),

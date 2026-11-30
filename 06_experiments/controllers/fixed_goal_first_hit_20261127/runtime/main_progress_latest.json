@@ -1,6 +1,6 @@
 {
   "schema": "intrmotiv/first-hit-main-progress/v2",
-  "checked_utc": "2026-11-27T14:12:16.769766+00:00",
+  "checked_utc": "2026-11-27T14:27:25.461478+00:00",
   "main_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1",
   "jobs": [
     {
@@ -51,16 +51,16 @@
       "logical_job": "evaluate_00",
       "job_id": "8950234",
       "scheduler": {
-        "JobState": "RUNNING",
+        "JobState": "COMPLETED",
         "Dependency": "(null)",
         "NodeList": "n3101",
         "StartTime": "2026-11-27T11:29:37",
-        "RunTime": "03:42:39",
+        "RunTime": "03:53:11",
         "ExitCode": "0:0",
         "StateSource": null
       },
-      "out_bytes": 10233,
-      "engine_initialization_lines": 536,
+      "out_bytes": 29724,
+      "engine_initialization_lines": 559,
       "stdout_tail": [
         "Map number:\t3",
         "Map number:\t3",
@@ -69,17 +69,16 @@
         "Map number:\t3",
         "Map number:\t3",
         "Map number:\t3",
-        "Map number:\t3"
+        "{\"output\": \"/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_00\", \"outcomes\": {\"source\": {\"declared_own_rows\": 192, \"initially_satisfied_own_rows\": 12, \"declared_nontrivial_own_rows\": 180, \"issued_nontrivial_own_rows\": 180, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 130, \"success_lower_bound_declared\": 0.7222222222222222, \"success_lower_bound_issued\": 0.7222222222222222, \"success_upper_bound_declared\": 0.7222222222222222, \"exclusive_successful_nontrivial_own_rows\": 127, \"per_goal\": {\"0\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 7, \"success_lower_bound_declared\": 0.7777777777777778, \"success_lower_bound_issued\": 0.7777777777777778, \"success_upper_bound_declared\": 0.7777777777777778, \"exclusive_successful_nontrivial_own_rows\": 7, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"1\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 6, \"success_lower_bound_declared\": 0.6666666666666666, \"success_lower_bound_issued\": 0.6666666666666666, \"success_upper_bound_declared\": 0.6666666666666666, \"exclusive_successful_nontrivial_own_rows\": 6, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"2\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 7, \"success_lower_bound_declared\": 0.7777777777777778, \"success_lower_bound_issued\": 0.7777777777777778, \"success_upper_bound_declared\": 0.7777777777777778, \"exclusive_successful_nontrivial_own_rows\": 6, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"3\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 7, \"success_lower_bound_declared\": 0.7777777777777778, \"success_lower_bound_issued\": 0.7777777777777778, \"success_upper_bound_declared\": 0.7777777777777778, \"exclusive_successful_nontrivial_own_rows\": 7, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"4\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 2, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"5\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"6\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"7\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 8, \"success_lower_bound_declared\": 0.6666666666666666, \"success_lower_bound_issued\": 0.6666666666666666, \"success_upper_bound_declared\": 0.6666666666666666, \"exclusive_successful_nontrivial_own_rows\": 7, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"8\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"9\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"10\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 5, \"success_lower_bound_declared\": 0.4166666666666667, \"success_lower_bound_issued\": 0.4166666666666667, \"success_upper_bound_declared\": 0.4166666666666667, \"exclusive_successful_nontrivial_own_rows\": 5, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"11\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 9, \"success_lower_bound_declared\": 0.75, \"success_lower_bound_issued\": 0.75, \"success_upper_bound_declared\": 0.75, \"exclusive_successful_nontrivial_own_rows\": 8, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"12\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 11, \"success_lower_bound_declared\": 0.9166666666666666, \"success_lower_bound_issued\": 0.9166666666666666, \"success_upper_bound_declared\": 0.9166666666666666, \"exclusive_successful_nontrivial_own_rows\": 11, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"13\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"14\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 10, \"success_lower_bound_declared\": 0.8333333333333334, \"success_lower_bound_issued\": 0.8333333333333334, \"success_upper_bound_declared\": 0.8333333333333334, \"exclusive_successful_nontrivial_own_rows\": 10, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"15\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 8, \"success_lower_bound_declared\": 0.6666666666666666, \"success_lower_bound_issued\": 0.6666666666666666, \"success_upper_bound_declared\": 0.6666666666666666, \"exclusive_successful_nontrivial_own_rows\": 8, \"observed\": true, \"assessed\": true, \"missing_reason\": null}}, \"capacity_counts\": {\"declared_own_rows\": 192, \"initially_satisfied_own_rows\": 12, \"declared_nontrivial_own_rows\": 180, \"issued_nontrivial_own_rows\": 180, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 130, \"success_lower_bound_declared\": 0.7222222222222222, \"success_lower_bound_issued\": 0.7222222222222222, \"success_upper_bound_declared\": 0.7222222222222222, \"exclusive_successful_nontrivial_own_rows\": 127}, \"worst_assessed_goal_success_lower_bound\": 0.16666666666666666, \"worst_declared_goal_success_lower_bound\": 0.16666666666666666, \"unassessed_goal_ids\": [], \"initial_action_variation\": {\"mean_initial_argmax_disagreement\": 0.0, \"initial_argmax_histories\": 12, \"initial_argmax_command_pairs\": 1260, \"histories_with_any_initial_action_change\": 0, \"interpretation\": \"Sensitivity of initial deterministic actions to command; does not establish reaching\"}, \"paired_lift_censored_as_unconfirmed\": 0.2646825396825397, \"paired_lift_identification_lower\": 0.2646825396825397, \"paired_lift_identification_upper\": 0.2646825396825397, \"n_lift_pairs\": 180, \"executed_action_trials\": 192}, \"first_hit\": {\"declared_own_rows\": 192, \"initially_satisfied_own_rows\": 12, \"declared_nontrivial_own_rows\": 180, \"issued_nontrivial_own_rows\": 180, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 62, \"success_lower_bound_declared\": 0.34444444444444444, \"success_lower_bound_issued\": 0.34444444444444444, \"success_upper_bound_declared\": 0.34444444444444444, \"exclusive_successful_nontrivial_own_rows\": 58, \"per_goal\": {\"0\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 9, \"success_lower_bound_declared\": 1.0, \"success_lower_bound_issued\": 1.0, \"success_upper_bound_declared\": 1.0, \"exclusive_successful_nontrivial_own_rows\": 9, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"1\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 0, \"success_lower_bound_declared\": 0.0, \"success_lower_bound_issued\": 0.0, \"success_upper_bound_declared\": 0.0, \"exclusive_successful_nontrivial_own_rows\": 0, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"2\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 0, \"success_lower_bound_declared\": 0.0, \"success_lower_bound_issued\": 0.0, \"success_upper_bound_declared\": 0.0, \"exclusive_successful_nontrivial_own_rows\": 0, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"3\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 3, \"declared_nontrivial_own_rows\": 9, \"issued_nontrivial_own_rows\": 9, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 0, \"success_lower_bound_declared\": 0.0, \"success_lower_bound_issued\": 0.0, \"success_upper_bound_declared\": 0.0, \"exclusive_successful_nontrivial_own_rows\": 0, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"4\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 4, \"success_lower_bound_declared\": 0.3333333333333333, \"success_lower_bound_issued\": 0.3333333333333333, \"success_upper_bound_declared\": 0.3333333333333333, \"exclusive_successful_nontrivial_own_rows\": 3, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"5\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 1, \"success_lower_bound_declared\": 0.08333333333333333, \"success_lower_bound_issued\": 0.08333333333333333, \"success_upper_bound_declared\": 0.08333333333333333, \"exclusive_successful_nontrivial_own_rows\": 1, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"6\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 2, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"7\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 2, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"8\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 0, \"success_lower_bound_declared\": 0.0, \"success_lower_bound_issued\": 0.0, \"success_upper_bound_declared\": 0.0, \"exclusive_successful_nontrivial_own_rows\": 0, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"9\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 11, \"success_lower_bound_declared\": 0.9166666666666666, \"success_lower_bound_issued\": 0.9166666666666666, \"success_upper_bound_declared\": 0.9166666666666666, \"exclusive_successful_nontrivial_own_rows\": 11, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"10\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 2, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"11\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 12, \"success_lower_bound_declared\": 1.0, \"success_lower_bound_issued\": 1.0, \"success_upper_bound_declared\": 1.0, \"exclusive_successful_nontrivial_own_rows\": 11, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"12\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 3, \"success_lower_bound_declared\": 0.25, \"success_lower_bound_issued\": 0.25, \"success_upper_bound_declared\": 0.25, \"exclusive_successful_nontrivial_own_rows\": 3, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"13\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 2, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"14\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 2, \"success_lower_bound_declared\": 0.16666666666666666, \"success_lower_bound_issued\": 0.16666666666666666, \"success_upper_bound_declared\": 0.16666666666666666, \"exclusive_successful_nontrivial_own_rows\": 1, \"observed\": true, \"assessed\": true, \"missing_reason\": null}, \"15\": {\"declared_own_rows\": 12, \"initially_satisfied_own_rows\": 0, \"declared_nontrivial_own_rows\": 12, \"issued_nontrivial_own_rows\": 12, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 12, \"success_lower_bound_declared\": 1.0, \"success_lower_bound_issued\": 1.0, \"success_upper_bound_declared\": 1.0, \"exclusive_successful_nontrivial_own_rows\": 11, \"observed\": true, \"assessed\": true, \"missing_reason\": null}}, \"capacity_counts\": {\"declared_own_rows\": 192, \"initially_satisfied_own_rows\": 12, \"declared_nontrivial_own_rows\": 180, \"issued_nontrivial_own_rows\": 180, \"missing_nontrivial_own_rows\": 0, \"censored_nontrivial_own_rows\": 0, \"successful_nontrivial_own_rows\": 62, \"success_lower_bound_declared\": 0.34444444444444444, \"success_lower_bound_issued\": 0.34444444444444444, \"success_upper_bound_declared\": 0.34444444444444444, \"exclusive_successful_nontrivial_own_rows\": 58}, \"worst_assessed_goal_success_lower_bound\": 0.0, \"worst_declared_goal_success_lower_bound\": 0.0, \"unassessed_goal_ids\": [], \"initial_action_variation\": {\"mean_initial_argmax_disagreement\": 0.09682539682539681, \"initial_argmax_histories\": 12, \"initial_argmax_command_pairs\": 1260, \"histories_with_any_initial_action_change\": 4, \"interpretation\": \"Sensitivity of initial deterministic actions to command; does not establish reaching\"}, \"paired_lift_censored_as_unconfirmed\": 0.047619047619047616, \"paired_lift_identification_lower\": 0.047619047619047616, \"paired_lift_identification_upper\": 0.047619047619047616, \"n_lift_pairs\": 180, \"executed_action_trials\": 192}}, \"decisions\": 133741}"
       ],
-      "err_bytes": 229246,
+      "err_bytes": 240033,
       "stderr_tail": [
-        "\u001b[36m[2026-11-27 15:11:59,317][121116] Using GPU 0 for DMLab rendering!\u001b[0m",
-        "\u001b[36m[2026-11-27 15:11:59,317][121116] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:59,317][121116] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:59,317][121116] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:59,318][121116] depth_sensor  dmlab env True\u001b[0m"
-      ],
-      "live_resource_statistics": "8950234.batch|8379164K|07:35:05"
+        "\u001b[36m[2026-11-27 15:22:18,338][121116] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:22:18,338][121116] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:22:18,338][121116] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:22:18,338][121116] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:22:43,619][121116] using reduced action set!\u001b[0m"
+      ]
     },
     {
       "logical_job": "evaluate_01",
@@ -89,12 +88,12 @@
         "Dependency": "(null)",
         "NodeList": "n3102",
         "StartTime": "2026-11-27T11:29:37",
-        "RunTime": "03:42:39",
+        "RunTime": "03:57:48",
         "ExitCode": "0:0",
         "StateSource": null
       },
-      "out_bytes": 9017,
-      "engine_initialization_lines": 490,
+      "out_bytes": 9437,
+      "engine_initialization_lines": 520,
       "stdout_tail": [
         "Map number:\t3",
         "Map number:\t3",
@@ -105,15 +104,15 @@
         "Map number:\t3",
         "Map number:\t3"
       ],
-      "err_bytes": 217071,
+      "err_bytes": 231681,
       "stderr_tail": [
-        "\u001b[36m[2026-11-27 15:11:56,962][106639] Using GPU 0 for DMLab rendering!\u001b[0m",
-        "\u001b[36m[2026-11-27 15:11:56,962][106639] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:56,962][106639] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:56,962][106639] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:56,962][106639] depth_sensor  dmlab env True\u001b[0m"
+        "\u001b[36m[2026-11-27 15:27:02,892][106639] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-11-27 15:27:02,892][106639] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:02,892][106639] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:02,892][106639] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:02,892][106639] depth_sensor  dmlab env True\u001b[0m"
       ],
-      "live_resource_statistics": "8950235.batch|8380472K|07:29:51"
+      "live_resource_statistics": "8950235.batch|8380472K|08:00:31"
     },
     {
       "logical_job": "evaluate_02",
@@ -123,12 +122,12 @@
         "Dependency": "(null)",
         "NodeList": "n3105",
         "StartTime": "2026-11-27T11:29:37",
-        "RunTime": "03:42:39",
+        "RunTime": "03:57:48",
         "ExitCode": "0:0",
         "StateSource": null
       },
-      "out_bytes": 10147,
-      "engine_initialization_lines": 511,
+      "out_bytes": 10595,
+      "engine_initialization_lines": 543,
       "stdout_tail": [
         "Map number:\t3",
         "Map number:\t3",
@@ -139,15 +138,15 @@
         "Map number:\t3",
         "Map number:\t3"
       ],
-      "err_bytes": 216755,
+      "err_bytes": 232531,
       "stderr_tail": [
-        "\u001b[36m[2026-11-27 15:11:57,936][1696266] Using GPU 0 for DMLab rendering!\u001b[0m",
-        "\u001b[36m[2026-11-27 15:11:57,937][1696266] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:57,937][1696266] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:57,937][1696266] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:11:57,937][1696266] depth_sensor  dmlab env True\u001b[0m"
+        "\u001b[36m[2026-11-27 15:27:25,500][1696266] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-11-27 15:27:25,501][1696266] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:25,501][1696266] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:25,501][1696266] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:25,501][1696266] depth_sensor  dmlab env True\u001b[0m"
       ],
-      "live_resource_statistics": "8950236.batch|8380680K|07:18:38"
+      "live_resource_statistics": "8950236.batch|8380680K|07:49:34"
     },
     {
       "logical_job": "evaluate_03",
@@ -157,34 +156,34 @@
         "Dependency": "(null)",
         "NodeList": "n3105",
         "StartTime": "2026-11-27T11:29:37",
-        "RunTime": "03:42:39",
+        "RunTime": "03:57:48",
         "ExitCode": "0:0",
         "StateSource": null
       },
-      "out_bytes": 10070,
-      "engine_initialization_lines": 496,
+      "out_bytes": 11363,
+      "engine_initialization_lines": 544,
       "stdout_tail": [
-        "api:pickup:    \t10\t; Time: \t12.7",
+        "api:pickup:    \t10\t; Time: \t6.3",
         "Map number:\t3",
         "Map number:\t3",
-        "api:pickup:    \t10\t; Time: \t12.7",
         "Map number:\t3",
         "Map number:\t3",
-        "api:pickup:    \t10\t; Time: \t12.7",
+        "Map number:\t3",
+        "Map number:\t3",
         "Map number:\t3"
       ],
-      "err_bytes": 205416,
+      "err_bytes": 219294,
       "stderr_tail": [
-        "\u001b[36m[2026-11-27 15:12:16,073][1696265] Using GPU 0 for DMLab rendering!\u001b[0m",
-        "\u001b[36m[2026-11-27 15:12:16,073][1696265] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:12:16,074][1696265] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:12:16,074][1696265] True\u001b[0m",
-        "\u001b[37m\u001b[1m[2026-11-27 15:12:16,074][1696265] depth_sensor  dmlab env True\u001b[0m"
+        "\u001b[36m[2026-11-27 15:26:58,034][1696265] {'worker_index': 0, 'vector_index': 0, 'env_id': 0} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:26:58,034][1696265] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:26:58,034][1696265] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:26:58,034][1696265] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:24,616][1696265] using reduced action set!\u001b[0m"
       ],
-      "live_resource_statistics": "8950237.batch|6609796K|06:52:34"
+      "live_resource_statistics": "8950237.batch|7183192K|07:20:59"
     }
   ],
-  "accounting": "8950233|COMPLETED|0:0|00:40:33|01:28:38|\n8950233.batch|COMPLETED|0:0|00:40:33|01:28:38|4425208K\n8950233.extern|COMPLETED|0:0|00:40:33|00:00:00|\n8950234|RUNNING|0:0|03:42:39|00:04.449|\n8950234.batch|RUNNING|0:0|03:42:39|00:00:00|\n8950234.extern|RUNNING|0:0|03:42:39|00:00:00|\n8950234.0|COMPLETED|0:0|00:00:04|00:02.222|10104K\n8950234.1|COMPLETED|0:0|00:00:04|00:02.227|10512K\n8950235|RUNNING|0:0|03:42:39|00:04.932|\n8950235.batch|RUNNING|0:0|03:42:39|00:00:00|\n8950235.extern|RUNNING|0:0|03:42:39|00:00:00|\n8950235.0|COMPLETED|0:0|00:00:04|00:02.624|10256K\n8950235.1|COMPLETED|0:0|00:00:04|00:02.308|10432K\n8950236|RUNNING|0:0|03:42:39|00:02.424|\n8950236.batch|RUNNING|0:0|03:42:39|00:00:00|\n8950236.extern|RUNNING|0:0|03:42:39|00:00:00|\n8950236.0|COMPLETED|0:0|00:00:03|00:01.182|10260K\n8950236.1|COMPLETED|0:0|00:00:03|00:01.242|10256K\n8950237|RUNNING|0:0|03:42:39|00:02.439|\n8950237.batch|RUNNING|0:0|03:42:39|00:00:00|\n8950237.extern|RUNNING|0:0|03:42:39|00:00:00|\n8950237.0|COMPLETED|0:0|00:00:03|00:01.192|10140K\n8950237.1|COMPLETED|0:0|00:00:03|00:01.247|10460K\n",
+  "accounting": "8950233|COMPLETED|0:0|00:40:33|01:28:38|\n8950233.batch|COMPLETED|0:0|00:40:33|01:28:38|4425208K\n8950233.extern|COMPLETED|0:0|00:40:33|00:00:00|\n8950234|COMPLETED|0:0|03:53:11|07:57:00|\n8950234.batch|COMPLETED|0:0|03:53:11|07:56:55|8379164K\n8950234.extern|COMPLETED|0:0|03:53:11|00:00:00|\n8950234.0|COMPLETED|0:0|00:00:04|00:02.222|10104K\n8950234.1|COMPLETED|0:0|00:00:04|00:02.227|10512K\n8950235|RUNNING|0:0|03:57:48|00:04.932|\n8950235.batch|RUNNING|0:0|03:57:48|00:00:00|\n8950235.extern|RUNNING|0:0|03:57:48|00:00:00|\n8950235.0|COMPLETED|0:0|00:00:04|00:02.624|10256K\n8950235.1|COMPLETED|0:0|00:00:04|00:02.308|10432K\n8950236|RUNNING|0:0|03:57:48|00:02.424|\n8950236.batch|RUNNING|0:0|03:57:48|00:00:00|\n8950236.extern|RUNNING|0:0|03:57:48|00:00:00|\n8950236.0|COMPLETED|0:0|00:00:03|00:01.182|10260K\n8950236.1|COMPLETED|0:0|00:00:03|00:01.242|10256K\n8950237|RUNNING|0:0|03:57:48|00:02.439|\n8950237.batch|RUNNING|0:0|03:57:48|00:00:00|\n8950237.extern|RUNNING|0:0|03:57:48|00:00:00|\n8950237.0|COMPLETED|0:0|00:00:03|00:01.192|10140K\n8950237.1|COMPLETED|0:0|00:00:03|00:01.247|10460K\n",
   "stages": {
     "replay": {
       "schema": "intrmotiv/frozen-first-hit-replay/v1",
@@ -295,6 +294,26 @@
     "fit_diagnostics": {
       "schema": "intrmotiv/final-first-hit-residual/v1",
       "present": true
+    },
+    "evaluate_00": {
+      "schema": "intrmotiv/matched-first-hit-evaluation/v2",
+      "decisions": 133741,
+      "source_panel": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "missing": [],
+      "policies_frozen": true,
+      "graph_frozen": true,
+      "q_frozen": true,
+      "checkpoint_unchanged": true,
+      "source_configuration_unchanged": true,
+      "source_audit": {
+        "archive_valid": true,
+        "current_sources_unchanged": true
+      }
     }
   },
   "progress_counter_semantics": "engine_initialization_lines is the count of stdout Map number: lines: a map-load log proxy only, not exact fresh-engine builds, completed trials, discovered goals, or a completion fraction.",
@@ -400,7 +419,7 @@
     "job_id": "8950569",
     "scheduler": {
       "JobState": "PENDING",
-      "Dependency": "afterok:8950234(unfulfilled),afterok:8950235(unfulfilled),afterok:8950236(unfulfilled),afterok:8950237(unfulfilled)",
+      "Dependency": "afterok:8950235(unfulfilled),afterok:8950236(unfulfilled),afterok:8950237(unfulfilled)",
       "RunTime": "00:00:00",
       "ExitCode": "0:0"
     }

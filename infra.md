@@ -2110,6 +2110,8 @@ use this log for the infrastructure needed to resolve them.
   original blocks stay explicit, and no fresh collection, discovery or control
   rerun fills them. Native integration qualification is required before full
   use of the new release.
+- **November 30 recovery:** Native job 8950237 ended with a buffer-overflow abort before final export. Sources 0–11 had certified paired results. Recover only the four missing source identities in separate processes and record repeated discovery as physical overhead. The union verifies nonoverlapping panels, trial bytes, complete start tensors, timestamps and frozen source bindings. Pure-analysis qualification now exercises the original and reused-cohort end-to-end status contracts. Accept recovery after accounting, input verification, complete denominator checks and final artifact retrieval. [Recovery workflow](06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/recovered_full_analysis/README.md)
+- **Field measurement:** The interim stationary controller reached a DG winner 490 times. Only 13 of those winner events were inside one of that unit's reference half-peak activity components. Preserve first-event pose, sampled/outside and unmapped-bin counts. A continuous activity map alone cannot certify physical destination choice. [Field-specific test and attribution](06_experiments/controllers/fixed_goal_first_hit_20261127/multifield_command/README.md)
 - **Memory-monitoring lesson:** The two-sample
   [native memory assessment](06_experiments/controllers/fixed_goal_first_hit_20261127/runtime/native_memory_assessment.json)
   separated Python RSS/PSS, anonymous/shared pages and cgroup file cache. Python

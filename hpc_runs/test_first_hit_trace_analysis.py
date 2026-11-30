@@ -145,6 +145,10 @@ def test_complete_denominators_and_no_duplicate_initial_occupancy(tmp_path, reus
     aggregate = dict(schema="intrmotiv/first-hit-evaluation-aggregate/v1", status="validated_completed_shards",
                      identities=dict(goal_vocabulary=[0, 1, 2], observed_targets=[0, 1, 2], config=dict(repeats=1)),
                      input_receipts=[receipt])
+    if reused:
+        aggregate["cohort_contract"] = "imported_source_and_new_stationary_candidate"
+        aggregate["identities"]["cohort_contract"] = aggregate["cohort_contract"]
+        aggregate["status"] = "validated_completed_reused_control_shards"
     aggregate_path = tmp_path / "aggregate.json"
     aggregate_path.write_text(json.dumps(aggregate))
     result = analyze(aggregate_path, tmp_path / "analysis")

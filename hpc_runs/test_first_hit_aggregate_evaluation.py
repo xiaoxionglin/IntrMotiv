@@ -55,7 +55,14 @@ def artificial_rows(source, *, selective_candidate=False, missing=False):
                     initial_scores=[1., 0., 0., 0.] if elapsed else None,
                     executed_actions=[0] * elapsed, stopped_at_other_command=hit_time is None)
                 if command == target:
-                    row["trajectory"] = [{"position": [100. * winner, 0., 0.], "dg": [0.] * 4} for winner in sequence]
+                    row.update(trajectory_id=f"{policy}-{source}-{command}", trajectory_end_observed=True)
+                    row["trajectory"] = [
+                        dict(elapsed=t, remaining=3-t, action=0 if t < elapsed else None,
+                             position=[100. + 100. * winner, 100., 0.], rotation=[0., 0., 0.],
+                             dg=[float(i == winner) for i in range(4)],
+                             winner=[winner], exclusive=[winner])
+                        for t, winner in enumerate(sequence)
+                    ]
                 rows.append(row)
     return rows
 

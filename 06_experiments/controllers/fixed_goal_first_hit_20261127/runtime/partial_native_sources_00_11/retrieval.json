@@ -1,0 +1,58 @@
+{
+  "schema": "intrmotiv/partial-native-result-retrieval/v1",
+  "accounting": {
+    "8963432": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:28"
+    },
+    "8963437": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:11"
+    }
+  },
+  "included_sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "excluded_sources": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "summary_csv_hashes_verified": true,
+  "event_hashes_verified": true,
+  "first_event_rows_per_cohort": 18432,
+  "original_control_events_identical_across_both_cohorts": true,
+  "remote_base": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/partial_sources_00_11_1130",
+  "files_sha256": {
+    "analysis.sbatch": "4575aa8477395ec2ff405870923152c6a8576b2df6aa5b4ba7384597a2db912d",
+    "code.sha256": "4d34411eb65cebdcbefc6623c73ac4a61a56c0caad678c9ad1ef912c967bc14c",
+    "describe.py": "c283b3031e2bff069dc0193f54a360fb9e448d64018a2de6ed797e6850f28132",
+    "event_export.py": "8ec95c2d9007e73db65ad2f799e9adb7b37df575c0f6d3b5bb497f44a188acca",
+    "event_export.sbatch": "32841ee511012b9102051b72627b34eabe34c4f82f776761f88ec24f8677a550",
+    "events.sha256": "0200cb994aaec987851abfea024bc6291c242bbf2bcdb957e09160d0dc314a93",
+    "results_8963432/main_r1/components.csv": "2a92768464998e92c431ce33e9e4292b8575378c72c9eed706cbdc459b4c70b5",
+    "results_8963432/main_r1/first_events.csv.gz": "33737077ae2cde4f9500e058772220a4d63141d34c09b0cc42a4fbecf797cde6",
+    "results_8963432/main_r1/first_events_receipt.json": "adb46788802889059c7bef9051ae4039319a2091d7265636902905bdd47f27e9",
+    "results_8963432/main_r1/per_goal.csv": "c08bba265dd982c2e3fbfcd94e461fe209b63b614d319ae7a19e42141194128e",
+    "results_8963432/main_r1/report.json": "1c39aad319528f5a8b67ac2b9960eb3f6ed94d88a6ea064ba6b5d63d6e70e367",
+    "results_8963432/stationary_projected_r1/components.csv": "a6289a3379a7fb06fff3b476b745740cc651806404e7e343a77c4d9a6f79306d",
+    "results_8963432/stationary_projected_r1/first_events.csv.gz": "5981a17e96e6d541973b6e3f79610a70f1b36b3f4ed3ecd6389bdb5e3946efb6",
+    "results_8963432/stationary_projected_r1/first_events_receipt.json": "b7b4caac509d872aa9092470a7abaa0d7cccc30d40d1c28aeb4315010d29a42a",
+    "results_8963432/stationary_projected_r1/per_goal.csv": "d151c5023a1a060a3bff32127eb21098e0e771ea7c585b935009824b5f840648",
+    "results_8963432/stationary_projected_r1/report.json": "85e64433c668061f88c814b5a367a444866593f2e053c6b40d7aa4abda807c00"
+  }
+}

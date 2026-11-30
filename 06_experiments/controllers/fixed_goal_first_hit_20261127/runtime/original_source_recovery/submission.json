@@ -1,0 +1,74 @@
+{
+  "verified": {
+    "parent_accounting": "8950233|COMPLETED|0:0\n8950237|FAILED|134:0\n",
+    "free_bytes": 1345454886912,
+    "files_verified": 73,
+    "model_files_verified": 112,
+    "file_hashes": {
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/fit/metadata.json": "e441d73a2f305d7ebc839800b18c9cd4e0cd8fa95b9e1b89042a1c2ca1761ca0",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/fit/adapter.pt": "c6e785876d3df748e5ab3c1d8bf8b5de98ce41cc0273f536dad08a17dd20e9ed",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99/checkpoint_p0/milestones/checkpoint_000006104_100007936.pth": "f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38",
+      "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c05_pushpull_s3_20261010/COS27_C05_TEMPORAL_TEMPORAL_S99_/00_COS27_C05_TEMPORAL_TEMPORAL_S99/config.json": "a18da40ae1fbbd428e8c61c8cefcb79827fd66fa3d1f8646ba7201369df563fd"
+    },
+    "validated_bundle_sha256": "bc3ed3bda201fdcd107f8668f22d7dd15843a72be634f4be7ff0157c8271375f",
+    "original_partial_preserved": true
+  },
+  "jobs": [
+    {
+      "source": 12,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/original_recovery_20261130/recovery_s12.sbatch"
+      ],
+      "stdout": "8963433\n",
+      "stderr": "",
+      "returncode": 0,
+      "script_sha256": "85b2024f94d4e34f1baac9f0be4cb457bbd642de811c160617fd35bed076130f",
+      "timestamp_utc": "2026-11-30T00:44:16.826527+00:00",
+      "job_id": "8963433"
+    },
+    {
+      "source": 13,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/original_recovery_20261130/recovery_s13.sbatch"
+      ],
+      "stdout": "8963434\n",
+      "stderr": "",
+      "returncode": 0,
+      "script_sha256": "d3e1240cded15b623d387fba6e087ba295820584e3c384be22bfce62ba3f20de",
+      "timestamp_utc": "2026-11-30T00:44:16.837757+00:00",
+      "job_id": "8963434"
+    },
+    {
+      "source": 14,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/original_recovery_20261130/recovery_s14.sbatch"
+      ],
+      "stdout": "8963435\n",
+      "stderr": "",
+      "returncode": 0,
+      "script_sha256": "18f57de241fc888c292e5b35341d6f802af0a07ad90866fa35c0a6006f1df6f8",
+      "timestamp_utc": "2026-11-30T00:44:16.847645+00:00",
+      "job_id": "8963435"
+    },
+    {
+      "source": 15,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/original_recovery_20261130/recovery_s15.sbatch"
+      ],
+      "stdout": "8963436\n",
+      "stderr": "",
+      "returncode": 0,
+      "script_sha256": "624beefe304fb12c72bde28cc6aa61eb3491c8e160c30b78a22f06a6b3eb7437",
+      "timestamp_utc": "2026-11-30T00:44:16.857286+00:00",
+      "job_id": "8963436"
+    }
+  ]
+}

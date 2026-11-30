@@ -1,0 +1,95 @@
+{
+  "schema": "intrmotiv/source-snapshot/v1",
+  "sources": [
+    {
+      "bytes": 34372,
+      "sha256": "0c1c0d4cc267a9107cd67ee45e5cf76a7d498974c16ac66516b23b2bf1e011e1",
+      "snapshot_path": "sources/0000/dmlab_evaluate.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/dmlab_evaluate.py"
+    },
+    {
+      "bytes": 1124,
+      "sha256": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+      "snapshot_path": "sources/0001/detectors.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/detectors.py"
+    },
+    {
+      "bytes": 5491,
+      "sha256": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+      "snapshot_path": "sources/0002/targets.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/targets.py"
+    },
+    {
+      "bytes": 8637,
+      "sha256": "bdaca0fa3680ed13101086bab4421d742611c003d53b68aa8748eb4b29102418",
+      "snapshot_path": "sources/0003/runtime_adapter.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/runtime_adapter.py"
+    },
+    {
+      "bytes": 5612,
+      "sha256": "4658351759ae1a7944c5b8b95d5149e4a631a76bac97a336be3594e2cc929942",
+      "snapshot_path": "sources/0004/legacy_runtime_adapter.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/legacy_runtime_adapter.py"
+    },
+    {
+      "bytes": 6062,
+      "sha256": "5d7d91b767b30a1e00f4fd461277dc53d40cb92b4096371de935ca2bdeee8a90",
+      "snapshot_path": "sources/0005/eligibility.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/eligibility.py"
+    },
+    {
+      "bytes": 12165,
+      "sha256": "59aae86d7ec50e7afe2229c0f37bd2949cafb830f4334613d84301eb19156b0d",
+      "snapshot_path": "sources/0006/replay_cli.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/replay_cli.py"
+    },
+    {
+      "bytes": 4523,
+      "sha256": "9de69d2a246cab645fa2fdb478df279375ea6e2f2ae4a017c33774a4ce6c05a8",
+      "snapshot_path": "sources/0007/provenance.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/hpc_runs/first_hit_control/provenance.py"
+    },
+    {
+      "bytes": 37543,
+      "sha256": "ba5370fba14b96fa8d01ff54dffa4f974f5548746a4bc0c3c7b3a64f8389cd61",
+      "snapshot_path": "sources/0008/target_control_interventions.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/evaluation/target_control_interventions.py"
+    },
+    {
+      "bytes": 38008,
+      "sha256": "0686d7b9d9252b7cfced78086ea03e99dfb4cf509e57308db3426c5e870a935f",
+      "snapshot_path": "sources/0009/canonical_target_control_with_callback.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/main_r1/evaluation_sources_01/canonical_target_control_with_callback.py"
+    },
+    {
+      "bytes": 36702,
+      "sha256": "69d0ee1b28e49bb17d369e5e292a91c3dadcbf9ee7ece13c333ab58809d74c49",
+      "snapshot_path": "sources/0010/place_fields.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/evaluation/place_fields.py"
+    },
+    {
+      "bytes": 27187,
+      "sha256": "1803ada43d59d9c94f645bf7b826e87558aa68db63f2e700a4dc9c4634376a38",
+      "snapshot_path": "sources/0011/custom_actor_critic.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/dmlab/custom_actor_critic.py"
+    },
+    {
+      "bytes": 111744,
+      "sha256": "3097169ab58a48d5068d8fafb0892619de7c872f42e00666729a3f6eed3c7ca8",
+      "snapshot_path": "sources/0012/custom_core.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/dmlab/custom_core.py"
+    },
+    {
+      "bytes": 1105,
+      "sha256": "6f4b3f3d14cf6cdf4cc669f64d0b4bd3ba70de70e87fb4b39dc8245d97da2991",
+      "snapshot_path": "sources/0013/custom_decoder.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/dmlab/custom_decoder.py"
+    },
+    {
+      "bytes": 3566,
+      "sha256": "60e2957c9bce97c90c908d53b6769887393f8f643a1df79d2033831d0a4763c9",
+      "snapshot_path": "sources/0014/controller_q.py",
+      "source_path": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_control_20261127_r3/sf_working_directories/IntrMotiv/dmlab/controller_q.py"
+    }
+  ]
+}

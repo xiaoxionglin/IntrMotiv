@@ -1,0 +1,111 @@
+{
+  "schema": "intrmotiv/complete-block-journal/v1",
+  "status": "complete",
+  "updated_utc": "2026-11-27T15:52:42.815104+00:00",
+  "aggregatable": true,
+  "automatic_resume": false,
+  "expected_blocks": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "completed_blocks": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "rows": 3072,
+  "expected_rows_per_block": 256,
+  "sha256": "df7cd3cdde013686602943d2d6b18d9454b467d2b8fa032fbeddf8ea48f1a274",
+  "filename": "candidate_trials.jsonl"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "intrmotiv/recovered-native-analysis-submission/v1",
+  "source_manifest_sha256": "a5bfd9434016cf13667f4c1772ff4c7180dbc8c4002ee17c1d705841f658fefa",
+  "qualification": "8963444",
+  "old_dependency_accounting": "8950237|FAILED|134:0|04:08:41\n8950569|PENDING|0:0|00:00:00\n8951063|PENDING|0:0|00:00:00\n8951341|PENDING|0:0|00:00:00\n8963444|COMPLETED|0:0|00:00:11\n8963445|PENDING|0:0|00:00:00\n8963446|PENDING|0:0|00:00:00\n",
+  "old_queue": "8951341|PENDING|(Dependency)|afterok:8951063(unfulfilled)\n8951063|PENDING|(DependencyNeverSatisfied)|afterok:8950237(failed)\n8950569|PENDING|(DependencyNeverSatisfied)|afterok:8950237(failed)\n",
+  "jobs": [
+    {
+      "cohort": "original",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8963445",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/original.sbatch"
+      ],
+      "stdout": "8963449\n",
+      "stderr": "",
+      "returncode": 0,
+      "job_id": "8963449",
+      "script_sha256": "d206a7c4e6aa4d9685ae5695b8bd42ba0ac26b702f385bb5cb58aaec24fb9ff8",
+      "dependency": "8963445",
+      "timestamp_utc": "2026-11-30T00:48:21.285966+00:00",
+      "rendered_commands_sha256": "389a379daa64f751356fd136eccfe3f0ccedb066124588401c0be0db12479587"
+    },
+    {
+      "cohort": "stationary",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8963446",
+        "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/full_analysis_recovery_release_20261130/stationary.sbatch"
+      ],
+      "stdout": "8963450\n",
+      "stderr": "",
+      "returncode": 0,
+      "job_id": "8963450",
+      "script_sha256": "f135584745cae830b978d0c425b7953e7c3f1004f57cdf2fe5b6e68c15ef1a5a",
+      "dependency": "8963446",
+      "timestamp_utc": "2026-11-30T00:48:21.299292+00:00",
+      "rendered_commands_sha256": "6091339dbc360d8f26e10b64e2de14350909cc2758bbb1f9dd8bc643d0cb32bd"
+    }
+  ]
+}

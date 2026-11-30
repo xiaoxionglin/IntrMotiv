@@ -1,0 +1,1251 @@
+{
+  "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "inputs": {
+    "first_events.csv.gz:main_r1": "33737077ae2cde4f9500e058772220a4d63141d34c09b0cc42a4fbecf797cde6",
+    "first_events.csv.gz:stationary_projected_r1": "5981a17e96e6d541973b6e3f79610a70f1b36b3f4ed3ecd6389bdb5e3946efb6"
+  },
+  "source_sha256": "1d7ffce8388ed1d1b6ce6f8ad37a211ac07e9a21c03987556d4b5d88540b3fcd",
+  "unordered_pair_counts": {
+    "both": 3220,
+    "one": 560
+  },
+  "contrasts": [
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "1",
+      "pairs": 402,
+      "lower": 0.0024875621890547263,
+      "upper": 0.0024875621890547263
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "all",
+      "pairs": 6440,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "1",
+      "pairs": 462,
+      "lower": 0.0021645021645021645,
+      "upper": 0.0021645021645021645
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "all",
+      "pairs": 7560,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "1",
+      "pairs": 402,
+      "lower": -0.014925373134328358,
+      "upper": -0.014925373134328358
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "all",
+      "pairs": 6440,
+      "lower": -0.0009316770186335404,
+      "upper": -0.0009316770186335404
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "1",
+      "pairs": 462,
+      "lower": -0.012987012987012988,
+      "upper": -0.012987012987012988
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "all",
+      "pairs": 7560,
+      "lower": -0.0005291005291005291,
+      "upper": -0.0005291005291005291
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "1",
+      "pairs": 402,
+      "lower": -0.0024875621890547263,
+      "upper": -0.0024875621890547263
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "all",
+      "pairs": 6440,
+      "lower": -0.02717391304347826,
+      "upper": -0.02717391304347826
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "1",
+      "pairs": 462,
+      "lower": -0.006493506493506494,
+      "upper": -0.006493506493506494
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "all",
+      "pairs": 7560,
+      "lower": -0.02486772486772487,
+      "upper": -0.02486772486772487
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "2",
+      "pairs": 399,
+      "lower": -0.002506265664160401,
+      "upper": -0.002506265664160401
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "2",
+      "pairs": 462,
+      "lower": -0.0021645021645021645,
+      "upper": -0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "2",
+      "pairs": 399,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "2",
+      "pairs": 462,
+      "lower": -0.008658008658008658,
+      "upper": -0.008658008658008658
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "2",
+      "pairs": 399,
+      "lower": -0.06015037593984962,
+      "upper": -0.06015037593984962
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "2",
+      "pairs": 462,
+      "lower": -0.06060606060606061,
+      "upper": -0.06060606060606061
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "3",
+      "pairs": 396,
+      "lower": -0.0025252525252525255,
+      "upper": -0.0025252525252525255
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "3",
+      "pairs": 462,
+      "lower": -0.0021645021645021645,
+      "upper": -0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "3",
+      "pairs": 396,
+      "lower": -0.030303030303030304,
+      "upper": -0.030303030303030304
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "3",
+      "pairs": 462,
+      "lower": -0.021645021645021644,
+      "upper": -0.021645021645021644
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "3",
+      "pairs": 396,
+      "lower": -0.06060606060606061,
+      "upper": -0.06060606060606061
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "3",
+      "pairs": 462,
+      "lower": -0.049783549783549784,
+      "upper": -0.049783549783549784
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "4",
+      "pairs": 395,
+      "lower": -0.002531645569620253,
+      "upper": -0.002531645569620253
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "4",
+      "pairs": 462,
+      "lower": -0.0021645021645021645,
+      "upper": -0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "4",
+      "pairs": 395,
+      "lower": -0.04556962025316456,
+      "upper": -0.04556962025316456
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "4",
+      "pairs": 462,
+      "lower": -0.04112554112554113,
+      "upper": -0.04112554112554113
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "4",
+      "pairs": 395,
+      "lower": -0.06329113924050633,
+      "upper": -0.06329113924050633
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "4",
+      "pairs": 462,
+      "lower": -0.05844155844155844,
+      "upper": -0.05844155844155844
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "1",
+      "pairs": 60,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "all",
+      "pairs": 1120,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "1",
+      "pairs": 60,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "all",
+      "pairs": 1120,
+      "lower": 0.0017857142857142857,
+      "upper": 0.0017857142857142857
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "1",
+      "pairs": 60,
+      "lower": -0.03333333333333333,
+      "upper": -0.03333333333333333
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "all",
+      "pairs": 1120,
+      "lower": -0.011607142857142858,
+      "upper": -0.011607142857142858
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "5",
+      "pairs": 49,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "5",
+      "pairs": 462,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "5",
+      "pairs": 49,
+      "lower": 0.04081632653061224,
+      "upper": 0.04081632653061224
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "5",
+      "pairs": 462,
+      "lower": 0.015151515151515152,
+      "upper": 0.015151515151515152
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "5",
+      "pairs": 49,
+      "lower": 0.02040816326530612,
+      "upper": 0.02040816326530612
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "5",
+      "pairs": 462,
+      "lower": -0.0021645021645021645,
+      "upper": -0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "6",
+      "pairs": 403,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "6",
+      "pairs": 462,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "6",
+      "pairs": 403,
+      "lower": 0.02729528535980149,
+      "upper": 0.02729528535980149
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "6",
+      "pairs": 462,
+      "lower": 0.021645021645021644,
+      "upper": 0.021645021645021644
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "6",
+      "pairs": 403,
+      "lower": -0.062034739454094295,
+      "upper": -0.062034739454094295
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "6",
+      "pairs": 462,
+      "lower": -0.05627705627705628,
+      "upper": -0.05627705627705628
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "7",
+      "pairs": 408,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "7",
+      "pairs": 462,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "7",
+      "pairs": 408,
+      "lower": 0.02696078431372549,
+      "upper": 0.02696078431372549
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "7",
+      "pairs": 462,
+      "lower": 0.01948051948051948,
+      "upper": 0.01948051948051948
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "7",
+      "pairs": 408,
+      "lower": -0.06372549019607843,
+      "upper": -0.06372549019607843
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "7",
+      "pairs": 462,
+      "lower": -0.05194805194805195,
+      "upper": -0.05194805194805195
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "8",
+      "pairs": 392,
+      "lower": 0.002551020408163265,
+      "upper": 0.002551020408163265
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "8",
+      "pairs": 462,
+      "lower": 0.0021645021645021645,
+      "upper": 0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "8",
+      "pairs": 392,
+      "lower": -0.03316326530612245,
+      "upper": -0.03316326530612245
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "8",
+      "pairs": 462,
+      "lower": -0.030303030303030304,
+      "upper": -0.030303030303030304
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "8",
+      "pairs": 392,
+      "lower": 0.015306122448979591,
+      "upper": 0.015306122448979591
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "8",
+      "pairs": 462,
+      "lower": 0.004329004329004329,
+      "upper": 0.004329004329004329
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "9",
+      "pairs": 68,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "9",
+      "pairs": 462,
+      "lower": 0.0021645021645021645,
+      "upper": 0.0021645021645021645
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "9",
+      "pairs": 68,
+      "lower": 0.07352941176470588,
+      "upper": 0.07352941176470588
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "9",
+      "pairs": 462,
+      "lower": 0.032467532467532464,
+      "upper": 0.032467532467532464
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "9",
+      "pairs": 68,
+      "lower": 0.058823529411764705,
+      "upper": 0.058823529411764705
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "9",
+      "pairs": 462,
+      "lower": 0.008658008658008658,
+      "upper": 0.008658008658008658
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "10",
+      "pairs": 397,
+      "lower": 0.0025188916876574307,
+      "upper": 0.0025188916876574307
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "10",
+      "pairs": 462,
+      "lower": 0.0021645021645021645,
+      "upper": 0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "10",
+      "pairs": 397,
+      "lower": -0.010075566750629723,
+      "upper": -0.010075566750629723
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "10",
+      "pairs": 462,
+      "lower": -0.010822510822510822,
+      "upper": -0.010822510822510822
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "10",
+      "pairs": 397,
+      "lower": -0.0327455919395466,
+      "upper": -0.0327455919395466
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "10",
+      "pairs": 462,
+      "lower": -0.03463203463203463,
+      "upper": -0.03463203463203463
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "11",
+      "pairs": 335,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "11",
+      "pairs": 462,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "11",
+      "pairs": 335,
+      "lower": 0.005970149253731343,
+      "upper": 0.005970149253731343
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "11",
+      "pairs": 462,
+      "lower": -0.0021645021645021645,
+      "upper": -0.0021645021645021645
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "11",
+      "pairs": 335,
+      "lower": -0.026865671641791045,
+      "upper": -0.026865671641791045
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "11",
+      "pairs": 462,
+      "lower": -0.025974025974025976,
+      "upper": -0.025974025974025976
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "12",
+      "pairs": 443,
+      "lower": -0.002257336343115124,
+      "upper": -0.002257336343115124
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "12",
+      "pairs": 504,
+      "lower": -0.001984126984126984,
+      "upper": -0.001984126984126984
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "12",
+      "pairs": 443,
+      "lower": 0.04288939051918736,
+      "upper": 0.04288939051918736
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "12",
+      "pairs": 504,
+      "lower": 0.041666666666666664,
+      "upper": 0.041666666666666664
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "12",
+      "pairs": 443,
+      "lower": -0.024830699774266364,
+      "upper": -0.024830699774266364
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "12",
+      "pairs": 504,
+      "lower": -0.025793650793650792,
+      "upper": -0.025793650793650792
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "13",
+      "pairs": 457,
+      "lower": 0.002188183807439825,
+      "upper": 0.002188183807439825
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "13",
+      "pairs": 504,
+      "lower": 0.001984126984126984,
+      "upper": 0.001984126984126984
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "13",
+      "pairs": 457,
+      "lower": -0.06345733041575492,
+      "upper": -0.06345733041575492
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "13",
+      "pairs": 504,
+      "lower": -0.05555555555555555,
+      "upper": -0.05555555555555555
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "13",
+      "pairs": 457,
+      "lower": -0.0350109409190372,
+      "upper": -0.0350109409190372
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "13",
+      "pairs": 504,
+      "lower": -0.03571428571428571,
+      "upper": -0.03571428571428571
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "14",
+      "pairs": 445,
+      "lower": -0.0022471910112359553,
+      "upper": -0.0022471910112359553
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "14",
+      "pairs": 504,
+      "lower": -0.001984126984126984,
+      "upper": -0.001984126984126984
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "14",
+      "pairs": 445,
+      "lower": -0.0044943820224719105,
+      "upper": -0.0044943820224719105
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "14",
+      "pairs": 504,
+      "lower": -0.011904761904761904,
+      "upper": -0.011904761904761904
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "14",
+      "pairs": 445,
+      "lower": 0.017977528089887642,
+      "upper": 0.017977528089887642
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "14",
+      "pairs": 504,
+      "lower": 0.023809523809523808,
+      "upper": 0.023809523809523808
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "15",
+      "pairs": 453,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "15",
+      "pairs": 504,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "15",
+      "pairs": 453,
+      "lower": 0.0640176600441501,
+      "upper": 0.0640176600441501
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "15",
+      "pairs": 504,
+      "lower": 0.06944444444444445,
+      "upper": 0.06944444444444445
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "15",
+      "pairs": 453,
+      "lower": -0.019867549668874173,
+      "upper": -0.019867549668874173
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "15",
+      "pairs": 504,
+      "lower": -0.021825396825396824,
+      "upper": -0.021825396825396824
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "2",
+      "pairs": 63,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "2",
+      "pairs": 63,
+      "lower": -0.06349206349206349,
+      "upper": -0.06349206349206349
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "2",
+      "pairs": 63,
+      "lower": -0.06349206349206349,
+      "upper": -0.06349206349206349
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "9",
+      "pairs": 394,
+      "lower": 0.0025380710659898475,
+      "upper": 0.0025380710659898475
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "9",
+      "pairs": 394,
+      "lower": 0.025380710659898477,
+      "upper": 0.025380710659898477
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "9",
+      "pairs": 394,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "3",
+      "pairs": 66,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "3",
+      "pairs": 66,
+      "lower": 0.030303030303030304,
+      "upper": 0.030303030303030304
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "3",
+      "pairs": 66,
+      "lower": 0.015151515151515152,
+      "upper": 0.015151515151515152
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "7",
+      "pairs": 54,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "7",
+      "pairs": 54,
+      "lower": -0.037037037037037035,
+      "upper": -0.037037037037037035
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "7",
+      "pairs": 54,
+      "lower": 0.037037037037037035,
+      "upper": 0.037037037037037035
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "14",
+      "pairs": 59,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "14",
+      "pairs": 59,
+      "lower": -0.06779661016949153,
+      "upper": -0.06779661016949153
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "14",
+      "pairs": 59,
+      "lower": 0.06779661016949153,
+      "upper": 0.06779661016949153
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "5",
+      "pairs": 413,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "5",
+      "pairs": 413,
+      "lower": 0.012106537530266344,
+      "upper": 0.012106537530266344
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "5",
+      "pairs": 413,
+      "lower": -0.004842615012106538,
+      "upper": -0.004842615012106538
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "4",
+      "pairs": 67,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "4",
+      "pairs": 67,
+      "lower": -0.014925373134328358,
+      "upper": -0.014925373134328358
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "4",
+      "pairs": 67,
+      "lower": -0.029850746268656716,
+      "upper": -0.029850746268656716
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "11",
+      "pairs": 127,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "11",
+      "pairs": 127,
+      "lower": -0.023622047244094488,
+      "upper": -0.023622047244094488
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "11",
+      "pairs": 127,
+      "lower": -0.023622047244094488,
+      "upper": -0.023622047244094488
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "6",
+      "pairs": 59,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "6",
+      "pairs": 59,
+      "lower": -0.01694915254237288,
+      "upper": -0.01694915254237288
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "6",
+      "pairs": 59,
+      "lower": -0.01694915254237288,
+      "upper": -0.01694915254237288
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "10",
+      "pairs": 65,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "10",
+      "pairs": 65,
+      "lower": -0.015384615384615385,
+      "upper": -0.015384615384615385
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "10",
+      "pairs": 65,
+      "lower": -0.046153846153846156,
+      "upper": -0.046153846153846156
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "13",
+      "pairs": 47,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "13",
+      "pairs": 47,
+      "lower": 0.02127659574468085,
+      "upper": 0.02127659574468085
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "13",
+      "pairs": 47,
+      "lower": -0.0425531914893617,
+      "upper": -0.0425531914893617
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "8",
+      "pairs": 70,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "8",
+      "pairs": 70,
+      "lower": -0.014285714285714285,
+      "upper": -0.014285714285714285
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "8",
+      "pairs": 70,
+      "lower": -0.05714285714285714,
+      "upper": -0.05714285714285714
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "15",
+      "pairs": 51,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "15",
+      "pairs": 51,
+      "lower": 0.11764705882352941,
+      "upper": 0.11764705882352941
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "15",
+      "pairs": 51,
+      "lower": -0.0392156862745098,
+      "upper": -0.0392156862745098
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "12",
+      "pairs": 61,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "12",
+      "pairs": 61,
+      "lower": 0.03278688524590164,
+      "upper": 0.03278688524590164
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "12",
+      "pairs": 61,
+      "lower": -0.03278688524590164,
+      "upper": -0.03278688524590164
+    },
+    {
+      "panel": "both",
+      "policy": "ppo",
+      "goal": "0",
+      "pairs": 308,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "all",
+      "policy": "ppo",
+      "goal": "0",
+      "pairs": 462,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "both",
+      "policy": "finite",
+      "goal": "0",
+      "pairs": 308,
+      "lower": -0.02922077922077922,
+      "upper": -0.02922077922077922
+    },
+    {
+      "panel": "all",
+      "policy": "finite",
+      "goal": "0",
+      "pairs": 462,
+      "lower": -0.017316017316017316,
+      "upper": -0.017316017316017316
+    },
+    {
+      "panel": "both",
+      "policy": "stationary",
+      "goal": "0",
+      "pairs": 308,
+      "lower": -0.012987012987012988,
+      "upper": -0.012987012987012988
+    },
+    {
+      "panel": "all",
+      "policy": "stationary",
+      "goal": "0",
+      "pairs": 462,
+      "lower": -0.008658008658008658,
+      "upper": -0.008658008658008658
+    },
+    {
+      "panel": "one",
+      "policy": "ppo",
+      "goal": "0",
+      "pairs": 154,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "panel": "one",
+      "policy": "finite",
+      "goal": "0",
+      "pairs": 154,
+      "lower": 0.006493506493506494,
+      "upper": 0.006493506493506494
+    },
+    {
+      "panel": "one",
+      "policy": "stationary",
+      "goal": "0",
+      "pairs": 154,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ]
+}

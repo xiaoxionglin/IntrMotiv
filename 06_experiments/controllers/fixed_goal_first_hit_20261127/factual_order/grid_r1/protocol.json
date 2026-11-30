@@ -1,0 +1,74 @@
+{
+  "schema": "intrmotiv/factual-order-grid/v1",
+  "started_utc": "2026-11-30T00:50:39.689479+00:00",
+  "tiny_preflight": {
+    "action_conditional_average_labels": {
+      "0": [
+        1.0,
+        -0.25,
+        -0.75
+      ],
+      "1": [
+        0.25,
+        0.25,
+        -0.5
+      ]
+    },
+    "independent_exact_expectation": {
+      "0": [
+        1.0,
+        -0.25,
+        -0.75
+      ],
+      "1": [
+        0.25,
+        0.25,
+        -0.5
+      ]
+    }
+  },
+  "inputs": {
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/factual_order.py": "a70c336beac1b7a0b3acfaa3baa5d77a8c569f4b817159ba79f25ce208c39031",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/factual_order/design.md": "0bbaeafcf1100a31c71e04bb8fd9c2545e0d581112d29061d908b774868dd19a",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/results.json": "edfe2acb6d3a114afe0e2a732026ae695fdce353dbe3eb26415f7f8579de0eaa",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/prepared.json": "146a9637d743cda5be6541e0522c8399a0418b2df7fe07389600d5153fecb9fc",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/pre_data_manifest.json": "148077c913554b94d3cd42310a6bfdf498837057dae9155850b52e0c48262636",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/neural.py": "ba37c2fa432dc82bef50adf1f3ff7f4f314acfa48045059c235ac838fac46763",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/projected_grid.py": "e912f0eb0f5a6d1e65ad797520cf5fb902dff82881b3cd6235307ac359877b46",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/stationary_readout.py": "16e253895f57cfa01b868d61ac8135d65086d87bf1b7280af8d6a4c49fd9dee7",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/detectors.py": "7e075a6598c52469321165c332f2971d6473a18a33e543653ff3be7136d3f5e2",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/finite.py": "5117df4106087cf5e46a89b81ff69dcf1e57f960ef50a189e4da84a77b022545",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/targets.py": "35195df2a30745e75357fdc6d52c754d7d87db132abbbfc7481eb23aa5088555",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/hpc_runs/first_hit_control/runtime_adapter.py": "bdaca0fa3680ed13101086bab4421d742611c003d53b68aa8748eb4b29102418",
+    "/home/xiaoxiong/SFgit/SF_hipposlam/sf_working_directories/IntrMotiv/dmlab/custom_decoder.py": "6f4b3f3d14cf6cdf4cc669f64d0b4bd3ba70de70e87fb4b39dc8245d97da2991",
+    "/home/xiaoxiong/SFgit/SF_hipposlam/sample_factory/model/action_parameterization.py": "523d54adc1ead65475d12657527bcb631dced6b4c963657b4af9239ff403967a",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/reward_free_seed_8.npz": "29dc9116503cc3b0525ac64e6ee8d31403d46f3506602880bd5ce7e570115c70",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/reward_free_seed_99.npz": "d7ee8492e81f2319bdd449d962ba7c13d1b8975a5b17afdffd3b37ebf9149191",
+    "/home/xiaoxiong/Desktop/Projects/IntrMotiv/06_experiments/controllers/fixed_goal_first_hit_20261127/projected_grid_r1/reward_free_seed_123.npz": "e75d4c81fca3081b1a6ec5bbd428a922ed2b92e453d97571efeef1840f9ff950"
+  },
+  "config": {
+    "seeds": [
+      8,
+      99,
+      123
+    ],
+    "horizon": 16,
+    "memory_length": 8,
+    "repeat": 1,
+    "hidden_size": 128,
+    "transitions": 4096,
+    "episode_limit": 32,
+    "updates": 2500,
+    "batch_size": 256,
+    "learning_rate": 0.003,
+    "continuing_discount": 0.9,
+    "pair_success_gate": 0.9,
+    "methods": [
+      "unprojected",
+      "projected"
+    ],
+    "target_update_period": 100
+  },
+  "objective": "unweighted MSE against signed observed order within16decision fixed window",
+  "numerical_threads": 1
+}

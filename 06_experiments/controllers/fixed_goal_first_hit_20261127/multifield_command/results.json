@@ -1,0 +1,2065 @@
+{
+  "environment_sha256": "6354015e2960e9170c97f37851cce9124b6f49d97f2fde17301f84406b653015",
+  "protocol_sha256": "4344410bc9e436c265fbad0b9515f6006828985c34ca603932fd8439258019e4",
+  "implementation_sha256": "799e9a1cb26058a470ea29e671c6f4510ebddff941ab421723ffb327f3dc600a",
+  "actions": [
+    "N",
+    "S",
+    "E",
+    "W"
+  ],
+  "sensor": [
+    "G",
+    "reed",
+    "oak",
+    "elm",
+    "fern",
+    "ash",
+    "G"
+  ],
+  "runs": [
+    {
+      "seed": 8,
+      "observed_interior_state_actions": 20,
+      "replay_sha256": "fc227f7276431884d71715360498a0e147e43a2c44edb05c751e510fe7433c48",
+      "outcomes": {
+        "identity": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 5,
+          "mean_time_to_first_or_deadline": 1.8,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "context": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "uninformative": {
+          "issued": 20,
+          "any_hits": 20,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "swapped": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 0,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": -1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 99,
+      "observed_interior_state_actions": 20,
+      "replay_sha256": "bc3ca2ad79fc9945eb4139e42dc37526a4a659a18f813ae0345bff087d27cacd",
+      "outcomes": {
+        "identity": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 5,
+          "mean_time_to_first_or_deadline": 1.8,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "context": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "uninformative": {
+          "issued": 20,
+          "any_hits": 20,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "swapped": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 0,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": -1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "observed_interior_state_actions": 20,
+      "replay_sha256": "b2b875287cbbcc838454503ae9bd007ae6e1e1cc4423b92354c876fac95effe6",
+      "outcomes": {
+        "identity": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 5,
+          "mean_time_to_first_or_deadline": 1.8,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 0,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 0,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "context": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "uninformative": {
+          "issued": 20,
+          "any_hits": 20,
+          "intended_hits": 10,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": 0.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "swapped": {
+          "issued": 10,
+          "any_hits": 10,
+          "intended_hits": 0,
+          "mean_time_to_first_or_deadline": 3.0,
+          "left_first_difference": -1.0,
+          "trials": [
+            {
+              "start": 1,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 5,
+              "path": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 1,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 1,
+              "path": [
+                1,
+                0
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 4,
+              "path": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 2,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 2,
+              "path": [
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 3,
+              "path": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 3,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 3,
+              "path": [
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 2,
+              "path": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "start": 4,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 4,
+              "path": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 0,
+              "channel": 2,
+              "component": 1,
+              "steps": 1,
+              "path": [
+                5,
+                6
+              ]
+            },
+            {
+              "start": 5,
+              "intention": 1,
+              "channel": 1,
+              "component": 0,
+              "steps": 5,
+              "path": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

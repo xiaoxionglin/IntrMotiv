@@ -1,6 +1,6 @@
 {
   "schema": "intrmotiv/stationary-progress/v1",
-  "checked_utc": "2026-11-27T14:12:39.114920+00:00",
+  "checked_utc": "2026-11-27T14:27:47.826129+00:00",
   "source_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_first_hit_stationary_20261127_r1",
   "effective_plan_sha256": "c50738255608e644209c53c6d9e3b93471a830c2a379d200b6ef86f836c9a532",
   "jobs": [
@@ -38,12 +38,79 @@
       "job_id": "8951060",
       "logical_job": "evaluate_00",
       "scheduler": {
-        "JobState": "PENDING",
-        "Dependency": "afterok:8950234(unfulfilled)",
-        "RunTime": "00:00:00",
+        "JobState": "RUNNING",
+        "Dependency": "(null)",
+        "RunTime": "00:04:57",
         "ExitCode": "0:0",
-        "NodeList": "",
+        "NodeList": "n3101",
         "StateSource": null
+      },
+      "out_bytes": 126,
+      "engine_initialization_lines": 9,
+      "out_tail": [
+        "Map number:\t3",
+        "Map number:\t3"
+      ],
+      "err_bytes": 11102,
+      "err_tail": [
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:33,199][375329] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-11-27 15:27:33,199][375329] depth_sensor  dmlab env True\u001b[0m"
+      ],
+      "block_journal": {
+        "status": "partial",
+        "aggregatable": false,
+        "completed_blocks": [],
+        "expected_blocks": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "rows": 0
       }
     },
     {

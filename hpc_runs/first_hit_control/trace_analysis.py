@@ -19,7 +19,7 @@ from hpc_runs.intrmotiv_study import spatial_contract
 from hpc_runs.intrmotiv_study.spatial_contract import SpatialBounds, spatial_rate_maps
 
 from .aggregate_evaluation import (POLICIES, certified_trial_sources, file_hash,
-                                   iter_certified_trial_rows)
+                                   iter_certified_trial_rows, validate_completed_aggregate)
 from .detectors import detector_hits
 from .provenance import audit_source_snapshots, snapshot_sources
 
@@ -155,9 +155,7 @@ def analyze(aggregate_path, output, *, field_audit=None, field_npz=None):
     if output.exists():
         raise FileExistsError("Preserve previous trajectory analysis")
     aggregate = json.loads(aggregate_path.read_text())
-    if (aggregate.get("schema") != "intrmotiv/first-hit-evaluation-aggregate/v1"
-            or aggregate.get("status") != "validated_completed_shards"):
-        raise ValueError("Run canonical completed-shard aggregation first")
+    validate_completed_aggregate(aggregate)
     identity = aggregate["identities"]
     goals = len(identity["goal_vocabulary"])
     if identity["goal_vocabulary"] != list(range(goals)):
