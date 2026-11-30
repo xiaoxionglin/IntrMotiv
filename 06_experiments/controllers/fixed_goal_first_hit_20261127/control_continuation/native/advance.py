@@ -23,6 +23,41 @@ def put(path, data):
     os.replace(tmp, path)
 
 
+def live_dependencies(jobs):
+    """Import completed successes by accounting and packets when Slurm has retired their IDs."""
+    data = subprocess.check_output(["sacct", "-XnhP", "-j", ",".join(jobs),
+                                    "--format=JobIDRaw,State,ExitCode"], text=True)
+    states = {row[0]: row[1:3] for line in data.splitlines() if (row := line.split("|"))[0] in jobs}
+    names = {p.read_text().strip(): p.name for p in (ROOT / "submitted").glob("*") if p.is_file()}
+    pending = []
+    for job in jobs:
+        if job not in states:
+            # A just-submitted job can exist in slurmctld before accounting sees it.
+            queued = subprocess.check_output(["squeue", "-h", "-j", job, "-o", "%i"], text=True).split()
+            if job not in queued:
+                raise ValueError(f"Unverified Slurm job {job}")
+            pending.append(job)
+            continue
+        state, code = states[job]
+        if state in ("PENDING", "RUNNING", "CONFIGURING", "COMPLETING"):
+            pending.append(job)
+            continue
+        if (state, code) != ("COMPLETED", "0:0"):
+            raise ValueError(f"Unsuccessful dependency {job}: {state}, {code}")
+        phase, cohort, source = names[job].split("_")
+        starts = hashlib.sha256((ROOT / "starts/receipt.json").read_bytes()).hexdigest()
+        table = hashlib.sha256((ROOT / "policy.npz").read_bytes()).hexdigest()
+        for r in range(1 if phase == "pilot" else 3):
+            for policy in ("one_step", "planned", "blind"):
+                for command in range(16):
+                    packet = ROOT / "packets" / cohort / f"s{source}_r{r}" / policy / str(command)
+                    receipt = json.loads((packet / "receipt.json").read_text())
+                    if (receipt["binding"] != [starts, table, cohort, int(source), r, policy, command] or
+                            hashlib.sha256((packet / "trials.jsonl").read_bytes()).hexdigest() != receipt["files"]["trials.jsonl"]):
+                        raise ValueError(f"Invalid packet for retired successful job {job}: {packet}")
+    return pending
+
+
 def queue(stage, scope, jobs):
     out = HERE / "jobs"
     out.mkdir(exist_ok=True)
@@ -34,8 +69,10 @@ def queue(stage, scope, jobs):
             return record.read_text().strip()
         if not jobs or not all(job.isdigit() for job in jobs):
             raise ValueError("Missing dependency job IDs")
+        pending = live_dependencies(jobs)
+        dependencies = ["--kill-on-invalid-dep=yes", "--dependency=afterok:" + ":".join(pending)] if pending else []
         cmd = ["sbatch", "--parsable", "--partition=cpu", "--cpus-per-task=2", "--mem=10G",
-               "--time=01:00:00", "--kill-on-invalid-dep=yes", "--dependency=afterok:" + ":".join(jobs),
+               "--time=01:00:00", *dependencies,
                f"--job-name=gcrl_score_{name}", f"--chdir={HERE}", f"--output={HERE}/slurm/{name}_%j.out",
                f"--error={HERE}/slurm/{name}_%j.err", str(HERE / "after_pilot.sh"), stage, scope]
         put(out / (name + ".json"), json.dumps(cmd, indent=2).encode())

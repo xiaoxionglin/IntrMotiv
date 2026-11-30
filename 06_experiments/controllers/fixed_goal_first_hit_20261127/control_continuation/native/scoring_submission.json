@@ -1,0 +1,32 @@
+{
+  "schema": "intrmotiv/conditional-native-pilot-scoring/v1",
+  "native_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_native_20261130_r1",
+  "native_manifest_sha256": "178e63c4daa5928cf019b56ab6c9832d6487b8d1c056259ec5aafee2e6b8b576",
+  "score_release": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127/action_model_score_20261130_v2",
+  "score_manifest_sha256": "3322e8d00eeb26e624d06fa69e5ca9e1be02418baf80aadae9afdadb75117207",
+  "submitted_job_id": "8967822",
+  "afterok": [
+    "8967781",
+    "8967782"
+  ],
+  "verified_remote_analysis_import": true,
+  "prospective_full_ordinary_jobs": 32,
+  "native_jobs": [
+    "8967780",
+    "8967781",
+    "8967782"
+  ],
+  "verified_scientific_outputs": "Pending until the pilot completes.",
+  "input_files_sha256": {
+    "advance.py": "123c90514bc732f853c6db3d143658f43a7c6ced2c7320fea6c7c007bb554dc4",
+    "after_pilot.sh": "83ad127cd635655767acaf116dd7489e14ed0cc4c8f84e674c3432d962dc085f",
+    "metrics_v2.py": "0ff82af2423b1d896b16160b11bff5f18c00ab8883812ecaa0db41f9b5b85d73",
+    "test_metrics_v2.py": "23bec502e34c43de8c11115ca16fe8a48913c260382c1900ef6ec7731bebeed2"
+  },
+  "discovery_wallclock": {
+    "job": "8967780",
+    "submitted": "04:00:00",
+    "verified_while_pending": "02:00:00",
+    "reason": "Use the earlier certified discovery time limit to improve scheduler backfill fit."
+  }
+}
