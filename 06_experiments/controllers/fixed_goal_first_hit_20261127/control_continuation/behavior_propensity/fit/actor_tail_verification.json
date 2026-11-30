@@ -1,0 +1,27 @@
+{
+  "config_sha256": "a18da40ae1fbbd428e8c61c8cefcb79827fd66fa3d1f8646ba7201369df563fd",
+  "selected_class": "IntrMotivActorCriticSharedWeights",
+  "verified_flags": {
+    "controller_learning": "ppo",
+    "intrinsic_goal_mode": "none",
+    "hrl_behavior_mode_condition": false,
+    "hrl_goal_conditioning": "legacy",
+    "ca3_state_readout_mode": "off",
+    "dg_goal_input": "none",
+    "actor_critic_share_weights": true,
+    "distance_learning": true,
+    "double_value": false,
+    "hrl_exploration_policy": "shared",
+    "intrinsic_goal_controller": "shared",
+    "ppo_dg_gradient": "stop"
+  },
+  "collection_use_jit": false,
+  "training_use_jit": true,
+  "archived_actor_sha256": "1803ada43d59d9c94f645bf7b826e87558aa68db63f2e700a4dc9c4634376a38",
+  "base_actor_sha256": "66b18192aa741da7f33b1032ff2e90bcf71aabf6c90e3ce7254ec5436b0b9e5b",
+  "verified_saved_probabilities_sha256": "43d96e475d83a5380f92899b48078d153f9226179a0d7f8d47ce1b4eb0299a75",
+  "heldout_rows": 33300,
+  "actions": 5,
+  "donor_and_mixture_exact": true,
+  "check_sha256": "92d4a45b5d25ada4ad5fc88649ebe87dd022d6eec17def1e34ff7c8b9611daac"
+}
