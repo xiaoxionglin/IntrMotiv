@@ -1,0 +1,168 @@
+{
+  "schema": "intrmotiv/native-zero-packet-recovery-submission/v1",
+  "workspace": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/first_hit_control_20261127",
+  "operational_workspace": "native_runtime_scipy_20261130_r1",
+  "original_sacct": [
+    [
+      "8967780",
+      "FAILED",
+      "2:0",
+      "2026-11-30T15:12:58",
+      "2026-11-30T15:13:05",
+      "00:00:07"
+    ],
+    [
+      "8967781",
+      "CANCELLED",
+      "0:0",
+      "None",
+      "2026-11-30T15:13:05",
+      "00:00:00"
+    ],
+    [
+      "8967782",
+      "CANCELLED",
+      "0:0",
+      "None",
+      "2026-11-30T15:13:05",
+      "00:00:00"
+    ],
+    [
+      "8967822",
+      "CANCELLED",
+      "0:0",
+      "None",
+      "2026-11-30T15:13:05",
+      "00:00:00"
+    ]
+  ],
+  "original_finished_starts": 0,
+  "original_completed_trial_packets": 0,
+  "failure": "Discovery exited during pytest import before DMLab started. The untouched fit module imports scipy.sparse; the native Python environment had no scipy package.",
+  "runtime": {
+    "python": "3.10.12",
+    "numpy": "1.26.4",
+    "scipy_wheel": "scipy-1.11.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "wheel_sha256": "933baf588daa8dc9a92c20a0be32f56d43faf3d1a60ab11b3f08c356430f6e56",
+    "cluster_only": true,
+    "pip_report_sha256": "bc519fb6bf29624ccee1f345aaee274da0022cc0ba758c3ce9fb3854d46e145f",
+    "accounting_wrapper_sha256": "d5912d29980d4364cbf22725853aaad75ded86f802b2ea390cae07fe8a5d3d18",
+    "native_adapter_tests_passed": 2,
+    "physical_scorer_tests_passed": 3,
+    "replacement_payload_sha256": "9e0e1d99e957192058e2c516386e5cc1d2765046e3ef07f1e0e7949ab74a02b5"
+  },
+  "native_code_or_weights_changed": false,
+  "physical_r2_manifest_sha256": "bba24a7909d57519ffb1aa5eb90fc52b911c370a49fc5155a95f8352c1110022",
+  "original_job_log_sha256": "4f14b706f5af46e560cdd93cf0d10880c2e4031269ec11c54af918031c415da0",
+  "full_original_accounting_and_commands_sha256": "46c09764b215596237c63d2f8bc966a8b16452b5e3814805c1fe06eb869e7bcb",
+  "remote_replacement_receipt_sha256": "ffa8ad48ed5c3137ef92a2b37489c83958a7a8928721671359dec68a7235bcee",
+  "jobs": {
+    "table": {
+      "discover": "8969015",
+      "pilot_fresh_0": "8969016",
+      "pilot_fresh_8": "8969017",
+      "pilot_score": "8969018"
+    },
+    "distilled_pilot": {
+      "submitted/source_0": "8969019",
+      "submitted/source_8": "8969020",
+      "submitted/score": "8969021"
+    },
+    "distilled_full_decision": {
+      "submitted/conditional_registration.json": "8969022"
+    },
+    "physical": {
+      "pilot_fresh": "8969026",
+      "dispatch_full": "8969027"
+    }
+  },
+  "verified_discovery_squeue": "8969015 2:00:00 PENDING N/A (Priority)",
+  "verified_raw_queue": {
+    "utc": "2026-11-30T16:14:56.934100+00:00",
+    "jobs": {
+      "8969015": [
+        "PENDING",
+        "0:0",
+        "gcrl_discover",
+        "00:00:00"
+      ],
+      "8969016": [
+        "PENDING",
+        "0:0",
+        "gcrl_pilot_fresh_0",
+        "00:00:00"
+      ],
+      "8969017": [
+        "PENDING",
+        "0:0",
+        "gcrl_pilot_fresh_8",
+        "00:00:00"
+      ],
+      "8969018": [
+        "PENDING",
+        "0:0",
+        "gcrl_score_pilot_fresh",
+        "00:00:00"
+      ],
+      "8969019": [
+        "PENDING",
+        "0:0",
+        "gcrl_student_source_0",
+        "00:00:00"
+      ],
+      "8969020": [
+        "PENDING",
+        "0:0",
+        "gcrl_student_source_8",
+        "00:00:00"
+      ],
+      "8969021": [
+        "PENDING",
+        "0:0",
+        "gcrl_student_score",
+        "00:00:00"
+      ],
+      "8969022": [
+        "PENDING",
+        "0:0",
+        "student_full_decision",
+        "00:00:00"
+      ],
+      "8969026": [
+        "PENDING",
+        "0:0",
+        "dgpa_pilot_fresh",
+        "00:00:00"
+      ],
+      "8969027": [
+        "PENDING",
+        "0:0",
+        "dgpa_dispatch_full",
+        "00:00:00"
+      ]
+    },
+    "queue": [
+      "8969027|PENDING|N/A|(Dependency)",
+      "8969026|PENDING|N/A|(Dependency)",
+      "8969022|PENDING|N/A|(Dependency)",
+      "8969021|PENDING|N/A|(Dependency)",
+      "8969020|PENDING|N/A|(Dependency)",
+      "8969019|PENDING|N/A|(Dependency)",
+      "8969018|PENDING|N/A|(Dependency)",
+      "8969017|PENDING|N/A|(Dependency)",
+      "8969016|PENDING|N/A|(Dependency)",
+      "8969015|PENDING|N/A|(Priority)"
+    ],
+    "starts": false,
+    "packets": {
+      "action_model_native_20261130_r1": 0,
+      "action_model_distilled_native_20261130_r1": 0
+    }
+  },
+  "scientific_outcomes_at_registration": {
+    "sealed_discoveries": 0,
+    "table_command_packets": 0,
+    "student_command_packets": 0,
+    "pilot_decisions": 0
+  }
+}

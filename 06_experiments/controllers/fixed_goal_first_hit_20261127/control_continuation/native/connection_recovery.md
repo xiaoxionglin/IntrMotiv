@@ -1,6 +1,10 @@
 # Recovering the native pilot after a login interruption
 
-From the repository root, run the following with the three frozen release archives in the input directory. The default window is one hour. The desktop runner verifies all archive and file hashes, retains their bytes throughout the watch, checks the three documented NEMO2 login hosts every two minutes, and makes a single key-based SSH connection after an SSH service greeting.
+The active job IDs and the evidence for replacing the original attempts are recorded in [the submission receipt](runtime_fix/submission.json). The four original jobs produced zero trial packets. Their discovery preflight required a SciPy import from the frozen fitting module. The replacement uses a hash-bound SciPy wheel installed in an isolated Python user base on the allocated workspace. The original actor, fitted probe, policy arrays, test, discovery seeds and command set are byte-identical.
+
+The active workspace has a `native_runtime_scipy_20261130_r1` directory. Its `original/initial.json` preserves the original accounting and commands. Its `replacement.json` records new jobs and the dependency graph. [The replacement command](runtime_fix/replace_empty_pilot.py) validates the original terminal statuses and absence of any discoveries or sealed command packets, then imports the known replacement IDs on subsequent execution. The project accounting wrapper translates a bundled Slurm help flag used in the frozen launchers. The ten active job registrations are complete.
+
+The earlier desktop recovery command below applies to the original receipts only. The default window is one hour. The runner verifies all archive and file hashes, retains their bytes throughout the watch, checks the three documented NEMO2 login hosts every two minutes, and makes a single key-based SSH connection after an SSH service greeting.
 
 ```bash
 /home/xiaoxiong/miniforge3/envs/SF_git/bin/python \

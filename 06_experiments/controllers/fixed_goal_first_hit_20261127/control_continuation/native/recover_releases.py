@@ -135,7 +135,7 @@ def register(name):
     root = BASE/name
     with (root/"desktop_registration.lock").open("a") as lock:
         fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
-        listing = command(["sacct", "-XnhP", "-u", "fr_xl1014", "-S", "2026-11-30T12:00:00",
+        listing = command(["sacct", "-X", "--noheader", "-P", "-u", "fr_xl1014", "-S", "2026-11-30T12:00:00",
                            "--name", ",".join(NAMES[name]), "--format=JobIDRaw,JobName%60,WorkDir%400"])
         history = [row[0] for line in listing.splitlines() if (row:=line.split("|"))[1] in NAMES[name] and row[2]==str(root)]
         if registry_guard(root, name, history):
@@ -267,7 +267,7 @@ def remote():
     os.environ.update(PYTHONDONTWRITEBYTECODE="1",OMP_NUM_THREADS="1",MKL_NUM_THREADS="1",OPENBLAS_NUM_THREADS="1")
     inputs = files(sys.stdin.buffer.read())
     result={"utc":datetime.now(timezone.utc).isoformat(),"registrations":{},"errors":{}}
-    result["original_sacct"]=command(["sacct","-XnhP","-j",",".join(ORIGINAL),"--format=JobIDRaw,State,ExitCode,Elapsed"])
+    result["original_sacct"]=command(["sacct","-X","--noheader","-P","-j",",".join(ORIGINAL),"--format=JobIDRaw,State,ExitCode,Elapsed"])
     result["original_queue"]=command(["squeue","-h","-u","fr_xl1014","-o","%i %T %S %R"])
     result["completed_original_pilot_commands"]=sum((BASE/TABLE/"packets/fresh"/f"s{s}_r0"/p/str(c)/"receipt.json").is_file()
         for s in (0,8) for p in ("one_step","planned","blind") for c in range(16))
