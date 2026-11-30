@@ -22,7 +22,7 @@ packets=$(realpath "$3")
 [[ "$phase" == pilot || "$phase" == full ]]
 python=/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python
 export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-export PYTHONPATH="$canonical:$runtime/torch_cuda_2_9_1"
+export PYTHONPATH="$canonical:$workspace/IntrMotiv/source_first_hit_control_20261127_r3:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1"
 export TMPDIR="$analysis_root/tmp/${SLURM_JOB_ID}" XDG_CACHE_HOME="$analysis_root/cache" MPLCONFIGDIR="$analysis_root/mpl"
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR"
 sha256sum --quiet -c files.sha256
