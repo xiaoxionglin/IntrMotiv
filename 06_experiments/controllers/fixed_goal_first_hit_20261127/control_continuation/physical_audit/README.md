@@ -28,4 +28,4 @@ PYTHONPATH=. /home/xiaoxiong/miniforge3/envs/SF_git/bin/python \
   --cohort fresh --phase pilot --output /tmp/intrmotiv-physical-pilot.json
 ```
 
-The full invocation uses `--phase full` with either `--cohort original` or `--cohort fresh` and a fresh output path. The same scorer runs on NEMO with its analysis Python and canonical project modules on `PYTHONPATH`.
+The full invocation uses `--phase full` with either `--cohort original` or `--cohort fresh` and a fresh output path. For the full native cohort, stage `score.py`, `test_score.py`, `run_nemo.sh` and their `sha256sum` manifest (`files.sha256`) in a separate analysis directory under the allocated study workspace. The [CPU job](run_nemo.sh) loads the original verified trace and crossing releases, checks the focused regression, and consumes the native packet directory passed as its third argument.
