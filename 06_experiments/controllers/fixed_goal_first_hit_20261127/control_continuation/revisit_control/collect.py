@@ -1,0 +1,113 @@
+"""Export lightweight checksummed native outcomes, field visits and route measures."""
+import argparse
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+BLOCKS=(0,5,10,15)
+NAMES={"retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
+       "directed":"directed_recall_20261201_r1"}
+
+def digest(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def read(p):
+    return json.loads(p.read_bytes())
+
+def collect(base,group,physical):
+    root=base/NAMES[group]
+    signature=digest(root/"release.sha256")
+    old=base/"independent_planner_64_20261130_r1"
+    if physical:
+        import numpy as np
+        from hpc_runs.first_hit_control.physical_crossings import Atlas,pack_path
+        from hpc_runs.first_hit_control.trace_analysis import load_field
+        audit=base/"full_analysis_recovery_release_20261130/field_reuse_audit.json"
+        atlas_file=Path(read(audit)["artifacts"]["common_panel_fields"]["path"])
+        atlas=Atlas(load_field(audit,atlas_file,16))
+    blocks=range(16,32) if group=="directed" else BLOCKS
+    policies=dict(retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
+                  familiar=("familiar",),directed=("aware","blind"))[group]
+    rows=[]
+    tape_hashes=[]
+    coverage={}
+    if group=="familiar":
+        for b in (0,5):
+            roots=[]
+            for t in range(8):
+                folder=root/"tapes"/f"{b}_{t}"
+                if not (folder/"receipt.json").exists():continue
+                rec=read(folder/"receipt.json")
+                hashval=digest(folder/"tape.npz")
+                if rec!=dict(binding=[signature,digest(old/f"block_{b:02}/starts/receipt.json"),b,t],files={"tape.npz":hashval}):
+                    raise ValueError("Invalid calibration packet")
+                tape_hashes.append(hashval)
+                if physical:
+                    with np.load(folder/"tape.npz") as tape:
+                        roots.append(dict(winners=np.unique(tape["winners"]).tolist(),actions=len(tape["actions"]),
+                                          censored=bool(tape["censored"]),key=bytes(tape["keys"][0]).hex()))
+            coverage[b]=roots
+    for b in blocks:
+        start=digest(old/f"block_{b:02}/starts/receipt.json")
+        blind_paths=[]
+        for p in policies:
+            for g in range(16):
+                if group=="retry":
+                    folder=root/f"block_{b:02}"/"results"/f"{p}_{g}"
+                    expected=[signature,start,"9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",b,p,g]
+                elif group=="feedback":
+                    folder=root/"results"/f"{b}_{p}_{g}"
+                    expected=[signature,start,b,p,g]
+                elif group=="directed":
+                    folder=root/p/"results"/f"{b}_route_{g}"
+                    expected=[signature,start,b,"route",g]
+                else:
+                    folder=root/"results"/f"{b}_{g}"
+                    expected=[signature,start,tape_hashes,b,g]
+                if not (folder/"receipt.json").exists():continue
+                rec=read(folder/"receipt.json")
+                row=read(folder/"compact.json")
+                if (rec["binding"]!=expected or digest(folder/"compact.json")!=rec["files"]["compact.json"] or
+                    (row["block"],row["policy"],row["command"])!=(b,"route" if group=="directed" else p,g)):
+                    raise ValueError("Compact outcomes or binding differ")
+                if group=="directed":row["policy"]=f"directed_{p}"
+                row.pop("actions",None)
+                if physical:
+                    path=read(folder/"trajectory.json")
+                    if digest(folder/"trajectory.json")!=rec["files"]["trajectory.json"] or not path["exact_start_verified"]:
+                        raise ValueError("Invalid actual path")
+                    fields=pack_path(path,atlas)
+                    visits=fields["visits"][g]
+                    if p in ("blind","blind_revisit"):
+                        blind_paths.append((path["executed_actions"],[(x["position"],x["rotation"],x["dg"]) for x in path["trajectory"]]))
+                    winners=[x["winner"][0] if x["winner"] else 16 for x in path["trajectory"]]
+                    graph=sorted({(a,c) for a,c in zip(winners,winners[1:]) if a!=c})
+                    row.update(mapped_entry=min(visits.values(),default=None),unknown=fields["unmapped"]+fields["outside"],
+                               steps=len(path["executed_actions"]),distinct=len(set(winners)-{16}),edges=graph)
+                rows.append(row)
+        if blind_paths:
+            longest=max(blind_paths,key=lambda z:len(z[0]))
+            if any(actions!=longest[0][:len(actions)] or poses!=longest[1][:len(poses)] for actions,poses in blind_paths):
+                raise ValueError("Changing the nominal command altered a blind trajectory")
+    result=dict(group=group,release=signature,records=rows,calibration=coverage)
+    if physical:
+        if len(rows)!=len(blocks)*len(policies)*16:raise ValueError("Physical analysis requires every assigned command")
+        result["atlas_sha256"]=digest(atlas_file)
+        jobs=list((root/"jobs").glob("*.json")) if group!="retry" else list(root.glob("job_*.json"))
+        ids=[read(j)["job"] for j in jobs]
+        statuses=subprocess.check_output(["sacct","-X","-n","-P","-j",",".join(ids),"-o","JobIDRaw,State,ExitCode,Elapsed"],text=True)
+        result["accounting"]=statuses.splitlines()
+        if {s.split("|")[0] for s in result["accounting"]}!=set(ids) or any(
+                s.split("|")[1:3]!=["COMPLETED","0:0"] for s in result["accounting"]):
+            raise ValueError("Incomplete scheduler accounting")
+    return result
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("base",type=Path)
+    p.add_argument("group",choices=list(NAMES))
+    p.add_argument("--physical",action="store_true")
+    args=p.parse_args()
+    print(json.dumps(collect(args.base,args.group,args.physical),separators=(",",":"),allow_nan=False))

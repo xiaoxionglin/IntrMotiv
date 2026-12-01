@@ -1,0 +1,3 @@
+# Directed action selection followed by route recall
+
+On four development resets, goal-specific action planning reached 48/60 requests with a 19.88-point ordering advantage. Retrieval from the original reward-free library reached 58/60 with a 4.29-point advantage. Both retrieval misses were DG4. This motivates a single generic policy switch. For the first 64 of 256 decisions use the corrected planner. If the goal is still outstanding, recall and check an observed route for the remaining 192 decisions. The switch is fixed across all goals. The quarter-budget choice was motivated by the existing DG4 timing audit; it has not been optimized. No new environment samples enter the library and no architecture weights change during evaluation. [Frozen protocol](protocol.md)

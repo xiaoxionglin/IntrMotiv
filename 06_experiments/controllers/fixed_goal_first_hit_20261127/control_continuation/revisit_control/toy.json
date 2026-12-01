@@ -1,0 +1,50 @@
+{
+  "aliased_static": {
+    "requests": 5376,
+    "hits": 2688,
+    "mean_time": 7.0,
+    "order": 0.1
+  },
+  "aliased_revisit": {
+    "requests": 5376,
+    "hits": 3316,
+    "mean_time": 6.702008928571429,
+    "order": 0.011086309523809524
+  },
+  "aliased_blind_revisit": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 3.5,
+    "order": 0.0
+  },
+  "aliased_oracle": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 2.0,
+    "order": 0.6
+  },
+  "informative_static": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 2.0,
+    "order": 0.6
+  },
+  "informative_revisit": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 2.0,
+    "order": 0.6
+  },
+  "informative_blind_revisit": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 3.5,
+    "order": 0.0
+  },
+  "informative_oracle": {
+    "requests": 5376,
+    "hits": 5376,
+    "mean_time": 2.0,
+    "order": 0.6
+  }
+}

@@ -1,0 +1,6 @@
+# Remember and follow observed routes to learned identities
+
+A second simplification is a goal specified after reward-free route collection. First ask whether a deployed policy can recognize a familiar start, select a stored route using only the requested identity and its pre-action sensory state, and execute it. Then measure transfer to unfamiliar starts separately. A retrospective choice from test outcomes cannot establish either ability. [Frozen protocol](protocol.md)
+## Results
+
+The controller reached all 84 requests in the aliased toy with a +38.10-point order effect. On four DMLab development resets outside the 66,700-row training library, it reached 58/60 requests within 256 decisions, in 45.37 decisions on average counting misses. Both misses were DG4. The corrected planner reached 48/60 in 84.53 decisions. Asking for a goal increased its chance of occurring before a rival by 4.29 percentage points for route retrieval and 19.88 points for the planner. Native route retrieval reached the mapped target footprint on 13/60 paths, and 45/60 paths included at least one unassessed spatial sample. [Certified native outcomes](native.json.gz) · [Two-stage follow-up](../directed_then_recall/README.md)

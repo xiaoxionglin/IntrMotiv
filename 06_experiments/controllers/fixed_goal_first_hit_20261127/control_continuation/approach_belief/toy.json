@@ -1,0 +1,26 @@
+{
+  "fit": {
+    "iterations": 4,
+    "mean_update": 3.2330761547592117e-37
+  },
+  "policies": {
+    "pooled": {
+      "hits": 42,
+      "requests": 84,
+      "mean_time": 7.0,
+      "order": 0.1
+    },
+    "filter": {
+      "hits": 84,
+      "requests": 84,
+      "mean_time": 2.8333333333333335,
+      "order": 0.4
+    },
+    "blind_filter": {
+      "hits": 32,
+      "requests": 84,
+      "mean_time": 8.142857142857142,
+      "order": 0.0
+    }
+  }
+}
