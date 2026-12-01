@@ -132,7 +132,13 @@ def summarize(blocks):
         for i,p in enumerate(sorted(options,key=conjunct.get)):
             previous=max(previous,min(1.,conjunct[p]*(len(options)-i)))
             result[p]["joint_improvement_holm_p"]=previous
+    factorial={}
+    for metric in ("arrival","order","time"):
+        arrays={p:np.asarray(data[p][metric]) for p in ("direct","planned","strict","ties")}
+        delta=subtract(arrays["direct"]+arrays["planned"],arrays["strict"]+arrays["ties"])
+        factorial[metric]=interval(delta)
     return dict(blocks=len(blocks),issued_starts=len(observed_seeds),eligible=120,policies=result,reachability=reach,
+                direct_by_tie_interaction=factorial,
                 unchanged_other_arrivals={g:np.sum(v,axis=0).tolist() for g,v in other_arrivals.items()})
 
 
