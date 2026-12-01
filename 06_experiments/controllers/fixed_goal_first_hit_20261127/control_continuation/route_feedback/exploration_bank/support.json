@@ -1,0 +1,2076 @@
+{
+  "banks": {
+    "original": "38a253d046e3fe6c10c38a4c4b3a6ae2bab43093ebed93eaf4b66bf2a00c9230",
+    "replacement": "953da8a572c179df2fb5a36742d47d5b29c48481f7b4aeb4a1b9b2dab81eb087"
+  },
+  "replay": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+  "corrected": "4f619ce9ed8f3871697e0415f35ea19f1e8c1ac1dd10826714cd37fd103024ae",
+  "description": "One fresh retrieval at each randomized origin; subsequent moves by original collector.",
+  "randomized_origins": 6718,
+  "by_goal": {
+    "0": {
+      "original": {
+        "all": {
+          "origins": 6027,
+          "observed_entries": 364,
+          "chosen_actions": [
+            204,
+            361,
+            132,
+            4565,
+            765
+          ],
+          "randomized_action_matches": 1217,
+          "matched_entries": 106,
+          "observed_hit_fraction_among_matches": 0.08709942481511915,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00016592002654720425
+        },
+        "one": {
+          "origins": 2069,
+          "observed_entries": 324,
+          "chosen_actions": [
+            147,
+            60,
+            104,
+            1588,
+            170
+          ],
+          "randomized_action_matches": 420,
+          "matched_entries": 99,
+          "observed_hit_fraction_among_matches": 0.2357142857142857,
+          "fraction_of_eligible": 0.34328853492616557
+        },
+        "later": {
+          "origins": 3957,
+          "observed_entries": 40,
+          "chosen_actions": [
+            57,
+            301,
+            27,
+            2977,
+            595
+          ],
+          "randomized_action_matches": 797,
+          "matched_entries": 7,
+          "observed_hit_fraction_among_matches": 0.00878293601003764,
+          "fraction_of_eligible": 0.6565455450472872
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6027,
+          "observed_entries": 364,
+          "chosen_actions": [
+            254,
+            124,
+            653,
+            4170,
+            826
+          ],
+          "randomized_action_matches": 1248,
+          "matched_entries": 109,
+          "observed_hit_fraction_among_matches": 0.08733974358974358,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1904,
+          "observed_entries": 327,
+          "chosen_actions": [
+            148,
+            88,
+            291,
+            1056,
+            321
+          ],
+          "randomized_action_matches": 375,
+          "matched_entries": 98,
+          "observed_hit_fraction_among_matches": 0.2613333333333333,
+          "fraction_of_eligible": 0.3159117305458769
+        },
+        "later": {
+          "origins": 4123,
+          "observed_entries": 37,
+          "chosen_actions": [
+            106,
+            36,
+            362,
+            3114,
+            505
+          ],
+          "randomized_action_matches": 873,
+          "matched_entries": 11,
+          "observed_hit_fraction_among_matches": 0.012600229095074456,
+          "fraction_of_eligible": 0.6840882694541232
+        }
+      },
+      "action_changed": 2381,
+      "gained_one": 391,
+      "lost_one": 556
+    },
+    "1": {
+      "original": {
+        "all": {
+          "origins": 6549,
+          "observed_entries": 65,
+          "chosen_actions": [
+            113,
+            114,
+            32,
+            6157,
+            133
+          ],
+          "randomized_action_matches": 1292,
+          "matched_entries": 28,
+          "observed_hit_fraction_among_matches": 0.021671826625386997,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015269506794930523
+        },
+        "one": {
+          "origins": 1481,
+          "observed_entries": 60,
+          "chosen_actions": [
+            19,
+            27,
+            0,
+            1393,
+            42
+          ],
+          "randomized_action_matches": 290,
+          "matched_entries": 26,
+          "observed_hit_fraction_among_matches": 0.0896551724137931,
+          "fraction_of_eligible": 0.22614139563292104
+        },
+        "later": {
+          "origins": 5067,
+          "observed_entries": 5,
+          "chosen_actions": [
+            94,
+            87,
+            32,
+            4764,
+            90
+          ],
+          "randomized_action_matches": 1002,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.001996007984031936,
+          "fraction_of_eligible": 0.7737059092991296
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6549,
+          "observed_entries": 65,
+          "chosen_actions": [
+            165,
+            207,
+            102,
+            5580,
+            495
+          ],
+          "randomized_action_matches": 1319,
+          "matched_entries": 52,
+          "observed_hit_fraction_among_matches": 0.039423805913570885,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1362,
+          "observed_entries": 55,
+          "chosen_actions": [
+            14,
+            24,
+            3,
+            1011,
+            310
+          ],
+          "randomized_action_matches": 263,
+          "matched_entries": 48,
+          "observed_hit_fraction_among_matches": 0.18250950570342206,
+          "fraction_of_eligible": 0.20797068254695372
+        },
+        "later": {
+          "origins": 5187,
+          "observed_entries": 10,
+          "chosen_actions": [
+            151,
+            183,
+            99,
+            4569,
+            185
+          ],
+          "randomized_action_matches": 1056,
+          "matched_entries": 4,
+          "observed_hit_fraction_among_matches": 0.003787878787878788,
+          "fraction_of_eligible": 0.7920293174530463
+        }
+      },
+      "action_changed": 880,
+      "gained_one": 97,
+      "lost_one": 216
+    },
+    "2": {
+      "original": {
+        "all": {
+          "origins": 6557,
+          "observed_entries": 68,
+          "chosen_actions": [
+            111,
+            229,
+            81,
+            5779,
+            357
+          ],
+          "randomized_action_matches": 1303,
+          "matched_entries": 48,
+          "observed_hit_fraction_among_matches": 0.03683806600153492,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015250876925423213
+        },
+        "one": {
+          "origins": 1247,
+          "observed_entries": 56,
+          "chosen_actions": [
+            10,
+            56,
+            18,
+            912,
+            251
+          ],
+          "randomized_action_matches": 242,
+          "matched_entries": 46,
+          "observed_hit_fraction_among_matches": 0.19008264462809918,
+          "fraction_of_eligible": 0.19017843526002745
+        },
+        "later": {
+          "origins": 5309,
+          "observed_entries": 12,
+          "chosen_actions": [
+            101,
+            173,
+            63,
+            4866,
+            106
+          ],
+          "randomized_action_matches": 1061,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.001885014137606032,
+          "fraction_of_eligible": 0.8096690559707184
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6557,
+          "observed_entries": 68,
+          "chosen_actions": [
+            206,
+            225,
+            116,
+            5760,
+            250
+          ],
+          "randomized_action_matches": 1308,
+          "matched_entries": 30,
+          "observed_hit_fraction_among_matches": 0.022935779816513763,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1428,
+          "observed_entries": 57,
+          "chosen_actions": [
+            7,
+            45,
+            12,
+            1321,
+            43
+          ],
+          "randomized_action_matches": 275,
+          "matched_entries": 27,
+          "observed_hit_fraction_among_matches": 0.09818181818181818,
+          "fraction_of_eligible": 0.21778252249504346
+        },
+        "later": {
+          "origins": 5129,
+          "observed_entries": 11,
+          "chosen_actions": [
+            199,
+            180,
+            104,
+            4439,
+            207
+          ],
+          "randomized_action_matches": 1033,
+          "matched_entries": 3,
+          "observed_hit_fraction_among_matches": 0.002904162633107454,
+          "fraction_of_eligible": 0.7822174775049565
+        }
+      },
+      "action_changed": 1054,
+      "gained_one": 262,
+      "lost_one": 81
+    },
+    "3": {
+      "original": {
+        "all": {
+          "origins": 6528,
+          "observed_entries": 83,
+          "chosen_actions": [
+            58,
+            155,
+            74,
+            6192,
+            49
+          ],
+          "randomized_action_matches": 1288,
+          "matched_entries": 39,
+          "observed_hit_fraction_among_matches": 0.030279503105590064,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015318627450980392
+        },
+        "one": {
+          "origins": 1139,
+          "observed_entries": 72,
+          "chosen_actions": [
+            0,
+            11,
+            0,
+            1123,
+            5
+          ],
+          "randomized_action_matches": 230,
+          "matched_entries": 37,
+          "observed_hit_fraction_among_matches": 0.1608695652173913,
+          "fraction_of_eligible": 0.17447916666666666
+        },
+        "later": {
+          "origins": 5388,
+          "observed_entries": 11,
+          "chosen_actions": [
+            58,
+            144,
+            74,
+            5069,
+            43
+          ],
+          "randomized_action_matches": 1058,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.001890359168241966,
+          "fraction_of_eligible": 0.8253676470588235
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6528,
+          "observed_entries": 83,
+          "chosen_actions": [
+            196,
+            219,
+            153,
+            5858,
+            102
+          ],
+          "randomized_action_matches": 1294,
+          "matched_entries": 38,
+          "observed_hit_fraction_among_matches": 0.02936630602782071,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1216,
+          "observed_entries": 72,
+          "chosen_actions": [
+            13,
+            31,
+            2,
+            1160,
+            10
+          ],
+          "randomized_action_matches": 246,
+          "matched_entries": 35,
+          "observed_hit_fraction_among_matches": 0.14227642276422764,
+          "fraction_of_eligible": 0.18627450980392157
+        },
+        "later": {
+          "origins": 5312,
+          "observed_entries": 11,
+          "chosen_actions": [
+            183,
+            188,
+            151,
+            4698,
+            92
+          ],
+          "randomized_action_matches": 1048,
+          "matched_entries": 3,
+          "observed_hit_fraction_among_matches": 0.0028625954198473282,
+          "fraction_of_eligible": 0.8137254901960784
+        }
+      },
+      "action_changed": 656,
+      "gained_one": 308,
+      "lost_one": 231
+    },
+    "4": {
+      "original": {
+        "all": {
+          "origins": 6705,
+          "observed_entries": 4,
+          "chosen_actions": [
+            771,
+            501,
+            122,
+            5067,
+            244
+          ],
+          "randomized_action_matches": 1317,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 888,
+          "observed_entries": 0,
+          "chosen_actions": [
+            667,
+            68,
+            0,
+            150,
+            3
+          ],
+          "randomized_action_matches": 160,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.13243847874720358
+        },
+        "one": {
+          "origins": 101,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            10,
+            0,
+            75,
+            16
+          ],
+          "randomized_action_matches": 18,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.015063385533184192
+        },
+        "later": {
+          "origins": 5716,
+          "observed_entries": 4,
+          "chosen_actions": [
+            104,
+            423,
+            122,
+            4842,
+            225
+          ],
+          "randomized_action_matches": 1139,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.8524981357196122
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6705,
+          "observed_entries": 4,
+          "chosen_actions": [
+            621,
+            820,
+            478,
+            4257,
+            529
+          ],
+          "randomized_action_matches": 1295,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 429,
+          "observed_entries": 0,
+          "chosen_actions": [
+            149,
+            277,
+            0,
+            0,
+            3
+          ],
+          "randomized_action_matches": 90,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.06398210290827741
+        },
+        "one": {
+          "origins": 518,
+          "observed_entries": 0,
+          "chosen_actions": [
+            15,
+            20,
+            24,
+            438,
+            21
+          ],
+          "randomized_action_matches": 105,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.07725577926920209
+        },
+        "later": {
+          "origins": 5758,
+          "observed_entries": 4,
+          "chosen_actions": [
+            457,
+            523,
+            454,
+            3819,
+            505
+          ],
+          "randomized_action_matches": 1100,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.8587621178225205
+        }
+      },
+      "action_changed": 2738,
+      "gained_one": 454,
+      "lost_one": 37
+    },
+    "5": {
+      "original": {
+        "all": {
+          "origins": 6507,
+          "observed_entries": 80,
+          "chosen_actions": [
+            69,
+            77,
+            90,
+            6021,
+            250
+          ],
+          "randomized_action_matches": 1285,
+          "matched_entries": 62,
+          "observed_hit_fraction_among_matches": 0.04824902723735409,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0001536806516059628
+        },
+        "one": {
+          "origins": 1607,
+          "observed_entries": 72,
+          "chosen_actions": [
+            17,
+            10,
+            6,
+            1358,
+            216
+          ],
+          "randomized_action_matches": 325,
+          "matched_entries": 62,
+          "observed_hit_fraction_among_matches": 0.19076923076923077,
+          "fraction_of_eligible": 0.24696480713078223
+        },
+        "later": {
+          "origins": 4899,
+          "observed_entries": 8,
+          "chosen_actions": [
+            52,
+            67,
+            84,
+            4663,
+            33
+          ],
+          "randomized_action_matches": 960,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.7528815122176118
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6507,
+          "observed_entries": 80,
+          "chosen_actions": [
+            189,
+            290,
+            250,
+            5491,
+            287
+          ],
+          "randomized_action_matches": 1286,
+          "matched_entries": 37,
+          "observed_hit_fraction_among_matches": 0.028771384136858476,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1467,
+          "observed_entries": 74,
+          "chosen_actions": [
+            19,
+            79,
+            5,
+            1298,
+            66
+          ],
+          "randomized_action_matches": 288,
+          "matched_entries": 37,
+          "observed_hit_fraction_among_matches": 0.1284722222222222,
+          "fraction_of_eligible": 0.22544951590594745
+        },
+        "later": {
+          "origins": 5040,
+          "observed_entries": 6,
+          "chosen_actions": [
+            170,
+            211,
+            245,
+            4193,
+            221
+          ],
+          "randomized_action_matches": 998,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.7745504840940526
+        }
+      },
+      "action_changed": 1115,
+      "gained_one": 78,
+      "lost_one": 218
+    },
+    "6": {
+      "original": {
+        "all": {
+          "origins": 6552,
+          "observed_entries": 68,
+          "chosen_actions": [
+            103,
+            124,
+            69,
+            6154,
+            102
+          ],
+          "randomized_action_matches": 1299,
+          "matched_entries": 41,
+          "observed_hit_fraction_among_matches": 0.03156274056966898,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015262515262515263
+        },
+        "one": {
+          "origins": 958,
+          "observed_entries": 51,
+          "chosen_actions": [
+            12,
+            20,
+            7,
+            889,
+            30
+          ],
+          "randomized_action_matches": 197,
+          "matched_entries": 35,
+          "observed_hit_fraction_among_matches": 0.17766497461928935,
+          "fraction_of_eligible": 0.14621489621489622
+        },
+        "later": {
+          "origins": 5593,
+          "observed_entries": 17,
+          "chosen_actions": [
+            91,
+            104,
+            62,
+            5264,
+            72
+          ],
+          "randomized_action_matches": 1102,
+          "matched_entries": 6,
+          "observed_hit_fraction_among_matches": 0.0054446460980036296,
+          "fraction_of_eligible": 0.8536324786324786
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6552,
+          "observed_entries": 68,
+          "chosen_actions": [
+            130,
+            210,
+            80,
+            5610,
+            522
+          ],
+          "randomized_action_matches": 1274,
+          "matched_entries": 48,
+          "observed_hit_fraction_among_matches": 0.03767660910518053,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1152,
+          "observed_entries": 50,
+          "chosen_actions": [
+            24,
+            19,
+            6,
+            814,
+            289
+          ],
+          "randomized_action_matches": 224,
+          "matched_entries": 41,
+          "observed_hit_fraction_among_matches": 0.18303571428571427,
+          "fraction_of_eligible": 0.17582417582417584
+        },
+        "later": {
+          "origins": 5400,
+          "observed_entries": 18,
+          "chosen_actions": [
+            106,
+            191,
+            74,
+            4796,
+            233
+          ],
+          "randomized_action_matches": 1050,
+          "matched_entries": 7,
+          "observed_hit_fraction_among_matches": 0.006666666666666667,
+          "fraction_of_eligible": 0.8241758241758241
+        }
+      },
+      "action_changed": 873,
+      "gained_one": 325,
+      "lost_one": 131
+    },
+    "7": {
+      "original": {
+        "all": {
+          "origins": 6571,
+          "observed_entries": 61,
+          "chosen_actions": [
+            85,
+            114,
+            93,
+            6092,
+            187
+          ],
+          "randomized_action_matches": 1305,
+          "matched_entries": 31,
+          "observed_hit_fraction_among_matches": 0.02375478927203065,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015218383807639628
+        },
+        "one": {
+          "origins": 1138,
+          "observed_entries": 48,
+          "chosen_actions": [
+            9,
+            17,
+            6,
+            1091,
+            15
+          ],
+          "randomized_action_matches": 224,
+          "matched_entries": 28,
+          "observed_hit_fraction_among_matches": 0.125,
+          "fraction_of_eligible": 0.17318520773093898
+        },
+        "later": {
+          "origins": 5432,
+          "observed_entries": 13,
+          "chosen_actions": [
+            76,
+            97,
+            87,
+            5001,
+            171
+          ],
+          "randomized_action_matches": 1081,
+          "matched_entries": 3,
+          "observed_hit_fraction_among_matches": 0.0027752081406105457,
+          "fraction_of_eligible": 0.8266626084309846
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6571,
+          "observed_entries": 61,
+          "chosen_actions": [
+            143,
+            184,
+            181,
+            5721,
+            342
+          ],
+          "randomized_action_matches": 1323,
+          "matched_entries": 36,
+          "observed_hit_fraction_among_matches": 0.027210884353741496,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1150,
+          "observed_entries": 55,
+          "chosen_actions": [
+            11,
+            17,
+            15,
+            1004,
+            103
+          ],
+          "randomized_action_matches": 226,
+          "matched_entries": 34,
+          "observed_hit_fraction_among_matches": 0.1504424778761062,
+          "fraction_of_eligible": 0.17501141378785573
+        },
+        "later": {
+          "origins": 5421,
+          "observed_entries": 6,
+          "chosen_actions": [
+            132,
+            167,
+            166,
+            4717,
+            239
+          ],
+          "randomized_action_matches": 1097,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.0018231540565177757,
+          "fraction_of_eligible": 0.8249885862121442
+        }
+      },
+      "action_changed": 734,
+      "gained_one": 121,
+      "lost_one": 109
+    },
+    "8": {
+      "original": {
+        "all": {
+          "origins": 6562,
+          "observed_entries": 55,
+          "chosen_actions": [
+            104,
+            108,
+            79,
+            5831,
+            440
+          ],
+          "randomized_action_matches": 1281,
+          "matched_entries": 42,
+          "observed_hit_fraction_among_matches": 0.03278688524590164,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015239256324291374
+        },
+        "one": {
+          "origins": 1176,
+          "observed_entries": 44,
+          "chosen_actions": [
+            21,
+            7,
+            6,
+            982,
+            160
+          ],
+          "randomized_action_matches": 225,
+          "matched_entries": 38,
+          "observed_hit_fraction_among_matches": 0.1688888888888889,
+          "fraction_of_eligible": 0.17921365437366657
+        },
+        "later": {
+          "origins": 5385,
+          "observed_entries": 11,
+          "chosen_actions": [
+            83,
+            101,
+            73,
+            4848,
+            280
+          ],
+          "randomized_action_matches": 1056,
+          "matched_entries": 4,
+          "observed_hit_fraction_among_matches": 0.003787878787878788,
+          "fraction_of_eligible": 0.8206339530630905
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6562,
+          "observed_entries": 55,
+          "chosen_actions": [
+            174,
+            186,
+            385,
+            5518,
+            299
+          ],
+          "randomized_action_matches": 1274,
+          "matched_entries": 35,
+          "observed_hit_fraction_among_matches": 0.027472527472527472,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1359,
+          "observed_entries": 45,
+          "chosen_actions": [
+            23,
+            12,
+            71,
+            1207,
+            46
+          ],
+          "randomized_action_matches": 272,
+          "matched_entries": 31,
+          "observed_hit_fraction_among_matches": 0.11397058823529412,
+          "fraction_of_eligible": 0.20710149344711978
+        },
+        "later": {
+          "origins": 5203,
+          "observed_entries": 10,
+          "chosen_actions": [
+            151,
+            174,
+            314,
+            4311,
+            253
+          ],
+          "randomized_action_matches": 1002,
+          "matched_entries": 4,
+          "observed_hit_fraction_among_matches": 0.003992015968063872,
+          "fraction_of_eligible": 0.7928985065528802
+        }
+      },
+      "action_changed": 1299,
+      "gained_one": 347,
+      "lost_one": 164
+    },
+    "9": {
+      "original": {
+        "all": {
+          "origins": 6553,
+          "observed_entries": 165,
+          "chosen_actions": [
+            201,
+            183,
+            76,
+            5819,
+            274
+          ],
+          "randomized_action_matches": 1291,
+          "matched_entries": 30,
+          "observed_hit_fraction_among_matches": 0.023237800154918668,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015260186174271325
+        },
+        "one": {
+          "origins": 2393,
+          "observed_entries": 94,
+          "chosen_actions": [
+            124,
+            71,
+            21,
+            2089,
+            88
+          ],
+          "randomized_action_matches": 466,
+          "matched_entries": 23,
+          "observed_hit_fraction_among_matches": 0.04935622317596566,
+          "fraction_of_eligible": 0.3651762551503128
+        },
+        "later": {
+          "origins": 4159,
+          "observed_entries": 71,
+          "chosen_actions": [
+            77,
+            112,
+            54,
+            3730,
+            186
+          ],
+          "randomized_action_matches": 825,
+          "matched_entries": 7,
+          "observed_hit_fraction_among_matches": 0.008484848484848486,
+          "fraction_of_eligible": 0.6346711429879445
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6553,
+          "observed_entries": 165,
+          "chosen_actions": [
+            295,
+            445,
+            319,
+            5130,
+            364
+          ],
+          "randomized_action_matches": 1294,
+          "matched_entries": 38,
+          "observed_hit_fraction_among_matches": 0.02936630602782071,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 3090,
+          "observed_entries": 105,
+          "chosen_actions": [
+            156,
+            344,
+            176,
+            2260,
+            154
+          ],
+          "randomized_action_matches": 615,
+          "matched_entries": 27,
+          "observed_hit_fraction_among_matches": 0.04390243902439024,
+          "fraction_of_eligible": 0.471539752784984
+        },
+        "later": {
+          "origins": 3463,
+          "observed_entries": 60,
+          "chosen_actions": [
+            139,
+            101,
+            143,
+            2870,
+            210
+          ],
+          "randomized_action_matches": 679,
+          "matched_entries": 11,
+          "observed_hit_fraction_among_matches": 0.016200294550810016,
+          "fraction_of_eligible": 0.528460247215016
+        }
+      },
+      "action_changed": 1352,
+      "gained_one": 1650,
+      "lost_one": 953
+    },
+    "10": {
+      "original": {
+        "all": {
+          "origins": 6595,
+          "observed_entries": 58,
+          "chosen_actions": [
+            54,
+            120,
+            64,
+            5962,
+            395
+          ],
+          "randomized_action_matches": 1317,
+          "matched_entries": 25,
+          "observed_hit_fraction_among_matches": 0.018982536066818528,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015163002274450342
+        },
+        "one": {
+          "origins": 1026,
+          "observed_entries": 43,
+          "chosen_actions": [
+            12,
+            4,
+            0,
+            925,
+            85
+          ],
+          "randomized_action_matches": 202,
+          "matched_entries": 23,
+          "observed_hit_fraction_among_matches": 0.11386138613861387,
+          "fraction_of_eligible": 0.1555724033358605
+        },
+        "later": {
+          "origins": 5568,
+          "observed_entries": 15,
+          "chosen_actions": [
+            42,
+            116,
+            64,
+            5037,
+            309
+          ],
+          "randomized_action_matches": 1115,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.0017937219730941704,
+          "fraction_of_eligible": 0.844275966641395
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6595,
+          "observed_entries": 58,
+          "chosen_actions": [
+            120,
+            179,
+            99,
+            5622,
+            575
+          ],
+          "randomized_action_matches": 1281,
+          "matched_entries": 39,
+          "observed_hit_fraction_among_matches": 0.03044496487119438,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1388,
+          "observed_entries": 43,
+          "chosen_actions": [
+            15,
+            3,
+            6,
+            975,
+            389
+          ],
+          "randomized_action_matches": 258,
+          "matched_entries": 37,
+          "observed_hit_fraction_among_matches": 0.1434108527131783,
+          "fraction_of_eligible": 0.21046247156937073
+        },
+        "later": {
+          "origins": 5207,
+          "observed_entries": 15,
+          "chosen_actions": [
+            105,
+            176,
+            93,
+            4647,
+            186
+          ],
+          "randomized_action_matches": 1023,
+          "matched_entries": 2,
+          "observed_hit_fraction_among_matches": 0.0019550342130987292,
+          "fraction_of_eligible": 0.7895375284306293
+        }
+      },
+      "action_changed": 1239,
+      "gained_one": 490,
+      "lost_one": 128
+    },
+    "11": {
+      "original": {
+        "all": {
+          "origins": 6463,
+          "observed_entries": 225,
+          "chosen_actions": [
+            153,
+            621,
+            223,
+            5127,
+            339
+          ],
+          "randomized_action_matches": 1292,
+          "matched_entries": 57,
+          "observed_hit_fraction_among_matches": 0.04411764705882353,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015472690700912888
+        },
+        "one": {
+          "origins": 2456,
+          "observed_entries": 167,
+          "chosen_actions": [
+            90,
+            193,
+            158,
+            1819,
+            196
+          ],
+          "randomized_action_matches": 479,
+          "matched_entries": 42,
+          "observed_hit_fraction_among_matches": 0.08768267223382047,
+          "fraction_of_eligible": 0.38000928361442055
+        },
+        "later": {
+          "origins": 4006,
+          "observed_entries": 58,
+          "chosen_actions": [
+            63,
+            428,
+            65,
+            3307,
+            143
+          ],
+          "randomized_action_matches": 813,
+          "matched_entries": 15,
+          "observed_hit_fraction_among_matches": 0.01845018450184502,
+          "fraction_of_eligible": 0.6198359894785703
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6463,
+          "observed_entries": 225,
+          "chosen_actions": [
+            298,
+            697,
+            348,
+            4527,
+            593
+          ],
+          "randomized_action_matches": 1305,
+          "matched_entries": 64,
+          "observed_hit_fraction_among_matches": 0.04904214559386973,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 3412,
+          "observed_entries": 184,
+          "chosen_actions": [
+            132,
+            316,
+            117,
+            2444,
+            403
+          ],
+          "randomized_action_matches": 676,
+          "matched_entries": 58,
+          "observed_hit_fraction_among_matches": 0.08579881656804733,
+          "fraction_of_eligible": 0.5279282067151477
+        },
+        "later": {
+          "origins": 3051,
+          "observed_entries": 41,
+          "chosen_actions": [
+            166,
+            381,
+            231,
+            2083,
+            190
+          ],
+          "randomized_action_matches": 629,
+          "matched_entries": 6,
+          "observed_hit_fraction_among_matches": 0.009538950715421303,
+          "fraction_of_eligible": 0.4720717932848522
+        }
+      },
+      "action_changed": 2050,
+      "gained_one": 1338,
+      "lost_one": 382
+    },
+    "12": {
+      "original": {
+        "all": {
+          "origins": 6583,
+          "observed_entries": 57,
+          "chosen_actions": [
+            68,
+            147,
+            87,
+            5954,
+            327
+          ],
+          "randomized_action_matches": 1310,
+          "matched_entries": 29,
+          "observed_hit_fraction_among_matches": 0.022137404580152672,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 1245,
+          "observed_entries": 48,
+          "chosen_actions": [
+            12,
+            21,
+            6,
+            1191,
+            15
+          ],
+          "randomized_action_matches": 256,
+          "matched_entries": 25,
+          "observed_hit_fraction_among_matches": 0.09765625,
+          "fraction_of_eligible": 0.18912349992404678
+        },
+        "later": {
+          "origins": 5338,
+          "observed_entries": 9,
+          "chosen_actions": [
+            56,
+            126,
+            81,
+            4763,
+            312
+          ],
+          "randomized_action_matches": 1054,
+          "matched_entries": 4,
+          "observed_hit_fraction_among_matches": 0.003795066413662239,
+          "fraction_of_eligible": 0.8108765000759532
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6583,
+          "observed_entries": 57,
+          "chosen_actions": [
+            115,
+            198,
+            194,
+            5838,
+            238
+          ],
+          "randomized_action_matches": 1296,
+          "matched_entries": 28,
+          "observed_hit_fraction_among_matches": 0.021604938271604937,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 874,
+          "observed_entries": 20,
+          "chosen_actions": [
+            27,
+            26,
+            11,
+            780,
+            30
+          ],
+          "randomized_action_matches": 175,
+          "matched_entries": 20,
+          "observed_hit_fraction_among_matches": 0.11428571428571428,
+          "fraction_of_eligible": 0.13276621601093727
+        },
+        "later": {
+          "origins": 5709,
+          "observed_entries": 37,
+          "chosen_actions": [
+            88,
+            172,
+            183,
+            5058,
+            208
+          ],
+          "randomized_action_matches": 1121,
+          "matched_entries": 8,
+          "observed_hit_fraction_among_matches": 0.007136485280999108,
+          "fraction_of_eligible": 0.8672337839890627
+        }
+      },
+      "action_changed": 944,
+      "gained_one": 75,
+      "lost_one": 446
+    },
+    "13": {
+      "original": {
+        "all": {
+          "origins": 6544,
+          "observed_entries": 67,
+          "chosen_actions": [
+            56,
+            221,
+            330,
+            5483,
+            454
+          ],
+          "randomized_action_matches": 1297,
+          "matched_entries": 47,
+          "observed_hit_fraction_among_matches": 0.036237471087124135,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0001528117359413203
+        },
+        "one": {
+          "origins": 1255,
+          "observed_entries": 50,
+          "chosen_actions": [
+            4,
+            15,
+            0,
+            904,
+            332
+          ],
+          "randomized_action_matches": 271,
+          "matched_entries": 47,
+          "observed_hit_fraction_among_matches": 0.17343173431734318,
+          "fraction_of_eligible": 0.19177872860635697
+        },
+        "later": {
+          "origins": 5288,
+          "observed_entries": 17,
+          "chosen_actions": [
+            52,
+            206,
+            330,
+            4578,
+            122
+          ],
+          "randomized_action_matches": 1026,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": 0.0,
+          "fraction_of_eligible": 0.8080684596577017
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6544,
+          "observed_entries": 67,
+          "chosen_actions": [
+            173,
+            144,
+            197,
+            5393,
+            637
+          ],
+          "randomized_action_matches": 1309,
+          "matched_entries": 53,
+          "observed_hit_fraction_among_matches": 0.04048892284186402,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0001528117359413203
+        },
+        "one": {
+          "origins": 1254,
+          "observed_entries": 52,
+          "chosen_actions": [
+            6,
+            22,
+            3,
+            839,
+            384
+          ],
+          "randomized_action_matches": 268,
+          "matched_entries": 50,
+          "observed_hit_fraction_among_matches": 0.1865671641791045,
+          "fraction_of_eligible": 0.19162591687041564
+        },
+        "later": {
+          "origins": 5289,
+          "observed_entries": 15,
+          "chosen_actions": [
+            167,
+            122,
+            194,
+            4553,
+            253
+          ],
+          "randomized_action_matches": 1041,
+          "matched_entries": 3,
+          "observed_hit_fraction_among_matches": 0.002881844380403458,
+          "fraction_of_eligible": 0.8082212713936431
+        }
+      },
+      "action_changed": 1142,
+      "gained_one": 112,
+      "lost_one": 113
+    },
+    "14": {
+      "original": {
+        "all": {
+          "origins": 6567,
+          "observed_entries": 101,
+          "chosen_actions": [
+            92,
+            336,
+            134,
+            5560,
+            445
+          ],
+          "randomized_action_matches": 1282,
+          "matched_entries": 31,
+          "observed_hit_fraction_among_matches": 0.02418096723868955,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015227653418608191
+        },
+        "one": {
+          "origins": 2344,
+          "observed_entries": 60,
+          "chosen_actions": [
+            21,
+            191,
+            55,
+            1941,
+            136
+          ],
+          "randomized_action_matches": 446,
+          "matched_entries": 18,
+          "observed_hit_fraction_among_matches": 0.04035874439461883,
+          "fraction_of_eligible": 0.35693619613217603
+        },
+        "later": {
+          "origins": 4222,
+          "observed_entries": 41,
+          "chosen_actions": [
+            71,
+            145,
+            79,
+            3619,
+            308
+          ],
+          "randomized_action_matches": 836,
+          "matched_entries": 13,
+          "observed_hit_fraction_among_matches": 0.01555023923444976,
+          "fraction_of_eligible": 0.6429115273336379
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6567,
+          "observed_entries": 101,
+          "chosen_actions": [
+            243,
+            214,
+            224,
+            5363,
+            523
+          ],
+          "randomized_action_matches": 1295,
+          "matched_entries": 26,
+          "observed_hit_fraction_among_matches": 0.020077220077220077,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 2029,
+          "observed_entries": 35,
+          "chosen_actions": [
+            138,
+            52,
+            42,
+            1752,
+            45
+          ],
+          "randomized_action_matches": 399,
+          "matched_entries": 11,
+          "observed_hit_fraction_among_matches": 0.02756892230576441,
+          "fraction_of_eligible": 0.3089690878635602
+        },
+        "later": {
+          "origins": 4538,
+          "observed_entries": 66,
+          "chosen_actions": [
+            105,
+            162,
+            182,
+            3611,
+            478
+          ],
+          "randomized_action_matches": 896,
+          "matched_entries": 15,
+          "observed_hit_fraction_among_matches": 0.016741071428571428,
+          "fraction_of_eligible": 0.6910309121364397
+        }
+      },
+      "action_changed": 1606,
+      "gained_one": 804,
+      "lost_one": 1119
+    },
+    "15": {
+      "original": {
+        "all": {
+          "origins": 6495,
+          "observed_entries": 176,
+          "chosen_actions": [
+            179,
+            272,
+            287,
+            4909,
+            848
+          ],
+          "randomized_action_matches": 1304,
+          "matched_entries": 48,
+          "observed_hit_fraction_among_matches": 0.03680981595092025,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 1,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.00015396458814472672
+        },
+        "one": {
+          "origins": 3114,
+          "observed_entries": 136,
+          "chosen_actions": [
+            118,
+            99,
+            173,
+            2144,
+            580
+          ],
+          "randomized_action_matches": 648,
+          "matched_entries": 38,
+          "observed_hit_fraction_among_matches": 0.05864197530864197,
+          "fraction_of_eligible": 0.479445727482679
+        },
+        "later": {
+          "origins": 3380,
+          "observed_entries": 40,
+          "chosen_actions": [
+            61,
+            172,
+            114,
+            2765,
+            268
+          ],
+          "randomized_action_matches": 656,
+          "matched_entries": 10,
+          "observed_hit_fraction_among_matches": 0.01524390243902439,
+          "fraction_of_eligible": 0.5204003079291762
+        }
+      },
+      "replacement": {
+        "all": {
+          "origins": 6495,
+          "observed_entries": 176,
+          "chosen_actions": [
+            242,
+            535,
+            367,
+            4422,
+            929
+          ],
+          "randomized_action_matches": 1303,
+          "matched_entries": 41,
+          "observed_hit_fraction_among_matches": 0.031465848042977744,
+          "fraction_of_eligible": 1.0
+        },
+        "fallback": {
+          "origins": 0,
+          "observed_entries": 0,
+          "chosen_actions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "randomized_action_matches": 0,
+          "matched_entries": 0,
+          "observed_hit_fraction_among_matches": null,
+          "fraction_of_eligible": 0.0
+        },
+        "one": {
+          "origins": 3175,
+          "observed_entries": 122,
+          "chosen_actions": [
+            93,
+            359,
+            176,
+            1944,
+            603
+          ],
+          "randomized_action_matches": 624,
+          "matched_entries": 31,
+          "observed_hit_fraction_among_matches": 0.049679487179487176,
+          "fraction_of_eligible": 0.4888375673595073
+        },
+        "later": {
+          "origins": 3320,
+          "observed_entries": 54,
+          "chosen_actions": [
+            149,
+            176,
+            191,
+            2478,
+            326
+          ],
+          "randomized_action_matches": 679,
+          "matched_entries": 10,
+          "observed_hit_fraction_among_matches": 0.014727540500736377,
+          "fraction_of_eligible": 0.5111624326404927
+        }
+      },
+      "action_changed": 2334,
+      "gained_one": 1052,
+      "lost_one": 991
+    }
+  }
+}
