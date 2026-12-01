@@ -65,6 +65,8 @@ class RouteLibrary:
                     # Shortest witnessed path among matches, then distance and replay row.
                     candidates=indices[valid]
                     best=self.rank(candidates, np.atleast_1d(dist)[valid], goal)
+                    if best is None:
+                        continue
                     self.cursor=int(candidates[best])
                     self.end=self.cursor+int(self.times[self.cursor,goal])
                     break

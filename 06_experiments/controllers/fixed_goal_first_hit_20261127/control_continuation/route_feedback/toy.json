@@ -1,0 +1,320 @@
+[
+  {
+    "changing": false,
+    "policy": "ordered",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          0
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          2
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 2,
+    "order": 0.5
+  },
+  {
+    "changing": false,
+    "policy": "observe_only",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          0
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          2
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 2,
+    "order": 0.5
+  },
+  {
+    "changing": false,
+    "policy": "feedback",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          1
+        ],
+        "winners": [
+          2,
+          0
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          3
+        ],
+        "winners": [
+          2,
+          1
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 4,
+    "order": 1.0
+  },
+  {
+    "changing": true,
+    "policy": "ordered",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          0
+        ],
+        "winners": [
+          2,
+          0
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          2
+        ],
+        "winners": [
+          2,
+          1
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 4,
+    "order": 1.0
+  },
+  {
+    "changing": true,
+    "policy": "observe_only",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          0
+        ],
+        "winners": [
+          2,
+          0
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          2
+        ],
+        "winners": [
+          2,
+          1
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 4,
+    "order": 1.0
+  },
+  {
+    "changing": true,
+    "policy": "feedback",
+    "trials": [
+      {
+        "mapping": 0,
+        "goal": 0,
+        "actions": [
+          0
+        ],
+        "winners": [
+          0
+        ]
+      },
+      {
+        "mapping": 0,
+        "goal": 1,
+        "actions": [
+          2
+        ],
+        "winners": [
+          1
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 0,
+        "actions": [
+          0,
+          1
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      },
+      {
+        "mapping": 1,
+        "goal": 1,
+        "actions": [
+          2,
+          3
+        ],
+        "winners": [
+          2,
+          2
+        ]
+      }
+    ],
+    "requests": 4,
+    "hits": 2,
+    "order": 0.5
+  }
+]

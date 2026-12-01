@@ -1,0 +1,178 @@
+{
+  "replay_sha256": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+  "library_sha256": "38a253d046e3fe6c10c38a4c4b3a6ae2bab43093ebed93eaf4b66bf2a00c9230",
+  "goal": 4,
+  "training_entries": 49,
+  "randomized_training_entries": 14,
+  "training_entry_episodes": 34,
+  "heldout_randomized_entries": [
+    {
+      "episode": 2,
+      "state": 283,
+      "action": 0,
+      "training_state_actions": 3101,
+      "training_entries": 3,
+      "matching_action_entries": 0,
+      "closest_witness_rank": 93
+    },
+    {
+      "episode": 29,
+      "state": 272,
+      "action": 0,
+      "training_state_actions": 6732,
+      "training_entries": 2,
+      "matching_action_entries": 0,
+      "closest_witness_rank": 261
+    },
+    {
+      "episode": 37,
+      "state": 184,
+      "action": 4,
+      "training_state_actions": 41,
+      "training_entries": 0,
+      "matching_action_entries": 0,
+      "closest_witness_rank": null
+    },
+    {
+      "episode": 108,
+      "state": 278,
+      "action": 0,
+      "training_state_actions": 2309,
+      "training_entries": 4,
+      "matching_action_entries": 1,
+      "closest_witness_rank": 109
+    }
+  ],
+  "rules": {
+    "exact_state_and_sensor": {
+      "uniform_first_actions": {
+        "eligible": 6705,
+        "entries": 4,
+        "flagged": 803,
+        "flagged_entries": 0,
+        "matched": 145,
+        "matched_entries": 0,
+        "matched_episodes": 37,
+        "changed_from_existing_action": 452,
+        "baseline_matched": 149,
+        "baseline_entries": 0
+      },
+      "all_logged_actions": {
+        "eligible": 33229,
+        "entries": 29,
+        "flagged": 4160,
+        "flagged_entries": 3,
+        "matched": 2552,
+        "matched_entries": 3,
+        "matched_episodes": 37,
+        "changed_from_existing_action": 2270,
+        "baseline_matched": 833,
+        "baseline_entries": 2
+      }
+    },
+    "exact_state_and_sensor_all_actions_no_contradiction": {
+      "uniform_first_actions": {
+        "eligible": 6705,
+        "entries": 4,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      },
+      "all_logged_actions": {
+        "eligible": 33229,
+        "entries": 29,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      }
+    },
+    "exact_sensory_and_ca3": {
+      "uniform_first_actions": {
+        "eligible": 6705,
+        "entries": 4,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      },
+      "all_logged_actions": {
+        "eligible": 33229,
+        "entries": 29,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      }
+    },
+    "exact_sensory_and_ca3_all_actions_no_contradiction": {
+      "uniform_first_actions": {
+        "eligible": 6705,
+        "entries": 4,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      },
+      "all_logged_actions": {
+        "eligible": 33229,
+        "entries": 29,
+        "flagged": 0,
+        "flagged_entries": 0,
+        "matched": 0,
+        "matched_entries": 0,
+        "matched_episodes": 0,
+        "changed_from_existing_action": 0,
+        "baseline_matched": 0,
+        "baseline_entries": 0
+      }
+    },
+    "nearest_32_same_state": {
+      "uniform_first_actions": {
+        "eligible": 6705,
+        "entries": 4,
+        "flagged": 101,
+        "flagged_entries": 0,
+        "matched": 18,
+        "matched_entries": 0,
+        "matched_episodes": 11,
+        "changed_from_existing_action": 74,
+        "baseline_matched": 23,
+        "baseline_entries": 0
+      },
+      "all_logged_actions": {
+        "eligible": 33229,
+        "entries": 29,
+        "flagged": 486,
+        "flagged_entries": 6,
+        "matched": 296,
+        "matched_entries": 5,
+        "matched_episodes": 37,
+        "changed_from_existing_action": 358,
+        "baseline_matched": 37,
+        "baseline_entries": 0
+      }
+    }
+  }
+}

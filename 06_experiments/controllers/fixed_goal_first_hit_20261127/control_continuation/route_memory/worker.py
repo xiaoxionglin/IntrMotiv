@@ -81,6 +81,8 @@ def run(block,kind,goals):
                 compact=dict(block=block,source=own["source"],seed=start["seed"],policy=kind,command=g,
                       issued=True,elapsed=own["elapsed"],censored=own["censored"],times=[r["hit_time"] for r in rows])
                 if kind=="route":compact.update(retrievals=library.retrievals,fallbacks=library.fallbacks)
+                if kind=="route" and hasattr(library, "stats"):
+                    compact["feedback_stats"] = library.stats()
                 with engine.packet(dest) as tmp:
                     engine.write(tmp/"compact.json",compact)
                     engine.write(tmp/"trajectory.json",own)

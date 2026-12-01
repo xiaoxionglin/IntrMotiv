@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 
 BLOCKS=(0,5,10,15)
-NAMES={"retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
+NAMES={"failure":"route_failure_20261201_r1","retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
        "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1","anchors":"anchor_routes_20261201_r1",
        "competing":"competing_outcomes_20261201_r1","ordered":"ordered_routes_20261201_r1","transfer":"ordered_transfer_20261201_r1"}
 
@@ -28,11 +28,11 @@ def collect(base,group,physical):
         audit=base/"full_analysis_recovery_release_20261130/field_reuse_audit.json"
         atlas_file=Path(read(audit)["artifacts"]["common_panel_fields"]["path"])
         atlas=Atlas(load_field(audit,atlas_file,16))
-    route_trials = group in ("directed","competing","transfer")
+    route_trials = group in ("directed","competing","transfer","failure")
     blocks=range(16,32) if route_trials else BLOCKS
     if group=="evidence":blocks=(*range(32,48),48,53,58,63)
     if group=="anchors":blocks=range(48,64)
-    policies=dict(transfer=("ordered","shortest","blind"),ordered=("route",),competing=("hit","signed"),anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
+    policies=dict(failure=("repair","observe"),transfer=("ordered","shortest","blind"),ordered=("route",),competing=("hit","signed"),anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
                   familiar=("familiar",),directed=("aware","blind"))[group]
     rows=[]
     tape_hashes=[]
@@ -78,6 +78,7 @@ def collect(base,group,physical):
         for p in policies:
             if group=="evidence" and b<48 and p=="clipped":continue
             for g in range(16):
+                if group=="failure" and p=="observe" and (g!=4 or b%16==4):continue
                 if group=="retry":
                     folder=root/f"block_{b:02}"/"results"/f"{p}_{g}"
                     expected=[signature,start,"9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",b,p,g]
@@ -108,6 +109,17 @@ def collect(base,group,physical):
                     path=read(folder/"trajectory.json")
                     if digest(folder/"trajectory.json")!=rec["files"]["trajectory.json"] or not path["exact_start_verified"]:
                         raise ValueError("Invalid actual path")
+                    if group=="failure" and p=="observe":
+                        original=base/NAMES["transfer"]/"ordered/results"/f"{b}_route_{g}"
+                        prior=read(original/"receipt.json")
+                        if prior["binding"] != [digest(base/NAMES["transfer"]/"release.sha256"),start,b,"route",g]:
+                            raise ValueError("Original path binding differs")
+                        if digest(original/"trajectory.json")!=prior["files"]["trajectory.json"]:
+                            raise ValueError("Original trajectory changed")
+                        prior_path=read(original/"trajectory.json")
+                        if any(path[k]!=prior_path[k] for k in ("trajectory","executed_actions","elapsed","censored","exact_start_verified")):
+                            raise ValueError("Instrumented route differs from the original path")
+                        row["baseline_path_verified"]=True
                     fields=pack_path(path,atlas)
                     visits=fields["visits"][g]
                     if p in ("blind","blind_revisit"):
@@ -133,6 +145,7 @@ def collect(base,group,physical):
     if group=="evidence":result["calibration"]=read(root/"models.json")
     if physical:
         expected_count=384 if group=="evidence" else len(blocks)*len(policies)*16
+        if group=="failure":expected_count=16*16+15
         if len(rows)!=expected_count:raise ValueError("Physical analysis requires every assigned command")
         result["atlas_sha256"]=digest(atlas_file)
         jobs=list((root/"jobs").glob("*.json")) if group!="retry" else list(root.glob("job_*.json"))
