@@ -1,5 +1,6 @@
 """Execute all post-discovery DG requests from one fixed interior on their own native paths."""
 
+import argparse
 import gzip
 import hashlib
 from io import BytesIO
@@ -136,7 +137,7 @@ def audit(root, start, summary, bank, selection, engine, seal):
                 total_restoration_actions=len(records) * len(start["prefix"]), receipts=receipts)
 
 
-def run(root):
+def run(root, phase):
     import acquire
     import starts
 
@@ -173,7 +174,9 @@ def run(root):
                             "trajectory.json": starts.digest(tmp / "trajectory.json")}))
                 engine.authenticated_packet(dest, binding)
     with engine.lock(table.WORK, "recall"):
-        engine.native(table.WORK, plan, recall)
+        if phase == "execute":
+            engine.native(table.WORK, plan, recall)
+            return
         # Load the same atlas implementation and silent-start support as the earlier physical audit.
         import hpc_runs.first_hit_control as package
         package.__path__[:0] = [str(root), str(root.parent / "physical_crossings_1130_r1")]
@@ -185,4 +188,6 @@ def run(root):
 
 
 if __name__ == "__main__":
-    run(HERE)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("phase", choices=("execute", "audit"))
+    run(HERE, parser.parse_args().phase)

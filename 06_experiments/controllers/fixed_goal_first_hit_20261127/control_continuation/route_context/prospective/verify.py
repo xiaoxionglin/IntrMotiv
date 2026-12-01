@@ -47,17 +47,19 @@ def scheduler(root, tasks):
     raise ValueError("Native acquisition/rollout scheduler receipts incomplete: " + str(status))
 
 
-def verified_panel(root, mode, b, start, release, start_sha, atlas):
+def verified_panel(root, mode, b, start, release, start_sha, atlas, *, goal_sources=None):
+    """Verify one command sweep, optionally borrowing (root, release) for named goals."""
     from hpc_runs.first_hit_control.physical_crossings import pack_path, pair_score
 
     rows, fields, blind, inputs, initial = [], {}, [], {}, None
     blind_mode = mode in ("blind","contextblind")
     for g in GOALS:
-        folder = root/mode/"results"/f"{b}_route_{g}"
+        trial_root, trial_release = (goal_sources or {}).get(g, (root, release))
+        folder = trial_root/mode/"results"/f"{b}_route_{g}"
         names = ["compact.json","trajectory.json"] if start["attained"] else ["compact.json"]
         files = {f:digest(folder/f) for f in names}
         receipt = read(folder/"receipt.json")
-        if receipt != dict(binding=[release,start_sha,b,mode,g],files=files):
+        if receipt != dict(binding=[trial_release,start_sha,b,mode,g],files=files):
             raise ValueError(f"Trial binding or outputs differ at {folder}")
         inputs[g] = digest(folder/"receipt.json")
         row = read(folder/"compact.json")

@@ -4,10 +4,10 @@ set -euo pipefail
 project=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv
 study=$project/SF_hipposlam/train_dir/analysis/first_hit_control_20261127
 runtime=$project/SF_hipposlam/runtime
-[[ "$PWD" == "$study"/prospective_witness_recall_20261201_r1 ]]
+[[ "$PWD" == "$study"/prospective_witness_recall_20261201_r2 ]]
 export INTRMOTIV_WORKSPACE_ROOT=/work/classic/fr_xl1014-corridor-geometry
 export INTRMOTIV_RUNTIME_SOURCE=$project/source_first_hit_control_20261127_r3
-export PYTHONPATH=$PWD:$study/prospective_witness_20261201_r1:$study/full_analysis_recovery_release_20261130:$INTRMOTIV_RUNTIME_SOURCE:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1
+export PYTHONPATH=$PWD:$study/prospective_witness_20261201_r1:$INTRMOTIV_RUNTIME_SOURCE:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1
 export PYTHONUSERBASE=$study/native_runtime_scipy_20261130_r1/userbase
 export PATH=$study/native_runtime_scipy_20261130_r1/bin:$PATH
 export TORCH_HOME=$runtime/cache/torch PYTHONDONTWRITEBYTECODE=1 WANDB_MODE=disabled
@@ -17,4 +17,7 @@ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_TH
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$DMLAB_CACHE_DIR" "$WANDB_DIR" "$WANDB_DATA_DIR" "$WANDB_CACHE_DIR"
 sha256sum --quiet -c release.sha256
 (cd "$study/prospective_witness_20261201_r1" && sha256sum --quiet -c release.sha256)
-exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python recall.py
+python=/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python
+"$python" recall.py execute
+export PYTHONPATH=$PWD:$study/prospective_witness_20261201_r1:$study/full_analysis_recovery_release_20261130:$INTRMOTIV_RUNTIME_SOURCE:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1
+exec "$python" recall.py audit

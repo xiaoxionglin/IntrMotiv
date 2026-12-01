@@ -1,0 +1,7 @@
+# Can the originally unassessed interior reach DG4?
+
+The original prospective panel left one interior destination without a witness. From seed 72515 after the sixteen-action prefix, neither route policy encountered DG4 under any of its commands, and both direct DG4 requests timed out at 256 decisions. This origin was selected for follow-up because it had no witnessed route. [Original panel](../README.md)
+
+After exact restoration of the same observations, pose and recurrent state, eight new goal-free uniform-action tapes **all reached DG4**. Their first-hit times were 80, 207, 81, 153, 205, 190, 67 and 64 decisions in prespecified tape order. All eight continued to their full 256 actions. Collection cost 2,048 actions plus 128 prefix-restoration actions. The added evidence establishes that this prospective miss was reachable. It leaves the original command results at 9/16 versus 5/16. One later, separately collected random path also reached DG4 from this origin, after 211 decisions. [Acquisition protocol](protocol.md) · [Per-tape numerical evidence](native.json) · [Independent uniform reference](../uniform/README.md)
+
+Across these eight tapes, each of the 16 DG identities appeared at least once. DG7 and DG10 appeared on only one tape apiece, while DG0, DG4, DG11 and DG15 appeared on all eight. Replaying a discovered route gives a different test from transferring a route to this origin without having explored it. The [recall protocol](recall/protocol.md) specifies how to choose a tape for each request and how to verify every issued action.
