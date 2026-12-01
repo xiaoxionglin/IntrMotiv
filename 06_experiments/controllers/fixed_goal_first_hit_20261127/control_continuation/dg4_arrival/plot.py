@@ -26,9 +26,13 @@ def plot(option):
     threshold=np.arange(257)
     handles={}
     for ax,archive,n,policies,title in [
-        (axes[0],HERE.parent/"native/independent_resets/outcomes.json.gz",60,["blind","planned"],"Original 60 starts"),
+        (axes[0],HERE.parent/"native/independent_resets/outcomes.json.gz",60,["blind","planned",option],"Original 60 starts"),
         (axes[1],HERE/"outcomes.json.gz",120,["blind","planned",option],"Fresh 120 starts")]:
         with gzip.open(archive,"rt") as f:blocks=json.load(f)
+        if n==60:
+            with gzip.open(HERE/"revisit.json.gz","rt") as f:
+                for block,rows in json.load(f).items():
+                    blocks[block].extend(rows)
         for policy in policies:
             rows=[r for group in blocks.values() for r in group
                   if r["source"]!=4 and r["policy"]==policy and r["command"]==4]

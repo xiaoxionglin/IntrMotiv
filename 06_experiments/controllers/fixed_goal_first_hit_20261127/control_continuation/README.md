@@ -4,6 +4,8 @@ The previous native study found that high arrival rates could coexist with an ad
 
 ## What the experiments show
 
+The DG4 follow-up found a command-specific repair. Replacing the DG4 column of the multi-step planner with one-step action choices raised requests reached to 58/120 on fresh starts, versus 37/120 for the planner and 38/120 for blind. Requested-before-rival order rose from +6.13 to +21.07 points. The distilled decoder reached DG4 more frequently but had an ordering interval spanning zero. [Why DG4 failed, exact replay of earlier misses and the corrected table](dg4_arrival/README.md)
+
 On 64 independent native starts the frozen multi-step planner steered toward all 16 DG identities. Giving the target command increased its chance of occurring before a rival by 15.33 percentage points [13.07, 17.57], against zero for the goal-blind controller. It reached 678/960 goals versus 531/960. DG4 remained difficult, with 20/60 arrivals and a +8.57-point ordering effect [−0.36, 17.74]. All 16 estimated effects were positive on both held-out panels. The two-panel estimate for DG4 was +7.30 points [0.58, 14.34]. These are DG winner events. Physical field selection remains unresolved. [Independent replication with every landmark and the physical-field audit](native/independent_resets/README.md)
 
 On the preceding 34 held-out histories the same planner reached 374/510 targets, steered by +16.82 points [8.80, 27.46], and saved 56.49 decisions per request relative to uniform random walking. The original actor trained to imitate it reached 475/510 but steered by only +5.46 points [−0.44, 8.98]. [Comparison with random actions, immediate-hit decisions and the trained original actor](native/full_results/README.md)

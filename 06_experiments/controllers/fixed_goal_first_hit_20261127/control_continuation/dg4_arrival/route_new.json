@@ -1,0 +1,1314 @@
+{
+  "atlas_sha256": "a7848b1e8ed0cd526bd87c90d41f348af4008c7f1a8074a51801756df2dc3eb7",
+  "policies": {
+    "planned": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 37,
+        "mapped_entries": 17,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 69,
+        "winner_without_mapped_entry": 32,
+        "changed_action_on_common_prefix": 118,
+        "action_fractions": {
+          "own": [
+            0.03932036343103537,
+            0.406241979364509,
+            0.019146861044094247,
+            0.2800677583286279,
+            0.2552230378317335
+          ],
+          "comparison": [
+            0.037215748678199274,
+            0.02309943021405472,
+            0.03629177146963708,
+            0.4903239053436682,
+            0.41306914429444075
+          ]
+        },
+        "mean_distinct_winners": [
+          5.408333333333333,
+          7.725
+        ],
+        "xy_units_per_decision": [
+          12.226205884233028,
+          15.247598213231605
+        ],
+        "fraction_stationary": [
+          0.06755300035932447,
+          0.03162055335968379
+        ]
+      },
+      "both_hit": {
+        "starts": 8,
+        "winner_hits": 8,
+        "mapped_entries": 1,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 5,
+        "winner_without_mapped_entry": 7,
+        "changed_action_on_common_prefix": 7,
+        "action_fractions": {
+          "own": [
+            0.12878787878787878,
+            0.21717171717171718,
+            0.03535353535353535,
+            0.32575757575757575,
+            0.29292929292929293
+          ],
+          "comparison": [
+            0.07575757575757576,
+            0.047979797979797977,
+            0.03535353535353535,
+            0.5202020202020202,
+            0.3207070707070707
+          ]
+        },
+        "mean_distinct_winners": [
+          4.75,
+          7.875
+        ],
+        "xy_units_per_decision": [
+          26.195063502383103,
+          35.78044415473971
+        ],
+        "fraction_stationary": [
+          0.0,
+          0.0
+        ]
+      },
+      "neither": {
+        "starts": 53,
+        "winner_hits": 0,
+        "mapped_entries": 7,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 27,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 52,
+        "action_fractions": {
+          "own": [
+            0.017983490566037735,
+            0.4282134433962264,
+            0.020857900943396228,
+            0.275501179245283,
+            0.2574439858490566
+          ],
+          "comparison": [
+            0.02830188679245283,
+            0.016140919811320754,
+            0.039946933962264154,
+            0.4891656839622642,
+            0.4264445754716981
+          ]
+        },
+        "mean_distinct_winners": [
+          5.150943396226415,
+          7.490566037735849
+        ],
+        "xy_units_per_decision": [
+          8.342651054434238,
+          12.013686950244134
+        ],
+        "fraction_stationary": [
+          0.0745872641509434,
+          0.031839622641509434
+        ]
+      },
+      "own_only": {
+        "starts": 29,
+        "winner_hits": 29,
+        "mapped_entries": 4,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 18,
+        "winner_without_mapped_entry": 25,
+        "changed_action_on_common_prefix": 29,
+        "action_fractions": {
+          "own": [
+            0.07968647942521227,
+            0.43403004572175047,
+            0.014369693011103853,
+            0.2606139777922926,
+            0.21129980404964077
+          ],
+          "comparison": [
+            0.060418027433050296,
+            0.008164598301763554,
+            0.023187459177008492,
+            0.5075114304376225,
+            0.4007184846505552
+          ]
+        },
+        "mean_distinct_winners": [
+          6.482758620689655,
+          8.10344827586207
+        ],
+        "xy_units_per_decision": [
+          21.562925957007078,
+          21.17566644388669
+        ],
+        "fraction_stationary": [
+          0.016329196603527107,
+          0.020248203788373612
+        ]
+      },
+      "comparison_only": {
+        "starts": 30,
+        "winner_hits": 0,
+        "mapped_entries": 5,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 19,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 30,
+        "action_fractions": {
+          "own": [
+            0.09246435845213849,
+            0.28065173116089615,
+            0.013034623217922607,
+            0.32219959266802445,
+            0.29164969450101835
+          ],
+          "comparison": [
+            0.05132382892057027,
+            0.07617107942973524,
+            0.032586558044806514,
+            0.47046843177189407,
+            0.36945010183299387
+          ]
+        },
+        "mean_distinct_winners": [
+          5.0,
+          7.733333333333333
+        ],
+        "xy_units_per_decision": [
+          19.790917676937053,
+          22.41458644179
+        ],
+        "fraction_stationary": [
+          0.1034623217922607,
+          0.04969450101832994
+        ]
+      }
+    },
+    "blind": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 38,
+        "mapped_entries": 29,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 66,
+        "winner_without_mapped_entry": 30,
+        "changed_action_on_common_prefix": 118,
+        "action_fractions": {
+          "own": [
+            0.037215748678199274,
+            0.02309943021405472,
+            0.03629177146963708,
+            0.4903239053436682,
+            0.41306914429444075
+          ],
+          "comparison": [
+            0.03932036343103537,
+            0.406241979364509,
+            0.019146861044094247,
+            0.2800677583286279,
+            0.2552230378317335
+          ]
+        },
+        "mean_distinct_winners": [
+          7.725,
+          5.408333333333333
+        ],
+        "xy_units_per_decision": [
+          15.247598213231605,
+          12.226205884233028
+        ],
+        "fraction_stationary": [
+          0.03162055335968379,
+          0.06755300035932447
+        ]
+      },
+      "both_hit": {
+        "starts": 8,
+        "winner_hits": 8,
+        "mapped_entries": 2,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 3,
+        "winner_without_mapped_entry": 6,
+        "changed_action_on_common_prefix": 7,
+        "action_fractions": {
+          "own": [
+            0.07575757575757576,
+            0.047979797979797977,
+            0.03535353535353535,
+            0.5202020202020202,
+            0.3207070707070707
+          ],
+          "comparison": [
+            0.12878787878787878,
+            0.21717171717171718,
+            0.03535353535353535,
+            0.32575757575757575,
+            0.29292929292929293
+          ]
+        },
+        "mean_distinct_winners": [
+          7.875,
+          4.75
+        ],
+        "xy_units_per_decision": [
+          35.78044415473971,
+          26.195063502383103
+        ],
+        "fraction_stationary": [
+          0.0,
+          0.0
+        ]
+      },
+      "neither": {
+        "starts": 53,
+        "winner_hits": 0,
+        "mapped_entries": 14,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 28,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 52,
+        "action_fractions": {
+          "own": [
+            0.02830188679245283,
+            0.016140919811320754,
+            0.039946933962264154,
+            0.4891656839622642,
+            0.4264445754716981
+          ],
+          "comparison": [
+            0.017983490566037735,
+            0.4282134433962264,
+            0.020857900943396228,
+            0.275501179245283,
+            0.2574439858490566
+          ]
+        },
+        "mean_distinct_winners": [
+          7.490566037735849,
+          5.150943396226415
+        ],
+        "xy_units_per_decision": [
+          12.013686950244134,
+          8.342651054434238
+        ],
+        "fraction_stationary": [
+          0.031839622641509434,
+          0.0745872641509434
+        ]
+      },
+      "comparison_only": {
+        "starts": 29,
+        "winner_hits": 0,
+        "mapped_entries": 7,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 20,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 29,
+        "action_fractions": {
+          "own": [
+            0.060418027433050296,
+            0.008164598301763554,
+            0.023187459177008492,
+            0.5075114304376225,
+            0.4007184846505552
+          ],
+          "comparison": [
+            0.07968647942521227,
+            0.43403004572175047,
+            0.014369693011103853,
+            0.2606139777922926,
+            0.21129980404964077
+          ]
+        },
+        "mean_distinct_winners": [
+          8.10344827586207,
+          6.482758620689655
+        ],
+        "xy_units_per_decision": [
+          21.17566644388669,
+          21.562925957007078
+        ],
+        "fraction_stationary": [
+          0.020248203788373612,
+          0.016329196603527107
+        ]
+      },
+      "own_only": {
+        "starts": 30,
+        "winner_hits": 30,
+        "mapped_entries": 6,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 15,
+        "winner_without_mapped_entry": 24,
+        "changed_action_on_common_prefix": 30,
+        "action_fractions": {
+          "own": [
+            0.05132382892057027,
+            0.07617107942973524,
+            0.032586558044806514,
+            0.47046843177189407,
+            0.36945010183299387
+          ],
+          "comparison": [
+            0.09246435845213849,
+            0.28065173116089615,
+            0.013034623217922607,
+            0.32219959266802445,
+            0.29164969450101835
+          ]
+        },
+        "mean_distinct_winners": [
+          7.733333333333333,
+          5.0
+        ],
+        "xy_units_per_decision": [
+          22.41458644179,
+          19.790917676937053
+        ],
+        "fraction_stationary": [
+          0.04969450101832994,
+          0.1034623217922607
+        ]
+      }
+    },
+    "single": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 35,
+        "mapped_entries": 23,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 66,
+        "winner_without_mapped_entry": 28,
+        "changed_action_on_common_prefix": 102,
+        "action_fractions": {
+          "own": [
+            0.04109334325027891,
+            0.8416232800297508,
+            0.01148196355522499,
+            0.046206768315358866,
+            0.05959464484938639
+          ],
+          "comparison": [
+            0.037467460022313125,
+            0.36314615098549646,
+            0.017246188174042394,
+            0.30136667906284864,
+            0.28077352175529935
+          ]
+        },
+        "mean_distinct_winners": [
+          5.216666666666667,
+          5.475
+        ],
+        "xy_units_per_decision": [
+          10.623180222873778,
+          11.29618458211305
+        ],
+        "fraction_stationary": [
+          0.12258274451468948,
+          0.05861844551878022
+        ]
+      },
+      "comparison_only": {
+        "starts": 22,
+        "winner_hits": 0,
+        "mapped_entries": 5,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 14,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 22,
+        "action_fractions": {
+          "own": [
+            0.06573705179282868,
+            0.7796812749003984,
+            0.008764940239043825,
+            0.05936254980079681,
+            0.08645418326693227
+          ],
+          "comparison": [
+            0.1,
+            0.3215139442231076,
+            0.023107569721115537,
+            0.31235059760956174,
+            0.24302788844621515
+          ]
+        },
+        "mean_distinct_winners": [
+          5.409090909090909,
+          7.409090909090909
+        ],
+        "xy_units_per_decision": [
+          17.81063588958881,
+          24.25243085115023
+        ],
+        "fraction_stationary": [
+          0.08087649402390439,
+          0.008764940239043825
+        ]
+      },
+      "neither": {
+        "starts": 63,
+        "winner_hits": 0,
+        "mapped_entries": 11,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 32,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 54,
+        "action_fractions": {
+          "own": [
+            0.034660218253968256,
+            0.8723958333333334,
+            0.009486607142857142,
+            0.038070436507936505,
+            0.04538690476190476
+          ],
+          "comparison": [
+            0.027281746031746032,
+            0.3598090277777778,
+            0.011408730158730158,
+            0.3080357142857143,
+            0.29346478174603174
+          ]
+        },
+        "mean_distinct_winners": [
+          5.0,
+          5.015873015873016
+        ],
+        "xy_units_per_decision": [
+          8.301188458561082,
+          8.34385793294037
+        ],
+        "fraction_stationary": [
+          0.14614335317460317,
+          0.07074652777777778
+        ]
+      },
+      "both_hit": {
+        "starts": 15,
+        "winner_hits": 15,
+        "mapped_entries": 0,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 9,
+        "winner_without_mapped_entry": 15,
+        "changed_action_on_common_prefix": 6,
+        "action_fractions": {
+          "own": [
+            0.02902621722846442,
+            0.8342696629213483,
+            0.0028089887640449437,
+            0.05711610486891386,
+            0.07677902621722846
+          ],
+          "comparison": [
+            0.026217228464419477,
+            0.6666666666666666,
+            0.0009363295880149813,
+            0.150749063670412,
+            0.15543071161048688
+          ]
+        },
+        "mean_distinct_winners": [
+          4.2,
+          4.133333333333334
+        ],
+        "xy_units_per_decision": [
+          11.450716257868383,
+          11.941855507944839
+        ],
+        "fraction_stationary": [
+          0.06367041198501873,
+          0.026217228464419477
+        ]
+      },
+      "own_only": {
+        "starts": 20,
+        "winner_hits": 20,
+        "mapped_entries": 7,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 11,
+        "winner_without_mapped_entry": 13,
+        "changed_action_on_common_prefix": 20,
+        "action_fractions": {
+          "own": [
+            0.07142857142857142,
+            0.6572535991140642,
+            0.03820598006644518,
+            0.09413067552602436,
+            0.1389811738648948
+          ],
+          "comparison": [
+            0.04817275747508306,
+            0.2713178294573643,
+            0.07087486157253599,
+            0.31561461794019935,
+            0.29401993355481726
+          ]
+        },
+        "mean_distinct_winners": [
+          6.45,
+          5.8
+        ],
+        "xy_units_per_decision": [
+          20.880522950451923,
+          19.272579661728358
+        ],
+        "fraction_stationary": [
+          0.0049833887043189366,
+          0.03875968992248062
+        ]
+      }
+    },
+    "strict": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 30,
+        "mapped_entries": 21,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 69,
+        "winner_without_mapped_entry": 25,
+        "changed_action_on_common_prefix": 103,
+        "action_fractions": {
+          "own": [
+            0.045583264821412256,
+            0.8360281355622545,
+            0.012012423495021468,
+            0.04631405864620444,
+            0.060062117475107334
+          ],
+          "comparison": [
+            0.03745318352059925,
+            0.34904540056636524,
+            0.016945281812368686,
+            0.30862336713254773,
+            0.28793276696811915
+          ]
+        },
+        "mean_distinct_winners": [
+          5.366666666666666,
+          5.491666666666666
+        ],
+        "xy_units_per_decision": [
+          10.95386734908691,
+          11.299973879000635
+        ],
+        "fraction_stationary": [
+          0.1254681647940075,
+          0.05590572759660181
+        ]
+      },
+      "comparison_only": {
+        "starts": 25,
+        "winner_hits": 0,
+        "mapped_entries": 5,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 16,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 25,
+        "action_fractions": {
+          "own": [
+            0.07399018497546243,
+            0.7682144205360514,
+            0.008305020762551907,
+            0.0622876557191393,
+            0.08720271800679502
+          ],
+          "comparison": [
+            0.09701774254435636,
+            0.32767081917704793,
+            0.021895054737636845,
+            0.3106832767081918,
+            0.24273310683276708
+          ]
+        },
+        "mean_distinct_winners": [
+          5.32,
+          7.08
+        ],
+        "xy_units_per_decision": [
+          18.905679066336944,
+          24.778424088184497
+        ],
+        "fraction_stationary": [
+          0.07776519441298603,
+          0.008305020762551907
+        ]
+      },
+      "neither": {
+        "starts": 65,
+        "winner_hits": 0,
+        "mapped_entries": 11,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 35,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 56,
+        "action_fractions": {
+          "own": [
+            0.039122596153846154,
+            0.86484375,
+            0.010637019230769231,
+            0.03822115384615385,
+            0.04717548076923077
+          ],
+          "comparison": [
+            0.028245192307692308,
+            0.33774038461538464,
+            0.01580528846153846,
+            0.3167067307692308,
+            0.30150240384615384
+          ]
+        },
+        "mean_distinct_winners": [
+          5.1692307692307695,
+          5.092307692307692
+        ],
+        "xy_units_per_decision": [
+          8.831825944953176,
+          8.586183736003
+        ],
+        "fraction_stationary": [
+          0.14717548076923076,
+          0.0671875
+        ]
+      },
+      "both_hit": {
+        "starts": 12,
+        "winner_hits": 12,
+        "mapped_entries": 0,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 7,
+        "winner_without_mapped_entry": 12,
+        "changed_action_on_common_prefix": 4,
+        "action_fractions": {
+          "own": [
+            0.02583423035522067,
+            0.8632938643702907,
+            0.001076426264800861,
+            0.04520990312163617,
+            0.06458557588805167
+          ],
+          "comparison": [
+            0.023681377825618945,
+            0.7007534983853606,
+            0.001076426264800861,
+            0.13132400430570507,
+            0.14316469321851452
+          ]
+        },
+        "mean_distinct_winners": [
+          4.333333333333333,
+          4.0
+        ],
+        "xy_units_per_decision": [
+          8.554104161311965,
+          8.600062119775483
+        ],
+        "fraction_stationary": [
+          0.07319698600645856,
+          0.030139935414424113
+        ]
+      },
+      "own_only": {
+        "starts": 18,
+        "winner_hits": 18,
+        "mapped_entries": 5,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 11,
+        "winner_without_mapped_entry": 13,
+        "changed_action_on_common_prefix": 18,
+        "action_fractions": {
+          "own": [
+            0.07577565632458234,
+            0.6420047732696897,
+            0.03758949880668258,
+            0.10202863961813842,
+            0.1426014319809069
+          ],
+          "comparison": [
+            0.042362768496420046,
+            0.3001193317422434,
+            0.029236276849642005,
+            0.3233890214797136,
+            0.3048926014319809
+          ]
+        },
+        "mean_distinct_winners": [
+          6.833333333333333,
+          5.722222222222222
+        ],
+        "xy_units_per_decision": [
+          20.784296780610145,
+          18.436770656848303
+        ],
+        "fraction_stationary": [
+          0.014319809069212411,
+          0.03341288782816229
+        ]
+      }
+    },
+    "ties": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 44,
+        "mapped_entries": 14,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 65,
+        "winner_without_mapped_entry": 38,
+        "changed_action_on_common_prefix": 117,
+        "action_fractions": {
+          "own": [
+            0.23878825411570417,
+            0.15502915828043556,
+            0.00041286060793724517,
+            0.30794240594519273,
+            0.29782732105073023
+          ],
+          "comparison": [
+            0.03834442896217165,
+            0.39526242452392013,
+            0.018114259173246633,
+            0.28606079372451876,
+            0.26221809361614284
+          ]
+        },
+        "mean_distinct_winners": [
+          4.608333333333333,
+          5.375
+        ],
+        "xy_units_per_decision": [
+          11.355973936517511,
+          11.92111947352461
+        ],
+        "fraction_stationary": [
+          0.036125303194508955,
+          0.055426536615575166
+        ]
+      },
+      "both_hit": {
+        "starts": 17,
+        "winner_hits": 17,
+        "mapped_entries": 2,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 9,
+        "winner_without_mapped_entry": 15,
+        "changed_action_on_common_prefix": 16,
+        "action_fractions": {
+          "own": [
+            0.328125,
+            0.1909722222222222,
+            0.001736111111111111,
+            0.234375,
+            0.24479166666666666
+          ],
+          "comparison": [
+            0.1154513888888889,
+            0.17100694444444445,
+            0.0078125,
+            0.3923611111111111,
+            0.3133680555555556
+          ]
+        },
+        "mean_distinct_winners": [
+          4.588235294117647,
+          6.235294117647059
+        ],
+        "xy_units_per_decision": [
+          22.17682343760694,
+          25.061076567460493
+        ],
+        "fraction_stationary": [
+          0.008680555555555556,
+          0.0
+        ]
+      },
+      "own_only": {
+        "starts": 27,
+        "winner_hits": 27,
+        "mapped_entries": 4,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 12,
+        "winner_without_mapped_entry": 23,
+        "changed_action_on_common_prefix": 27,
+        "action_fractions": {
+          "own": [
+            0.4960988296488947,
+            0.20611183355006502,
+            0.0,
+            0.15864759427828348,
+            0.13914174252275682
+          ],
+          "comparison": [
+            0.07672301690507152,
+            0.3680104031209363,
+            0.006501950585175552,
+            0.2951885565669701,
+            0.2535760728218466
+          ]
+        },
+        "mean_distinct_winners": [
+          4.666666666666667,
+          4.2592592592592595
+        ],
+        "xy_units_per_decision": [
+          22.632055620852697,
+          20.37338205548149
+        ],
+        "fraction_stationary": [
+          0.0,
+          0.11313394018205461
+        ]
+      },
+      "comparison_only": {
+        "starts": 20,
+        "winner_hits": 0,
+        "mapped_entries": 0,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 16,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 20,
+        "action_fractions": {
+          "own": [
+            0.3734581029349213,
+            0.2905146746065504,
+            0.0008507018290089324,
+            0.17311782220331773,
+            0.1620586984262016
+          ],
+          "comparison": [
+            0.0655040408336878,
+            0.5457252233092301,
+            0.014887282007656316,
+            0.20331773713313483,
+            0.17056571671629095
+          ]
+        },
+        "mean_distinct_winners": [
+          4.9,
+          6.0
+        ],
+        "xy_units_per_decision": [
+          16.629762799872122,
+          18.764324741538193
+        ],
+        "fraction_stationary": [
+          0.054870267971076137,
+          0.013185878349638452
+        ]
+      },
+      "neither": {
+        "starts": 56,
+        "winner_hits": 0,
+        "mapped_entries": 8,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 28,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 54,
+        "action_fractions": {
+          "own": [
+            0.18191964285714285,
+            0.12444196428571429,
+            0.00027901785714285713,
+            0.3519810267857143,
+            0.3413783482142857
+          ],
+          "comparison": [
+            0.023577008928571428,
+            0.3915318080357143,
+            0.020717075892857144,
+            0.2901088169642857,
+            0.27406529017857145
+          ]
+        },
+        "mean_distinct_winners": [
+          4.482142857142857,
+          5.428571428571429
+        ],
+        "xy_units_per_decision": [
+          8.411853549135447,
+          8.836215315575123
+        ],
+        "fraction_stationary": [
+          0.03913225446428571,
+          0.06061662946428571
+        ]
+      }
+    },
+    "direct": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 58,
+        "mapped_entries": 17,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 58,
+        "winner_without_mapped_entry": 45,
+        "changed_action_on_common_prefix": 120,
+        "action_fractions": {
+          "own": [
+            0.21740658310882044,
+            0.7444067002459881,
+            0.0,
+            0.004041232283003397,
+            0.034145484362188123
+          ],
+          "comparison": [
+            0.0405880285814689,
+            0.3611338877825934,
+            0.016457772051071805,
+            0.30133536371090547,
+            0.2804849478739604
+          ]
+        },
+        "mean_distinct_winners": [
+          4.691666666666666,
+          5.141666666666667
+        ],
+        "xy_units_per_decision": [
+          11.899446501978137,
+          12.475074135071278
+        ],
+        "fraction_stationary": [
+          0.15380110108937567,
+          0.07075084924446527
+        ]
+      },
+      "both_hit": {
+        "starts": 19,
+        "winner_hits": 19,
+        "mapped_entries": 3,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 11,
+        "winner_without_mapped_entry": 16,
+        "changed_action_on_common_prefix": 19,
+        "action_fractions": {
+          "own": [
+            0.5066489361702128,
+            0.3829787234042553,
+            0.0,
+            0.0013297872340425532,
+            0.10904255319148937
+          ],
+          "comparison": [
+            0.13297872340425532,
+            0.4029255319148936,
+            0.026595744680851064,
+            0.24069148936170212,
+            0.19680851063829788
+          ]
+        },
+        "mean_distinct_winners": [
+          4.7894736842105265,
+          5.157894736842105
+        ],
+        "xy_units_per_decision": [
+          29.944702248436172,
+          28.094457528667807
+        ],
+        "fraction_stationary": [
+          0.009308510638297872,
+          0.0
+        ]
+      },
+      "neither": {
+        "starts": 44,
+        "winner_hits": 0,
+        "mapped_entries": 3,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 24,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 44,
+        "action_fractions": {
+          "own": [
+            0.130859375,
+            0.8456143465909091,
+            0.0,
+            0.002840909090909091,
+            0.02068536931818182
+          ],
+          "comparison": [
+            0.027876420454545456,
+            0.35014204545454547,
+            0.00887784090909091,
+            0.31303267045454547,
+            0.3000710227272727
+          ]
+        },
+        "mean_distinct_winners": [
+          4.318181818181818,
+          4.954545454545454
+        ],
+        "xy_units_per_decision": [
+          7.139525132230026,
+          8.175854248859748
+        ],
+        "fraction_stationary": [
+          0.2012606534090909,
+          0.09588068181818182
+        ]
+      },
+      "comparison_only": {
+        "starts": 18,
+        "winner_hits": 0,
+        "mapped_entries": 1,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 11,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 18,
+        "action_fractions": {
+          "own": [
+            0.22772748928060982,
+            0.7274892806098142,
+            0.0,
+            0.006193425440686041,
+            0.03858980466888995
+          ],
+          "comparison": [
+            0.06765126250595521,
+            0.44926155312053356,
+            0.01095759885659838,
+            0.25726536445926634,
+            0.2148642210576465
+          ]
+        },
+        "mean_distinct_winners": [
+          4.055555555555555,
+          6.055555555555555
+        ],
+        "xy_units_per_decision": [
+          14.543563009721069,
+          18.457789066499622
+        ],
+        "fraction_stationary": [
+          0.12196283944735588,
+          0.014768937589328252
+        ]
+      },
+      "own_only": {
+        "starts": 39,
+        "winner_hits": 39,
+        "mapped_entries": 10,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 12,
+        "winner_without_mapped_entry": 29,
+        "changed_action_on_common_prefix": 39,
+        "action_fractions": {
+          "own": [
+            0.4660358229131463,
+            0.46299425481581613,
+            0.0,
+            0.00777289624873268,
+            0.06319702602230483
+          ],
+          "comparison": [
+            0.04629942548158161,
+            0.3298411625549172,
+            0.04663737749239608,
+            0.30348090571138897,
+            0.2737411287597161
+          ]
+        },
+        "mean_distinct_winners": [
+          5.358974358974359,
+          4.923076923076923
+        ],
+        "xy_units_per_decision": [
+          23.557344926362664,
+          20.627462727580255
+        ],
+        "fraction_stationary": [
+          0.03244339303818858,
+          0.03278134504900304
+        ]
+      }
+    },
+    "distilled": {
+      "all": {
+        "starts": 120,
+        "winner_hits": 66,
+        "mapped_entries": 57,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 55,
+        "winner_without_mapped_entry": 47,
+        "changed_action_on_common_prefix": 120,
+        "action_fractions": {
+          "own": [
+            0.03738008600727754,
+            0.20911897673392876,
+            0.02183261660602051,
+            0.520233763369721,
+            0.21143455728305216
+          ],
+          "comparison": [
+            0.042176645716175985,
+            0.35544161429043997,
+            0.015106406439519241,
+            0.305877163965156,
+            0.2813981695887088
+          ]
+        },
+        "mean_distinct_winners": [
+          11.733333333333333,
+          5.325
+        ],
+        "xy_units_per_decision": [
+          35.10665770489097,
+          12.777279309365897
+        ],
+        "fraction_stationary": [
+          0.0037490351747711988,
+          0.057117653545043556
+        ]
+      },
+      "comparison_only": {
+        "starts": 12,
+        "winner_hits": 0,
+        "mapped_entries": 9,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 3,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 12,
+        "action_fractions": {
+          "own": [
+            0.04614019520851819,
+            0.21650399290150843,
+            0.03194321206743567,
+            0.4658385093167702,
+            0.23957409050576753
+          ],
+          "comparison": [
+            0.07364685004436557,
+            0.6051464063886424,
+            0.0044365572315882874,
+            0.1730257320319432,
+            0.14374445430346053
+          ]
+        },
+        "mean_distinct_winners": [
+          9.75,
+          5.5
+        ],
+        "xy_units_per_decision": [
+          36.124124846771,
+          17.778426983244458
+        ],
+        "fraction_stationary": [
+          0.0026619343389529724,
+          0.024844720496894408
+        ]
+      },
+      "neither": {
+        "starts": 42,
+        "winner_hits": 0,
+        "mapped_entries": 29,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 13,
+        "winner_without_mapped_entry": 0,
+        "changed_action_on_common_prefix": 42,
+        "action_fractions": {
+          "own": [
+            0.035807291666666664,
+            0.20777529761904762,
+            0.023809523809523808,
+            0.5285528273809523,
+            0.20405505952380953
+          ],
+          "comparison": [
+            0.021391369047619048,
+            0.36867559523809523,
+            0.009672619047619048,
+            0.31091889880952384,
+            0.28934151785714285
+          ]
+        },
+        "mean_distinct_winners": [
+          14.333333333333334,
+          5.095238095238095
+        ],
+        "xy_units_per_decision": [
+          35.07037000946167,
+          9.00100359509862
+        ],
+        "fraction_stationary": [
+          0.0027901785714285715,
+          0.07319568452380952
+        ]
+      },
+      "own_only": {
+        "starts": 41,
+        "winner_hits": 41,
+        "mapped_entries": 10,
+        "initially_inside": 1,
+        "no_mapped_entry_with_unknown": 26,
+        "winner_without_mapped_entry": 31,
+        "changed_action_on_common_prefix": 41,
+        "action_fractions": {
+          "own": [
+            0.03653936822253654,
+            0.21735030645921735,
+            0.016265912305516265,
+            0.5186232909005186,
+            0.21122112211221122
+          ],
+          "comparison": [
+            0.07307873644507308,
+            0.25436115040075435,
+            0.030174446016030174,
+            0.33097595473833097,
+            0.3114097123998114
+          ]
+        },
+        "mean_distinct_winners": [
+          11.170731707317072,
+          5.2439024390243905
+        ],
+        "xy_units_per_decision": [
+          35.1290260220637,
+          15.796362191209248
+        ],
+        "fraction_stationary": [
+          0.006600660066006601,
+          0.05139085337105139
+        ]
+      },
+      "both_hit": {
+        "starts": 25,
+        "winner_hits": 25,
+        "mapped_entries": 9,
+        "initially_inside": 0,
+        "no_mapped_entry_with_unknown": 13,
+        "winner_without_mapped_entry": 16,
+        "changed_action_on_common_prefix": 25,
+        "action_fractions": {
+          "own": [
+            0.042637580565195836,
+            0.19484382746653445,
+            0.017352503718393655,
+            0.5096678235002479,
+            0.23549826474962815
+          ],
+          "comparison": [
+            0.07040158651462568,
+            0.3579573624194348,
+            0.01834407535944472,
+            0.300446207238473,
+            0.2528507684680218
+          ]
+        },
+        "mean_distinct_winners": [
+          9.24,
+          5.76
+        ],
+        "xy_units_per_decision": [
+          34.6845424004341,
+          23.763532887234582
+        ],
+        "fraction_stationary": [
+          0.0034705007436787306,
+          0.001487357461576599
+        ]
+      }
+    }
+  }
+}
