@@ -1,0 +1,314 @@
+{
+  "primary_packet_sha256": "7f49d2cba620b99ee62beb9d15340c169790051f4bbc1005997144024b4694f6",
+  "source_receipt_sha256": "266fc6b6a9320babf3a9880b415d4c934fa8367f1377712aa032668076394242",
+  "release_sha256": "ffa105fdadf6feba207bb4837fa593b49adf1a30766d1fc6c8d543c417cbe8df",
+  "seed": 72515,
+  "block": 31,
+  "prefix": [
+    0,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    0,
+    4,
+    0,
+    1,
+    2,
+    0,
+    1
+  ],
+  "source": 16,
+  "signature_sha256": "b7d821af1485908e939817bdde3303ac7ed436b5130f483e5c6a1b38e4235788",
+  "maximum_decisions_per_tape": 256,
+  "total_post_prefix_actions": 2048,
+  "restoration_actions": 128,
+  "tapes": [
+    {
+      "tape": 0,
+      "sha256": "f208e3c6de5a97ba2162420df66961a6b116c7c09ff2f897b098c8e4b7a31ebb",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        14,
+        1,
+        null,
+        null,
+        80,
+        null,
+        null,
+        null,
+        141,
+        28,
+        null,
+        12,
+        246,
+        110,
+        145,
+        11
+      ]
+    },
+    {
+      "tape": 1,
+      "sha256": "089498886794cee101cd4dfdfe68fe22f656741f3dba1628d07ba78b86f5b6a6",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        5,
+        7,
+        98,
+        null,
+        207,
+        142,
+        null,
+        null,
+        null,
+        140,
+        154,
+        4,
+        180,
+        97,
+        106,
+        3
+      ]
+    },
+    {
+      "tape": 2,
+      "sha256": "51ba2aa84e4cabee107709e8159eaca5a9936ed67117fa1fccc592ccb312bc2e",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        11,
+        3,
+        246,
+        null,
+        81,
+        null,
+        null,
+        null,
+        227,
+        164,
+        null,
+        8,
+        null,
+        207,
+        115,
+        5
+      ]
+    },
+    {
+      "tape": 3,
+      "sha256": "0f65adeece93c2c12cfc5cecad4e19ea5db0f86f69c3185770941266f43d66b8",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        22,
+        7,
+        null,
+        62,
+        153,
+        null,
+        48,
+        206,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        101,
+        24
+      ]
+    },
+    {
+      "tape": 4,
+      "sha256": "db4420557ce6c0e5c1dbb37435453f000eb776881855dda7d304a422ebd91879",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        14,
+        2,
+        null,
+        null,
+        205,
+        83,
+        188,
+        null,
+        174,
+        5,
+        null,
+        6,
+        null,
+        164,
+        null,
+        123
+      ]
+    },
+    {
+      "tape": 5,
+      "sha256": "df426832fbac9f68ab86c71c765e086a6c30049e829ad375fc76ca6450cc797e",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        10,
+        1,
+        null,
+        122,
+        190,
+        28,
+        117,
+        null,
+        86,
+        27,
+        null,
+        24,
+        null,
+        96,
+        98,
+        7
+      ]
+    },
+    {
+      "tape": 6,
+      "sha256": "8049fc593991a3ca1bbba885a57da3b9170b210a677484193918c83910286cfc",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        20,
+        2,
+        171,
+        null,
+        67,
+        140,
+        null,
+        null,
+        200,
+        143,
+        null,
+        19,
+        null,
+        182,
+        186,
+        34
+      ]
+    },
+    {
+      "tape": 7,
+      "sha256": "9b098bfa3cb09445940dcbb61b8c25c978273c86a40b498d7f7040f77fcde913",
+      "executed": 256,
+      "physical_terminal": false,
+      "observed_successors": 256,
+      "first_winner": [
+        11,
+        null,
+        null,
+        null,
+        64,
+        202,
+        null,
+        null,
+        null,
+        114,
+        null,
+        4,
+        null,
+        null,
+        null,
+        52
+      ]
+    }
+  ],
+  "by_goal": {
+    "0": {
+      "tapes_with_hit": 8,
+      "earliest": 5,
+      "earliest_tape": 1
+    },
+    "1": {
+      "tapes_with_hit": 7,
+      "earliest": 1,
+      "earliest_tape": 0
+    },
+    "2": {
+      "tapes_with_hit": 3,
+      "earliest": 98,
+      "earliest_tape": 1
+    },
+    "3": {
+      "tapes_with_hit": 2,
+      "earliest": 62,
+      "earliest_tape": 3
+    },
+    "4": {
+      "tapes_with_hit": 8,
+      "earliest": 64,
+      "earliest_tape": 7
+    },
+    "5": {
+      "tapes_with_hit": 5,
+      "earliest": 28,
+      "earliest_tape": 5
+    },
+    "6": {
+      "tapes_with_hit": 3,
+      "earliest": 48,
+      "earliest_tape": 3
+    },
+    "7": {
+      "tapes_with_hit": 1,
+      "earliest": 206,
+      "earliest_tape": 3
+    },
+    "8": {
+      "tapes_with_hit": 5,
+      "earliest": 86,
+      "earliest_tape": 5
+    },
+    "9": {
+      "tapes_with_hit": 7,
+      "earliest": 5,
+      "earliest_tape": 4
+    },
+    "10": {
+      "tapes_with_hit": 1,
+      "earliest": 154,
+      "earliest_tape": 1
+    },
+    "11": {
+      "tapes_with_hit": 8,
+      "earliest": 2,
+      "earliest_tape": 3
+    },
+    "12": {
+      "tapes_with_hit": 2,
+      "earliest": 180,
+      "earliest_tape": 1
+    },
+    "13": {
+      "tapes_with_hit": 6,
+      "earliest": 96,
+      "earliest_tape": 5
+    },
+    "14": {
+      "tapes_with_hit": 6,
+      "earliest": 98,
+      "earliest_tape": 5
+    },
+    "15": {
+      "tapes_with_hit": 8,
+      "earliest": 3,
+      "earliest_tape": 1
+    }
+  }
+}
