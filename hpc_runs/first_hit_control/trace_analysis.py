@@ -52,7 +52,9 @@ def trace_arrays(row, goals):
     for mode, values in (("winner", winner), ("exclusive", exclusive)):
         if [sample[mode] for sample in trace] != [np.flatnonzero(v).tolist() for v in values]:
             raise ValueError("Saved detector events disagree with processed DG")
-    if np.flatnonzero(winner[0]).tolist() != [row["source"]]:
+    # State coding reserves the index after the last DG for a silent observation.
+    expected_initial = [] if row["source"] == goals else [row["source"]]
+    if np.flatnonzero(winner[0]).tolist() != expected_initial:
         raise ValueError("Saved trace does not start at the declared source winner")
     times = np.flatnonzero(winner[:, row["command"]])
     hit_time = int(times[0]) if len(times) else None

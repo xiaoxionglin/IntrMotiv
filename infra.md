@@ -337,6 +337,8 @@ use this log for the infrastructure needed to resolve them.
   policy/graph, but discovered only one of eight requested repeated starts.
   It wrote nine trial rows; independent physical-distance columns remained
   null even for prescribed fields. See the [decision record](06_experiments/reward_credit/distance_reward_ablation_decision_20261009.md).
+- **December 1 start-state coverage.** Opposite-turn goal queries can begin with every DG silent. Native field scorer 8975318 rejected these recorded trajectories because it required one initial winner. The [canonical trace validator](hpc_runs/first_hit_control/trace_analysis.py) now checks the reserved silent-state code against an empty winner set. A focused regression rejects both types of false declaration. Analysis job 8975359 reverified the 128 original rollouts without generating any new paths. Include a silent-start case when adding perturbed origins.
+- **December 1 qualification timing.** Native revisit preflight 8974727 ran 48 scientific commands serially before releasing the other three starts (31 minutes 8 seconds). A single noninitial sensory query, 8975078, passed exact-start replay, action execution and receipt verification in 81 seconds. The [route study registration](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/anchor_routes/submit.py) includes the scientific preflight row once, then dispatches disjoint shards. Accept future releases when an actual noninitial query passes and the registration covers every assigned command exactly once.
 - **Impact:** Monolithic fresh-engine command tests can consume their entire
   limit without a usable result. Reusing a positional patch across source
   revisions can silently place evaluator code in the wrong function.

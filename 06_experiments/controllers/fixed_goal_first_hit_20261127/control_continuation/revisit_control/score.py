@@ -28,7 +28,7 @@ def archived(blocks):
     return rows
 
 
-def metrics(rows):
+def metrics(rows, horizon=256):
     paths={p["command"]:p for p in rows}
     if set(paths)!=set(range(16)) or len(rows)!=16:raise ValueError("Incomplete panel")
     source,=set(p["source"] for p in rows)
@@ -37,7 +37,7 @@ def metrics(rows):
         def event(k):
             t=p["times"][k]
             return dict(issued=p["issued"],elapsed=p["elapsed"],hit_time=t,censored=p["censored"] and t is None)
-        return np.array(first_before_interval(event(g),event(r),256))
+        return np.array(first_before_interval(event(g),event(r),horizon))
     records=[]
     for g,p in sorted(paths.items()):
         if g==source:continue
@@ -46,7 +46,7 @@ def metrics(rows):
         t=p["times"][g]
         if not p["issued"]:raise ValueError("Ungrounded panel")
         records.append(dict(goal=g,hit=t is not None,uncertain=p["censored"] and t is None,
-                            time=t if t is not None else 256,order=contrast.tolist(),seed=seed,
+                            time=t if t is not None else horizon,order=contrast.tolist(),seed=seed,
                             mapped=(p.get("mapped_entry") is not None) if "mapped_entry" in p else None,
                             unknown=p.get("unknown"),edges=p.get("edges"),distinct=p.get("distinct")))
     return records

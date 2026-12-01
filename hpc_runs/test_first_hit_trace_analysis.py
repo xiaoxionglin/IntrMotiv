@@ -54,6 +54,20 @@ def test_silent_steps_remain_in_factual_graph():
     assert summary["detector_reentries_json"] == "[0, 1, 0]"
 
 
+def test_silent_origin_requires_both_the_sentinel_and_an_empty_winner_set():
+    row = row_for([None, 1, 2])
+    row["source"] = 3
+    _, _, winners = trace_arrays(row, 3)
+    assert not winners[0].any()
+    row["source"] = 0
+    with pytest.raises(ValueError, match="declared source"):
+        trace_arrays(row, 3)
+    row = row_for([0, 1, 2])
+    row["source"] = 3
+    with pytest.raises(ValueError, match="declared source"):
+        trace_arrays(row, 3)
+
+
 def test_large_jump_segments_geometry_but_retains_factual_observed_edge():
     row = row_for([0, 1, 2], positions=[[100, 100, 0], [1000, 100, 0], [1001, 100, 0]])
     summary, _, _, _, edges = summarize_trace(row, 3)

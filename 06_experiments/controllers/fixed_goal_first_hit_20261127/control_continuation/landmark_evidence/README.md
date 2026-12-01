@@ -39,3 +39,13 @@ The familiar column uses the four-tape bank and fallback at blocks 32–47. The 
 | DG13 | 15/15 | +38.6 pp | 12/15 | +5.2 pp |
 | DG14 | 15/15 | +48.6 pp | 15/15 | +11.0 pp |
 | DG15 | 15/15 | +38.1 pp | 15/15 | +16.2 pp |
+
+
+## One uncommanded move after a familiar start
+
+The 64 goal-blind tapes covered 43 of the 80 possible start–first-action pairs. The other 37 origin states were unassessed. Of the 43 observed pairs, 25 had a silent DG after the first move, so all sixteen commands were eligible there. The recorded suffixes supply 562/670 goal arrivals under shortest-witness selection and 534/670 under the broadest blind tape. The ordering advantage, weighting all directed goal–rival pairs, was +15.35 percentage points.
+
+At 19 observed origins there was only one matching continuation. Choosing the goal there yielded 224/294 recorded arrivals, exactly the same encounter order and times as the blind tape. At the 24 origins with multiple matching continuations the corresponding figures were 338/376 versus 310/376 and +27.19 points of order advantage. In 11 of the 43 cases different first actions yielded identical sensory and CA3 keys, so a recorded suffix may have originated from a different approach. These are replay predictions on actual exploration tapes. [Complete denominator and witnessed paths](interior.json.gz) · [Frozen calculation](interior_protocol.md) · [Actual opposite-turn test](../interior_execution/protocol.md)
+
+
+A census of all 255 interior positions on each of the 64 tapes found 16,298 distinct histories, defined by the exact reset and actions already executed. Only 18 histories had two different recorded forward continuations (40 of 16,320 time-point visits). No pair of tapes from the same reset shared an action prefix of eight or more moves. Therefore almost every interior position had only a single grounded continuation in this bank. An agent could still return to a junction or infer a new route. This census measures how much choice exact forward replay supplies without either ability. [All-position census and denominators](route_coverage.json) · [Verification code](route_coverage.py)

@@ -1,6 +1,8 @@
 # Minimal control change after reward-free exploration
 
-**The initial native DMLab comparison finished on November 30, 2026. The research goal remains open.** Retraining the original action head for discounted first arrival added no inference parameters and reached every goal in the controlled GeoMem grid. Across all 720 reachable noninitial requests in DMLab it raised DG winner arrivals from 550 to 651, with a −2.20 percentage-point mean command effect on which landmark came first. The next study measures the consequences of randomized primitive actions before testing new controllers on matched routes. [Full results of the initial comparison](multifield_command/README.md) · [Ongoing steering experiments](control_continuation/README.md)
+**From a repeatedly explored DMLab start, the agent now deliberately reaches any of the sixteen learned DG identities.** A compact route table reached 240/240 initially absent goals, versus 213/240 for the same library used blindly. Changing the command improved requested-before-rival order by 40.77 percentage points. Transfer to unfamiliar starts and control from a general point along a route remain limited. The [current comparison by starting condition](control_continuation/README.md) includes native arrivals, command-swapped controls and the multi-field qualification.
+
+In the initial November 30 comparison, retraining the original action head for discounted first arrival reached every goal on the controlled GeoMem grid. Across 720 reachable noninitial requests in DMLab it raised winner arrivals from 550 to 651, but its command-order effect was −2.20 points. This motivated the later tests of action selection and route memory. [Initial native comparison](multifield_command/README.md)
 
 ## Question and candidate
 

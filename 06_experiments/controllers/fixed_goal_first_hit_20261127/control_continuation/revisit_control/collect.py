@@ -8,7 +8,7 @@ import subprocess
 
 BLOCKS=(0,5,10,15)
 NAMES={"retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
-       "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1"}
+       "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1","anchors":"anchor_routes_20261201_r1"}
 
 def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -29,11 +29,31 @@ def collect(base,group,physical):
         atlas=Atlas(load_field(audit,atlas_file,16))
     blocks=range(16,32) if group=="directed" else BLOCKS
     if group=="evidence":blocks=(*range(32,48),48,53,58,63)
-    policies=dict(evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
+    if group=="anchors":blocks=range(48,64)
+    policies=dict(anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
                   familiar=("familiar",),directed=("aware","blind"))[group]
     rows=[]
     tape_hashes=[]
     coverage={}
+    anchor_routes={}
+    if group=="anchors":
+        for b in blocks:
+            folder=root/"anchors"/str(b)
+            if not (folder/"receipt.json").exists():continue
+            rec=read(folder/"receipt.json")
+            files={name:digest(folder/name) for name in ("tapes.npz","coverage.json")}
+            if rec!=dict(binding=[signature,digest(old/f"block_{b:02}/starts/receipt.json"),b],files=files):
+                raise ValueError("Invalid goal-blind anchor bank")
+            tape_hashes.append(files["tapes.npz"])
+            coverage[b]=read(folder/"coverage.json")
+            if physical:
+                from routes import Anchor
+                with np.load(folder/"tapes.npz") as packet:
+                    anchor=Anchor(int(packet["source"]))
+                    for i,length in enumerate(packet["lengths"]):
+                        if length:anchor.observe(packet[f"a{i}"],packet[f"w{i}"])
+                if coverage[b]["missing"]!=anchor.missing:raise ValueError("Coverage receipt differs")
+                anchor_routes[b]=anchor
     if group=="familiar":
         for b in (0,5):
             roots=[]
@@ -59,6 +79,9 @@ def collect(base,group,physical):
                 if group=="retry":
                     folder=root/f"block_{b:02}"/"results"/f"{p}_{g}"
                     expected=[signature,start,"9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",b,p,g]
+                elif group=="anchors":
+                    folder=root/"results"/f"{b}_{p}_{g}"
+                    expected=[signature,start,b,tape_hashes,p,g]
                 elif group=="evidence":
                     folder=root/"results"/f"{b}_{p}_{g}"
                     expected=[signature,digest(root/"models.json"),start,b,p,g]
@@ -88,6 +111,14 @@ def collect(base,group,physical):
                     if p in ("blind","blind_revisit"):
                         blind_paths.append((path["executed_actions"],[(x["position"],x["rotation"],x["dg"]) for x in path["trajectory"]]))
                     winners=[x["winner"][0] if x["winner"] else 16 for x in path["trajectory"]]
+                    if group=="anchors":
+                        anchor=anchor_routes[b]
+                        chosen=anchor.blind if p=="blind" else anchor.routes.get(g,anchor.blind)
+                        steps=len(path["executed_actions"])
+                        row["prefix_verified"]=bool(steps==0 or (chosen is not None and
+                            path["executed_actions"]==chosen.actions[:steps].tolist() and
+                            winners[1:]==chosen.winners[:steps].tolist()))
+                        row["witness_time"]=len(anchor.routes[g].actions) if g in anchor.routes else None
                     graph=sorted({(a,c) for a,c in zip(winners,winners[1:]) if a!=c})
                     row.update(mapped_entry=min(visits.values(),default=None),unknown=fields["unmapped"]+fields["outside"],
                                steps=len(path["executed_actions"]),distinct=len(set(winners)-{16}),edges=graph)
