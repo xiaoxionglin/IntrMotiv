@@ -12,7 +12,7 @@ if __name__ == "__main__":
     parser.add_argument("--submit",action="store_true")
     panel=json.loads((HERE/"panel.json").read_bytes())
     first=panel["first_block"]
-    pilot=("replacement",first,[4])
+    pilot=(panel["modes"][0],first,[4])
     jobs=[pilot]
     for mode in panel["modes"]:
         for block in range(first,first+16):

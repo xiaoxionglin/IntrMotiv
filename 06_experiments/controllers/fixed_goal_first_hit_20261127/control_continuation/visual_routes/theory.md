@@ -1,0 +1,14 @@
+# When can a visual cue disambiguate a stored route?
+
+Consider two equally frequent approaches to a fork. Both activate the same DG winner, share the same trace code and give the same depth reading. The landmarks after turning left and right exchange places across approaches. For either command, any action distribution depending only on those shared inputs gives at most a one-half chance of selecting the correct turn. Complete exploration of the two motor mappings does not remove this perceptual ambiguity.
+
+Suppose two subthreshold DG scores distinguish the approaches during exploration. They are already present immediately before the frozen detector thresholds its outputs. They change the distance between a query and a stored origin while leaving the DG winner and target predicate fixed. Among candidates tied on intervening rivals and duration, nearest-origin selection can now choose a route whose motor effects transfer. More generally, if the visual cue identifies the current approach with probability $p$ on new trials and the correct route is available, this fork gives an arrival rate of $p$ and a command-swap order effect of $2p-1$. The order effect follows because exactly one of the two targets appears on each terminated path. A change in the relationship between visual appearance and motor effects can make $p$ smaller than one half. Neither variable DG scores nor more accurate location matching alone guarantees useful motor transfer in DMLab.
+
+At the fork the agent chooses either left or right, then executes a forward action to reach the selected branch. A DG2 winner and two negative nonwinning logits are observed at the fork. The intermediate observation is silent. Reward-free exploration executes both sequences from both approaches at two depths. The eight tapes, actions, goals, ordinal ranking of successful routes, and two-decision deadline are shared by every lookup. Each command is issued at new depth values absent from the bank. During evaluation the cue either retains its association with the approach, varies independently of it, or reverses its association. The rectified-score control sets both nonwinning scores to zero and preserves the active winner. A goal-blind control follows the same internally fixed command on both matched requests. The experiment isolates recognition of the approach when both candidate routes are present. Each cell below gives requested arrivals out of 16 and the matched order effect in percentage points. The denominator contains the same eight starts for each of the two destination commands. [Executed toy](toy.py) · [Outcomes](toy.json)
+
+| Route lookup | Stable association | Independent cue | Reversed association |
+|---|---:|---:|---:|
+| Depth | 8/16, 0 | 8/16, 0 | 8/16, 0 |
+| Depth and rectified DG scores | 8/16, 0 | 8/16, 0 | 8/16, 0 |
+| Depth and raw DG scores | 16/16, +100 | 8/16, 0 | 0/16, −100 |
+| Raw DG lookup with a fixed command | 8/16, 0 | 8/16, 0 | 8/16, 0 |

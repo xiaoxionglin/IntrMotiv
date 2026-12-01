@@ -13,7 +13,12 @@ HERE=Path(__file__).resolve().parent
 OLD=HERE.parent/"independent_planner_64_20261130_r1"
 
 
-def run(block,kind,goals):
+def run(block,kind,goals, *, route_adapter=None):
+    """Optionally replace the route library and query feature on the same native trials.
+
+    The adapter receives the open bank, corrected fallback table and runtime report.
+    Its feature callable receives the current core and the frozen actor after encode.
+    """
     spec=importlib.util.spec_from_file_location("independent_worker",OLD/"worker.py")
     old=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
@@ -31,8 +36,13 @@ def run(block,kind,goals):
         weights[:,4]=fit["one_step_action"][:,4]
     if kind=="route":
         with np.load(HERE/"library.npz") as d:
-            library=RouteLibrary(d["features"],d["state"],d["action"],d["next_winner"],d["terminal"],16)
-            lower,upper,active,center,scale=(d[k] for k in ("start","stop","active","center","scale"))
+            if route_adapter is None:
+                library=RouteLibrary(d["features"],d["state"],d["action"],d["next_winner"],d["terminal"],16)
+                lower,upper,active,center,scale=(d[k] for k in ("start","stop","active","center","scale"))
+                def route_feature(x, actor):
+                    return (x[0,int(lower):int(upper)][active]-center)/scale
+            else:
+                library,route_feature=route_adapter(d,weights,report)
     elif kind=="filter":
         with np.load(HERE/"filter.npz") as d:
             kernels,q,switch=d["kernels"],d["q"],float(d["switch"])
@@ -49,7 +59,7 @@ def run(block,kind,goals):
             winners,states=state_codes(x,16,report["expanded"])
             s,g=int(states[0]),int(commands.item())
             if kind=="route":
-                feature=(x[0,int(lower):int(upper)][active]-center)/scale
+                feature=route_feature(x,frozen_actor)
                 action=library.choose(feature,s,int(winners[0]),g,int(remaining.item()),int(weights[s,g]))
             else:
                 if self.previous is not None:
@@ -62,7 +72,10 @@ def run(block,kind,goals):
             return out
 
     acting=Acting(weights,GoalLayout(**report["layout"]),report["expanded"],report["actions"]).eval()
+    frozen_actor=None
     def callback(api,adapter,evaluator):
+        nonlocal frozen_actor
+        frozen_actor=api["actor"]
         for g in goals:
             dest=HERE/"results"/f"{block}_{kind}_{g}"
             binding=[table.digest(HERE/"release.sha256"),table.digest(parent/"receipt.json"),block,kind,g]

@@ -1,0 +1,123 @@
+{
+  "discovery_tapes": 8,
+  "discovery_transitions": 16,
+  "horizon": 2,
+  "controllers": {
+    "bypass": {
+      "stable": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "independent": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "reversed": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      }
+    },
+    "rectified": {
+      "stable": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "independent": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "reversed": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      }
+    },
+    "visual": {
+      "stable": {
+        "arrivals": 16,
+        "requests": 16,
+        "by_goal": [
+          8,
+          8
+        ],
+        "order": 1.0
+      },
+      "independent": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "reversed": {
+        "arrivals": 0,
+        "requests": 16,
+        "by_goal": [
+          0,
+          0
+        ],
+        "order": -1.0
+      }
+    },
+    "blind_visual": {
+      "stable": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          8,
+          0
+        ],
+        "order": 0.0
+      },
+      "independent": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          4,
+          4
+        ],
+        "order": 0.0
+      },
+      "reversed": {
+        "arrivals": 8,
+        "requests": 16,
+        "by_goal": [
+          0,
+          8
+        ],
+        "order": 0.0
+      }
+    }
+  }
+}
