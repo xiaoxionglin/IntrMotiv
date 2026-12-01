@@ -13,11 +13,13 @@ HERE=Path(__file__).resolve().parent
 OLD=HERE.parent/"independent_planner_64_20261130_r1"
 
 
-def run(block,kind,goals, *, route_adapter=None):
+def run(block,kind,goals, *, route_adapter=None, start_provider=None, policy_label=None):
     """Optionally replace the route library and query feature on the same native trials.
 
     The adapter receives the open bank, corrected fallback table and runtime report.
     Its feature callable receives the current core and the frozen actor after encode.
+    An optional provider authenticates the start receipt and returns its path,
+    trial start (None for a terminated approach), and acquisition metadata.
     """
     spec=importlib.util.spec_from_file_location("independent_worker",OLD/"worker.py")
     old=importlib.util.module_from_spec(spec)
@@ -27,8 +29,34 @@ def run(block,kind,goals, *, route_adapter=None):
     old.HERE.mkdir(parents=True,exist_ok=True)
     table=old.load(block)
     engine,plan,report,_=table.environment()
-    engine.authenticated_packet(parent,[old.SIGNED])
-    start=torch.load(parent/"starts.pt",map_location="cpu",weights_only=True)["fresh"][block%16][0]
+    label = kind if policy_label is None else policy_label
+    if start_provider is None:
+        engine.authenticated_packet(parent,[old.SIGNED])
+        start=torch.load(parent/"starts.pt",map_location="cpu",weights_only=True)["fresh"][block%16][0]
+        start_receipt, expected_source = parent/"receipt.json", block % 16
+        metadata = {}
+    else:
+        start_receipt, start, metadata = start_provider(block)
+        expected_source = metadata["source"]
+    sealed = [table.digest(HERE/"release.sha256"), table.digest(start_receipt), block, label]
+    if start is None:
+        if metadata.get("attained") is not False or expected_source is not None:
+            raise ValueError("An unavailable start requires an authenticated acquisition failure")
+        for g in goals:
+            dest = HERE/"results"/f"{block}_{kind}_{g}"
+            binding = [*sealed, g]
+            if not dest.exists():
+                compact = dict(block=block, source=None, seed=metadata["seed"], start_depth=metadata["depth"],
+                               policy=label, command=g, issued=False, elapsed=0, censored=True,
+                               times=[None]*16, missing_reason="prefix_terminated")
+                with engine.packet(dest) as tmp:
+                    engine.write(tmp/"compact.json", compact)
+                    engine.write(tmp/"receipt.json", dict(binding=binding, files={
+                        "compact.json": table.digest(tmp/"compact.json")}))
+            engine.authenticated_packet(dest, binding)
+        return
+    if start["source"] != expected_source:
+        raise ValueError("Start winner differs from the certified source")
     from hpc_runs.first_hit_control.randomized_action_adapter import ActionTable,state_codes
     from hpc_runs.first_hit_control.runtime_adapter import GoalLayout
     with np.load(table.WORK/"policy.npz") as fit:
@@ -78,7 +106,7 @@ def run(block,kind,goals, *, route_adapter=None):
         frozen_actor=api["actor"]
         for g in goals:
             dest=HERE/"results"/f"{block}_{kind}_{g}"
-            binding=[table.digest(HERE/"release.sha256"),table.digest(parent/"receipt.json"),block,kind,g]
+            binding=[*sealed,g]
             if not dest.exists():
                 acting.begin()
                 before=api["decisions"]()
@@ -86,13 +114,15 @@ def run(block,kind,goals, *, route_adapter=None):
                                              targets=list(range(16)),horizon=256)
                 rows.sort(key=lambda r:r["target"])
                 own=rows[g]
-                if (not own["exact_start_verified"] or own["source"]!=block%16 or
+                if (not own["exact_start_verified"] or own["source"]!=expected_source or
                         [r["target"] for r in rows]!=list(range(16)) or
                         api["decisions"]()-before!=len(start["prefix"])+own["elapsed"]):
                     raise ValueError("Invalid matched replay")
                 engine.gate_state(api,adapter,evaluator,plan)
-                compact=dict(block=block,source=own["source"],seed=start["seed"],policy=kind,command=g,
+                compact=dict(block=block,source=own["source"],seed=start["seed"],policy=label,command=g,
                       issued=True,elapsed=own["elapsed"],censored=own["censored"],times=[r["hit_time"] for r in rows])
+                if start_provider is not None:
+                    compact["start_depth"] = metadata["depth"]
                 if kind=="route":compact.update(retrievals=library.retrievals,fallbacks=library.fallbacks)
                 if kind=="route" and hasattr(library, "stats"):
                     compact["feedback_stats"] = library.stats()

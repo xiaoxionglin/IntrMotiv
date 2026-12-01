@@ -1,0 +1,738 @@
+{
+  "development": {
+    "inputs": {
+      "route_feedback/exploration_bank/native.json.gz": "2528e34203deeab5246bb2151ca5fa7e40e124144ef1d701d87ddc002c1a8290",
+      "ordered_routes/expanded.json.gz": "dd17940b7a27d4aedd09f5a8dcc20172ff015a5543a5c30cb3630c8b301ab50c",
+      "visual_routes/native.json.gz": "d4d8552d3532cb9b7b44fc6054d33d1a44124f06a9d55b2d1921d7f12b4bcc8b"
+    },
+    "eligible": 240,
+    "misses": [
+      {
+        "block": 16,
+        "source": 0,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "1": 60,
+          "7": 5
+        },
+        "own_command_times": {
+          "blind": 60,
+          "original": 35,
+          "tapes": 12
+        },
+        "retrievals": 134,
+        "fallback_steps": 21,
+        "distinct_winners": 13
+      },
+      {
+        "block": 23,
+        "source": 7,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "2": 10
+        },
+        "own_command_times": {
+          "blind": null,
+          "original": null,
+          "tapes": 89
+        },
+        "retrievals": 153,
+        "fallback_steps": 28,
+        "distinct_winners": 15
+      },
+      {
+        "block": 25,
+        "source": 9,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "5": 33,
+          "8": 9,
+          "10": 44,
+          "15": 50
+        },
+        "own_command_times": {
+          "blind": 13,
+          "original": 5,
+          "tapes": 241
+        },
+        "retrievals": 141,
+        "fallback_steps": 18,
+        "distinct_winners": 10
+      },
+      {
+        "block": 29,
+        "source": 13,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {},
+        "own_command_times": {
+          "blind": 51,
+          "original": null,
+          "tapes": 146
+        },
+        "retrievals": 229,
+        "fallback_steps": 2,
+        "distinct_winners": 4
+      },
+      {
+        "block": 30,
+        "source": 14,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "12": 52
+        },
+        "own_command_times": {
+          "blind": null,
+          "original": null,
+          "tapes": null
+        },
+        "retrievals": 146,
+        "fallback_steps": 38,
+        "distinct_winners": 12
+      },
+      {
+        "block": 30,
+        "source": 14,
+        "target": 13,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "9": 12,
+          "12": 87
+        },
+        "own_command_times": {
+          "blind": 192,
+          "original": 64,
+          "tapes": 38
+        },
+        "retrievals": 148,
+        "fallback_steps": 3,
+        "distinct_winners": 14
+      }
+    ],
+    "comparisons": {
+      "aware": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 182
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 58,
+            "new_hits": 33
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 25,
+            "new_hits": 15
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 10,
+            "new_hits": 4
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 3
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 12,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 11,
+            "new_hits": 4
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 7,
+            "new_hits": 2
+          }
+        ],
+        "gained_from_aware": 0,
+        "lost_from_aware": 0
+      },
+      "blind": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 155
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 85,
+            "new_hits": 51
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 34,
+            "new_hits": 9
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 25,
+            "new_hits": 7
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 4
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 11,
+            "new_hits": 2
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 9,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 9,
+            "new_hits": 1
+          }
+        ],
+        "gained_from_aware": 4,
+        "lost_from_aware": 16
+      },
+      "original": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 190
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 50,
+            "new_hits": 29
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 21,
+            "new_hits": 6
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 15,
+            "new_hits": 6
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 5
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 10,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 10,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 10,
+            "new_hits": 2
+          }
+        ],
+        "gained_from_aware": 3,
+        "lost_from_aware": 6
+      },
+      "tapes": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 151
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 89,
+            "new_hits": 36
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 53,
+            "new_hits": 14
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 39,
+            "new_hits": 14
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 4
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 11,
+            "new_hits": 2
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 9,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 8,
+            "new_hits": 3
+          }
+        ],
+        "gained_from_aware": 5,
+        "lost_from_aware": 24
+      }
+    }
+  },
+  "replication": {
+    "inputs": {
+      "route_feedback/exploration_bank/replication.json.gz": "38f04a2bdd1566e9492640f91ee39419fcaef100b065105c780a2092a29a3ea6",
+      "visual_routes/replication.json.gz": "255b618d9090b68fbc50279feaa2491c1e00a05bdffb3a6e7999a7f79d25f725",
+      "anchor_routes/native.json.gz": "7f9ce5f17c8679b6cb721155f661386f8e0b4681c2fc73220ef784442553b5d2"
+    },
+    "eligible": 240,
+    "misses": [
+      {
+        "block": 49,
+        "source": 1,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {},
+        "own_command_times": {
+          "blind": 191,
+          "original": null,
+          "tapes": null,
+          "exact": 80
+        },
+        "retrievals": 205,
+        "fallback_steps": 62,
+        "distinct_winners": 11
+      },
+      {
+        "block": 50,
+        "source": 2,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {},
+        "own_command_times": {
+          "blind": 47,
+          "original": null,
+          "tapes": 124,
+          "exact": 71
+        },
+        "retrievals": 243,
+        "fallback_steps": 151,
+        "distinct_winners": 5
+      },
+      {
+        "block": 56,
+        "source": 8,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {},
+        "own_command_times": {
+          "blind": null,
+          "original": null,
+          "tapes": 159,
+          "exact": 17
+        },
+        "retrievals": 172,
+        "fallback_steps": 19,
+        "distinct_winners": 15
+      },
+      {
+        "block": 58,
+        "source": 10,
+        "target": 4,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {},
+        "own_command_times": {
+          "blind": 214,
+          "original": null,
+          "tapes": 105,
+          "exact": 71
+        },
+        "retrievals": 156,
+        "fallback_steps": 31,
+        "distinct_winners": 15
+      },
+      {
+        "block": 58,
+        "source": 10,
+        "target": 13,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "4": 182,
+          "15": 19
+        },
+        "own_command_times": {
+          "blind": null,
+          "original": 39,
+          "tapes": 15,
+          "exact": 11
+        },
+        "retrievals": 146,
+        "fallback_steps": 3,
+        "distinct_winners": 13
+      },
+      {
+        "block": 59,
+        "source": 11,
+        "target": 1,
+        "elapsed": 256,
+        "rival_commands_and_arrival_times": {
+          "2": 66,
+          "6": 51,
+          "14": 94
+        },
+        "own_command_times": {
+          "blind": null,
+          "original": 147,
+          "tapes": 14,
+          "exact": 33
+        },
+        "retrievals": 142,
+        "fallback_steps": 3,
+        "distinct_winners": 13
+      }
+    ],
+    "comparisons": {
+      "aware": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 178
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 62,
+            "new_hits": 45
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 17,
+            "new_hits": 8
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 9,
+            "new_hits": 3
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 7
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 8,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 7,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 6,
+            "new_hits": 2
+          }
+        ],
+        "gained_from_aware": 0,
+        "lost_from_aware": 0
+      },
+      "blind": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 161
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 79,
+            "new_hits": 39
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 40,
+            "new_hits": 23
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 17,
+            "new_hits": 7
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 2
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 13,
+            "new_hits": 2
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 11,
+            "new_hits": 3
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 8,
+            "new_hits": 2
+          }
+        ],
+        "gained_from_aware": 3,
+        "lost_from_aware": 7
+      },
+      "original": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 190
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 50,
+            "new_hits": 24
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 26,
+            "new_hits": 7
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 19,
+            "new_hits": 5
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 15,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 14,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 14,
+            "new_hits": 1
+          }
+        ],
+        "gained_from_aware": 2,
+        "lost_from_aware": 10
+      },
+      "tapes": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 139
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 101,
+            "new_hits": 42
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 59,
+            "new_hits": 15
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 44,
+            "new_hits": 18
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 5
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 10,
+            "new_hits": 4
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 6,
+            "new_hits": 1
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 5,
+            "new_hits": 4
+          }
+        ],
+        "gained_from_aware": 5,
+        "lost_from_aware": 25
+      },
+      "exact": {
+        "all_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 240,
+            "new_hits": 183
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 57,
+            "new_hits": 36
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 21,
+            "new_hits": 14
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 7,
+            "new_hits": 7
+          }
+        ],
+        "dg4_deadlines": [
+          {
+            "start_exclusive": 0,
+            "stop_inclusive": 64,
+            "at_risk": 15,
+            "new_hits": 9
+          },
+          {
+            "start_exclusive": 64,
+            "stop_inclusive": 128,
+            "at_risk": 6,
+            "new_hits": 6
+          },
+          {
+            "start_exclusive": 128,
+            "stop_inclusive": 192,
+            "at_risk": 0,
+            "new_hits": 0
+          },
+          {
+            "start_exclusive": 192,
+            "stop_inclusive": 256,
+            "at_risk": 0,
+            "new_hits": 0
+          }
+        ],
+        "gained_from_aware": 6,
+        "lost_from_aware": 0
+      }
+    }
+  }
+}

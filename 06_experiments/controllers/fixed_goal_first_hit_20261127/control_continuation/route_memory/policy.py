@@ -44,6 +44,11 @@ class RouteLibrary:
         self.retrievals=0
         self.fallbacks=0
 
+    def retrieval_keys(self, state):
+        if self.previous is not None:
+            yield (state, *self.previous)
+        yield (state,)
+
     def rank(self, candidates, distances, goal):
         return np.lexsort((candidates, distances, self.times[candidates,goal]))[0]
 
@@ -52,8 +57,7 @@ class RouteLibrary:
             self.cursor=None
         if self.cursor is None:
             self.retrievals+=1
-            keys = [(state,*self.previous),(state,)] if self.previous is not None else [(state,)]
-            for key in keys:
+            for key in self.retrieval_keys(state):
                 if key not in self.indices:
                     continue
                 rows,tree=self.indices[key]
