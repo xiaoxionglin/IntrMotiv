@@ -9,8 +9,9 @@ import subprocess
 BLOCKS=(0,5,10,15)
 VISUAL_PANELS = {"visualroute": "visual_routes_20261201_r1", "visualfresh": "visual_routes_fresh_20261201_r1"}
 CONTEXT_PANELS = {"historyroute": "route_context_20261201_r1", "historyfresh": "route_context_fresh_20261201_r1"}
+MEMBERSHIP_PANELS = {"membership": "route_membership_20261201_r1", "membershipfresh": "route_membership_fresh_20261201_r1"}
 VISUAL_MODES = ("raw", "rectified", "bypass", "blind")
-NAMES={**VISUAL_PANELS, **CONTEXT_PANELS,"membership":"route_membership_20261201_r1","bank":"bank_transfer_20261201_r1","bankfresh":"bank_replication_20261201_r1","failedfresh":"route_failure_replication_20261201_r1",
+NAMES={**VISUAL_PANELS, **CONTEXT_PANELS, **MEMBERSHIP_PANELS,"bank":"bank_transfer_20261201_r1","bankfresh":"bank_replication_20261201_r1","failedfresh":"route_failure_replication_20261201_r1",
        "failure":"route_failure_20261201_r1","retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
        "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1","anchors":"anchor_routes_20261201_r1",
        "competing":"competing_outcomes_20261201_r1","ordered":"ordered_routes_20261201_r1","transfer":"ordered_transfer_20261201_r1"}
@@ -32,14 +33,14 @@ def collect(base,group,physical):
         audit=base/"full_analysis_recovery_release_20261130/field_reuse_audit.json"
         atlas_file=Path(read(audit)["artifacts"]["common_panel_fields"]["path"])
         atlas=Atlas(load_field(audit,atlas_file,16))
-    route_trials = group in VISUAL_PANELS or group in CONTEXT_PANELS or group in ("membership","directed","competing","transfer","failure","bank","bankfresh","failedfresh")
+    route_trials = group in VISUAL_PANELS or group in CONTEXT_PANELS or group in MEMBERSHIP_PANELS or group in ("directed","competing","transfer","failure","bank","bankfresh","failedfresh")
     blocks=range(16,32) if route_trials else BLOCKS
-    if group in ("bankfresh", "visualfresh", "historyfresh"):blocks=range(48,64)
+    if group in ("bankfresh", "visualfresh", "historyfresh", "membershipfresh"):blocks=range(48,64)
     if group=="failedfresh":blocks=range(32,48)
     if group=="evidence":blocks=(*range(32,48),48,53,58,63)
     if group=="anchors":blocks=range(48,64)
     extra_modes = {**dict.fromkeys(VISUAL_PANELS, VISUAL_MODES), **dict.fromkeys(CONTEXT_PANELS, ("context", "blind")),
-                   "membership": ("member", "blind")}
+                   **dict.fromkeys(MEMBERSHIP_PANELS, ("member", "blind"))}
     policies = extra_modes[group] if group in extra_modes else dict(bank=("replacement","blind"),bankfresh=("replacement","blind","original"),failedfresh=("repair","ordered","blind"),failure=("repair","observe"),transfer=("ordered","shortest","blind"),ordered=("route",),competing=("hit","signed"),anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
                   familiar=("familiar",),directed=("aware","blind"))[group]
     rows=[]

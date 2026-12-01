@@ -4,7 +4,7 @@ set -euo pipefail
 project=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv
 study=$project/SF_hipposlam/train_dir/analysis/first_hit_control_20261127
 runtime=$project/SF_hipposlam/runtime
-[[ "$PWD" == "$study"/route_membership_20261201_r1 ]]
+[[ "$PWD" == "$study"/route_membership_20261201_r1 || "$PWD" == "$study"/route_membership_fresh_20261201_r1 ]]
 export INTRMOTIV_WORKSPACE_ROOT=/work/classic/fr_xl1014-corridor-geometry
 export INTRMOTIV_RUNTIME_SOURCE=$project/source_first_hit_control_20261127_r3
 export PYTHONPATH=$INTRMOTIV_RUNTIME_SOURCE:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1
