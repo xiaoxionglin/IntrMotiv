@@ -1,0 +1,17 @@
+--- a/collect.py
++++ b/collect.py
+@@ -13 +13 @@
+-NAMES={**VISUAL_PANELS, **CONTEXT_PANELS,"membership":"route_membership_20261201_r1","bank":"bank_transfer_20261201_r1","bankfresh":"bank_replication_20261201_r1","failedfresh":"route_failure_replication_20261201_r1",
++NAMES={**VISUAL_PANELS, **CONTEXT_PANELS,"bank":"bank_transfer_20261201_r1","bankfresh":"bank_replication_20261201_r1","failedfresh":"route_failure_replication_20261201_r1",
+@@ -35 +35 @@
+-    route_trials = group in VISUAL_PANELS or group in CONTEXT_PANELS or group in ("membership","directed","competing","transfer","failure","bank","bankfresh","failedfresh")
++    route_trials = group in VISUAL_PANELS or group in CONTEXT_PANELS or group in ("directed","competing","transfer","failure","bank","bankfresh","failedfresh")
+@@ -41,2 +41 @@
+-    extra_modes = {**dict.fromkeys(VISUAL_PANELS, VISUAL_MODES), **dict.fromkeys(CONTEXT_PANELS, ("context", "blind")),
+-                   "membership": ("member", "blind")}
++    extra_modes = {**dict.fromkeys(VISUAL_PANELS, VISUAL_MODES), **dict.fromkeys(CONTEXT_PANELS, ("context", "blind"))}
+--- a/physical.sh
++++ b/physical.sh
+@@ -6 +6 @@
+-[[ "$PWD" == "$study/route_membership_20261201_r1" || "$PWD" == "$study/route_context_20261201_r1" || "$PWD" == "$study/route_context_fresh_20261201_r1" || "$PWD" == "$study/visual_routes_20261201_r1" || "$PWD" == "$study/visual_routes_fresh_20261201_r1" || "$PWD" == "$study/revisit_control_20261201_r1" || "$PWD" == "$study/sensory_readout_20261201_r1" || "$PWD" == "$study/anchor_routes_20261201_r1" || "$PWD" == "$study/competing_outcomes_20261201_r1" || "$PWD" == "$study/ordered_routes_20261201_r1" || "$PWD" == "$study/ordered_transfer_20261201_r1" || "$PWD" == "$study/route_failure_20261201_r1" || "$PWD" == "$study/bank_transfer_20261201_r1" || "$PWD" == "$study/bank_replication_20261201_r1" || "$PWD" == "$study/route_failure_replication_20261201_r1" ]]
++[[ "$PWD" == "$study/route_context_20261201_r1" || "$PWD" == "$study/route_context_fresh_20261201_r1" || "$PWD" == "$study/visual_routes_20261201_r1" || "$PWD" == "$study/visual_routes_fresh_20261201_r1" || "$PWD" == "$study/revisit_control_20261201_r1" || "$PWD" == "$study/sensory_readout_20261201_r1" || "$PWD" == "$study/anchor_routes_20261201_r1" || "$PWD" == "$study/competing_outcomes_20261201_r1" || "$PWD" == "$study/ordered_routes_20261201_r1" || "$PWD" == "$study/ordered_transfer_20261201_r1" || "$PWD" == "$study/route_failure_20261201_r1" || "$PWD" == "$study/bank_transfer_20261201_r1" || "$PWD" == "$study/bank_replication_20261201_r1" || "$PWD" == "$study/route_failure_replication_20261201_r1" ]]

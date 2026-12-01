@@ -1,0 +1,226 @@
+{
+  "inputs": {
+    "replay.npz": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+    "metadata.json": "abd0f3900f45b7f302fd53de3a6fac13c7ea25e6fa08d884b57e4893e7f5bbd3",
+    "library.npz": "38a253d046e3fe6c10c38a4c4b3a6ae2bab43093ebed93eaf4b66bf2a00c9230",
+    "corrected.npz": "4f619ce9ed8f3871697e0415f35ea19f1e8c1ac1dd10826714cd37fd103024ae",
+    "randomized_report": "d8b3b209fac668a1bde96a8ef779ef1f4da5d04dccc5ac400381edff3cb6b50c",
+    "ordered_manifest": "7bb242f23f55234d32b3eb5803d1838a0e15590480a99f3f1ae4717762cc8354",
+    "membership_py": "fea02b19b38334f4fa9a08faacd30a629fe48df86d6a293ea5fa4f553cf50af7",
+    "order_py": "e4780a19a7ee02582c98b6acd79c0cc221e61b1f7317646ae0ead99d8233296f",
+    "policy_py": "ab92173221d30f69277ccaffacb5a62ce8772bd01e5f377d08352939ed665820",
+    "probe_py": "831e0aba9cebc6e1556c13ad7f93241a410880a86b1c2caad783fab2c4dff50f",
+    "split_py": "18c80fe74a75f42c4ecb75208774975d2afa93b504093e2c044593d9e674505e",
+    "audit_py": "462030f63ca8ea52c0b9bab24d76098c3ca6ed27d333433dcda961c966982135"
+  },
+  "cohort": {
+    "heldout_randomized": 6718,
+    "heldout_episode_ids": [
+      2,
+      5,
+      7,
+      8,
+      13,
+      19,
+      21,
+      22,
+      24,
+      26,
+      27,
+      29,
+      30,
+      35,
+      37,
+      41,
+      42,
+      48,
+      50,
+      55,
+      57,
+      58,
+      62,
+      68,
+      70,
+      72,
+      77,
+      80,
+      81,
+      85,
+      86,
+      87,
+      96,
+      100,
+      102,
+      103,
+      108
+    ],
+    "consecutive_random_actions": 1370,
+    "observed_nonterminal_pairs": 1367,
+    "eligible_command_origins": 1577,
+    "distinct_eligible_origins": 339
+  },
+  "definition": "First action matches the frozen ordered policy; route continues, first successor winner agrees and goal is still absent. Group is the native membership predicate at the second decision. Score its predicted second winner only when the second randomized action equals the stored continuation. A row is one (episode, decision) shared across eligible commands.",
+  "factual_readout": "Only randomized second actions matching each prescription are scored. A hit within sixteen observed successors includes subsequent collector actions. Physical ends and unobserved remainders without a hit are unresolved. Counts across the two prescriptions can overlap and do not estimate repeated deployment.",
+  "all": {
+    "inside": {
+      "opportunities": 1123,
+      "distinct_origins": 264,
+      "scored_command_origins": 179,
+      "scored_origins": 67,
+      "scored_episodes": 31,
+      "wrong_next_winner": 89,
+      "requery_changed_action": 159,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 179,
+          "distinct_origins": 67,
+          "hit_by_16": 57,
+          "unresolved_by_16": 9
+        },
+        "requery": {
+          "command_origins": 182,
+          "distinct_origins": 71,
+          "hit_by_16": 59,
+          "unresolved_by_16": 8
+        }
+      }
+    },
+    "outside": {
+      "opportunities": 244,
+      "distinct_origins": 77,
+      "scored_command_origins": 65,
+      "scored_origins": 31,
+      "scored_episodes": 19,
+      "wrong_next_winner": 55,
+      "requery_changed_action": 81,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 65,
+          "distinct_origins": 31,
+          "hit_by_16": 18,
+          "unresolved_by_16": 1
+        },
+        "requery": {
+          "command_origins": 60,
+          "distinct_origins": 27,
+          "hit_by_16": 21,
+          "unresolved_by_16": 1
+        }
+      }
+    },
+    "discrete_unmatched": {
+      "opportunities": 210,
+      "distinct_origins": 73,
+      "scored_command_origins": 42,
+      "scored_origins": 17,
+      "scored_episodes": 13,
+      "wrong_next_winner": 7,
+      "requery_changed_action": 51,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 42,
+          "distinct_origins": 17,
+          "hit_by_16": 13,
+          "unresolved_by_16": 0
+        },
+        "requery": {
+          "command_origins": 37,
+          "distinct_origins": 16,
+          "hit_by_16": 12,
+          "unresolved_by_16": 0
+        }
+      }
+    },
+    "outside_minus_inside": {
+      "estimand": "Difference in mismatch rate per factual command-origin",
+      "episode_bootstrap_draws": 10000,
+      "defined_draws": 10000,
+      "random_seed": 20261202,
+      "percentile_95": [
+        0.15032166699552751,
+        0.5266302394862521
+      ]
+    }
+  },
+  "DG4": {
+    "inside": {
+      "opportunities": 84,
+      "distinct_origins": 84,
+      "scored_command_origins": 10,
+      "scored_origins": 10,
+      "scored_episodes": 7,
+      "wrong_next_winner": 4,
+      "requery_changed_action": 21,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 10,
+          "distinct_origins": 10,
+          "hit_by_16": 0,
+          "unresolved_by_16": 0
+        },
+        "requery": {
+          "command_origins": 10,
+          "distinct_origins": 10,
+          "hit_by_16": 0,
+          "unresolved_by_16": 0
+        }
+      }
+    },
+    "outside": {
+      "opportunities": 12,
+      "distinct_origins": 12,
+      "scored_command_origins": 3,
+      "scored_origins": 3,
+      "scored_episodes": 3,
+      "wrong_next_winner": 2,
+      "requery_changed_action": 6,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 3,
+          "distinct_origins": 3,
+          "hit_by_16": 0,
+          "unresolved_by_16": 0
+        },
+        "requery": {
+          "command_origins": 1,
+          "distinct_origins": 1,
+          "hit_by_16": 0,
+          "unresolved_by_16": 0
+        }
+      }
+    },
+    "discrete_unmatched": {
+      "opportunities": 12,
+      "distinct_origins": 12,
+      "scored_command_origins": 2,
+      "scored_origins": 2,
+      "scored_episodes": 2,
+      "wrong_next_winner": 0,
+      "requery_changed_action": 5,
+      "factual_continuation": {
+        "commit": {
+          "command_origins": 2,
+          "distinct_origins": 2,
+          "hit_by_16": 0,
+          "unresolved_by_16": 0
+        },
+        "requery": {
+          "command_origins": 2,
+          "distinct_origins": 2,
+          "hit_by_16": 1,
+          "unresolved_by_16": 0
+        }
+      }
+    },
+    "outside_minus_inside": {
+      "estimand": "Difference in mismatch rate per factual command-origin",
+      "episode_bootstrap_draws": 10000,
+      "defined_draws": 9574,
+      "random_seed": 20261202,
+      "percentile_95": [
+        -0.5,
+        0.8571428571428572
+      ]
+    }
+  }
+}

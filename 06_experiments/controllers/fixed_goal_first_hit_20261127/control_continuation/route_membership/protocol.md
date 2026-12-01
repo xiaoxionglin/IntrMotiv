@@ -1,0 +1,16 @@
+# Does checking each stored action against the current observation improve route transfer?
+
+The existing controller chooses a witnessed sequence from reward-free exploration and follows it while observed DG winners match the recorded sequence. Similar winners can occur on different approaches. The proposed change asks whether the *next stored row* is still close enough to the agent's current sensory observation to qualify for the same lookup.
+
+Use the existing 66,700-row replacement bank, its frozen sensory scaling and its ordered route selector. At each continuation step, identify the most specific populated lookup group using the current state and, when available, the previous state and executed action. If the planned row belongs to this group, compare its sensory distance from the live observation with the distance to the group's 32nd nearest row. In a smaller group use its farthest row. A strictly larger distance cancels the planned continuation and triggers ordinary goal-specific retrieval with the remaining deadline. Ties, rows belonging to another group, and observations without a comparable group retain the baseline's winner check. The distance comparison is independent of the requested goal. The blind arm performs the same checks and retrieval using the established fixed internal goal cycle and the goal-independent modal fallback.
+
+The held-out diagnostic found an incorrect next winner in 55/65 continuations outside the comparable sensory radius and 89/179 inside. Only 7/42 had an incorrect next winner when the discrete group differed. This evidence motivated restricting the intervention to continuous distance within a comparable group. The replay estimates describe transitions under recorded actions. The native test measures what happens when the new controller actually abandons a continuation and chooses another action.
+
+On the frozen C05 seed-99 donor, issue all 16 DG commands at each of development blocks 16–31 to both new arms. Each command has 256 decisions. Reuse the certified trajectories for the one-edge replacement controller and its blind cycle on those same starts. Count each initially satisfied request separately, retain every miss and censored outcome, and report arrival, time including misses, and the paired change in target-before-rival order when the command is switched. Verify that blind actions, poses and DG observations agree on every common prefix. Report per-goal counts, distinct DG transitions, membership rejections, entries into mapped fields of the requested identity, and unsurveyed bins. A DG winner anywhere satisfies the identity command. [Matched baseline and cohort](../route_feedback/exploration_bank/README.md)
+
+The existing goal-aware baseline reached 234/240 noninitial requests and 10/15 DG4 requests. Qualify the membership rule for a secondary native test only if its mean command-order effect is positive and it meets either of the following development outcomes.
+
+- More than 234 total arrivals and at least 10 DG4 arrivals.
+- More than 10 DG4 arrivals and at least 234 total arrivals.
+
+If qualified, repeat the frozen comparison on separate matched transfer blocks 48–63 of the same donor and map. Report the full development comparison and its uncertainty whatever the gate outcome.

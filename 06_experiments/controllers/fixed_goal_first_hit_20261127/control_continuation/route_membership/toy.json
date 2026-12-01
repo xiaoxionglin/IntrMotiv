@@ -1,0 +1,211 @@
+{
+  "tapes": 64,
+  "transitions": 128,
+  "neighbors": 32,
+  "results": {
+    "stable": {
+      "ordered": {
+        "arrivals": 4,
+        "requests": 4,
+        "order": 1.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "membership": {
+        "arrivals": 4,
+        "requests": 4,
+        "order": 1.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 0,
+        "changed_action": 0
+      },
+      "blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "membership_blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 0,
+        "changed_action": 0
+      }
+    },
+    "informative_drift": {
+      "ordered": {
+        "arrivals": 0,
+        "requests": 4,
+        "order": -1.0,
+        "first_goal_by_start_and_command": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "membership": {
+        "arrivals": 4,
+        "requests": 4,
+        "order": 1.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 4,
+        "changed_action": 4
+      },
+      "blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "membership_blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 4,
+        "changed_action": 4
+      }
+    },
+    "transient_nuisance": {
+      "ordered": {
+        "arrivals": 4,
+        "requests": 4,
+        "order": 1.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "membership": {
+        "arrivals": 0,
+        "requests": 4,
+        "order": -1.0,
+        "first_goal_by_start_and_command": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 4,
+        "changed_action": 4
+      },
+      "blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "membership_blind": {
+        "arrivals": 2,
+        "requests": 4,
+        "order": 0.0,
+        "first_goal_by_start_and_command": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "continuation_checks": 4,
+        "outside_radius": 4,
+        "changed_action": 4
+      }
+    }
+  }
+}
