@@ -1,0 +1,60 @@
+{
+  "discounted_return": {
+    "planned": 0.18497392455060538,
+    "blind": 0.20033097251615775
+  },
+  "strata": {
+    "planner_only": {
+      "starts": 11,
+      "planned": 112,
+      "blind": 0,
+      "rival_command": 23
+    },
+    "neither": {
+      "starts": 24,
+      "planned": 0,
+      "blind": 0,
+      "rival_command": 59
+    },
+    "blind_only": {
+      "starts": 16,
+      "planned": 0,
+      "blind": 120,
+      "rival_command": 38
+    },
+    "both": {
+      "starts": 9,
+      "planned": 97,
+      "blind": 58,
+      "rival_command": 17
+    }
+  },
+  "score_numerators": {
+    "planned": 209,
+    "blind": 178,
+    "rival_command": 137
+  },
+  "order_denominator": 840,
+  "hits_by_deadline": {
+    "planned": {
+      "8": 3,
+      "16": 4,
+      "32": 7,
+      "64": 12,
+      "128": 14,
+      "256": 20
+    },
+    "blind": {
+      "8": 1,
+      "16": 3,
+      "32": 7,
+      "64": 9,
+      "128": 16,
+      "256": 25
+    }
+  },
+  "median_hit_time": {
+    "planned": 43.0,
+    "blind": 95.0
+  }
+}

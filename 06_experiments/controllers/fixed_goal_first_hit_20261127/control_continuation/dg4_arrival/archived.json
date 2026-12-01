@@ -1,0 +1,26 @@
+{
+  "planned": {
+    "hits": 9,
+    "starts": 32,
+    "mean_time": 203.0,
+    "hybrid_order": 0.049107142857142856
+  },
+  "one_step": {
+    "hits": 15,
+    "starts": 32,
+    "mean_time": 168.75,
+    "hybrid_order": 0.23883928571428573
+  },
+  "distilled": {
+    "hits": 17,
+    "starts": 32,
+    "mean_time": 169.9375,
+    "hybrid_order": 0.060267857142857144
+  },
+  "blind": {
+    "hits": 9,
+    "starts": 32,
+    "mean_time": 207.65625,
+    "hybrid_order": 0.0
+  }
+}

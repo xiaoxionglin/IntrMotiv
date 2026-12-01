@@ -1,0 +1,75 @@
+{
+  "goal": 4,
+  "replay_sha256": "765738a4a98a6f81a7cdef84208f2a27991a9202051ed36966382cfc134e2b73",
+  "policy_sha256": "9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",
+  "training_decisions": 13318,
+  "direct_column_differences": 235,
+  "single": {
+    "state": 272,
+    "current": 16,
+    "trace": 0,
+    "old": 3,
+    "direct": 1,
+    "counts": [
+      281,
+      258,
+      275,
+      273,
+      259
+    ],
+    "hits": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "score": 5.217054263565891
+  },
+  "eligible_positive_entries": [
+    {
+      "state": 272,
+      "current": 16,
+      "trace": 0,
+      "old": 3,
+      "direct": 1,
+      "counts": [
+        281,
+        258,
+        275,
+        273,
+        259
+      ],
+      "hits": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "score": 5.217054263565891
+    },
+    {
+      "state": 278,
+      "current": 16,
+      "trace": 6,
+      "old": 3,
+      "direct": 0,
+      "counts": [
+        95,
+        74,
+        97,
+        97,
+        95
+      ],
+      "hits": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "score": 0.09940314704286488
+    }
+  ]
+}
