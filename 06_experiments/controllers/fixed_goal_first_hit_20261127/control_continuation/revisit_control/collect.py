@@ -8,7 +8,7 @@ import subprocess
 
 BLOCKS=(0,5,10,15)
 NAMES={"retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
-       "directed":"directed_recall_20261201_r1"}
+       "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1"}
 
 def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -28,7 +28,8 @@ def collect(base,group,physical):
         atlas_file=Path(read(audit)["artifacts"]["common_panel_fields"]["path"])
         atlas=Atlas(load_field(audit,atlas_file,16))
     blocks=range(16,32) if group=="directed" else BLOCKS
-    policies=dict(retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
+    if group=="evidence":blocks=(*range(32,48),48,53,58,63)
+    policies=dict(evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
                   familiar=("familiar",),directed=("aware","blind"))[group]
     rows=[]
     tape_hashes=[]
@@ -53,10 +54,14 @@ def collect(base,group,physical):
         start=digest(old/f"block_{b:02}/starts/receipt.json")
         blind_paths=[]
         for p in policies:
+            if group=="evidence" and b<48 and p=="clipped":continue
             for g in range(16):
                 if group=="retry":
                     folder=root/f"block_{b:02}"/"results"/f"{p}_{g}"
                     expected=[signature,start,"9e25f7c150185670c192aea629daee8b0226944dd69d236af926e86604581db0",b,p,g]
+                elif group=="evidence":
+                    folder=root/"results"/f"{b}_{p}_{g}"
+                    expected=[signature,digest(root/"models.json"),start,b,p,g]
                 elif group=="feedback":
                     folder=root/"results"/f"{b}_{p}_{g}"
                     expected=[signature,start,b,p,g]
@@ -92,8 +97,10 @@ def collect(base,group,physical):
             if any(actions!=longest[0][:len(actions)] or poses!=longest[1][:len(poses)] for actions,poses in blind_paths):
                 raise ValueError("Changing the nominal command altered a blind trajectory")
     result=dict(group=group,release=signature,records=rows,calibration=coverage)
+    if group=="evidence":result["calibration"]=read(root/"models.json")
     if physical:
-        if len(rows)!=len(blocks)*len(policies)*16:raise ValueError("Physical analysis requires every assigned command")
+        expected_count=384 if group=="evidence" else len(blocks)*len(policies)*16
+        if len(rows)!=expected_count:raise ValueError("Physical analysis requires every assigned command")
         result["atlas_sha256"]=digest(atlas_file)
         jobs=list((root/"jobs").glob("*.json")) if group!="retry" else list(root.glob("job_*.json"))
         ids=[read(j)["job"] for j in jobs]

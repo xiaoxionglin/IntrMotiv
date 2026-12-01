@@ -1,0 +1,7 @@
+# Changing the request origin by one primitive action
+
+At each of the 16 familiar starts from the four-tape study, consider each of the five possible primitive moves before a goal is supplied. This defines 80 candidate query origins. Use only reward-free calibration tapes to check which of those moves were observed and which DG targets were witnessed subsequently. A missing first action establishes no fact about its resulting state. Retain all 80 in the accounting.
+
+Use the pre-command sensory and CA3 key at step one to merge only matching origins. At a recognized origin select the shortest witnessed suffix reaching the requested winner, just as at a reset. If there is no witness to a goal, replay the broadest single suffix from that origin. The matched blind controller uses that suffix for every goal. Use 255 remaining decisions; a missing target at the end of a shorter tape would be unresolved. Compare all commands on each encountered noninitial goal and report single versus multiple observed continuations. These paths were executed by DMLab during independent goal-blind collection. This retrospective calculation tests witness availability and route choice, conditional on exact replay. Reserve claims of deployment at perturbed origins for a fresh execution.
+
+A single witnessed suffix can cover every goal while giving zero control over ordering. The comparison tests whether the useful branching seen at a reset survives one uncommanded action. It adds no new architecture or data at a test start.
