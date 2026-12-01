@@ -54,7 +54,10 @@ def summarize(blocks):
         return dict(bounds=mean.tolist(),ci95=[float(np.quantile(boot[:,0],.025)),float(np.quantile(boot[:,1],.975))])
     data={p:{k:[] for k in ("arrival","time","order","order_vs_blind")} for p in OPTIONS}
     spill={p:{g:[] for g in SOURCES} for p in OPTIONS if p!="blind"}
+    original_orders={g:[] for g in SOURCES}
+    other_arrivals={g:[] for g in SOURCES}
     observed_seeds=set()
+    reach={"alternate_command":0,"only_DG4_command":0,"unwitnessed":0}
     for b in range(120):
         source=SOURCES[b%15]
         rows=blocks[b]
@@ -69,6 +72,20 @@ def summarize(blocks):
             observed_seeds.add(seed)
         paths={(r["policy"],r["command"]):r for r in rows}
         rivals=[c for c in SOURCES if c!=source]
+        alternate_witness=any(paths["planned",r]["issued"] and paths["planned",r]["times"][GOAL] is not None
+                              for r in rivals)
+        own_witness=any(paths[p,GOAL]["issued"] and paths[p,GOAL]["times"][GOAL] is not None for p in OPTIONS)
+        category="alternate_command" if alternate_witness else "only_DG4_command" if own_witness else "unwitnessed"
+        reach[category]+=1
+        for g in SOURCES:
+            if g==source:
+                original_orders[g].append(np.zeros(2))
+                other_arrivals[g].append(np.zeros(2))
+                continue
+            pairs=[subtract(outcome(paths["planned",g],g,c),outcome(paths["planned",c],g,c))
+                   for c in set(range(16))-{source,g}]
+            original_orders[g].append(np.mean(pairs,axis=0))
+            other_arrivals[g].append(outcome(paths["planned",g],g))
         rival_order=np.mean([outcome(paths["planned",r],GOAL,r) for r in rivals],axis=0)
         def first_order(row):
             return np.mean([outcome(row,GOAL,r) for r in rivals],axis=0)
@@ -102,6 +119,7 @@ def summarize(blocks):
                     if plus+minus and np.all(diff[:,0]==diff[:,1]) else None))
         if p!="blind":
             row["other_goal_order_delta"]={g:interval(np.asarray(v)*15/14) for g,v in spill[p].items()}
+            row["other_goal_order"]={g:interval((np.asarray(v)+original_orders[g])*15/14) for g,v in spill[p].items()}
         result[p]=row
     # For each option the scientific claim requires both paired improvements.
     # Holm adjusts the resulting conjunction tests across all inspected replacement policies.
@@ -114,7 +132,8 @@ def summarize(blocks):
         for i,p in enumerate(sorted(options,key=conjunct.get)):
             previous=max(previous,min(1.,conjunct[p]*(len(options)-i)))
             result[p]["joint_improvement_holm_p"]=previous
-    return dict(blocks=len(blocks),issued_starts=len(observed_seeds),eligible=120,policies=result)
+    return dict(blocks=len(blocks),issued_starts=len(observed_seeds),eligible=120,policies=result,reachability=reach,
+                unchanged_other_arrivals={g:np.sum(v,axis=0).tolist() for g,v in other_arrivals.items()})
 
 
 if __name__=="__main__":

@@ -42,7 +42,24 @@ def export():
             raise ValueError("Wrong discovery binding")
         blocks[b]=rows
         starts[b]=dict(scans=start["scans"],receipt_sha256=sha(seal))
-    jobs=sorted([read(p)["job"] for k in ("jobs","tie_jobs") for p in (HERE/k).glob("*.json")]
+    revisits={}
+    old=HERE.parent/"independent_planner_64_20261130_r1"
+    for b in range(64):
+        if b%16==4:continue
+        work=HERE/"same_starts"/f"block_{b:02}"
+        revisit=read(work/"revisit.json")
+        if len(revisit)!=5:raise ValueError("Incomplete diagnostic replays")
+        for r in revisit:
+            dest=work/"results"/r["policy"]
+            rec=read(dest/"receipt.json")
+            prior=old/f"block_{b:02}"/"starts/receipt.json"
+            expected=[sha(HERE/"revisit.sha256"),sha(work/"policy.npz"),
+                      "8554fd46fdf3354d57b6d00ff10482d874ad19e6e52f6dd8297a9a943e39f32c",
+                      sha(prior),b,r["policy"],4]
+            if rec["binding"]!=expected or rec["files"]["compact.json"]!=sha(dest/"compact.json") or r!=read(dest/"compact.json"):
+                raise ValueError("Mismatched original-start replay")
+        revisits[b]=revisit
+    jobs=sorted([read(p)["job"] for k in ("jobs","tie_jobs","revisit_jobs") for p in (HERE/k).glob("*.json")]
                 +[read(HERE/"path_job.json")["job"]])
     accounting=subprocess.check_output(["sacct","-X","--noheader","-P","-j",",".join(jobs),"-o","JobIDRaw,State,ExitCode,Elapsed,NodeList"],text=True).splitlines()
     if len(accounting)!=len(jobs) or any(row.split("|")[1:3]!=["COMPLETED","0:0"] for row in accounting):
@@ -50,6 +67,7 @@ def export():
     encoded=json.dumps(blocks,separators=(",",":")).encode()
     files={"outcomes.json.gz":gzip.compress(encoded,mtime=0),"paths_new.json.gz":(HERE/"paths_new.json.gz").read_bytes(),
            "paths_old.json.gz":(HERE/"paths_old.json.gz").read_bytes()}
+    files["revisit.json.gz"]=gzip.compress(json.dumps(revisits,separators=(",",":")).encode(),mtime=0)
     receipt=dict(directory=str(HERE),starts=starts,accounting=accounting,
                  original_review=sha(HERE/"review.jsonl"),tie_review=sha(HERE/"tie_review.jsonl"),
                  model_release=scientifically_signed,ablation_release=ablations_signed,
