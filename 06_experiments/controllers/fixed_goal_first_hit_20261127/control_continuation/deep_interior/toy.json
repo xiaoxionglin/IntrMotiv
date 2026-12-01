@@ -1,0 +1,44 @@
+{
+  "identified": {
+    "aware": {
+      "requests": 4,
+      "arrivals": 4,
+      "reproduced_first_successor": 4,
+      "order": 1.0
+    },
+    "blind": {
+      "requests": 4,
+      "arrivals": 2,
+      "reproduced_first_successor": 4,
+      "order": 0.0
+    }
+  },
+  "uncovered": {
+    "aware": {
+      "requests": 4,
+      "arrivals": 2,
+      "reproduced_first_successor": 4,
+      "order": 0.0
+    },
+    "blind": {
+      "requests": 4,
+      "arrivals": 2,
+      "reproduced_first_successor": 4,
+      "order": 0.0
+    }
+  },
+  "aliased": {
+    "aware": {
+      "requests": 4,
+      "arrivals": 2,
+      "reproduced_first_successor": 2,
+      "order": 0.0
+    },
+    "blind": {
+      "requests": 4,
+      "arrivals": 2,
+      "reproduced_first_successor": 2,
+      "order": 0.0
+    }
+  }
+}
