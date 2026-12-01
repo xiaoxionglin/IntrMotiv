@@ -44,6 +44,9 @@ class RouteLibrary:
         self.retrievals=0
         self.fallbacks=0
 
+    def rank(self, candidates, distances, goal):
+        return np.lexsort((candidates, distances, self.times[candidates,goal]))[0]
+
     def choose(self, feature, state, winner, goal, remaining, fallback):
         if self.cursor is not None and (self.cursor>=self.end or self.next_winner[self.cursor-1]!=winner):
             self.cursor=None
@@ -61,7 +64,7 @@ class RouteLibrary:
                 if valid.any():
                     # Shortest witnessed path among matches, then distance and replay row.
                     candidates=indices[valid]
-                    best=np.lexsort((candidates,np.atleast_1d(dist)[valid],times[valid]))[0]
+                    best=self.rank(candidates, np.atleast_1d(dist)[valid], goal)
                     self.cursor=int(candidates[best])
                     self.end=self.cursor+int(self.times[self.cursor,goal])
                     break

@@ -9,7 +9,7 @@ import subprocess
 BLOCKS=(0,5,10,15)
 NAMES={"retry":"revisit_control_20261201_r1","feedback":"feedback_control_20261201_r1","familiar":"familiar_routes_20261201_r1",
        "directed":"directed_recall_20261201_r1","evidence":"sensory_readout_20261201_r1","anchors":"anchor_routes_20261201_r1",
-       "competing":"competing_outcomes_20261201_r1"}
+       "competing":"competing_outcomes_20261201_r1","ordered":"ordered_routes_20261201_r1","transfer":"ordered_transfer_20261201_r1"}
 
 def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -28,11 +28,11 @@ def collect(base,group,physical):
         audit=base/"full_analysis_recovery_release_20261130/field_reuse_audit.json"
         atlas_file=Path(read(audit)["artifacts"]["common_panel_fields"]["path"])
         atlas=Atlas(load_field(audit,atlas_file,16))
-    route_trials = group in ("directed","competing")
+    route_trials = group in ("directed","competing","transfer")
     blocks=range(16,32) if route_trials else BLOCKS
     if group=="evidence":blocks=(*range(32,48),48,53,58,63)
     if group=="anchors":blocks=range(48,64)
-    policies=dict(competing=("hit","signed"),anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
+    policies=dict(transfer=("ordered","shortest","blind"),ordered=("route",),competing=("hit","signed"),anchors=("select","blind"),evidence=("dense","clipped"),retry=("static","revisit","blind_revisit"),feedback=("filter","route"),
                   familiar=("familiar",),directed=("aware","blind"))[group]
     rows=[]
     tape_hashes=[]
@@ -87,7 +87,7 @@ def collect(base,group,physical):
                 elif group=="evidence":
                     folder=root/"results"/f"{b}_{p}_{g}"
                     expected=[signature,digest(root/"models.json"),start,b,p,g]
-                elif group=="feedback":
+                elif group in ("feedback","ordered"):
                     folder=root/"results"/f"{b}_{p}_{g}"
                     expected=[signature,start,b,p,g]
                 elif route_trials:
@@ -102,7 +102,7 @@ def collect(base,group,physical):
                 if (rec["binding"]!=expected or digest(folder/"compact.json")!=rec["files"]["compact.json"] or
                     (row["block"],row["policy"],row["command"])!=(b,"route" if route_trials else p,g)):
                     raise ValueError("Compact outcomes or binding differ")
-                if route_trials:row["policy"]=f"{group}_{p}"
+                if route_trials or group=="ordered":row["policy"]=f"{group}_{p}"
                 row.pop("actions",None)
                 if physical:
                     path=read(folder/"trajectory.json")

@@ -11,8 +11,8 @@ HERE=Path(__file__).resolve().parent
 OLD=HERE.parent/"independent_planner_64_20261130_r1"
 
 
-def run(b,tapes):
-    if b not in range(32,48) or any(t not in range(4) for t in tapes):raise ValueError("Unexpected calibration row")
+def run(b,tapes, *, action_stream=None):
+    if b not in range(32,48) or (action_stream is None and any(t not in range(4) for t in tapes)):raise ValueError("Unexpected calibration row")
     spec=importlib.util.spec_from_file_location("independent_worker",OLD/"worker.py")
     old=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
@@ -46,8 +46,13 @@ def run(b,tapes):
                 data=[observe(core)]
                 actions=[]
                 ended=False
+                stream = action_stream(b, t) if action_stream else None
+                if stream is not None and (len(stream) != 256 or any(a not in range(5) for a in stream)):
+                    raise ValueError("Invalid discovery action stream")
                 for step in range(256):
-                    if t%2==0 or step==0 or rng.random()<.25:a=int(rng.integers(5))
+                    if stream is not None:
+                        a = int(stream[step])
+                    elif t%2==0 or step==0 or rng.random()<.25:a=int(rng.integers(5))
                     obs,done=api["advance"](a)
                     if done:
                         ended=True

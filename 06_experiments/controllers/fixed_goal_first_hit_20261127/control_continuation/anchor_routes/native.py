@@ -16,11 +16,11 @@ OLD = HERE.parent / "independent_planner_64_20261130_r1"
 BLOCKS = range(48, 64)
 
 
-def build_bank(engine, table, signature):
+def build_bank(engine, table, signature, *, root=HERE, anchor_type=Anchor):
     bank = {}
     hashes = []
     for block in BLOCKS:
-        packet = HERE / "anchors" / str(block)
+        packet = root / "anchors" / str(block)
         start = OLD / f"block_{block:02}/starts/receipt.json"
         engine.authenticated_packet(packet, [signature, table.digest(start), block])
         hashes.append(table.digest(packet / "tapes.npz"))
@@ -28,7 +28,7 @@ def build_bank(engine, table, signature):
             origin = bytes(arrays["origin"])
             if origin in bank:
                 raise ValueError("Duplicate observable origins across calibration starts")
-            anchor = Anchor(int(arrays["source"]))
+            anchor = anchor_type(int(arrays["source"]))
             for index in range(len(arrays["lengths"])):
                 if arrays["lengths"][index]:
                     anchor.observe(arrays[f"a{index}"], arrays[f"w{index}"])
@@ -36,7 +36,7 @@ def build_bank(engine, table, signature):
     return bank, hashes
 
 
-def run(mode, block, goals):
+def run(mode, block, goals, *, bank_root=None, anchor_type=Anchor):
     if block not in BLOCKS:
         raise ValueError("Unexpected calibration or evaluation start")
     spec = importlib.util.spec_from_file_location("independent_worker", OLD / "worker.py")
@@ -113,7 +113,9 @@ def run(mode, block, goals):
         engine.authenticated_packet(dest, binding)
 
     def evaluate(api, adapter, evaluator):
-        bank, hashes = build_bank(engine, table, signature)
+        root = HERE if bank_root is None else bank_root
+        bank, hashes = build_bank(engine, table, table.digest(root/"release.sha256"),
+                                  root=root, anchor_type=anchor_type)
         replay = Replay(bank, blind=mode == "blind")
         class Acting(ActionTable):
             def forward(self, core, commands, remaining):

@@ -12,6 +12,10 @@ The [sensory probe](06_experiments/controllers/fixed_goal_first_hit_20261127/con
 
 In the [early-action comparison](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/competing_outcomes/README.md), replay estimated +0.65 points more steering from choosing one order-trained action and then resuming exploration. Executing that table for 64 decisions gave 77/240 early arrivals versus 119/240 with the existing planner. Record who chooses the continuation actions for every replay estimate. Before adopting a table, compare the full controller on the same starts and score it both at the handoff and at the final deadline. The scorer now reports both windows. For movement comparisons, truncate all policies at the shortest observed path for each request so earlier successes cannot shorten just one policy’s observation window.
 
+### Reuse an executed trajectory when a new route selector chooses the identical tape
+
+The two familiar-start selectors selected the same exploration tape up to the same target on 200 of 240 requests. Re-executing all 240 would run 200 redundant trials. The [route verifier](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/ordered_routes/verify_familiar.py) re-derives both choices from the original signed reward-free tapes, binds each native query to its own release and exact start, and checks its executed primitives and DG winners against the chosen tape. It then applies the same independent physical atlas to every path. New execution is required for every changed selection. The same shortcut is inapplicable to approximate retrieval from a different start. [Study and results](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/ordered_routes/README.md)
+
 ### Normalize metadata at replay transport boundaries — 2026-11-27
 
 - **Evidence:** Qualification `8950150` completed 5,000 factual decisions and the frozen/reward-free checks, then failed because Gymnasium's `Discrete.n` is a NumPy integer. JSON rejected it; leaving the same scalar in a tensor checkpoint also conflicts with safe `weights_only=True` loading.

@@ -14,21 +14,27 @@ OLD=HERE.parent/"independent_planner_64_20261130_r1"
 TRAIN=HERE.parent/"landmark_evidence_20261201_r1"
 
 
-def run(mode,block,previous,goals):
-    if (block not in (34,42) or previous not in (3,4) or mode not in ("history","sensory")):
+def run(mode,block,previous,goals, *, panel=None, prepared_bank=None):
+    legacy = panel is None and prepared_bank is None
+    if legacy and (block not in (34,42) or previous not in (3,4) or mode not in ("history","sensory")):
         raise ValueError("Unregistered interior condition")
-    packets, hashes=load_tapes(TRAIN)
-    bank={}
-    for p in packets:
-        order=p["actions"]
-        key=bytes(p["key"][1])
-        if mode=="history":
-            key=(bytes(p["key"][0]),int(order[0]),key)
-        source=int(p["winner"][1])
-        anchor=bank.setdefault(key,Anchor(source))
-        if anchor.source!=source:raise ValueError("Conflicting winner at same key")
-        anchor.observe(order[1:],p["winner"][2:])
-    replay=Replay(bank)
+    use_history = mode == "history" or not legacy
+    blind = mode == "blind"
+    if prepared_bank is not None:
+        bank, hashes = prepared_bank(HERE,mode,block,previous)
+    else:
+        packets, hashes = load_tapes(TRAIN) if legacy else panel.load(HERE,mode,block,previous)
+        bank={}
+        for p in packets:
+            order=p["actions"]
+            key=bytes(p["key"][1])
+            if use_history:
+                key=(bytes(p["key"][0]),int(order[0]),key)
+            source=int(p["winner"][1])
+            anchor=bank.setdefault(key,Anchor(source))
+            if anchor.source!=source:raise ValueError("Conflicting winner at same key")
+            anchor.observe(order[1:],p["winner"][2:])
+    replay=Replay(bank,blind=blind)
     spec=importlib.util.spec_from_file_location("independent_worker",OLD/"worker.py")
     old=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(old)
@@ -54,17 +60,17 @@ def run(mode,block,previous,goals):
         features=core.detach().cpu().numpy()
         winner,_=state_codes(features,16,71)
         source=int(winner[0])
-        if source!=16:raise ValueError("Unexpected silent-state qualification")
+        if legacy and source!=16:raise ValueError("Unexpected silent-state qualification")
         start=dict(basis,source=source,prefix=[*basis["prefix"],previous],signature=signature)
         key=fingerprint(features[0,:1149])
-        expected=(origin,previous,key) if mode=="history" else key
-        if expected not in bank:raise ValueError("Perturbed observable does not match held tape")
+        expected=(origin,previous,key) if use_history else key
+        if legacy and expected not in bank:raise ValueError("Perturbed observable does not match held tape")
         class Acting(ActionTable):
             def forward(self,core,commands,remaining):
                 x=core.detach().cpu().numpy()
                 w,_=state_codes(x,16,71)
                 key=fingerprint(x[0,:1149])
-                if mode=="history":key=(origin,previous,key)
+                if use_history:key=(origin,previous,key)
                 a=replay.choose(key,int(w[0]),int(commands.item()))
                 logits=core.new_zeros((1,5))
                 logits[0,a]=1
@@ -81,19 +87,20 @@ def run(mode,block,previous,goals):
                                              targets=list(range(16)),horizon=255)
                 rows.sort(key=lambda x:x["target"])
                 own=rows[g]
-                if (not own["exact_start_verified"] or own["source"]!=16 or
+                if (not own["exact_start_verified"] or own["source"]!=source or
                     [x["target"] for x in rows]!=list(range(16)) or
                     api["decisions"]()-before!=len(start["prefix"])+own["elapsed"]):
                     raise ValueError("Incomplete matched perturbation")
-                chosen=bank[expected].routes.get(g,bank[expected].blind)
+                anchor=bank.get(expected)
+                chosen=None if anchor is None else (anchor.blind if blind else anchor.routes.get(g,anchor.blind))
                 steps=own["elapsed"]
                 observed=[x["winner"][0] if x["winner"] else 16 for x in own["trajectory"][1:]]
-                exact=(own["executed_actions"]==chosen.actions[:steps].tolist() and
+                exact=(chosen is not None and own["executed_actions"]==chosen.actions[:steps].tolist() and
                        observed==chosen.winners[:steps].tolist())
                 engine.gate_state(api,adapter,evaluator,plan)
-                compact=dict(block=block,action=previous,source=16,seed=start["seed"],policy=mode,command=g,
+                compact=dict(block=block,action=previous,source=source,seed=start["seed"],policy=mode,command=g,
                              issued=True,elapsed=steps,censored=own["censored"],times=[x["hit_time"] for x in rows],
-                             route_supported=replay.supported,prefix_verified=exact,origin=key.hex(),
+                             approach_matched=anchor is not None,route_supported=replay.supported,prefix_verified=exact,origin=key.hex(),
                              pose=own["trajectory"][0]["position"],rotation=own["trajectory"][0]["rotation"])
                 with engine.packet(dest) as tmp:
                     engine.write(tmp/"compact.json",compact)

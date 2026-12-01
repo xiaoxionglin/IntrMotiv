@@ -18,6 +18,9 @@ class Anchor:
         self.blind = None
         self.blind_coverage = -1
 
+    def priority(self, winners):
+        return len(winners)
+
     def observe(self, actions, winners):
         actions = np.asarray(actions, dtype=np.int16)
         winners = np.asarray(winners, dtype=np.int16)
@@ -30,7 +33,7 @@ class Anchor:
             self.blind_coverage = coverage
         for goal in visible.intersection(range(self.goals)) - {self.source}:
             stop = int(np.flatnonzero(winners == goal)[0]) + 1
-            if goal not in self.routes or stop < len(self.routes[goal].actions):
+            if goal not in self.routes or self.priority(winners[:stop]) < self.priority(self.routes[goal].winners):
                 self.routes[goal] = Route(actions[:stop].copy(), winners[:stop].copy())
 
     @property
