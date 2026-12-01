@@ -12,7 +12,7 @@ HERE=Path(__file__).resolve().parent
 ORIGINAL=HERE.parent/"feedback_control_20261201_r1"/"worker.py"
 
 
-def run(mode,block,goals):
+def run(mode,block,goals,*,resume_planning=False):
     if mode not in ("aware","blind"):raise ValueError(mode)
     if hashlib.sha256(ORIGINAL.read_bytes()).hexdigest()!="ec1fd1ac7b3f7a35b8b97329ba44961fd1699cb9cd30b664bdb34aab722f0721":
         raise ValueError("Frozen native trial runner changed")
@@ -23,7 +23,7 @@ def run(mode,block,goals):
         weights=fit["planned_action"]
     modal=np.stack([(weights==a).sum(axis=1) for a in range(5)],axis=1).argmax(axis=1)
     trial.HERE=HERE/mode
-    trial.RouteLibrary=functools.partial(DirectedRecall,modal=modal if mode=="blind" else None)
+    trial.RouteLibrary=functools.partial(DirectedRecall,resume_planning=resume_planning,modal=modal if mode=="blind" else None)
     trial.run(block,"route",goals)
 
 

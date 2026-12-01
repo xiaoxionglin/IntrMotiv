@@ -3,7 +3,8 @@ from policy import RouteLibrary
 
 
 class DirectedRecall(RouteLibrary):
-    def __init__(self,*args,modal=None,**kwargs):
+    def __init__(self,*args,modal=None,resume_planning=False,**kwargs):
+        self.resume_planning=resume_planning
         self.modal=modal
         super().__init__(*args,**kwargs)
 
@@ -18,7 +19,8 @@ class DirectedRecall(RouteLibrary):
                 self.surrogate=(self.surrogate+1)%self.goals
                 self.cursor=None
             goal=self.surrogate
-        if remaining>192:
+        if remaining>192 or (self.resume_planning and 64<remaining<=128):
+            self.cursor=None
             self.previous=(state,int(fallback))
             return int(fallback)
         return super().choose(feature,state,winner,goal,remaining,fallback)
