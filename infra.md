@@ -4,6 +4,12 @@ Track concrete infrastructure findings here so future threads can reuse
 evidence and coordinate improvements. Consult this file before related work;
 keep implementation guidance in the canonical workflow documents linked below.
 
+### Preserve the executed baseline when smoothing an action table
+
+The DG-strength and sensory readouts take logarithms of empirical next-winner probabilities. Adding prior counts makes this fit possible and can reorder the greedy actions when action sample sizes differ. In the sensory comparison, one-step command steering rose by 0.180 percentage points against the smoothed baseline and changed by −0.020 points against the original table. Reporting only the first contrast would change the deployment decision.
+
+The [sensory probe](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/sensory_readout/probe.py) checks action parity with the archived policy and scores both controls on identical held-out decisions. For later table extensions, retain the original table actions, the matched preprocessing-only control and the candidate. Verify parity before scoring and report the paired differences against both controls. The completed [architecture comparison](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/README.md#what-to-change-in-the-architecture) meets those checks.
+
 ### Normalize metadata at replay transport boundaries — 2026-11-27
 
 - **Evidence:** Qualification `8950150` completed 5,000 factual decisions and the frozen/reward-free checks, then failed because Gymnasium's `Discrete.n` is a NumPy integer. JSON rejected it; leaving the same scalar in a tensor checkpoint also conflicts with safe `weights_only=True` loading.
