@@ -27,20 +27,22 @@ def shards():
     return jobs
 
 
-def submit(live):
+def submit(live, *, jobs=None, root=HERE, job_prefix="dg_return"):
+    if jobs is None:
+        jobs=shards()
     dependency = "PREFLIGHT"
-    for j,(mode, block, goals) in enumerate(shards()):
+    for j,(mode, block, goals) in enumerate(jobs):
         command = ["sbatch","--parsable","--partition=cpu","--constraint=milan","--exclude=n3507",
                    "--ntasks=1","--cpus-per-task=2","--mem=12G","--time=00:30:00",
-                   f"--chdir={HERE}",f"--output={HERE}/slurm/%j.out",f"--error={HERE}/slurm/%j.err",
-                   f"--job-name=dg_return_{j}"]
+                   f"--chdir={root}",f"--output={root}/slurm/%j.out",f"--error={root}/slurm/%j.err",
+                   f"--job-name={job_prefix}_{j}"]
         if j:
             command.extend([f"--dependency=afterok:{dependency}", "--kill-on-invalid-dep=yes"])
-        command.extend([str(HERE/"run.sh"),mode,str(block), *map(str,goals)])
+        command.extend([str(root/"run.sh"),mode,str(block), *map(str,goals)])
         if not live:
             print(json.dumps(command))
             continue
-        path = HERE/"jobs"/f"{j}.json"
+        path = root/"jobs"/f"{j}.json"
         if not path.exists():
             job = subprocess.check_output(command,text=True).strip().split(";")[0]
             if not job.isdigit():
