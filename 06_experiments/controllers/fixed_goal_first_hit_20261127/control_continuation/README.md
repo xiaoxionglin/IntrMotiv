@@ -4,6 +4,8 @@ The previous native study found that high arrival rates could coexist with an ad
 
 ## What the experiments show
 
+**Downstream physical reward.** A manager trained on native location-3 pickups chose among the frozen controller’s 16 DG requests. Across three independent training seeds, the requested-DG and goal-blind policies each collected the reward on 3/96 matched held-out resets. [Budget, physical endpoint, and paired results](downstream/README.md)
+
 The smallest design verified across all sixteen DG identities stores a witnessed sequence of primitive actions for each recognizable start and requested DG. After exploration, the agent looks up the shortest sequence that reached the requested winner and executes it. The detector, CA3 and neural weights are frozen. The native tests used the C05 seed-99 checkpoint at 100,007,936 frames. [Donor and runtime](../runtime/remote_preflight.json)
 
 A familiar start has reward-free exploration tapes from that same origin. On unfamiliar starts the controller retrieves tapes from other origins, matching the current DG and trace state, sensory reading, and at most one preceding state and motor action. The blind comparison uses the same bank while ignoring the request. The order effect measures whether requesting the target makes it appear before a rival more often than requesting the rival from that same state. Counts exclude targets already active when the command was issued.
