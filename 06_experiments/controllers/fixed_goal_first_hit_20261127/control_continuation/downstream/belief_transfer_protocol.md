@@ -31,6 +31,22 @@ Manager jobs 8994957 and 8994959 also aborted with native buffer-overflow exit 1
 
 The interim paired audit for seed 3 passed all start, budget, schedule and reward checks. The manager saw three training pickups, selected DG7 and picked up the reward on 1/64 held-out resets. Blind dispatch saw three training pickups and picked up the reward on 4/64 held-out resets. This is one of the three prescribed pairs. The panel estimate requires the two restarted managers and the full paired scorer.
 
+### Recover the pickup endpoint from the interrupted runs
+
+The [pickup recovery scorer](score_pickup_recovery.py) extracts the raw +10 event only within the first episode of each completed trial. It reproduced every outcome from 768 preserved complete trials and matched the interrupted jobs' cumulative pickup checks. It discards the last trial in each interrupted job. This recovers 51 held-out trials for manager seed 1 and 61 for seed 2. Both trained posteriors have a unique maximizer, DG9. Across those prefixes and the complete seed-3 pair, both arms collected the reward on 9 of 176 matched held-out starts. The blinded comparison uses the same reset indices.
+
+Jobs 8995971 and 8995972 complete the remaining 13 and 3 starts using the frozen worker with the reconstructed DG9 choice. Job 8995973 checks their original blind camera hashes, positions, orientations, reset indices, budgets and worker metadata. The pickup recovery manifest SHA-256 is `ced3f24622e5ff1a2cb8d9ef70c3eca74d5cc724a564348899875e2de27af42c`. The interrupted trajectory files are unavailable, so the log reconstruction cannot independently verify those prefixes' camera hashes and poses. The full manager reruns remain on the original paired-score dependency.
+
+The completed pickup reconstruction gives **9/192 manager pickups (4.69%) and 11/192 blind pickups (5.73%)**. Seven starts succeeded only with the manager, nine only with blind dispatch, and two in both arms. The difference was −1.04 percentage points. A paired bootstrap stratified by fitted manager seed gives a 95% interval of −5.21 to +3.13 percentage points, conditional on these three fitted managers and the recovered pickup records. [Reconstructed held-out outcomes](endpoint_pickup_recovery_results.json)
+
+| Manager seed | Manager training pickups | Selected DG | Held-out manager pickups | Held-out blind pickups |
+|---|---:|---|---:|---:|
+| 1 | 6 | DG9 | 3/64 | 3/64 |
+| 2 | 2 | DG9 | 5/64 | 4/64 |
+| 3 | 3 | DG7 | 1/64 | 4/64 |
+
+This same-map test gives no evidence that one learned DG request improves physical pickup over reward-independent dispatch of the same frozen worker at this budget. Each manager saw two to six positive training outcomes across 16 commands. The comparison leaves open whether the manager needed more pickup feedback or whether the available sustained requests rarely reached the reward site.
+
 ## Earlier whole-cell panel
 
 The R1 replay (8992921) diverged on the second occurrence when reusing one DMLab object for the same reset seed. No R1 production runs were released. The archived evaluator recreates its DMLab object for each replay. R2 created a fresh object for each parity trial (8992934) and reproduced all four reference trajectories. R3 applies the same contract to every trial. Its parity job 8992938 reproduced the full 128 decisions of each reference trajectory.

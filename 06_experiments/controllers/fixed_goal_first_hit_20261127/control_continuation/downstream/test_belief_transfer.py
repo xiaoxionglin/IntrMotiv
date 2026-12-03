@@ -5,6 +5,7 @@ import pytest
 from belief_transfer import HORIZON, TEST, TRAIN, blind_commands, replay_manager, reset_seeds
 from experiment import Manager
 from score_belief_transfer import validate_trial
+from score_pickup_recovery import pickup_stream
 
 
 def test_blind_schedule_balanced_and_resets_disjoint():
@@ -47,3 +48,14 @@ def test_manager_checkpoint_reconstructs_training_and_evaluation_rng(cut):
     replay_manager(resumed, prefix, seeds)
     assert run(resumed, cut, len(seeds)) == run(original, cut, len(seeds))
     assert resumed.rng.bit_generator.state == original.rng.bit_generator.state
+
+
+def test_pickup_log_excludes_later_episodes_and_interrupted_trial(tmp_path):
+    log = tmp_path / "run.log"
+    level = "level openfield_map2_fixed_loc3 task id 0"
+    log.write_text(
+        f"{level}\nMap number:\t3\nMap number:\t3\napi:pickup: 10\n"
+        f"{level}\nMap number:\t3\napi:pickup: 10\n"
+        f"{level}\nMap number:\t3\napi:pickup: 10\n*** buffer overflow detected ***\n"
+    )
+    assert pickup_stream(log, aborted=True) == [False, True]

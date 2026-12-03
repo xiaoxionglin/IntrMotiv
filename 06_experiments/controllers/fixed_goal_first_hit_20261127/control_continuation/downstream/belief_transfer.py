@@ -180,7 +180,7 @@ def publish(path, result):
     tmp.replace(path)
 
 
-def run(arm, seed, mode, variant, blind_range=None, manager_batch=None):
+def run(arm, seed, mode, variant, trial_range=None, manager_batch=None, fixed_goal=None):
     import deepmind_lab
     from sample_factory.algo.utils.make_env import make_env_func_batched
     from sf_working_directories.IntrMotiv.evaluation import target_control_interventions as engine
@@ -252,8 +252,8 @@ def run(arm, seed, mode, variant, blind_range=None, manager_batch=None):
         schedule = blind_commands(seed)
         rows = []
         indices = [0, 1, TRAIN] if mode == "smoke" else range(TRAIN + TEST)
-        if blind_range is not None:
-            indices = range(*blind_range)
+        if trial_range is not None:
+            indices = range(*trial_range)
         seeds = reset_seeds(seed)
         identity = dict(arm=arm, seed=seed, horizon=HORIZON, frameskip=cfg.env_frameskip,
                         checkpoint=manifest["source_checkpoint_sha256"], actor=module_hash(actor),
@@ -277,7 +277,12 @@ def run(arm, seed, mode, variant, blind_range=None, manager_batch=None):
 
         for i in indices:
             training = i < TRAIN
-            goal = manager.choose(training) if arm == "manager" else int(schedule[i])
+            if arm == "manager":
+                goal = manager.choose(training)
+            elif arm == "fixed":
+                goal = fixed_goal
+            else:
+                goal = int(schedule[i])
             row = trial(goal, seeds[i])
             if training and arm == "manager":
                 manager.update(goal, row["first_hit"] is not None)
@@ -290,27 +295,34 @@ def run(arm, seed, mode, variant, blind_range=None, manager_batch=None):
     assert module_hash(actor) == plan["expected_frozen"]["actor"]
     if manager_batch is not None and len(rows) < TRAIN + TEST:
         return
-    suffix = "" if blind_range is None else f"_{blind_range[0]}_{blind_range[1]}"
+    suffix = "" if trial_range is None else f"_{trial_range[0]}_{trial_range[1]}"
     path = WORK / f"{mode}_{arm}_{seed}{suffix}.json"
     publish(path, result)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=ARMS)
+    parser.add_argument("arm", choices=(*ARMS, "fixed"))
     parser.add_argument("seed", type=int, choices=(1, 2, 3))
     parser.add_argument("mode", choices=("parity", "smoke", "result"))
     parser.add_argument("--worker", choices=("endpoint", "whole-cell"), required=True)
     slicing = parser.add_mutually_exclusive_group()
-    slicing.add_argument("--blind-range", type=int, nargs=2, metavar=("START", "STOP"))
+    slicing.add_argument("--blind-range", "--trial-range", dest="trial_range", type=int, nargs=2,
+                         metavar=("START", "STOP"))
     slicing.add_argument("--manager-batch", type=int, metavar="TRIALS")
+    parser.add_argument("--fixed-goal", type=int, choices=range(16))
     args = parser.parse_args()
-    if args.blind_range is not None:
-        start, stop = args.blind_range
-        if args.arm != "blind" or args.mode != "result" or not 0 <= start < stop <= TRAIN + TEST:
-            parser.error("--blind-range requires a valid half-open range for a blind result")
+    if args.trial_range is not None:
+        start, stop = args.trial_range
+        if args.arm == "manager" or args.mode != "result" or not 0 <= start < stop <= TRAIN + TEST:
+            parser.error("--trial-range requires a valid half-open range for a blind or fixed result")
+    if args.arm == "fixed":
+        if args.fixed_goal is None or args.trial_range is None or start < TRAIN:
+            parser.error("fixed dispatch requires a goal and a held-out trial range")
+    elif args.fixed_goal is not None:
+        parser.error("--fixed-goal requires the fixed arm")
     if args.manager_batch is not None and (
         args.arm != "manager" or args.mode != "result" or not 1 <= args.manager_batch <= TRAIN + TEST
     ):
         parser.error("--manager-batch requires a positive batch size for a manager result")
-    run(args.arm, args.seed, args.mode, args.worker, args.blind_range, args.manager_batch)
+    run(args.arm, args.seed, args.mode, args.worker, args.trial_range, args.manager_batch, args.fixed_goal)
