@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 import numpy as np
-from scipy.sparse import csr_matrix
+from scipy.sparse import csr_matrix, vstack
 
 from pose_belief import PoseBelief
 from pose_control import PoseModel
@@ -12,19 +12,24 @@ from pose_support import pose_key, zone
 from score import tapes
 
 
-def observation_beliefs(localizer, tape):
+def observation_beliefs(localizer, tape, *, recovery=False):
     query = tape["projection_input"][:-1]
     near = np.concatenate([localizer.visual_candidates(query[i:i + 32])
                            for i in range(0, len(query), 32)])
-    framewise, filtered = [], []
+    framewise, filtered, compatible = [], [], []
     previous = None
+    recovered = None
     for t, nodes in enumerate(near):
         visual = localizer.likelihood(nodes)
-        previous = localizer.update(visual, previous, int(tape["actions"][t - 1]) if t else None)
+        action = int(tape["actions"][t - 1]) if t else None
+        previous = localizer.update(visual, previous, action)
         framewise.append(csr_matrix(visual / visual.sum()))
         filtered.append(csr_matrix(previous))
-    from scipy.sparse import vstack
-
+        if recovery:
+            recovered = localizer.update_compatible(visual, recovered, action)
+            compatible.append(csr_matrix(recovered))
+    if recovery:
+        return vstack(framewise), vstack(filtered), vstack(compatible)
     return vstack(framewise), vstack(filtered)
 
 

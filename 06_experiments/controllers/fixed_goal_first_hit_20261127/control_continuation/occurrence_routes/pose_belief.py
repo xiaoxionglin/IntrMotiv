@@ -58,3 +58,15 @@ class PoseBelief:
             background = max(0., 1 - retained.sum()) / len(prediction)
             weights = emission * (retained + background)
         return weights / weights.sum()
+
+    def update_compatible(self, emission, previous=None, action=None):
+        """Allocate incompatible transition mass to the current visual candidates."""
+        visual = emission / emission.sum()
+        if previous is None:
+            return visual
+        prediction = self.transitions[action] @ previous
+        retained = min(1.0, (1 - self.recovery) * prediction[emission > 0].sum())
+        if retained == 0:
+            return visual
+        supported = emission * prediction
+        return retained * (supported / supported.sum()) + (1 - retained) * visual

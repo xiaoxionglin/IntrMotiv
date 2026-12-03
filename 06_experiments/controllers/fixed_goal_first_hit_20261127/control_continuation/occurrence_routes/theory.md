@@ -358,3 +358,21 @@ Native pilot 8988519 runs both requests for DG13 from the first fixed reset, 847
 The [print-reviewed panel](submit_early_belief.sh) registered parity gate 8988523, one independent job per DG (8988524–8988539), and aggregate 8988540. The DG13 job skips the existing pilot packet. The gate must pass before any full-panel commands execute. The candidate release manifest SHA-256 is `7161d684a33841ae8751f95fd378c1e880ff8c20d932deb3187c0c3db1284c08`, and the scoring and execution wrapper manifest SHA-256 is `cbdafe52273953b0e017ba7df0ea524d2185f66bbed0bc2f9fb645dab3a7bfd0`.
 
 The pilot and parity gate completed. The candidate took exactly the same actions for both requests as the baseline. Request 0 reached neither region, and request 1 reached region 0 first at decision 26 and never reached region 1. Thus the large modeled advantage at known poses did not affect this start when selecting actions from a visual belief. Averaging over uncertain states can remove ties that occur at individual poses. The all-DG experiment has started and will measure how often this happens across the rest of the panel. [Verified native pilot](primary_early_belief_preflight.json)
+
+## Recover visual hypotheses when the transition prediction lacks support
+
+The existing belief filter spreads its recovery mass over every graph state before multiplying by the likelihood of the 32 retrieved views. This can let a small erroneous prediction dominate the posterior if it overlaps any retrieved view. A toy case has a 2% prediction on an incorrect visual candidate, 98% on states outside the retrieval, and a distinct correct candidate. Dividing the recovered mass over thousands of graph states gives the 2% wrong prediction most of the posterior.
+
+Let $e$ denote the retrieved likelihood and $p$ the pose prediction under the last action. Retain mass $z=(1-r)\sum_{i:e_i>0}p_i$ in the transition-supported component, where $r$ is the existing recovery floor. Within that component, normalize $e_i p_i$. Allocate the remaining mass $1-z$ to the framewise distribution proportional to $e$. This rule treats the candidate set as the observation-support test and preserves the smaller probability assigned to a weak but compatible prediction. Full incompatibility yields framewise inference. The retrieval set can itself omit the correct state, so the change needs held-out evaluation of both state inference and goal-directed actions.
+
+Audit 8989567 reused the held-out reward-free tapes and the original graph and reproduced both legacy action baselines in all four blocks. With known pose, the early-arrival tie-break changed 29,602 of 73,344 supported choices. After averaging over visual hypotheses it changed 170 with framewise vision and 338 with the existing history filter. These are replay decisions at the full remaining horizon, so the proportions do not bound native changes at shorter horizons or on different paths.
+
+| Belief update | Exact pose bins | Within 100 units and 20 degrees | Graph-optimal action |
+|---|---:|---:|---:|
+| Framewise | 443/4,096 | 837/4,096 | 47,041/73,344 |
+| Existing history filter | 333/4,096 | 647/4,096 | 43,483/73,344 |
+| Recovery within visual support | 434/4,096 | 825/4,096 | 46,290/73,344 |
+
+The [toy test](test_pose_belief.py) verifies recovery in the low-overlap case and exact reduction to framewise inference when none of the predicted states has visual support. In replay, the revised rule closed most of the gap between the original filter and framewise vision on both measures. The old history filter performed better than framewise in the completed physical panel. The replay ranking therefore cannot select a native controller. [Per-block localization, action and tie audits](primary_visual_recovery.json)
+
+Native pilot 8989625 tests both DG13 requests from reset 847000 using the same controller and graph with the revised belief update. The scorer compares with the repeated history filter and the authenticated framewise paths. The pinned release manifest SHA-256 is `457e7a84a1269dc0ce0068742ae5f10d7c7ab4a47c2d4ff21922b58eaf9d763f`.

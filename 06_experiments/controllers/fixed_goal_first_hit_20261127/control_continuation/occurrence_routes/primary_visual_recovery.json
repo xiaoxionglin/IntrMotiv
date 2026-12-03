@@ -1,0 +1,269 @@
+{
+  "job": 8989567,
+  "output_sha256": "05656f49290d4962f2abe35e011a659dc275f6e5bc46725078c8e798dcb54282",
+  "release_sha256": "8f41897e0ef85ff8847a3e16bf271abfabe9e511aae01169fd0a966036b509cd",
+  "localization_queries": 4096,
+  "localization": {
+    "pooled": {
+      "framewise": {
+        "exact": 443,
+        "near": 837
+      },
+      "filtered": {
+        "exact": 333,
+        "near": 647
+      },
+      "compatible": {
+        "exact": 434,
+        "near": 825
+      }
+    },
+    "by_block": {
+      "44": {
+        "framewise": {
+          "exact": 152,
+          "near": 243
+        },
+        "filtered": {
+          "exact": 136,
+          "near": 211
+        },
+        "compatible": {
+          "exact": 161,
+          "near": 251
+        }
+      },
+      "45": {
+        "framewise": {
+          "exact": 84,
+          "near": 213
+        },
+        "filtered": {
+          "exact": 57,
+          "near": 149
+        },
+        "compatible": {
+          "exact": 78,
+          "near": 202
+        }
+      },
+      "46": {
+        "framewise": {
+          "exact": 104,
+          "near": 171
+        },
+        "filtered": {
+          "exact": 67,
+          "near": 119
+        },
+        "compatible": {
+          "exact": 100,
+          "near": 160
+        }
+      },
+      "47": {
+        "framewise": {
+          "exact": 103,
+          "near": 210
+        },
+        "filtered": {
+          "exact": 73,
+          "near": 168
+        },
+        "compatible": {
+          "exact": 95,
+          "near": 212
+        }
+      }
+    }
+  },
+  "actions": {
+    "pooled": {
+      "framewise": {
+        "queries": 73344,
+        "optimal": 47041,
+        "zero_value": 26126,
+        "fallback": 0,
+        "total_regret": 26084.843515654222,
+        "supported": 73344,
+        "tied": 346,
+        "changed": 170
+      },
+      "filtered": {
+        "queries": 73344,
+        "optimal": 43483,
+        "zero_value": 29662,
+        "fallback": 0,
+        "total_regret": 29626.930990515775,
+        "supported": 73344,
+        "tied": 587,
+        "changed": 338
+      },
+      "compatible": {
+        "queries": 73344,
+        "optimal": 46290,
+        "zero_value": 26856,
+        "fallback": 0,
+        "total_regret": 26820.77669122128,
+        "supported": 73344,
+        "tied": 352,
+        "changed": 181
+      },
+      "known_pose": {
+        "supported": 73344,
+        "tied": 35260,
+        "changed": 29602
+      }
+    },
+    "by_block": {
+      "44": {
+        "framewise": {
+          "queries": 17431,
+          "optimal": 11635,
+          "zero_value": 5728,
+          "fallback": 0,
+          "total_regret": 5735.930470424075,
+          "supported": 17431,
+          "tied": 48,
+          "changed": 31
+        },
+        "filtered": {
+          "queries": 17431,
+          "optimal": 10727,
+          "zero_value": 6656,
+          "fallback": 0,
+          "total_regret": 6652.225300409056,
+          "supported": 17431,
+          "tied": 88,
+          "changed": 55
+        },
+        "compatible": {
+          "queries": 17431,
+          "optimal": 11445,
+          "zero_value": 5934,
+          "fallback": 0,
+          "total_regret": 5933.577803653074,
+          "supported": 17431,
+          "tied": 49,
+          "changed": 30
+        },
+        "known_pose": {
+          "supported": 17431,
+          "tied": 9350,
+          "changed": 7661
+        }
+      },
+      "45": {
+        "framewise": {
+          "queries": 17612,
+          "optimal": 10995,
+          "zero_value": 6564,
+          "fallback": 0,
+          "total_regret": 6561.995833495815,
+          "supported": 17612,
+          "tied": 202,
+          "changed": 87
+        },
+        "filtered": {
+          "queries": 17612,
+          "optimal": 9905,
+          "zero_value": 7623,
+          "fallback": 0,
+          "total_regret": 7638.7650507467415,
+          "supported": 17612,
+          "tied": 299,
+          "changed": 170
+        },
+        "compatible": {
+          "queries": 17612,
+          "optimal": 10650,
+          "zero_value": 6875,
+          "fallback": 0,
+          "total_regret": 6890.152983817445,
+          "supported": 17612,
+          "tied": 203,
+          "changed": 98
+        },
+        "known_pose": {
+          "supported": 17612,
+          "tied": 7574,
+          "changed": 6206
+        }
+      },
+      "46": {
+        "framewise": {
+          "queries": 20500,
+          "optimal": 13231,
+          "zero_value": 7238,
+          "fallback": 0,
+          "total_regret": 7229.11253335848,
+          "supported": 20500,
+          "tied": 60,
+          "changed": 31
+        },
+        "filtered": {
+          "queries": 20500,
+          "optimal": 12611,
+          "zero_value": 7858,
+          "fallback": 0,
+          "total_regret": 7850.342838485744,
+          "supported": 20500,
+          "tied": 131,
+          "changed": 76
+        },
+        "compatible": {
+          "queries": 20500,
+          "optimal": 13127,
+          "zero_value": 7338,
+          "fallback": 0,
+          "total_regret": 7329.302111006216,
+          "supported": 20500,
+          "tied": 63,
+          "changed": 33
+        },
+        "known_pose": {
+          "supported": 20500,
+          "tied": 10554,
+          "changed": 9280
+        }
+      },
+      "47": {
+        "framewise": {
+          "queries": 17801,
+          "optimal": 11180,
+          "zero_value": 6596,
+          "fallback": 0,
+          "total_regret": 6557.804678375872,
+          "supported": 17801,
+          "tied": 36,
+          "changed": 21
+        },
+        "filtered": {
+          "queries": 17801,
+          "optimal": 10240,
+          "zero_value": 7525,
+          "fallback": 0,
+          "total_regret": 7485.597800874249,
+          "supported": 17801,
+          "tied": 69,
+          "changed": 37
+        },
+        "compatible": {
+          "queries": 17801,
+          "optimal": 11068,
+          "zero_value": 6709,
+          "fallback": 0,
+          "total_regret": 6667.743792744559,
+          "supported": 17801,
+          "tied": 37,
+          "changed": 20
+        },
+        "known_pose": {
+          "supported": 17801,
+          "tied": 7782,
+          "changed": 6455
+        }
+      }
+    }
+  }
+}
