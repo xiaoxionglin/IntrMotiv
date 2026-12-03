@@ -1,0 +1,234 @@
+{
+  "control_release": "b48ef447165554c883c108dba0bda96390c49834f165ea5e96b3216944df57f5",
+  "bridge_release": "ec4d26661405f0d6d1df4fd04ef7b393f6b8a69742b8e57d2e335a9c0754d79f",
+  "rows": [
+    {
+      "replica": 0,
+      "mode": "uniform",
+      "decisions": 512,
+      "bridge_gain": 235414,
+      "bridge_gain_counting_revisits": 235414,
+      "positive_edges": 59,
+      "probe": {
+        "queries": 4096,
+        "known": 1362,
+        "known_successor": 914,
+        "modal_successor": 800.0000000000001,
+        "repeated_action": 130,
+        "repeated_known_successor": 124,
+        "observed_mass": 775.8685786435783
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4627
+    },
+    {
+      "replica": 0,
+      "mode": "targeted",
+      "decisions": 512,
+      "bridge_gain": 167556,
+      "bridge_gain_counting_revisits": 171547,
+      "positive_edges": 40,
+      "probe": {
+        "queries": 4096,
+        "known": 1382,
+        "known_successor": 927,
+        "modal_successor": 813.0000000000001,
+        "repeated_action": 138,
+        "repeated_known_successor": 131,
+        "observed_mass": 787.5947691197689
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4591
+    },
+    {
+      "replica": 0,
+      "mode": "bridge",
+      "decisions": 512,
+      "bridge_gain": 155680,
+      "bridge_gain_counting_revisits": 163662,
+      "positive_edges": 40,
+      "probe": {
+        "queries": 4096,
+        "known": 1331,
+        "known_successor": 894,
+        "modal_successor": 785.0000000000001,
+        "repeated_action": 127,
+        "repeated_known_successor": 121,
+        "observed_mass": 760.2435786435783
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4737
+    },
+    {
+      "replica": 1,
+      "mode": "uniform",
+      "decisions": 512,
+      "bridge_gain": 115739,
+      "bridge_gain_counting_revisits": 119730,
+      "positive_edges": 29,
+      "probe": {
+        "queries": 4096,
+        "known": 1390,
+        "known_successor": 942,
+        "modal_successor": 818.1666666666667,
+        "repeated_action": 132,
+        "repeated_known_successor": 126,
+        "observed_mass": 793.6769119769115
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4763
+    },
+    {
+      "replica": 1,
+      "mode": "targeted",
+      "decisions": 512,
+      "bridge_gain": 151658,
+      "bridge_gain_counting_revisits": 179595,
+      "positive_edges": 38,
+      "probe": {
+        "queries": 4096,
+        "known": 1435,
+        "known_successor": 970,
+        "modal_successor": 840.166666666667,
+        "repeated_action": 167,
+        "repeated_known_successor": 161,
+        "observed_mass": 812.5519119769118
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4723
+    },
+    {
+      "replica": 1,
+      "mode": "bridge",
+      "decisions": 512,
+      "bridge_gain": 115739,
+      "bridge_gain_counting_revisits": 299325,
+      "positive_edges": 29,
+      "probe": {
+        "queries": 4096,
+        "known": 1359,
+        "known_successor": 912,
+        "modal_successor": 796.1666666666669,
+        "repeated_action": 135,
+        "repeated_known_successor": 126,
+        "observed_mass": 772.1499888999886
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4696
+    },
+    {
+      "replica": 2,
+      "mode": "uniform",
+      "decisions": 512,
+      "bridge_gain": 103766,
+      "bridge_gain_counting_revisits": 111748,
+      "positive_edges": 26,
+      "probe": {
+        "queries": 4096,
+        "known": 1379,
+        "known_successor": 935,
+        "modal_successor": 820.6666666666669,
+        "repeated_action": 139,
+        "repeated_known_successor": 133,
+        "observed_mass": 791.4066738816736
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4631
+    },
+    {
+      "replica": 2,
+      "mode": "targeted",
+      "decisions": 512,
+      "bridge_gain": 91743,
+      "bridge_gain_counting_revisits": 119680,
+      "positive_edges": 23,
+      "probe": {
+        "queries": 4096,
+        "known": 1379,
+        "known_successor": 941,
+        "modal_successor": 831.0000000000001,
+        "repeated_action": 140,
+        "repeated_known_successor": 134,
+        "observed_mass": 803.5602453102449
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4599
+    },
+    {
+      "replica": 2,
+      "mode": "bridge",
+      "decisions": 512,
+      "bridge_gain": 99775,
+      "bridge_gain_counting_revisits": 183586,
+      "positive_edges": 25,
+      "probe": {
+        "queries": 4096,
+        "known": 1323,
+        "known_successor": 897,
+        "modal_successor": 785.0000000000001,
+        "repeated_action": 131,
+        "repeated_known_successor": 125,
+        "observed_mass": 759.3864357864354
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4599
+    },
+    {
+      "replica": 3,
+      "mode": "uniform",
+      "decisions": 512,
+      "bridge_gain": 163847,
+      "bridge_gain_counting_revisits": 167866,
+      "positive_edges": 57,
+      "probe": {
+        "queries": 4096,
+        "known": 1343,
+        "known_successor": 906,
+        "modal_successor": 795.5000000000001,
+        "repeated_action": 127,
+        "repeated_known_successor": 121,
+        "observed_mass": 771.4935786435782
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4615
+    },
+    {
+      "replica": 3,
+      "mode": "targeted",
+      "decisions": 512,
+      "bridge_gain": 151363,
+      "bridge_gain_counting_revisits": 175309,
+      "positive_edges": 29,
+      "probe": {
+        "queries": 4096,
+        "known": 1383,
+        "known_successor": 946,
+        "modal_successor": 831.0000000000001,
+        "repeated_action": 132,
+        "repeated_known_successor": 126,
+        "observed_mass": 802.7269119769117
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4632
+    },
+    {
+      "replica": 3,
+      "mode": "bridge",
+      "decisions": 512,
+      "bridge_gain": 314823,
+      "bridge_gain_counting_revisits": 342760,
+      "positive_edges": 64,
+      "probe": {
+        "queries": 4096,
+        "known": 1327,
+        "known_successor": 893,
+        "modal_successor": 782.0000000000001,
+        "repeated_action": 127,
+        "repeated_known_successor": 121,
+        "observed_mass": 757.910245310245
+      },
+      "query_pairs": 7556,
+      "graph_paths": 4630
+    }
+  ]
+}

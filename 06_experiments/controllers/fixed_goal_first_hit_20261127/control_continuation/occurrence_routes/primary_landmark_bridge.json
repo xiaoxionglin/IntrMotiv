@@ -1,0 +1,32 @@
+{
+  "candidates": 950,
+  "starts": 12,
+  "anchors": 63,
+  "candidates_with_landmark_gain": 0,
+  "results": [
+    {
+      "arm": "global",
+      "edges": 64,
+      "structural_gain": 263260,
+      "landmark_gain": 0,
+      "useful_edges": 0,
+      "physical_path_gain": 0
+    },
+    {
+      "arm": "landmarks",
+      "edges": 64,
+      "structural_gain": 59859,
+      "landmark_gain": 0,
+      "useful_edges": 0,
+      "physical_path_gain": 0
+    },
+    {
+      "arm": "uniform",
+      "edges": 64,
+      "structural_gain": 87808,
+      "landmark_gain": 0,
+      "useful_edges": 2,
+      "physical_path_gain": 3
+    }
+  ]
+}
