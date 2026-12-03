@@ -1,0 +1,88 @@
+{
+  "binding": [
+    "b48ef447165554c883c108dba0bda96390c49834f165ea5e96b3216944df57f5",
+    "64f0e3872efe11033ba019cd8ffb28ab366e17eae9200c6a2e27d6747088f2d1"
+  ],
+  "rows": [
+    {
+      "mode": "base",
+      "queries": 7556,
+      "origin_supported": 4669,
+      "suffix": 1014,
+      "graph": 4567,
+      "added": 3553
+    },
+    {
+      "replica": 0,
+      "mode": "uniform",
+      "queries": 7556,
+      "origin_supported": 4725,
+      "suffix": 1025,
+      "graph": 4627,
+      "added": 3602
+    },
+    {
+      "replica": 0,
+      "mode": "targeted",
+      "queries": 7556,
+      "origin_supported": 4690,
+      "suffix": 1020,
+      "graph": 4591,
+      "added": 3571
+    },
+    {
+      "replica": 1,
+      "mode": "uniform",
+      "queries": 7556,
+      "origin_supported": 4860,
+      "suffix": 1026,
+      "graph": 4763,
+      "added": 3737
+    },
+    {
+      "replica": 1,
+      "mode": "targeted",
+      "queries": 7556,
+      "origin_supported": 4820,
+      "suffix": 1037,
+      "graph": 4723,
+      "added": 3686
+    },
+    {
+      "replica": 2,
+      "mode": "uniform",
+      "queries": 7556,
+      "origin_supported": 4733,
+      "suffix": 1014,
+      "graph": 4631,
+      "added": 3617
+    },
+    {
+      "replica": 2,
+      "mode": "targeted",
+      "queries": 7556,
+      "origin_supported": 4701,
+      "suffix": 1016,
+      "graph": 4599,
+      "added": 3583
+    },
+    {
+      "replica": 3,
+      "mode": "uniform",
+      "queries": 7556,
+      "origin_supported": 4713,
+      "suffix": 1047,
+      "graph": 4615,
+      "added": 3568
+    },
+    {
+      "replica": 3,
+      "mode": "targeted",
+      "queries": 7556,
+      "origin_supported": 4736,
+      "suffix": 1016,
+      "graph": 4632,
+      "added": 3616
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "rows": [
+    {
+      "goal": 0,
+      "replica": 0,
+      "seed": 847000,
+      "paths": [
+        {
+          "mode": "base_graph",
+          "choice": 0,
+          "changed_from_base": false,
+          "arrival_times": [
+            18,
+            null
+          ],
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 18,
+          "graph_before_first": 10,
+          "entry_action": "fallback"
+        },
+        {
+          "mode": "base_graph",
+          "choice": 1,
+          "changed_from_base": false,
+          "arrival_times": [
+            null,
+            null
+          ],
+          "outcome": "neither",
+          "target_arrived": false,
+          "decisions_before_first": 128,
+          "graph_before_first": 84,
+          "entry_action": null
+        },
+        {
+          "mode": "uniform_graph",
+          "choice": 0,
+          "changed_from_base": false,
+          "arrival_times": [
+            18,
+            null
+          ],
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 18,
+          "graph_before_first": 10,
+          "entry_action": "fallback"
+        },
+        {
+          "mode": "uniform_graph",
+          "choice": 1,
+          "changed_from_base": true,
+          "arrival_times": [
+            null,
+            null
+          ],
+          "outcome": "neither",
+          "target_arrived": false,
+          "decisions_before_first": 128,
+          "graph_before_first": 55,
+          "entry_action": null
+        },
+        {
+          "mode": "targeted_graph",
+          "choice": 0,
+          "changed_from_base": false,
+          "arrival_times": [
+            18,
+            null
+          ],
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 18,
+          "graph_before_first": 10,
+          "entry_action": "fallback"
+        },
+        {
+          "mode": "targeted_graph",
+          "choice": 1,
+          "changed_from_base": true,
+          "arrival_times": [
+            null,
+            null
+          ],
+          "outcome": "neither",
+          "target_arrived": false,
+          "decisions_before_first": 128,
+          "graph_before_first": 83,
+          "entry_action": null
+        }
+      ]
+    }
+  ],
+  "pooled": {
+    "base_graph": {
+      "eligible": 2,
+      "initially_inside": 0,
+      "intended_first": 1,
+      "rival_first": 0,
+      "neither": 1,
+      "target_arrivals": 1,
+      "changed_from_base": 0,
+      "graph_before_first": 94,
+      "decisions_before_first": 146,
+      "intended_entry_actions": {
+        "fallback": 1
+      }
+    },
+    "uniform_graph": {
+      "eligible": 2,
+      "initially_inside": 0,
+      "intended_first": 1,
+      "rival_first": 0,
+      "neither": 1,
+      "target_arrivals": 1,
+      "changed_from_base": 1,
+      "graph_before_first": 65,
+      "decisions_before_first": 146,
+      "intended_entry_actions": {
+        "fallback": 1
+      }
+    },
+    "targeted_graph": {
+      "eligible": 2,
+      "initially_inside": 0,
+      "intended_first": 1,
+      "rival_first": 0,
+      "neither": 1,
+      "target_arrivals": 1,
+      "changed_from_base": 1,
+      "graph_before_first": 93,
+      "decisions_before_first": 146,
+      "intended_entry_actions": {
+        "fallback": 1
+      }
+    }
+  },
+  "by_replica": [
+    {
+      "base_graph": {
+        "eligible": 2,
+        "initially_inside": 0,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 1,
+        "target_arrivals": 1,
+        "changed_from_base": 0,
+        "graph_before_first": 94,
+        "decisions_before_first": 146,
+        "intended_entry_actions": {
+          "fallback": 1
+        }
+      },
+      "uniform_graph": {
+        "eligible": 2,
+        "initially_inside": 0,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 1,
+        "target_arrivals": 1,
+        "changed_from_base": 1,
+        "graph_before_first": 65,
+        "decisions_before_first": 146,
+        "intended_entry_actions": {
+          "fallback": 1
+        }
+      },
+      "targeted_graph": {
+        "eligible": 2,
+        "initially_inside": 0,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 1,
+        "target_arrivals": 1,
+        "changed_from_base": 1,
+        "graph_before_first": 93,
+        "decisions_before_first": 146,
+        "intended_entry_actions": {
+          "fallback": 1
+        }
+      }
+    }
+  ],
+  "targeted_contrasts": {
+    "base_graph": {
+      "intended_minus_rival_gain": 0.0,
+      "whole_replica_interval": null
+    },
+    "uniform_graph": {
+      "intended_minus_rival_gain": 0.0,
+      "whole_replica_interval": null
+    }
+  }
+}
