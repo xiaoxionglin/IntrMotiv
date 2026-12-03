@@ -1,0 +1,1704 @@
+{
+  "output_sha256": "cbb9b67d6c9d6d0917f8aa70339c62df8d6d249cd1399fef935f07943178df5d",
+  "packets": 64,
+  "pooled": {
+    "belief_graph": {
+      "eligible": 124,
+      "intended_first": 45,
+      "rival_first": 24,
+      "neither": 55,
+      "eventual_target": 53,
+      "target_eligible": 126,
+      "eventual_from_outside_target": 53,
+      "changed_paths": 0,
+      "graph_target_entries": 44
+    },
+    "concentrated_graph": {
+      "eligible": 124,
+      "intended_first": 47,
+      "rival_first": 24,
+      "neither": 53,
+      "eventual_target": 53,
+      "target_eligible": 126,
+      "eventual_from_outside_target": 53,
+      "changed_paths": 124,
+      "graph_target_entries": 47
+    },
+    "spread_graph": {
+      "eligible": 124,
+      "intended_first": 41,
+      "rival_first": 22,
+      "neither": 61,
+      "eventual_target": 44,
+      "target_eligible": 126,
+      "eventual_from_outside_target": 44,
+      "changed_paths": 124,
+      "graph_target_entries": 40
+    }
+  },
+  "release_packet_counts": {
+    "89d76ced6c823c314f68b2ce10d95f5e69a8bd3ac5464d45d87e15263ee5745b": 64
+  },
+  "by_seed": {
+    "847000": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 15,
+        "rival_first": 8,
+        "neither": 9,
+        "eventual_target": 16,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 15
+      },
+      "concentrated_graph": {
+        "eligible": 32,
+        "intended_first": 17,
+        "rival_first": 7,
+        "neither": 8,
+        "eventual_target": 19,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 19,
+        "changed_paths": 32,
+        "graph_target_entries": 17
+      },
+      "spread_graph": {
+        "eligible": 32,
+        "intended_first": 16,
+        "rival_first": 6,
+        "neither": 10,
+        "eventual_target": 18,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 18,
+        "changed_paths": 32,
+        "graph_target_entries": 15
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "rival_first": 9,
+        "neither": 7,
+        "eventual_target": 16,
+        "target_eligible": 30,
+        "eventual_from_outside_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 11
+      },
+      "concentrated_graph": {
+        "eligible": 28,
+        "intended_first": 11,
+        "rival_first": 9,
+        "neither": 8,
+        "eventual_target": 15,
+        "target_eligible": 30,
+        "eventual_from_outside_target": 15,
+        "changed_paths": 28,
+        "graph_target_entries": 11
+      },
+      "spread_graph": {
+        "eligible": 28,
+        "intended_first": 8,
+        "rival_first": 9,
+        "neither": 11,
+        "eventual_target": 8,
+        "target_eligible": 30,
+        "eventual_from_outside_target": 8,
+        "changed_paths": 28,
+        "graph_target_entries": 8
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 10,
+        "rival_first": 2,
+        "neither": 20,
+        "eventual_target": 11,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 11,
+        "changed_paths": 0,
+        "graph_target_entries": 10
+      },
+      "concentrated_graph": {
+        "eligible": 32,
+        "intended_first": 10,
+        "rival_first": 3,
+        "neither": 19,
+        "eventual_target": 10,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 10,
+        "changed_paths": 32,
+        "graph_target_entries": 10
+      },
+      "spread_graph": {
+        "eligible": 32,
+        "intended_first": 12,
+        "rival_first": 2,
+        "neither": 18,
+        "eventual_target": 12,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 12,
+        "changed_paths": 32,
+        "graph_target_entries": 12
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 8,
+        "rival_first": 5,
+        "neither": 19,
+        "eventual_target": 10,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 10,
+        "changed_paths": 0,
+        "graph_target_entries": 8
+      },
+      "concentrated_graph": {
+        "eligible": 32,
+        "intended_first": 9,
+        "rival_first": 5,
+        "neither": 18,
+        "eventual_target": 9,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 9,
+        "changed_paths": 32,
+        "graph_target_entries": 9
+      },
+      "spread_graph": {
+        "eligible": 32,
+        "intended_first": 5,
+        "rival_first": 5,
+        "neither": 22,
+        "eventual_target": 6,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 32,
+        "graph_target_entries": 5
+      }
+    }
+  },
+  "by_goal": {
+    "0": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "1": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "2": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "3": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "4": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5
+      }
+    },
+    "5": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 1,
+        "neither": 6,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 0,
+        "neither": 6,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "6": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 2,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 2
+      },
+      "concentrated_graph": {
+        "eligible": 6,
+        "intended_first": 5,
+        "rival_first": 0,
+        "neither": 1,
+        "eventual_target": 5,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 6,
+        "graph_target_entries": 5
+      },
+      "spread_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 2,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 2
+      }
+    },
+    "7": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 0,
+        "neither": 6,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "8": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 4,
+        "neither": 1,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "9": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "10": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "11": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 7,
+        "eventual_target": 1,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 1,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "12": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "13": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 5,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 0,
+        "neither": 5,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "14": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "concentrated_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      },
+      "spread_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      }
+    },
+    "15": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 5,
+        "eventual_target": 1,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 1,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "concentrated_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 0,
+        "neither": 4,
+        "eventual_target": 2,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 2
+      },
+      "spread_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 1,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 1,
+        "changed_paths": 6,
+        "graph_target_entries": 1
+      }
+    }
+  },
+  "coverage": {
+    "belief_graph": {
+      "occurrences": 29,
+      "paired_success": 6
+    },
+    "concentrated_graph": {
+      "occurrences": 28,
+      "paired_success": 5
+    },
+    "spread_graph": {
+      "occurrences": 25,
+      "paired_success": 5
+    }
+  },
+  "paired": {
+    "belief_graph": {
+      "intended_first_gained": 13,
+      "intended_first_lost": 17,
+      "eventual_target_gained": 13,
+      "eventual_target_lost": 22
+    },
+    "concentrated_graph": {
+      "intended_first_gained": 14,
+      "intended_first_lost": 20,
+      "eventual_target_gained": 15,
+      "eventual_target_lost": 24
+    }
+  },
+  "command_switch": {
+    "pooled": {
+      "belief_graph": {
+        "matched_starts": 62,
+        "destination_pairs": 124,
+        "own_arrival": 53,
+        "swapped_arrival": 32,
+        "arrival_gain": 31,
+        "arrival_loss": 10,
+        "own_first": 45,
+        "swapped_first": 24,
+        "arrived_under_both": 22,
+        "earlier_when_requested": 8,
+        "later_when_requested": 10,
+        "both_exclusive_to_own_command": 4
+      },
+      "concentrated_graph": {
+        "matched_starts": 62,
+        "destination_pairs": 124,
+        "own_arrival": 53,
+        "swapped_arrival": 33,
+        "arrival_gain": 35,
+        "arrival_loss": 15,
+        "own_first": 47,
+        "swapped_first": 24,
+        "arrived_under_both": 18,
+        "earlier_when_requested": 9,
+        "later_when_requested": 7,
+        "both_exclusive_to_own_command": 3
+      },
+      "spread_graph": {
+        "matched_starts": 62,
+        "destination_pairs": 124,
+        "own_arrival": 44,
+        "swapped_arrival": 27,
+        "arrival_gain": 28,
+        "arrival_loss": 11,
+        "own_first": 41,
+        "swapped_first": 22,
+        "arrived_under_both": 16,
+        "earlier_when_requested": 7,
+        "later_when_requested": 6,
+        "both_exclusive_to_own_command": 3
+      }
+    },
+    "by_seed": {
+      "847000": {
+        "belief_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 16,
+          "swapped_arrival": 13,
+          "arrival_gain": 8,
+          "arrival_loss": 5,
+          "own_first": 15,
+          "swapped_first": 8,
+          "arrived_under_both": 8,
+          "earlier_when_requested": 6,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 19,
+          "swapped_arrival": 12,
+          "arrival_gain": 11,
+          "arrival_loss": 4,
+          "own_first": 17,
+          "swapped_first": 7,
+          "arrived_under_both": 8,
+          "earlier_when_requested": 5,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 2
+        },
+        "spread_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 18,
+          "swapped_arrival": 8,
+          "arrival_gain": 12,
+          "arrival_loss": 2,
+          "own_first": 16,
+          "swapped_first": 6,
+          "arrived_under_both": 6,
+          "earlier_when_requested": 5,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 2
+        }
+      },
+      "847001": {
+        "belief_graph": {
+          "matched_starts": 14,
+          "destination_pairs": 28,
+          "own_arrival": 16,
+          "swapped_arrival": 9,
+          "arrival_gain": 7,
+          "arrival_loss": 0,
+          "own_first": 12,
+          "swapped_first": 9,
+          "arrived_under_both": 9,
+          "earlier_when_requested": 0,
+          "later_when_requested": 8,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 14,
+          "destination_pairs": 28,
+          "own_arrival": 15,
+          "swapped_arrival": 10,
+          "arrival_gain": 8,
+          "arrival_loss": 3,
+          "own_first": 11,
+          "swapped_first": 9,
+          "arrived_under_both": 7,
+          "earlier_when_requested": 2,
+          "later_when_requested": 5,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 14,
+          "destination_pairs": 28,
+          "own_arrival": 8,
+          "swapped_arrival": 11,
+          "arrival_gain": 2,
+          "arrival_loss": 5,
+          "own_first": 8,
+          "swapped_first": 9,
+          "arrived_under_both": 6,
+          "earlier_when_requested": 1,
+          "later_when_requested": 4,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "847002": {
+        "belief_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 11,
+          "swapped_arrival": 4,
+          "arrival_gain": 9,
+          "arrival_loss": 2,
+          "own_first": 10,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 10,
+          "swapped_arrival": 4,
+          "arrival_gain": 8,
+          "arrival_loss": 2,
+          "own_first": 10,
+          "swapped_first": 3,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "spread_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 12,
+          "swapped_arrival": 3,
+          "arrival_gain": 10,
+          "arrival_loss": 1,
+          "own_first": 12,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "847003": {
+        "belief_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 10,
+          "swapped_arrival": 6,
+          "arrival_gain": 7,
+          "arrival_loss": 3,
+          "own_first": 8,
+          "swapped_first": 5,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 9,
+          "swapped_arrival": 7,
+          "arrival_gain": 8,
+          "arrival_loss": 6,
+          "own_first": 9,
+          "swapped_first": 5,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 6,
+          "swapped_arrival": 5,
+          "arrival_gain": 4,
+          "arrival_loss": 3,
+          "own_first": 5,
+          "swapped_first": 5,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      }
+    },
+    "by_goal": {
+      "0": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 3,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 3,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 2,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 4,
+          "arrival_gain": 2,
+          "arrival_loss": 3,
+          "own_first": 2,
+          "swapped_first": 3,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "1": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 3,
+          "arrival_gain": 2,
+          "arrival_loss": 2,
+          "own_first": 3,
+          "swapped_first": 3,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "2": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 4,
+          "arrival_gain": 2,
+          "arrival_loss": 2,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 3,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "arrival_gain": 1,
+          "arrival_loss": 1,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "3": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 3,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 3,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 2,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "4": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 2,
+          "arrival_gain": 4,
+          "arrival_loss": 1,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 3,
+          "arrival_gain": 3,
+          "arrival_loss": 1,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "5": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 1,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "6": {
+        "belief_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 0,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "spread_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "7": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 2,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "8": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 5,
+          "arrival_gain": 1,
+          "arrival_loss": 3,
+          "own_first": 3,
+          "swapped_first": 4,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 3,
+          "arrival_gain": 2,
+          "arrival_loss": 2,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "9": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 3,
+          "arrival_gain": 3,
+          "arrival_loss": 2,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 4,
+          "arrival_gain": 1,
+          "arrival_loss": 2,
+          "own_first": 2,
+          "swapped_first": 3,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "arrival_gain": 0,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "10": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 4,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 3,
+          "arrival_gain": 1,
+          "arrival_loss": 2,
+          "own_first": 2,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "11": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 3,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 1,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "12": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "13": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "arrival_gain": 1,
+          "arrival_loss": 1,
+          "own_first": 1,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "14": {
+        "belief_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 2,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 4,
+          "arrival_gain": 3,
+          "arrival_loss": 3,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "spread_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "15": {
+        "belief_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "arrival_gain": 1,
+          "arrival_loss": 0,
+          "own_first": 1,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "concentrated_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 2,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "spread_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 1,
+          "swapped_arrival": 1,
+          "arrival_gain": 1,
+          "arrival_loss": 1,
+          "own_first": 1,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      }
+    }
+  }
+}
