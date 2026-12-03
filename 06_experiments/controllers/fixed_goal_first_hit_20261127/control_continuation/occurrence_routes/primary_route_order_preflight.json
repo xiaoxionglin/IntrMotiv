@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "goal": 0,
+      "seed": 847000,
+      "paths": [
+        {
+          "mode": "physical",
+          "choice": 0,
+          "first_lookup": "fallback",
+          "actual": "target",
+          "lookup_before_entry": "target",
+          "counts": {
+            "fallback": 3,
+            "target": 30,
+            "already_inside": 80
+          },
+          "target_arrived": true
+        },
+        {
+          "mode": "physical",
+          "choice": 1,
+          "first_lookup": "fallback",
+          "actual": "target",
+          "lookup_before_entry": "target",
+          "counts": {
+            "fallback": 54,
+            "target": 63,
+            "already_inside": 5
+          },
+          "target_arrived": true
+        },
+        {
+          "mode": "target_first",
+          "choice": 0,
+          "first_lookup": "fallback",
+          "actual": "target",
+          "lookup_before_entry": "target",
+          "counts": {
+            "fallback": 24,
+            "target": 57
+          },
+          "target_arrived": true
+        },
+        {
+          "mode": "target_first",
+          "choice": 1,
+          "first_lookup": "fallback",
+          "actual": "rival",
+          "lookup_before_entry": "target",
+          "counts": {
+            "fallback": 32,
+            "target": 52
+          },
+          "target_arrived": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "physical": {
+      "intended_first": 2,
+      "rival_first": 0,
+      "no_region": 0,
+      "intended_arrivals": 2,
+      "initially_inside": 0,
+      "first_lookup": {
+        "fallback": 2
+      },
+      "target_plan_outcomes": {},
+      "rival_entries_by_last_plan": {}
+    },
+    "target_first": {
+      "intended_first": 1,
+      "rival_first": 1,
+      "no_region": 0,
+      "intended_arrivals": 1,
+      "initially_inside": 0,
+      "first_lookup": {
+        "fallback": 2
+      },
+      "target_plan_outcomes": {},
+      "rival_entries_by_last_plan": {
+        "target": 1
+      }
+    }
+  }
+}
