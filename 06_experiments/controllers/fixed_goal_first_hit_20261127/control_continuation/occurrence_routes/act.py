@@ -1,5 +1,6 @@
 """Execute matched occurrence commands with the authenticated frozen DMLab worker."""
 import argparse
+from contextlib import nullcontext
 import importlib.util
 import json
 from pathlib import Path
@@ -15,12 +16,13 @@ from score import tapes
 from target import with_occurrence
 
 
-def run(root, goal, seed, *, audit=False):
+def run(root, goal, seed, *, audit=False, visual_origin=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = "route_order.sha256" if audit else "execution.sha256"
+    manifest = ("visual_origin.sha256" if visual_origin else
+                "route_order.sha256" if audit else "execution.sha256")
     subprocess.run(["sha256sum", "--quiet", "-c", manifest], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
         "occurrence_source_worker", root.parent / "action_model_native_20261130_r1/worker.py"
@@ -42,16 +44,34 @@ def run(root, goal, seed, *, audit=False):
         raise ValueError("Physical command neighborhoods overlap")
     packets = [data for _, data in tapes(root)]
     library = OccurrenceBank(packets, MembershipRoutes)
+    visual_routes = None
+    if visual_origin:
+        from recover import projection_inputs
+        from label_projection import normalized
+
+        capture = root.parent / "occurrence_projection_20261203_r1"
+        visual = []
+        for primary, (_, captured) in zip(packets, tapes(capture), strict=True):
+            for key in ("key", "actions", "position", "rotation"):
+                if not np.array_equal(primary[key], captured[key]):
+                    raise ValueError(f"Visual origin tape differs in {key}")
+            visual.append(captured["projection_input"][:-1].astype(np.float32))
+        original = library.routes
+        visual_routes = MembershipRoutes(normalized(np.concatenate(visual)), original.state,
+                                         original.action, original.next_winner, library.terminal, 16)
     regions = times = None
     if audit:
         starts = np.concatenate([p["position"][:-1, :2] for p in packets])
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    destination = root / ("route_order" if audit else "execution") / f"{goal}_{seed}"
+    output = "visual_origin" if visual_origin else "route_order" if audit else "execution"
+    destination = root / output / f"{goal}_{seed}"
     destination.parent.mkdir(exist_ok=True)
     binding = [table.digest(root / manifest), table.digest(root / "physical_panel.json"),
                table.digest(member_release / "release.sha256"), goal, seed]
+    if visual_origin:
+        binding.append(table.digest(capture / "release.sha256"))
     if destination.exists():
         engine.authenticated_packet(destination, binding)
         return
@@ -71,7 +91,11 @@ def run(root, goal, seed, *, audit=False):
                  [("target_first", choice) for choice in (0, 1)]) if audit else [
                      ("identity", 0), ("sensory", 0), ("sensory", 1), ("physical", 0), ("physical", 1),
                  ]
+        if visual_origin:
+            modes = [(mode, choice) for mode in ("target_first", "visual_origin") for choice in (0, 1)]
+        original_routes = library.routes
         for mode, choice in modes:
+            library.routes = visual_routes if mode == "visual_origin" else original_routes
             path_plans = []
             last_retrieval = 0
 
@@ -84,12 +108,18 @@ def run(root, goal, seed, *, audit=False):
             if mode != "identity":
                 library.routes.times = with_occurrence(
                     library.identity_times, library.winner, library.terminal, goal,
-                    library.label(targets, choice, "physical" if mode == "target_first" else mode), future_hits,
+                    library.label(targets, choice, "physical" if mode in ("target_first", "visual_origin") else mode), future_hits,
                 )
-            if mode == "target_first":
+            if mode in ("target_first", "visual_origin"):
                 library.routes.times = target_first_table(library.routes.times, goal, choice, regions, times)
-            path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start,
-                         route_observer=observe_plan if audit else None)
+            context = projection_inputs(api["actor"]) if mode == "visual_origin" else nullcontext()
+            with context as buffer:
+                def current_visual():
+                    return normalized(buffer.pop().astype(np.float32)[None])[0]
+
+                path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start,
+                             route_observer=observe_plan if audit else None,
+                             route_feature=current_visual if buffer is not None else None)
             if audit:
                 path["retrievals"] = path_plans
             paths.append(dict(mode=mode, choice=choice, physical=arrival(path, points), **path))
@@ -108,5 +138,7 @@ if __name__ == "__main__":
     parser.add_argument("goal", type=int, choices=range(16))
     parser.add_argument("seed", type=int)
     parser.add_argument("--audit-order", action="store_true")
+    parser.add_argument("--visual-origin", action="store_true")
     args = parser.parse_args()
-    run(Path.cwd(), args.goal, args.seed, audit=args.audit_order)
+    run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin,
+        visual_origin=args.visual_origin)

@@ -140,3 +140,16 @@ The archive diagnostic completed with 30,574 origin–command lookups. The origi
 Pilot 8987757 reproduced both original position-labeled DG0 trajectories exactly, including actions, winners and decision-time poses. Both original commands entered their intended region first. Under target-first filtering, one still entered its target first. The other entered the rival region first and never reached its own target. Its most recent recalled suffix before the entry was labeled target-first. This is a matched native witness that correct recorded order can transfer incorrectly to a new route origin or diverge during execution. All four initial lookups fell back before later retrievals. [Pilot audit](primary_route_order_preflight.json)
 
 The 16 jobs 8987769–8987784 audit both position-labeled rules on the same four seeds and all DGs as the previous physical qualification. Analysis 8987790 verifies full path parity for all original-arm repeats. It reports initial lookup, realized first arrival, and the lookup responsible for the action preceding physical entry. The first-lookup and latest-lookup measures answer different questions because the worker can discard a route and replan mid-path.
+
+## Held-out position and heading matching for route origins
+
+Analysis 8987793 sampled every fourth recorded origin, for 4,096 queries. It held out the complete query start block, matched the worker's existing discrete state group, and scored a compatible candidate within 100 world units and 20 degrees of yaw. Poses and headings were used only to score. Both sensory comparisons used the same reference groups. A separate exact-context comparison additionally required the same previous state and primitive action, as in the worker's preferred retrieval group.
+
+| Discrete group | Compatible reference exists | Bypass first | Pre-DG visual first | Bypass top 32 | Pre-DG visual top 32 |
+|---|---:|---:|---:|---:|---:|
+| Current state | 2,168 | 98 | 504 | 900 | 1,518 |
+| Current state, previous state and action | 874 | 93 | 238 | 629 | 698 |
+
+Counts use all 4,096 queries, including unsupported ones. The full visual vector improved selection under both groups, while strict contextual grouping substantially reduced the geometric support ceiling. The groups are scored separately here. Live lookup still tries contextual retrieval first and relaxes to the current-state group when it finds no usable suffix. [Per-start-block results](primary_origin_scores.json)
+
+Native preflight 8987797 repeats the matched DG0 target-first comparison using the full pre-DG visual input as the continuous route-origin and continuation key. Normalized vectors make Euclidean neighbor ordering equivalent to cosine ordering. It preserves the same discrete indexing, position-labeled archive targets, recorded action sequences, first-region condition and fallback. Both sensory keys are executed from identical resets. The original pursuit remains active because improved archive retrieval is only a prediction of better executed control.
