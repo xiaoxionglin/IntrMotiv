@@ -36,6 +36,24 @@ class BridgeValue:
                 if degree[a] == 0:
                     leaves.append(a)
         self.cached = {}
+        self.ancestry = {}
+
+    def ancestry_size(self, origin):
+        """Number of known states that could use a new edge from this origin."""
+        component = int(self.component[self.index[origin]])
+        if component in self.ancestry:
+            return self.ancestry[component]
+        queue = [component]
+        visited = {component}
+        total = 0
+        while queue:
+            node = queue.pop()
+            total += int(self.sizes[node])
+            for parent in self.incoming[node] - visited:
+                visited.add(parent)
+                queue.append(parent)
+        self.ancestry[component] = total
+        return total
 
     def gain(self, origin, successor):
         a, b = [int(self.component[self.index[node]]) for node in (origin, successor)]

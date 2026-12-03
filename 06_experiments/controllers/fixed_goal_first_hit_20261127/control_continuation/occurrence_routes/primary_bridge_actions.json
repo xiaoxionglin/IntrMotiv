@@ -1,0 +1,186 @@
+[
+  {
+    "block": 44,
+    "tape": 0,
+    "decisions": 256,
+    "supported": 194,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 83811.0,
+        "weighted_positive_edges": 21.0
+      },
+      "least_count": {
+        "weight": 291.1666666666666,
+        "weighted_bridge_gain": 91460.41666666667,
+        "weighted_positive_edges": 22.916666666666668
+      },
+      "bridge": {
+        "weight": 327.41666666666674,
+        "weighted_bridge_gain": 309302.5,
+        "weighted_positive_edges": 77.5
+      }
+    }
+  },
+  {
+    "block": 44,
+    "tape": 2,
+    "decisions": 256,
+    "supported": 208,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 43901.0,
+        "weighted_positive_edges": 11.0
+      },
+      "least_count": {
+        "weight": 286.75,
+        "weighted_bridge_gain": 44898.75,
+        "weighted_positive_edges": 11.25
+      },
+      "bridge": {
+        "weight": 265.5,
+        "weighted_bridge_gain": 166291.6666666667,
+        "weighted_positive_edges": 41.66666666666667
+      }
+    }
+  },
+  {
+    "block": 45,
+    "tape": 0,
+    "decisions": 256,
+    "supported": 197,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 63856.0,
+        "weighted_positive_edges": 16.0
+      },
+      "least_count": {
+        "weight": 222.49999999999997,
+        "weighted_bridge_gain": 69842.5,
+        "weighted_positive_edges": 17.5
+      },
+      "bridge": {
+        "weight": 212.91666666666663,
+        "weighted_bridge_gain": 159640.0,
+        "weighted_positive_edges": 40.0
+      }
+    }
+  },
+  {
+    "block": 45,
+    "tape": 2,
+    "decisions": 256,
+    "supported": 182,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 135639.0,
+        "weighted_positive_edges": 34.0
+      },
+      "least_count": {
+        "weight": 238.5833333333333,
+        "weighted_bridge_gain": 136267.5,
+        "weighted_positive_edges": 34.16666666666667
+      },
+      "bridge": {
+        "weight": 258.58333333333337,
+        "weighted_bridge_gain": 455364.1666666667,
+        "weighted_positive_edges": 114.16666666666667
+      }
+    }
+  },
+  {
+    "block": 46,
+    "tape": 0,
+    "decisions": 256,
+    "supported": 188,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 79823.0,
+        "weighted_positive_edges": 25.0
+      },
+      "least_count": {
+        "weight": 271.1666666666666,
+        "weighted_bridge_gain": 114737.5,
+        "weighted_positive_edges": 32.5
+      },
+      "bridge": {
+        "weight": 302.0,
+        "weighted_bridge_gain": 289370.0,
+        "weighted_positive_edges": 85.0
+      }
+    }
+  },
+  {
+    "block": 46,
+    "tape": 2,
+    "decisions": 256,
+    "supported": 212,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 91793.0,
+        "weighted_positive_edges": 23.0
+      },
+      "least_count": {
+        "weight": 222.33333333333326,
+        "weighted_bridge_gain": 103100.83333333333,
+        "weighted_positive_edges": 25.833333333333336
+      },
+      "bridge": {
+        "weight": 248.5833333333333,
+        "weighted_bridge_gain": 349212.5,
+        "weighted_positive_edges": 87.5
+      }
+    }
+  },
+  {
+    "block": 47,
+    "tape": 0,
+    "decisions": 256,
+    "supported": 234,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 39914.0,
+        "weighted_positive_edges": 10.0
+      },
+      "least_count": {
+        "weight": 264.99999999999983,
+        "weighted_bridge_gain": 57208.33333333333,
+        "weighted_positive_edges": 14.333333333333332
+      },
+      "bridge": {
+        "weight": 257.8333333333333,
+        "weighted_bridge_gain": 119730.0,
+        "weighted_positive_edges": 30.0
+      }
+    }
+  },
+  {
+    "block": 47,
+    "tape": 2,
+    "decisions": 256,
+    "supported": 137,
+    "stats": {
+      "uniform": {
+        "weight": 256.0,
+        "weighted_bridge_gain": 99776.0,
+        "weighted_positive_edges": 25.0
+      },
+      "least_count": {
+        "weight": 255.6666666666665,
+        "weighted_bridge_gain": 84810.0,
+        "weighted_positive_edges": 21.25
+      },
+      "bridge": {
+        "weight": 273.9999999999999,
+        "weighted_bridge_gain": 289347.5,
+        "weighted_positive_edges": 72.5
+      }
+    }
+  }
+]
