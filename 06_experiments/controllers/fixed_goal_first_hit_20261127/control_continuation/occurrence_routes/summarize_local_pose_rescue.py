@@ -11,7 +11,7 @@ from score_route_order import digest
 
 def run(root, *, union=False, transport=False, refine=False, relative=False, visual=None):
     name = release_name(union, transport, refine, relative, visual)
-    relative = relative or visual in ("relative", "posterior")
+    relative = relative or visual in ("relative", "posterior", "repeat")
     folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
@@ -72,7 +72,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
-    variant.add_argument("--visual", choices=("baseline", "relative", "posterior"))
+    variant.add_argument("--visual", choices=("baseline", "relative", "posterior", "repeat"))
     args = parser.parse_args()
     print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport,
                          refine=args.refine, relative=args.relative, visual=args.visual), indent=2))

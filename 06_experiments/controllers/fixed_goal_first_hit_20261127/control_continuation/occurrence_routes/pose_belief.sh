@@ -40,6 +40,24 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --relative-prospective ]]; then
+    shift
+    sha256sum --quiet -c relative_prospective_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python relative_prospective_r1/relative_prospective.py "$@"
+fi
+if [[ "${1:-}" == --local-pose-relative-repeat ]]; then
+    shift
+    sha256sum --quiet -c local_pose_relative_repeat_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_relative_repeat_r1/score_local_pose_rescue.py "$@" --visual repeat
+fi
+if [[ "${1:-}" == --local-pose-belief-support ]]; then
+    shift
+    sha256sum --quiet -c local_pose_belief_support_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_belief_support_r1/score_local_pose_rescue.py "$@" --visual support
+fi
 if [[ "${1:-}" == --local-pose-relative-posterior ]]; then
     shift
     sha256sum --quiet -c local_pose_relative_posterior_r1.sha256

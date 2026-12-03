@@ -38,6 +38,23 @@ def summarize(rows):
     return counts
 
 
+def posterior_support(keys, exact, yaw, target, graph_values, beliefs, arrival_steps, remaining):
+    """Keep geographic support, filter support and modeled entry distinct."""
+    location = 100 * keys[:, :2]
+    heading_error = np.abs((15 * keys[:, 2] - yaw + 180) % 360 - 180)
+    nearby = (np.linalg.norm(location - exact, axis=1) <= 100) & (heading_error <= 20)
+    eligible = nearby & (np.linalg.norm(location - target, axis=1) <= 300) & (graph_values.max(axis=1) <= 0)
+    arriving = eligible & (arrival_steps.min(axis=1) <= remaining)
+    counts = Counter(oracle_histories=1, map_nearby=int(nearby.any()),
+                     map_eligible=int(eligible.any()), map_entry=int(arriving.any()))
+    for label, posterior in beliefs.items():
+        for stage, mask in (("nearby", nearby), ("eligible", eligible), ("entry", arriving)):
+            mass = float(posterior[mask].sum())
+            counts[f"{label}_{stage}_positive"] = int(mass > 0)
+            counts[f"{label}_{stage}_mass"] = mass
+    return counts
+
+
 def aggregate(folder, baseline_path):
     baseline = json.loads(baseline_path.read_text())
     reports = [json.loads(path.read_text()) for path in sorted(folder.glob("report_*.json"))]
@@ -59,6 +76,9 @@ def aggregate(folder, baseline_path):
         expected = (128 if stop is None else stop) - row["trigger"]
         assert row["audit"]["histories"] == expected
         counts.update(row["audit"])
+        if "belief_audit" in row:
+            assert row["belief_audit"].get("oracle_histories", 0) == row["audit"].get("oracle_actions", 0)
+            counts.update(row["belief_audit"])
         rows.append(row)
     assert not by_key
     return dict(release=release, cohort=baseline["cohort"], pooled=counts, rows=rows)

@@ -23,6 +23,23 @@ def add_local_arrivals(expected, belief, graph_values, arrival_steps, remaining)
     return expected + weight @ slack
 
 
+def complete_action_values(expected, belief, q, keys, target, rival, motor, cache, remaining, *, repeat):
+    eligible = np.flatnonzero((belief > 0) & (q.max(axis=1) <= 0))
+    local_ids = []
+    for node in eligible:
+        key = keys[node]
+        xy = key[:2] * 100
+        if np.linalg.norm(xy - target) > 300:
+            continue
+        if node not in cache:
+            cache[node] = motor.arrival_steps(xy, 15 * key[2], target, rival, repeat=repeat)
+        local_ids.append(node)
+    if not local_ids:
+        return expected
+    arrivals = np.stack([cache[node] for node in local_ids])
+    return add_local_arrivals(expected, belief[local_ids], q[local_ids], arrivals, remaining)
+
+
 class RelativeFallback:
     def __init__(self, displacement, yaw_change):
         self.displacement = np.asarray(displacement, dtype=float)
@@ -39,7 +56,7 @@ class RelativeFallback:
         return cls([np.median(body[chosen == a], axis=0) for a in range(actions)],
                    [np.median(change[chosen == a]) for a in range(actions)])
 
-    def candidates(self, position, yaw, target, remaining, radius, rival=None):
+    def candidates(self, position, yaw, target, remaining, radius, rival=None, *, repeat=False):
         # The zero-turn case enumerates all possible first primitives.
         prefixes = [(position, yaw, 0, -1)]
         for turn in dict.fromkeys((int(self.yaw_change.argmin()), int(self.yaw_change.argmax()))):
@@ -67,6 +84,20 @@ class RelativeFallback:
                     continue
                 first = action if count == 0 else turn
                 yield first, count + 1, error
+                if not repeat or error <= radius or error >= np.linalg.norm(current - target):
+                    continue
+                point = endpoints[action]
+                angle = heading + self.yaw_change[action]
+                for time in range(count + 2, remaining + 1):
+                    point = point + rotate(self.displacement[action], angle)
+                    angle += self.yaw_change[action]
+                    distance = np.linalg.norm(point - target)
+                    if distance >= error or (rival is not None and np.linalg.norm(point - rival) <= radius):
+                        break
+                    yield first, time, distance
+                    if distance <= radius:
+                        break
+                    error = distance
 
     def action(self, position, yaw, target, remaining, radius=200):
         """Return the first primitive of the best short route, or -1."""
@@ -79,12 +110,12 @@ class RelativeFallback:
             best = min(best, score)
         return best[-1]
 
-    def arrival_steps(self, position, yaw, target, rival, horizon=128, radius=200):
+    def arrival_steps(self, position, yaw, target, rival, horizon=128, radius=200, *, repeat=False):
         """Return the earliest modeled entry time conditional on each first act."""
         times = np.full(len(self.displacement), np.inf)
         if np.linalg.norm(position - target) <= radius or np.linalg.norm(position - rival) <= radius:
             return times
-        for action, time, error in self.candidates(position, yaw, target, horizon, radius, rival):
+        for action, time, error in self.candidates(position, yaw, target, horizon, radius, rival, repeat=repeat):
             if error <= radius:
                 times[action] = min(times[action], time)
         return times

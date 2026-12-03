@@ -1,0 +1,167 @@
+"""Fresh-reset matched test of the visual union graph and local arrival model."""
+import argparse
+from collections import Counter
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+
+import numpy as np
+
+from collect_branches import training_tapes
+from collect_spread import capture
+from endpoint_prospective import start_digest
+from recover import projection_inputs
+from relative_fallback import RelativeFallback, complete_action_values
+from score_blind_dispatch import dispatch
+from score_endpoint_replay import load_supplements
+from score_memory_divergence import load_endpoint_memory
+from score_route_order import digest, read_packet
+
+
+RELEASE = "relative_prospective_r1"
+SEEDS = (847012, 847013, 847014, 847015)
+MODES = ("union_visual", "repeat_visual")
+HORIZON = 128
+
+
+def binding(root, goal, seed):
+    return [digest(root / f"{RELEASE}.sha256"), digest(root / "physical_panel.json"), goal, seed]
+
+
+def run(root, goal, seeds):
+    subprocess.run(["sha256sum", "--quiet", "-c", f"{RELEASE}.sha256"], cwd=root, check=True)
+    spec = importlib.util.spec_from_file_location(
+        "relative_prospective_source", root.parent / "action_model_native_20261130_r1/worker.py")
+    table = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(table)
+    engine, plan, _, _ = table.environment()
+    from hpc_runs.first_hit_control.randomized_action_adapter import state_codes
+
+    points, models, localizers, plans, fallback = load_endpoint_memory(root, goal, ("union",))
+    points = np.asarray(points)
+    model, = models
+    localizer, = localizers
+    event_plans, = plans
+    supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
+    motor = RelativeFallback.from_tapes(training_tapes(root) + supplements["replay"] + supplements["uniform"],
+                                        model.actions)
+
+    def execute(api, adapter, evaluator):
+        for seed in seeds:
+            destination = root / RELEASE / f"{goal}_{seed}"
+            inputs = binding(root, goal, seed)
+            if destination.exists():
+                engine.authenticated_packet(destination, inputs)
+                continue
+            rows = []
+            starts = set()
+
+            def verify_start(signature):
+                starts.add(start_digest(signature))
+                assert len(starts) == 1
+
+            for mode in MODES:
+                for choice, (graph, continuation) in enumerate(event_plans):
+                    belief = None
+                    changes = 0
+                    detail = None
+                    cache = {}
+
+                    def observe(_, core):
+                        nonlocal detail
+                        _, detail_array = state_codes(core.detach().cpu().numpy(), 16, 71)
+                        detail = detail_array[0]
+
+                    def choose(feature, previous, remaining, forced):
+                        nonlocal belief, changes
+                        emission = localizer.likelihood(localizer.visual_candidates(feature)[0])
+                        belief = localizer.update(emission, belief, previous)
+                        q = graph.action_values(continuation[remaining - 1])[:model.size]
+                        expected = belief @ q
+                        default = int(expected.argmax()) if expected.max() > 0 else int(fallback[detail, goal])
+                        if mode == "repeat_visual":
+                            updated = complete_action_values(expected, belief, q, localizer.keys, points[choice],
+                                                             points[1 - choice], motor, cache, remaining, repeat=True)
+                            if updated.max() > 0:
+                                decision = int(updated.argmax())
+                                changes += int(decision != default)
+                                return decision
+                        return default
+
+                    with projection_inputs(api["actor"]) as buffer:
+                        tape = capture(api, seed, np.zeros(HORIZON, dtype=int), verify_start, buffer,
+                                       goal=goal, observe=observe, action_policy=choose)
+                    rows.append(dict(mode=mode, choice=choice, start=next(iter(starts)), changes=changes,
+                                     actions=tape["actions"].tolist(), position=tape["position"][:, :2].tolist()))
+            engine.gate_state(api, adapter, evaluator, plan)
+            with engine.packet(destination) as tmp:
+                engine.write(tmp / "paths.json", rows)
+                engine.write(tmp / "receipt.json", dict(binding=inputs, files={"paths.json": digest(tmp / "paths.json")}))
+            engine.authenticated_packet(destination, inputs)
+
+    engine.native(table.WORK, plan, execute)
+
+
+def score(root):
+    panel = json.loads((root / "physical_panel.json").read_text())
+    points = [np.asarray([t["position"] for t in entry["targets"]]) for entry in panel]
+    assert [entry["goal"] for entry in panel] == list(range(16))
+    by_seed = {}
+    totals = {mode: Counter() for mode in MODES}
+    occurrences = {mode: {} for mode in MODES}
+    paired = Counter()
+    for seed in SEEDS:
+        traces = {mode: {} for mode in MODES}
+        starts = set()
+        initial = None
+        changes = 0
+        for goal in range(len(points)):
+            rows = read_packet(root / RELEASE / f"{goal}_{seed}", binding(root, goal, seed))
+            assert [(r["mode"], r["choice"]) for r in rows] == [(m, c) for m in MODES for c in (0, 1)]
+            for row in rows:
+                trace = np.asarray(row["position"])
+                assert trace.shape == (HORIZON + 1, 2) and len(row["actions"]) == HORIZON
+                assert set(row["actions"]) <= set(range(5)) and 0 <= row["changes"] <= HORIZON
+                starts.add(row["start"])
+                initial = trace[0] if initial is None else initial
+                assert len(starts) == 1 and np.array_equal(trace[0], initial)
+                changes += row["changes"]
+                traces[row["mode"]][goal, row["choice"]] = trace
+            for old, new in zip(rows[:2], rows[2:], strict=True):
+                if not new["changes"]:
+                    assert old["actions"] == new["actions"] and old["position"] == new["position"]
+        by_seed[seed] = {"changed_decisions": changes}
+        scored = {mode: dispatch(grid, points, initial) for mode, grid in traces.items()}
+        for mode, trials in scored.items():
+            counts = Counter()
+            for row in trials:
+                k = f'{row["goal"]}:{row["choice"]}'
+                event = dict(eligible=1, own_arrival=row["own_arrival"], own_first=row["own_first"],
+                             blind_arrival=row["blind_arrival"], blind_first=row["blind_first"],
+                             miss_with_witness=int(not row["own_arrival"] and bool(row["reached"])))
+                counts.update(event)
+                occurrences[mode].setdefault(k, Counter()).update(event)
+            totals[mode].update(counts)
+            by_seed[seed][mode] = counts
+        for old, new in zip(*(scored[m] for m in MODES), strict=True):
+            assert (old["goal"], old["choice"]) == (new["goal"], new["choice"])
+            for field in ("own_arrival", "own_first"):
+                paired.update({f"{field}_gained": int(new[field] > old[field]),
+                               f"{field}_lost": int(new[field] < old[field])})
+    return dict(release=digest(root / f"{RELEASE}.sha256"), seeds=list(SEEDS), blind_draws_per_query=32,
+                pooled=totals, paired=paired, by_seed=by_seed, by_occurrence=occurrences)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--score", action="store_true")
+    parser.add_argument("--goal", type=int, choices=range(16))
+    parser.add_argument("--seeds", nargs="+", type=int, choices=SEEDS, default=SEEDS)
+    args = parser.parse_args()
+    if args.score:
+        print(json.dumps(score(Path.cwd()), indent=2))
+    else:
+        if args.goal is None:
+            parser.error("--goal is required for native execution")
+        run(Path.cwd(), args.goal, args.seeds)

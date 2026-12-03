@@ -59,3 +59,13 @@ def test_local_arrival_values_exclude_entry_into_rival():
     target = np.array([80, 0])
     assert motor.arrival_steps(x, 0, target, np.array([-100, 0]), radius=35)[0] == 1
     assert np.isinf(motor.arrival_steps(x, 0, target, np.array([48, 0]), radius=35)[0])
+
+
+def test_repeated_translation_can_reach_beyond_one_step_respecting_rival_and_deadline():
+    motor = RelativeFallback([[20, 0], [0, 0], [0, 0]], [0, 90, -90])
+    x, goal, rival = np.zeros(2), np.array([79, 0]), np.array([-100, 0])
+    assert np.isinf(motor.arrival_steps(x, 0, goal, rival, radius=20)[0])
+    assert motor.arrival_steps(x, 0, goal, rival, radius=20, repeat=True)[0] == 3
+    assert np.isinf(motor.arrival_steps(x, 0, goal, rival, horizon=2, radius=20, repeat=True)[0])
+    assert np.isinf(motor.arrival_steps(x, 0, goal, np.array([43, 0]), radius=20, repeat=True)[0])
+    assert motor.arrival_steps(x, 90, goal, rival, radius=20, repeat=True)[2] == 4

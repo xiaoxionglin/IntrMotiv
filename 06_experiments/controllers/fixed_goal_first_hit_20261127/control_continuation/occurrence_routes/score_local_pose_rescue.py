@@ -29,6 +29,10 @@ def approach_step(positions, target, radius=300):
 
 
 def release_name(union, transport, refine=False, relative=False, visual=None):
+    if visual == "repeat":
+        return "local_pose_relative_repeat_r1"
+    if visual == "support":
+        return "local_pose_belief_support_r1"
     if visual == "posterior":
         return "local_pose_relative_posterior_r1"
     if visual == "audit":
@@ -46,7 +50,7 @@ def release_name(union, transport, refine=False, relative=False, visual=None):
 
 def run(root, goal, seed, *, union=False, transport=False, refine=False, relative=False, visual=None):
     name = release_name(union, transport, refine, relative, visual)
-    relative = relative or visual in ("relative", "posterior")
+    relative = relative or visual in ("relative", "posterior", "repeat")
     union = union or transport or refine or relative or visual is not None
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
@@ -65,14 +69,14 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
     assert eligible
     arms = ("union",) if union else (None, "replay", "uniform")
     points, models, localizers, plans, fallback = load_endpoint_memory(root, goal, arms)
-    if transport or refine or relative or visual == "audit":
+    if transport or refine or relative or visual in ("audit", "support"):
         from collect_branches import training_tapes
         from score_endpoint_replay import load_supplements
 
         supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
         memory = training_tapes(root) + supplements["replay"] + supplements["uniform"]
-    if relative or visual == "audit":
-        from relative_fallback import RelativeFallback, add_local_arrivals, visual_fallback
+    if relative or visual in ("audit", "support"):
+        from relative_fallback import RelativeFallback, complete_action_values, visual_fallback
 
         motor = RelativeFallback.from_tapes(memory, models[0].actions)
     if refine:
@@ -115,6 +119,12 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
             belief = None
             audit_bins = []
             arrival_cache = {}
+            wide_belief = None
+            support_frames = []
+            if visual == "support":
+                from cosine_pose_likelihood import CosinePoseLikelihood
+
+                cosine = CosinePoseLikelihood(localizers[model_index])
 
             def verify_start(signature):
                 assert start_digest(signature) == reference[choice]["start_sha256"]
@@ -151,16 +161,22 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
                 return int(fallback[details[-1], goal])
 
             def decide_visual(feature, previous, remaining, forced):
-                nonlocal belief, relative_actions
+                nonlocal belief, relative_actions, wide_belief
                 localizer = localizers[model_index]
                 emission = localizer.likelihood(localizer.visual_candidates(feature)[0])
                 belief = localizer.update(emission, belief, previous)
+                if visual == "support":
+                    similarity, _ = cosine.compare(feature)
+                    wide_emission = cosine.emission(similarity[0], 61.10)
+                    wide_belief = localizer.update(wide_emission, wide_belief, previous)
                 if 128 - remaining < trigger:
                     return forced
                 q = graph.action_values(continuation[remaining - 1])[:model.size]
-                if visual == "audit":
+                if visual in ("audit", "support"):
                     node = belief.argmax()
                     audit_bins.append((localizer.keys[node], q[node].max() > 0))
+                if visual == "support":
+                    support_frames.append((belief, wide_belief))
                 if visual == "relative":
                     node = belief.argmax()
                     action = visual_fallback(motor, localizer.keys[node], q[node], points[choice], remaining)
@@ -169,26 +185,15 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
                         relative_actions += 1
                         return action
                 expected = belief @ q
-                if visual == "posterior":
-                    eligible = np.flatnonzero((belief > 0) & (q.max(axis=1) <= 0))
-                    local_ids = []
-                    for node in eligible:
-                        key = localizer.keys[node]
-                        xy = key[:2] * 100
-                        if np.linalg.norm(xy - points[choice]) > 300:
-                            continue
-                        if node not in arrival_cache:
-                            arrival_cache[node] = motor.arrival_steps(
-                                xy, 15 * key[2], points[choice], points[1 - choice])
-                        local_ids.append(node)
-                    if local_ids:
-                        arrivals = np.stack([arrival_cache[node] for node in local_ids])
-                        updated = add_local_arrivals(expected, belief[local_ids], q[local_ids], arrivals, remaining)
-                        original = int(expected.argmax()) if expected.max() > 0 else int(fallback[details[-1], goal])
-                        if updated.max() > 0 and updated.argmax() != original:
-                            status["no_route"] += 1
-                            relative_actions += 1
-                            return int(updated.argmax())
+                if visual in ("posterior", "repeat"):
+                    updated = complete_action_values(expected, belief, q, localizer.keys, points[choice],
+                                                     points[1 - choice], motor, arrival_cache, remaining,
+                                                     repeat=visual == "repeat")
+                    original = int(expected.argmax()) if expected.max() > 0 else int(fallback[details[-1], goal])
+                    if updated.max() > 0 and updated.argmax() != original:
+                        status["no_route"] += 1
+                        relative_actions += 1
+                        return int(updated.argmax())
                 if expected.max() > 0:
                     status["supported"] += 1
                     return int(expected.argmax())
@@ -212,24 +217,41 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
             if visual:
                 rows[-1]["actions_sha256"] = hashlib.sha256(
                     np.asarray(tape["actions"], dtype=np.uint8).tobytes()).hexdigest()
-            if visual == "audit":
-                from relative_gate_audit import audit_row, summarize
+            if visual in ("audit", "support"):
+                from relative_gate_audit import audit_row, posterior_support, summarize
 
                 end = physical["times"][choice]
                 stop = 128 if end is None else end
                 positions = tape["position"][trigger:stop, :2]
                 headings = tape["rotation"][trigger:stop, 1]
                 queries = []
+                belief_audit = Counter()
                 for step, (xy, yaw, key, (map_key, supported)) in enumerate(zip(
                     positions, headings, pose_key(positions, headings, 100),
                     audit_bins[:stop-trigger], strict=True,
                 ), trigger):
                     node = model.index.get(key, -1)
-                    q = graph.action_values(continuation[127 - step]) if node >= 0 else None
-                    queries.append(audit_row(motor, xy, yaw, key, map_key,
-                                             node >= 0 and q[node].max() > 0,
-                                             supported, points[choice], 128 - step))
+                    q = graph.action_values(continuation[127 - step])[:model.size]
+                    row = audit_row(motor, xy, yaw, key, map_key, node >= 0 and q[node].max() > 0,
+                                    supported, points[choice], 128 - step)
+                    queries.append(row)
+                    if visual == "support" and row["near"] and not row["true_supported"] and row["exact"] >= 0:
+                        keys = localizers[model_index].keys
+                        centers = keys[:, :2] * 100
+                        local_nodes = np.flatnonzero((np.linalg.norm(centers - xy, axis=1) <= 100)
+                                                     & (q.max(axis=1) <= 0))
+                        times = np.full(q.shape, np.inf)
+                        for k in local_nodes:
+                            if k not in arrival_cache:
+                                arrival_cache[k] = motor.arrival_steps(
+                                    centers[k], 15 * keys[k, 2], points[choice], points[1 - choice])
+                            times[k] = arrival_cache[k]
+                        rank, wide = support_frames[step - trigger]
+                        belief_audit.update(posterior_support(
+                            keys, xy, yaw, points[choice], q, {"rank": rank, "wide": wide}, times, 128 - step))
                 rows[-1]["audit"] = summarize(queries)
+                if visual == "support":
+                    rows[-1]["belief_audit"] = belief_audit
         engine.gate_state(api, adapter, evaluator, plan)
 
     engine.native(table.WORK, plan, execute)
@@ -245,7 +267,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
-    variant.add_argument("--visual", choices=("baseline", "relative", "audit", "posterior"))
+    variant.add_argument("--visual", choices=("baseline", "relative", "audit", "posterior", "support", "repeat"))
     args = parser.parse_args()
     root = Path.cwd()
     result = run(root, args.goal, args.seed, union=args.union, transport=args.transport,
