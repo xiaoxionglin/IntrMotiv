@@ -42,12 +42,15 @@ def metrics(estimate, truth, fallback):
                 total_regret=float((best[active] - chosen).sum()))
 
 
-def run(root, panel, fallback):
-    data = list(tapes(root))
+def score(data, panel, fallback, feature_arms=None):
     reference = [tape for block, tape in data if block < 44]
     control = PoseModel(reference)
-    localizer = PoseBelief(reference, pose_key)
-    assert control.index == localizer.index
+    arms = feature_arms or {"": data}
+    localizers = {
+        name: PoseBelief([tape for block, tape in packets if block < 44], pose_key)
+        for name, packets in arms.items()
+    }
+    assert all(control.index == localizer.index for localizer in localizers.values())
     solutions = {}
     for entry in panel:
         goal, targets = entry["goal"], entry["targets"]
@@ -59,25 +62,37 @@ def run(root, panel, fallback):
             solutions[goal, choice] = points, q * active[:, None]
 
     outputs = []
-    for block, tape in data:
+    for i, (block, tape) in enumerate(data):
         if block < 44:
             continue
-        visual, filtered = observation_beliefs(localizer, tape)
+        beliefs = {}
+        for name, packets in arms.items():
+            assert packets[i][0] == block
+            visual, filtered = observation_beliefs(localizers[name], packets[i][1])
+            top = np.asarray(visual.argmax(axis=1)).reshape(-1)
+            beliefs[name] = (visual, filtered, top)
         pos = tape["position"][:-1, :2]
         yaw = tape["rotation"][:-1, 1]
         known = np.asarray([control.index.get(k, -1) for k in pose_key(pos, yaw, 100)])
-        top = np.asarray(visual.argmax(axis=1)).reshape(-1)
         for (goal, choice), (points, q) in solutions.items():
             outside = (np.linalg.norm(pos[:, None] - np.asarray(points)[None], axis=-1) > 200).all(axis=1)
             use = outside & (known >= 0)
             truth = q[known[use]]
             default = fallback[tape["state"][:-1][use], goal]
-            estimates = dict(top_visual=q[top[use]], visual_belief=visual[use] @ q,
-                             filtered_belief=filtered[use] @ q)
+            estimates = {}
+            for name, (visual, filtered, top) in beliefs.items():
+                prefix = name + "/" if name else ""
+                estimates[prefix + "top_visual"] = q[top[use]]
+                estimates[prefix + "visual_belief"] = visual[use] @ q
+                estimates[prefix + "filtered_belief"] = filtered[use] @ q
             outputs.append(dict(block=block, goal=goal, choice=choice, results={
                 mode: metrics(estimate, truth, default) for mode, estimate in estimates.items()
             }))
     return outputs
+
+
+def run(root, panel, fallback):
+    return score(list(tapes(root)), panel, fallback)
 
 
 if __name__ == "__main__":

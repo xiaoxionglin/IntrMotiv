@@ -311,3 +311,20 @@ Job 8988064 separately qualified cross-tape matches by recorded future actions a
 ## Prespecified first two resets of the native vision panel
 
 The first two of four reset seeds (847000 and 847001) are complete for all 16 DGs. All privileged graph paths passed exact parity with the sealed baseline. Excluding four requests initially inside a region, privileged pose, framewise vision and action-filtered vision entered the intended region first on 29, 18 and 27 of 60 eligible commands, respectively. Their rival-first counts were 12, 16 and 17, and their eventual target arrivals were 32, 25 and 32. The action-filtered vision controller leads framewise vision on this initial physical slice, despite worse offline top-pose localization. The two remaining resets are still running, and this slice does not select a final controller. [Matched two-reset counts](primary_belief_control_first_two.json)
+
+## Can an inverse-action objective recover physical occurrence identity?
+
+Inverse dynamics predicts the action from the current and successor observations. A turn or translation can create a consistent visual change across physically different junctions, so both junctions can share an embedding that predicts the action perfectly. In the [two-junction toy check](test_visual_embedding.py), the same current observation and motion cue identify the past action in every transition, while the two junctions require opposite actions for the requested goal. Choosing from the aliased observation succeeds on half the starts. The corresponding goal-control requirement is to preserve the ordering of candidate actions by their expected first-arrival values for each request and remaining horizon.
+
+Job 8988071 fitted a 64-dimensional bottleneck from the same frozen pre-DG visual input on reward-free tape blocks 32–43. Both fitted arms used the same standardized 192-dimensional random projection, reconstruction loss, initialization, minibatch orders, and 20 epochs. One arm added the loss for predicting the recorded five-way primitive action from the pair of embeddings. Position data entered only the held-out scoring. On blocks 44–47, each of 981 DG entry observations retrieved its nearest cross-split reference entry for the same DG. All 981 had a reference.
+
+| Visual key | Within 100 world units | Within 200 world units |
+|---|---:|---:|
+| Frozen pre-DG | 147/981 | 201/981 |
+| Standardized random projection | 135/981 | 189/981 |
+| Reconstruction bottleneck | 125/981 | 173/981 |
+| Reconstruction and inverse dynamics | 131/981 | 177/981 |
+
+On the uniform-action probe tapes the inverse head predicted 70.6% of recorded actions, versus 22.6% for the untrained inverse head in the reconstruction arm. The addition recovered six 100-unit matches relative to reconstruction and still trailed the unfitted input. This one-split result provides no reason to replace the frozen key in the native controller. It measures entry retrieval on held-out reward-free trajectories, so it leaves action-ranking agreement and closed-loop pickup unmeasured. To qualify another learned key, use held-out agreement with first-arrival action values before scheduling fresh navigation episodes. [Exact per-DG and training results](primary_visual_embedding.json)
+
+Job 8988167 applies that action audit to the same four keys. The graph, 32 visual neighbors, belief update, fallback, evaluation states, and physical occurrence requests are shared. Known recorded pose supplies the reference graph action value. This score measures agreement with the archive graph on held-out observations. The graph itself remains an empirical approximation. The frozen-key arm can be checked against the existing action audit before ranking any fitted key. The earlier attempt, 8988113, stopped before scoring because the fallback archive handle shadowed the fitting function.

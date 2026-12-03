@@ -1,0 +1,628 @@
+{
+  "frozen": [
+    {
+      "goal": 0,
+      "queries": 388,
+      "supported": 388,
+      "within_100": 49,
+      "within_200": 65
+    },
+    {
+      "goal": 1,
+      "queries": 16,
+      "supported": 16,
+      "within_100": 6,
+      "within_200": 7
+    },
+    {
+      "goal": 2,
+      "queries": 9,
+      "supported": 9,
+      "within_100": 1,
+      "within_200": 3
+    },
+    {
+      "goal": 3,
+      "queries": 20,
+      "supported": 20,
+      "within_100": 6,
+      "within_200": 6
+    },
+    {
+      "goal": 4,
+      "queries": 15,
+      "supported": 15,
+      "within_100": 3,
+      "within_200": 3
+    },
+    {
+      "goal": 5,
+      "queries": 33,
+      "supported": 33,
+      "within_100": 7,
+      "within_200": 10
+    },
+    {
+      "goal": 6,
+      "queries": 26,
+      "supported": 26,
+      "within_100": 6,
+      "within_200": 9
+    },
+    {
+      "goal": 7,
+      "queries": 30,
+      "supported": 30,
+      "within_100": 2,
+      "within_200": 4
+    },
+    {
+      "goal": 8,
+      "queries": 25,
+      "supported": 25,
+      "within_100": 8,
+      "within_200": 10
+    },
+    {
+      "goal": 9,
+      "queries": 76,
+      "supported": 76,
+      "within_100": 10,
+      "within_200": 16
+    },
+    {
+      "goal": 10,
+      "queries": 7,
+      "supported": 7,
+      "within_100": 1,
+      "within_200": 1
+    },
+    {
+      "goal": 11,
+      "queries": 203,
+      "supported": 203,
+      "within_100": 25,
+      "within_200": 38
+    },
+    {
+      "goal": 12,
+      "queries": 24,
+      "supported": 24,
+      "within_100": 6,
+      "within_200": 8
+    },
+    {
+      "goal": 13,
+      "queries": 22,
+      "supported": 22,
+      "within_100": 5,
+      "within_200": 6
+    },
+    {
+      "goal": 14,
+      "queries": 37,
+      "supported": 37,
+      "within_100": 7,
+      "within_200": 8
+    },
+    {
+      "goal": 15,
+      "queries": 50,
+      "supported": 50,
+      "within_100": 5,
+      "within_200": 7
+    }
+  ],
+  "random_projection": [
+    {
+      "goal": 0,
+      "queries": 388,
+      "supported": 388,
+      "within_100": 46,
+      "within_200": 63
+    },
+    {
+      "goal": 1,
+      "queries": 16,
+      "supported": 16,
+      "within_100": 3,
+      "within_200": 4
+    },
+    {
+      "goal": 2,
+      "queries": 9,
+      "supported": 9,
+      "within_100": 1,
+      "within_200": 2
+    },
+    {
+      "goal": 3,
+      "queries": 20,
+      "supported": 20,
+      "within_100": 5,
+      "within_200": 6
+    },
+    {
+      "goal": 4,
+      "queries": 15,
+      "supported": 15,
+      "within_100": 3,
+      "within_200": 3
+    },
+    {
+      "goal": 5,
+      "queries": 33,
+      "supported": 33,
+      "within_100": 7,
+      "within_200": 9
+    },
+    {
+      "goal": 6,
+      "queries": 26,
+      "supported": 26,
+      "within_100": 4,
+      "within_200": 6
+    },
+    {
+      "goal": 7,
+      "queries": 30,
+      "supported": 30,
+      "within_100": 3,
+      "within_200": 5
+    },
+    {
+      "goal": 8,
+      "queries": 25,
+      "supported": 25,
+      "within_100": 7,
+      "within_200": 11
+    },
+    {
+      "goal": 9,
+      "queries": 76,
+      "supported": 76,
+      "within_100": 10,
+      "within_200": 15
+    },
+    {
+      "goal": 10,
+      "queries": 7,
+      "supported": 7,
+      "within_100": 1,
+      "within_200": 1
+    },
+    {
+      "goal": 11,
+      "queries": 203,
+      "supported": 203,
+      "within_100": 24,
+      "within_200": 34
+    },
+    {
+      "goal": 12,
+      "queries": 24,
+      "supported": 24,
+      "within_100": 4,
+      "within_200": 7
+    },
+    {
+      "goal": 13,
+      "queries": 22,
+      "supported": 22,
+      "within_100": 4,
+      "within_200": 6
+    },
+    {
+      "goal": 14,
+      "queries": 37,
+      "supported": 37,
+      "within_100": 7,
+      "within_200": 8
+    },
+    {
+      "goal": 15,
+      "queries": 50,
+      "supported": 50,
+      "within_100": 6,
+      "within_200": 9
+    }
+  ],
+  "reconstruction": {
+    "grounding": [
+      {
+        "goal": 0,
+        "queries": 388,
+        "supported": 388,
+        "within_100": 41,
+        "within_200": 54
+      },
+      {
+        "goal": 1,
+        "queries": 16,
+        "supported": 16,
+        "within_100": 3,
+        "within_200": 3
+      },
+      {
+        "goal": 2,
+        "queries": 9,
+        "supported": 9,
+        "within_100": 1,
+        "within_200": 2
+      },
+      {
+        "goal": 3,
+        "queries": 20,
+        "supported": 20,
+        "within_100": 3,
+        "within_200": 4
+      },
+      {
+        "goal": 4,
+        "queries": 15,
+        "supported": 15,
+        "within_100": 3,
+        "within_200": 3
+      },
+      {
+        "goal": 5,
+        "queries": 33,
+        "supported": 33,
+        "within_100": 6,
+        "within_200": 8
+      },
+      {
+        "goal": 6,
+        "queries": 26,
+        "supported": 26,
+        "within_100": 2,
+        "within_200": 4
+      },
+      {
+        "goal": 7,
+        "queries": 30,
+        "supported": 30,
+        "within_100": 3,
+        "within_200": 4
+      },
+      {
+        "goal": 8,
+        "queries": 25,
+        "supported": 25,
+        "within_100": 7,
+        "within_200": 9
+      },
+      {
+        "goal": 9,
+        "queries": 76,
+        "supported": 76,
+        "within_100": 9,
+        "within_200": 15
+      },
+      {
+        "goal": 10,
+        "queries": 7,
+        "supported": 7,
+        "within_100": 1,
+        "within_200": 1
+      },
+      {
+        "goal": 11,
+        "queries": 203,
+        "supported": 203,
+        "within_100": 23,
+        "within_200": 34
+      },
+      {
+        "goal": 12,
+        "queries": 24,
+        "supported": 24,
+        "within_100": 5,
+        "within_200": 8
+      },
+      {
+        "goal": 13,
+        "queries": 22,
+        "supported": 22,
+        "within_100": 5,
+        "within_200": 6
+      },
+      {
+        "goal": 14,
+        "queries": 37,
+        "supported": 37,
+        "within_100": 7,
+        "within_200": 8
+      },
+      {
+        "goal": 15,
+        "queries": 50,
+        "supported": 50,
+        "within_100": 6,
+        "within_200": 10
+      }
+    ],
+    "training_loss": [
+      [
+        0.7816561261812845,
+        1.0021335730950038
+      ],
+      [
+        0.5220360594491164,
+        1.000909333427747
+      ],
+      [
+        0.41410315595567226,
+        1.000536027053992
+      ],
+      [
+        0.3527247738093138,
+        1.000929158180952
+      ],
+      [
+        0.31407023780047894,
+        1.0011804501215618
+      ],
+      [
+        0.2883672167857488,
+        1.0011648386716843
+      ],
+      [
+        0.27064195834100246,
+        1.0011589713394642
+      ],
+      [
+        0.25791750103235245,
+        1.0010497470696766
+      ],
+      [
+        0.24833307787775993,
+        1.0010251837472122
+      ],
+      [
+        0.24085234012454748,
+        1.00100526958704
+      ],
+      [
+        0.23488538463910422,
+        1.0009656834105651
+      ],
+      [
+        0.22996650512019792,
+        1.0008890852332115
+      ],
+      [
+        0.2258962644264102,
+        1.0008528505762417
+      ],
+      [
+        0.22248579499622187,
+        1.0007919085522492
+      ],
+      [
+        0.21964124714334807,
+        1.0007650256156921
+      ],
+      [
+        0.21721535082906485,
+        1.0007450779279072
+      ],
+      [
+        0.21514329935113588,
+        1.0006702070434887
+      ],
+      [
+        0.2133388528600335,
+        1.0006390288472176
+      ],
+      [
+        0.2117986868446072,
+        1.000601515173912
+      ],
+      [
+        0.2104384827738007,
+        1.000557364275058
+      ]
+    ],
+    "uniform_probe_action_accuracy": 0.22607421875
+  },
+  "inverse": {
+    "grounding": [
+      {
+        "goal": 0,
+        "queries": 388,
+        "supported": 388,
+        "within_100": 47,
+        "within_200": 60
+      },
+      {
+        "goal": 1,
+        "queries": 16,
+        "supported": 16,
+        "within_100": 3,
+        "within_200": 3
+      },
+      {
+        "goal": 2,
+        "queries": 9,
+        "supported": 9,
+        "within_100": 1,
+        "within_200": 2
+      },
+      {
+        "goal": 3,
+        "queries": 20,
+        "supported": 20,
+        "within_100": 4,
+        "within_200": 4
+      },
+      {
+        "goal": 4,
+        "queries": 15,
+        "supported": 15,
+        "within_100": 2,
+        "within_200": 2
+      },
+      {
+        "goal": 5,
+        "queries": 33,
+        "supported": 33,
+        "within_100": 5,
+        "within_200": 10
+      },
+      {
+        "goal": 6,
+        "queries": 26,
+        "supported": 26,
+        "within_100": 4,
+        "within_200": 6
+      },
+      {
+        "goal": 7,
+        "queries": 30,
+        "supported": 30,
+        "within_100": 1,
+        "within_200": 3
+      },
+      {
+        "goal": 8,
+        "queries": 25,
+        "supported": 25,
+        "within_100": 9,
+        "within_200": 9
+      },
+      {
+        "goal": 9,
+        "queries": 76,
+        "supported": 76,
+        "within_100": 9,
+        "within_200": 15
+      },
+      {
+        "goal": 10,
+        "queries": 7,
+        "supported": 7,
+        "within_100": 1,
+        "within_200": 1
+      },
+      {
+        "goal": 11,
+        "queries": 203,
+        "supported": 203,
+        "within_100": 22,
+        "within_200": 36
+      },
+      {
+        "goal": 12,
+        "queries": 24,
+        "supported": 24,
+        "within_100": 4,
+        "within_200": 6
+      },
+      {
+        "goal": 13,
+        "queries": 22,
+        "supported": 22,
+        "within_100": 6,
+        "within_200": 7
+      },
+      {
+        "goal": 14,
+        "queries": 37,
+        "supported": 37,
+        "within_100": 7,
+        "within_200": 7
+      },
+      {
+        "goal": 15,
+        "queries": 50,
+        "supported": 50,
+        "within_100": 6,
+        "within_200": 6
+      }
+    ],
+    "training_loss": [
+      [
+        0.7972226589918137,
+        0.966736608495315
+      ],
+      [
+        0.5561073931554953,
+        0.8609810868899027
+      ],
+      [
+        0.4638719192395608,
+        0.7487660509844621
+      ],
+      [
+        0.41402697501083213,
+        0.6391337762276331
+      ],
+      [
+        0.38310148877402145,
+        0.5506426462282737
+      ],
+      [
+        0.36088663525879383,
+        0.48551823074618977
+      ],
+      [
+        0.3444613677759965,
+        0.43793842817346257
+      ],
+      [
+        0.3324462578942378,
+        0.3977832750727733
+      ],
+      [
+        0.32316513049105805,
+        0.36440748038391274
+      ],
+      [
+        0.31549819683035213,
+        0.3341457036634286
+      ],
+      [
+        0.3098271408428748,
+        0.30946845188736916
+      ],
+      [
+        0.30514606709281605,
+        0.2877849843353033
+      ],
+      [
+        0.3014762345701456,
+        0.26866840446988743
+      ],
+      [
+        0.2984078836937745,
+        0.24992814846336842
+      ],
+      [
+        0.2954928210626046,
+        0.23503430001437664
+      ],
+      [
+        0.2935233662525813,
+        0.22055016520122686
+      ],
+      [
+        0.2916848547756672,
+        0.2070465606326858
+      ],
+      [
+        0.2903313549856345,
+        0.1950618987902999
+      ],
+      [
+        0.2888603787869215,
+        0.18295971242090067
+      ],
+      [
+        0.2878053194532792,
+        0.17202826154728731
+      ]
+    ],
+    "uniform_probe_action_accuracy": 0.70556640625
+  }
+}
