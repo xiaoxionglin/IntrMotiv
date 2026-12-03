@@ -1,0 +1,50 @@
+{
+  "pooled": {
+    "identical": 64,
+    "eligible": 126,
+    "after_target": 36,
+    "different_both_miss": 13,
+    "slower": 5,
+    "different_same_arrival": 1,
+    "faster": 3,
+    "lost": 3,
+    "initially_satisfied": 2,
+    "gained": 1
+  },
+  "by_seed": {
+    "847012": {
+      "identical": 14,
+      "eligible": 32,
+      "after_target": 9,
+      "different_both_miss": 5,
+      "slower": 3,
+      "different_same_arrival": 1
+    },
+    "847013": {
+      "identical": 19,
+      "eligible": 32,
+      "different_both_miss": 3,
+      "faster": 1,
+      "after_target": 6,
+      "lost": 2,
+      "slower": 1
+    },
+    "847014": {
+      "identical": 14,
+      "eligible": 30,
+      "after_target": 12,
+      "initially_satisfied": 2,
+      "different_both_miss": 4
+    },
+    "847015": {
+      "identical": 17,
+      "eligible": 32,
+      "faster": 2,
+      "after_target": 9,
+      "different_both_miss": 1,
+      "lost": 1,
+      "gained": 1,
+      "slower": 1
+    }
+  }
+}

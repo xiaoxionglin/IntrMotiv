@@ -1,0 +1,227 @@
+{
+  "source": "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2",
+  "collection": [
+    "9ccb30ed9fa515d63f340b6f1a3d737a22a83c3637e8959566bfba8925d702b9",
+    "b525bd391ce2a4c7eb597f0a99db46a730094c37ea213c4e7b7f2693caeaf3e4",
+    "c97498df13885086e0a832830cf53721028afa92306f5ebfcb452a97b35013d6",
+    "b370d8b117ab4918753014884a82938a816f8cdd1126d977e13919fe4de76470",
+    "45682acbac6157194f4a5cdbc192981ec1cc20a26d6d91862aeda36daae1b4ba",
+    "407a9179ebbfb125e595eeb538c0258482437438ea609bec903c85dc4651ed56",
+    "0947254fe0068d7f3a4a416fcf6edd14a14acd1e84195d1fe8914b95b425ed83",
+    "562a42795396e619a0fadfc21e3063cc52c655734283f524ed5116ca86321f93"
+  ],
+  "by_block": {
+    "44": {
+      "empirical": {
+        "localization": {
+          "queries": 1024,
+          "known": 760,
+          "exact": 157,
+          "nearby": 244,
+          "true_mass": 143.74783139537627,
+          "positive_true_mass": 460
+        },
+        "control": {
+          "queries": 21211,
+          "optimal": 9661,
+          "zero_value": 6928,
+          "fallback": 0,
+          "total_regret": 5546.68617713813
+        }
+      },
+      "mean_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 760,
+          "exact": 155,
+          "nearby": 242,
+          "true_mass": 143.12918565684643,
+          "positive_true_mass": 460
+        },
+        "control": {
+          "queries": 21211,
+          "optimal": 9651,
+          "zero_value": 6899,
+          "fallback": 0,
+          "total_regret": 5520.125788031039
+        }
+      },
+      "view_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 760,
+          "exact": 153,
+          "nearby": 241,
+          "true_mass": 142.06639786866074,
+          "positive_true_mass": 460
+        },
+        "control": {
+          "queries": 21211,
+          "optimal": 9662,
+          "zero_value": 6956,
+          "fallback": 0,
+          "total_regret": 5565.003954131797
+        }
+      }
+    },
+    "45": {
+      "empirical": {
+        "localization": {
+          "queries": 1024,
+          "known": 773,
+          "exact": 68,
+          "nearby": 185,
+          "true_mass": 54.6125221205492,
+          "positive_true_mass": 405
+        },
+        "control": {
+          "queries": 22426,
+          "optimal": 7611,
+          "zero_value": 8866,
+          "fallback": 0,
+          "total_regret": 6961.47417518655
+        }
+      },
+      "mean_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 773,
+          "exact": 68,
+          "nearby": 183,
+          "true_mass": 54.35140646378426,
+          "positive_true_mass": 405
+        },
+        "control": {
+          "queries": 22426,
+          "optimal": 7592,
+          "zero_value": 8881,
+          "fallback": 0,
+          "total_regret": 6976.858173171103
+        }
+      },
+      "view_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 773,
+          "exact": 67,
+          "nearby": 185,
+          "true_mass": 54.15272583269888,
+          "positive_true_mass": 405
+        },
+        "control": {
+          "queries": 22426,
+          "optimal": 7751,
+          "zero_value": 8747,
+          "fallback": 0,
+          "total_regret": 6866.3991806845315
+        }
+      }
+    },
+    "46": {
+      "empirical": {
+        "localization": {
+          "queries": 1024,
+          "known": 798,
+          "exact": 99,
+          "nearby": 175,
+          "true_mass": 91.08697155856444,
+          "positive_true_mass": 448
+        },
+        "control": {
+          "queries": 24382,
+          "optimal": 10907,
+          "zero_value": 6350,
+          "fallback": 0,
+          "total_regret": 4992.476425667163
+        }
+      },
+      "mean_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 798,
+          "exact": 99,
+          "nearby": 174,
+          "true_mass": 91.41008923290522,
+          "positive_true_mass": 448
+        },
+        "control": {
+          "queries": 24382,
+          "optimal": 10942,
+          "zero_value": 6394,
+          "fallback": 0,
+          "total_regret": 5022.472052005623
+        }
+      },
+      "view_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 798,
+          "exact": 97,
+          "nearby": 173,
+          "true_mass": 90.93384593537066,
+          "positive_true_mass": 448
+        },
+        "control": {
+          "queries": 24382,
+          "optimal": 10975,
+          "zero_value": 6378,
+          "fallback": 0,
+          "total_regret": 5010.004940974863
+        }
+      }
+    },
+    "47": {
+      "empirical": {
+        "localization": {
+          "queries": 1024,
+          "known": 751,
+          "exact": 106,
+          "nearby": 232,
+          "true_mass": 89.32811124528817,
+          "positive_true_mass": 392
+        },
+        "control": {
+          "queries": 21837,
+          "optimal": 8972,
+          "zero_value": 7757,
+          "fallback": 0,
+          "total_regret": 6029.9058905872835
+        }
+      },
+      "mean_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 751,
+          "exact": 109,
+          "nearby": 234,
+          "true_mass": 89.92386164621956,
+          "positive_true_mass": 392
+        },
+        "control": {
+          "queries": 21837,
+          "optimal": 9005,
+          "zero_value": 7749,
+          "fallback": 0,
+          "total_regret": 6022.326866935057
+        }
+      },
+      "view_motion": {
+        "localization": {
+          "queries": 1024,
+          "known": 751,
+          "exact": 106,
+          "nearby": 233,
+          "true_mass": 88.9528832036865,
+          "positive_true_mass": 392
+        },
+        "control": {
+          "queries": 21837,
+          "optimal": 9030,
+          "zero_value": 7674,
+          "fallback": 0,
+          "total_regret": 5961.802908502782
+        }
+      }
+    }
+  }
+}

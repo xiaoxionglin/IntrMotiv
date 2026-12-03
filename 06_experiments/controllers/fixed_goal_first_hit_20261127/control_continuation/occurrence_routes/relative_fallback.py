@@ -16,15 +16,20 @@ def visual_fallback(motor, pose_key, graph_values, target, remaining):
     return motor.action(location, 15 * pose_key[2], target, remaining)
 
 
-def add_local_arrivals(expected, belief, graph_values, arrival_steps, remaining):
-    """Blend local first-hit predictions only where the graph gives no route."""
-    weight = belief * (graph_values.max(axis=1) <= 0)
+def add_local_arrivals(expected, belief, graph_values, arrival_steps, remaining, observations=None):
+    """Blend local predictions for empty routes and, optionally, unsampled actions."""
     slack = np.maximum(remaining + 1 - arrival_steps, 0) / 129
-    return expected + weight @ slack
+    empty = graph_values.max(axis=1) <= 0
+    eligible = empty[:, None] if observations is None else empty[:, None] | (observations == 0)
+    return expected + belief @ (slack * eligible)
 
 
-def complete_action_values(expected, belief, q, keys, target, rival, motor, cache, remaining, *, repeat):
-    eligible = np.flatnonzero((belief > 0) & (q.max(axis=1) <= 0))
+def complete_action_values(expected, belief, q, keys, target, rival, motor, cache, remaining, *, repeat,
+                           observations=None):
+    eligible = q.max(axis=1) <= 0
+    if observations is not None:
+        eligible |= (observations == 0).any(axis=1)
+    eligible = np.flatnonzero((belief > 0) & eligible)
     local_ids = []
     for node in eligible:
         key = keys[node]
@@ -37,7 +42,8 @@ def complete_action_values(expected, belief, q, keys, target, rival, motor, cach
     if not local_ids:
         return expected
     arrivals = np.stack([cache[node] for node in local_ids])
-    return add_local_arrivals(expected, belief[local_ids], q[local_ids], arrivals, remaining)
+    counts = None if observations is None else observations[local_ids]
+    return add_local_arrivals(expected, belief[local_ids], q[local_ids], arrivals, remaining, counts)
 
 
 class RelativeFallback:

@@ -17,15 +17,17 @@ def empirical_transitions(origins, successors, chosen, size):
     return matrices
 
 
+def observe_prediction(emission, prediction, recovery):
+    retained = (1 - recovery) * prediction
+    background = max(0., 1 - retained.sum()) / len(prediction)
+    weights = emission * (retained + background)
+    return weights / weights.sum()
+
+
 def filter_step(emission, previous, transition, recovery):
     if previous is None:
-        weights = emission
-    else:
-        prediction = transition @ previous
-        retained = (1 - recovery) * prediction
-        background = max(0., 1 - retained.sum()) / len(prediction)
-        weights = emission * (retained + background)
-    return weights / weights.sum()
+        return emission / emission.sum()
+    return observe_prediction(emission, transition @ previous, recovery)
 
 
 class PoseBelief:

@@ -69,3 +69,14 @@ def test_repeated_translation_can_reach_beyond_one_step_respecting_rival_and_dea
     assert np.isinf(motor.arrival_steps(x, 0, goal, rival, horizon=2, radius=20, repeat=True)[0])
     assert np.isinf(motor.arrival_steps(x, 0, goal, np.array([43, 0]), radius=20, repeat=True)[0])
     assert motor.arrival_steps(x, 90, goal, rival, radius=20, repeat=True)[2] == 4
+
+
+def test_model_completes_an_unobserved_action_in_a_partially_observed_row():
+    q = np.array([[.15, 0., 0.]])
+    belief = np.array([1.])
+    steps = np.array([[1., 2., 1.]])
+    expected = q[0]
+    scores = add_local_arrivals(expected, belief, q, steps, 129 - 1, np.array([[2, 0, 3]]))
+    assert scores.argmax() == 1
+    assert scores[0] == expected[0] and scores[2] == 0.
+    assert np.array_equal(add_local_arrivals(expected, belief, q, steps, 128), expected)

@@ -46,6 +46,12 @@ if [[ "${1:-}" == --relative-prospective ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python relative_prospective_r1/relative_prospective.py "$@"
 fi
+if [[ "${1:-}" == --local-pose-relative-missing ]]; then
+    shift
+    sha256sum --quiet -c local_pose_relative_missing_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_relative_missing_r1/score_local_pose_rescue.py "$@" --visual missing
+fi
 if [[ "${1:-}" == --local-pose-relative-repeat ]]; then
     shift
     sha256sum --quiet -c local_pose_relative_repeat_r1.sha256

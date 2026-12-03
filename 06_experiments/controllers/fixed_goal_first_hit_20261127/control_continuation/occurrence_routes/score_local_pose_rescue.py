@@ -29,6 +29,8 @@ def approach_step(positions, target, radius=300):
 
 
 def release_name(union, transport, refine=False, relative=False, visual=None):
+    if visual == "missing":
+        return "local_pose_relative_missing_r1"
     if visual == "repeat":
         return "local_pose_relative_repeat_r1"
     if visual == "support":
@@ -50,7 +52,7 @@ def release_name(union, transport, refine=False, relative=False, visual=None):
 
 def run(root, goal, seed, *, union=False, transport=False, refine=False, relative=False, visual=None):
     name = release_name(union, transport, refine, relative, visual)
-    relative = relative or visual in ("relative", "posterior", "repeat")
+    relative = relative or visual in ("relative", "posterior", "repeat", "missing")
     union = union or transport or refine or relative or visual is not None
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
@@ -113,6 +115,7 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
             model_index = 0 if union else i
             graph, continuation = plans[model_index][choice]
             model = models[model_index]
+            observations = graph.counts.reshape(-1, model.actions)[:model.size] if visual == "missing" else None
             winners, details = [], []
             status = Counter()
             relative_actions = 0
@@ -185,10 +188,10 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
                         relative_actions += 1
                         return action
                 expected = belief @ q
-                if visual in ("posterior", "repeat"):
+                if visual in ("posterior", "repeat", "missing"):
                     updated = complete_action_values(expected, belief, q, localizer.keys, points[choice],
                                                      points[1 - choice], motor, arrival_cache, remaining,
-                                                     repeat=visual == "repeat")
+                                                     repeat=visual != "posterior", observations=observations)
                     original = int(expected.argmax()) if expected.max() > 0 else int(fallback[details[-1], goal])
                     if updated.max() > 0 and updated.argmax() != original:
                         status["no_route"] += 1
@@ -267,7 +270,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
-    variant.add_argument("--visual", choices=("baseline", "relative", "audit", "posterior", "support", "repeat"))
+    variant.add_argument("--visual", choices=("baseline", "relative", "audit", "posterior", "support", "repeat", "missing"))
     args = parser.parse_args()
     root = Path.cwd()
     result = run(root, args.goal, args.seed, union=args.union, transport=args.transport,

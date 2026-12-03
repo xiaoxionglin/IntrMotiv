@@ -1,0 +1,630 @@
+{
+  "release": "349fb0ec3eef9569ade6621b0f119c5084e3a61649f333048eb768143ccf0d34",
+  "seeds": [
+    847012,
+    847013,
+    847014,
+    847015
+  ],
+  "blind_draws_per_query": 32,
+  "pooled": {
+    "union_visual": {
+      "eligible": 126,
+      "own_arrival": 92,
+      "own_first": 80,
+      "blind_arrival": 1387,
+      "blind_first": 1125,
+      "miss_with_witness": 33
+    },
+    "repeat_visual": {
+      "eligible": 126,
+      "own_arrival": 90,
+      "own_first": 79,
+      "blind_arrival": 1385,
+      "blind_first": 1122,
+      "miss_with_witness": 36
+    }
+  },
+  "paired": {
+    "own_arrival_gained": 1,
+    "own_arrival_lost": 3,
+    "own_first_gained": 2,
+    "own_first_lost": 3
+  },
+  "by_seed": {
+    "847012": {
+      "changed_decisions": 53,
+      "union_visual": {
+        "eligible": 32,
+        "own_arrival": 26,
+        "own_first": 20,
+        "blind_arrival": 456,
+        "blind_first": 350,
+        "miss_with_witness": 5
+      },
+      "repeat_visual": {
+        "eligible": 32,
+        "own_arrival": 26,
+        "own_first": 21,
+        "blind_arrival": 464,
+        "blind_first": 350,
+        "miss_with_witness": 6
+      }
+    },
+    "847013": {
+      "changed_decisions": 30,
+      "union_visual": {
+        "eligible": 32,
+        "own_arrival": 20,
+        "own_first": 18,
+        "blind_arrival": 243,
+        "blind_first": 205,
+        "miss_with_witness": 12
+      },
+      "repeat_visual": {
+        "eligible": 32,
+        "own_arrival": 18,
+        "own_first": 17,
+        "blind_arrival": 239,
+        "blind_first": 207,
+        "miss_with_witness": 14
+      }
+    },
+    "847014": {
+      "changed_decisions": 69,
+      "union_visual": {
+        "eligible": 30,
+        "own_arrival": 23,
+        "own_first": 19,
+        "blind_arrival": 398,
+        "blind_first": 325,
+        "miss_with_witness": 7
+      },
+      "repeat_visual": {
+        "eligible": 30,
+        "own_arrival": 23,
+        "own_first": 19,
+        "blind_arrival": 397,
+        "blind_first": 326,
+        "miss_with_witness": 7
+      }
+    },
+    "847015": {
+      "changed_decisions": 44,
+      "union_visual": {
+        "eligible": 32,
+        "own_arrival": 23,
+        "own_first": 23,
+        "blind_arrival": 290,
+        "blind_first": 245,
+        "miss_with_witness": 9
+      },
+      "repeat_visual": {
+        "eligible": 32,
+        "own_arrival": 23,
+        "own_first": 22,
+        "blind_arrival": 285,
+        "blind_first": 239,
+        "miss_with_witness": 9
+      }
+    }
+  },
+  "by_occurrence": {
+    "union_visual": {
+      "0:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 35,
+        "blind_first": 19,
+        "miss_with_witness": 0
+      },
+      "0:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 69,
+        "blind_first": 67,
+        "miss_with_witness": 2
+      },
+      "1:0": {
+        "eligible": 3,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 34,
+        "blind_first": 32,
+        "miss_with_witness": 1
+      },
+      "1:1": {
+        "eligible": 3,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 10,
+        "blind_first": 10,
+        "miss_with_witness": 1
+      },
+      "2:0": {
+        "eligible": 4,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 42,
+        "blind_first": 35,
+        "miss_with_witness": 3
+      },
+      "2:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 40,
+        "blind_first": 25,
+        "miss_with_witness": 1
+      },
+      "3:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 55,
+        "blind_first": 53,
+        "miss_with_witness": 0
+      },
+      "3:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 30,
+        "blind_first": 27,
+        "miss_with_witness": 1
+      },
+      "4:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 68,
+        "blind_first": 66,
+        "miss_with_witness": 1
+      },
+      "4:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 1,
+        "blind_arrival": 34,
+        "blind_first": 18,
+        "miss_with_witness": 1
+      },
+      "5:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 26,
+        "blind_first": 18,
+        "miss_with_witness": 2
+      },
+      "5:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 1,
+        "blind_arrival": 27,
+        "blind_first": 16,
+        "miss_with_witness": 1
+      },
+      "6:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 61,
+        "blind_first": 57,
+        "miss_with_witness": 0
+      },
+      "6:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 36,
+        "blind_first": 20,
+        "miss_with_witness": 0
+      },
+      "7:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 35,
+        "blind_first": 23,
+        "miss_with_witness": 1
+      },
+      "7:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 58,
+        "blind_first": 53,
+        "miss_with_witness": 0
+      },
+      "8:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 67,
+        "blind_first": 60,
+        "miss_with_witness": 0
+      },
+      "8:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 45,
+        "blind_first": 25,
+        "miss_with_witness": 2
+      },
+      "9:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 40,
+        "blind_first": 30,
+        "miss_with_witness": 1
+      },
+      "9:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 56,
+        "blind_first": 47,
+        "miss_with_witness": 2
+      },
+      "10:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 30,
+        "blind_first": 21,
+        "miss_with_witness": 1
+      },
+      "10:1": {
+        "eligible": 4,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 28,
+        "blind_first": 22,
+        "miss_with_witness": 3
+      },
+      "11:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 52,
+        "blind_first": 50,
+        "miss_with_witness": 0
+      },
+      "11:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 26,
+        "blind_first": 24,
+        "miss_with_witness": 2
+      },
+      "12:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 58,
+        "blind_first": 53,
+        "miss_with_witness": 0
+      },
+      "12:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 43,
+        "blind_first": 31,
+        "miss_with_witness": 0
+      },
+      "13:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 45,
+        "blind_first": 19,
+        "miss_with_witness": 2
+      },
+      "13:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 69,
+        "blind_first": 61,
+        "miss_with_witness": 0
+      },
+      "14:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 40,
+        "blind_first": 21,
+        "miss_with_witness": 2
+      },
+      "14:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 56,
+        "blind_first": 51,
+        "miss_with_witness": 0
+      },
+      "15:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 23,
+        "blind_first": 23,
+        "miss_with_witness": 1
+      },
+      "15:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 49,
+        "blind_first": 48,
+        "miss_with_witness": 2
+      }
+    },
+    "repeat_visual": {
+      "0:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 38,
+        "blind_first": 22,
+        "miss_with_witness": 0
+      },
+      "0:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 67,
+        "blind_first": 65,
+        "miss_with_witness": 2
+      },
+      "1:0": {
+        "eligible": 3,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 34,
+        "blind_first": 32,
+        "miss_with_witness": 1
+      },
+      "1:1": {
+        "eligible": 3,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 11,
+        "blind_first": 11,
+        "miss_with_witness": 2
+      },
+      "2:0": {
+        "eligible": 4,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 44,
+        "blind_first": 36,
+        "miss_with_witness": 3
+      },
+      "2:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 1,
+        "blind_arrival": 41,
+        "blind_first": 24,
+        "miss_with_witness": 1
+      },
+      "3:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 57,
+        "blind_first": 55,
+        "miss_with_witness": 0
+      },
+      "3:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 25,
+        "blind_first": 24,
+        "miss_with_witness": 1
+      },
+      "4:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 68,
+        "blind_first": 65,
+        "miss_with_witness": 1
+      },
+      "4:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 1,
+        "blind_arrival": 36,
+        "blind_first": 19,
+        "miss_with_witness": 1
+      },
+      "5:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 25,
+        "blind_first": 18,
+        "miss_with_witness": 2
+      },
+      "5:1": {
+        "eligible": 4,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 21,
+        "blind_first": 13,
+        "miss_with_witness": 3
+      },
+      "6:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 61,
+        "blind_first": 58,
+        "miss_with_witness": 0
+      },
+      "6:1": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 36,
+        "blind_first": 21,
+        "miss_with_witness": 1
+      },
+      "7:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 36,
+        "blind_first": 23,
+        "miss_with_witness": 0
+      },
+      "7:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 56,
+        "blind_first": 51,
+        "miss_with_witness": 0
+      },
+      "8:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 69,
+        "blind_first": 62,
+        "miss_with_witness": 0
+      },
+      "8:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 47,
+        "blind_first": 24,
+        "miss_with_witness": 2
+      },
+      "9:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 39,
+        "blind_first": 29,
+        "miss_with_witness": 1
+      },
+      "9:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 55,
+        "blind_first": 48,
+        "miss_with_witness": 2
+      },
+      "10:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 28,
+        "blind_first": 19,
+        "miss_with_witness": 1
+      },
+      "10:1": {
+        "eligible": 4,
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 29,
+        "blind_first": 21,
+        "miss_with_witness": 3
+      },
+      "11:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 53,
+        "blind_first": 51,
+        "miss_with_witness": 0
+      },
+      "11:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 23,
+        "blind_first": 22,
+        "miss_with_witness": 2
+      },
+      "12:0": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 55,
+        "blind_first": 53,
+        "miss_with_witness": 0
+      },
+      "12:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 44,
+        "blind_first": 32,
+        "miss_with_witness": 0
+      },
+      "13:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 46,
+        "blind_first": 18,
+        "miss_with_witness": 2
+      },
+      "13:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 70,
+        "blind_first": 63,
+        "miss_with_witness": 0
+      },
+      "14:0": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 43,
+        "blind_first": 23,
+        "miss_with_witness": 2
+      },
+      "14:1": {
+        "eligible": 4,
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 56,
+        "blind_first": 51,
+        "miss_with_witness": 0
+      },
+      "15:0": {
+        "eligible": 4,
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 21,
+        "blind_first": 19,
+        "miss_with_witness": 1
+      },
+      "15:1": {
+        "eligible": 4,
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 51,
+        "blind_first": 50,
+        "miss_with_witness": 2
+      }
+    }
+  }
+}
