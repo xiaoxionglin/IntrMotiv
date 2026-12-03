@@ -1,0 +1,2571 @@
+{
+  "thresholds": [
+    0.21570545434951782,
+    0.22054368257522583,
+    0.21462185680866241,
+    0.49313899874687195,
+    0.4945193827152252
+  ],
+  "rows": [
+    {
+      "block": 44,
+      "action": 0,
+      "trials": 57,
+      "stalls": 2,
+      "detections": 2,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          16,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          16,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 1,
+      "trials": 41,
+      "stalls": 2,
+      "detections": 4,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          8,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 2,
+      "trials": 50,
+      "stalls": 1,
+      "detections": 6,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          16,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          13,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 3,
+      "trials": 45,
+      "stalls": 2,
+      "detections": 18,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 4,
+      "trials": 63,
+      "stalls": 6,
+      "detections": 24,
+      "true_detections": 4,
+      "repeat_after_motion_and_stall": [
+        [
+          14,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          9,
+          0
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 0,
+      "trials": 28,
+      "stalls": 5,
+      "detections": 5,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          17,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          17,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 1,
+      "trials": 54,
+      "stalls": 0,
+      "detections": 4,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          41,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          37,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 2,
+      "trials": 61,
+      "stalls": 16,
+      "detections": 17,
+      "true_detections": 16,
+      "repeat_after_motion_and_stall": [
+        [
+          38,
+          2
+        ],
+        [
+          14,
+          14
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          37,
+          2
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 3,
+      "trials": 65,
+      "stalls": 1,
+      "detections": 30,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          53,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          30,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 4,
+      "trials": 48,
+      "stalls": 4,
+      "detections": 18,
+      "true_detections": 4,
+      "repeat_after_motion_and_stall": [
+        [
+          35,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          24,
+          0
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 0,
+      "trials": 53,
+      "stalls": 12,
+      "detections": 12,
+      "true_detections": 11,
+      "repeat_after_motion_and_stall": [
+        [
+          11,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          11,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 1,
+      "trials": 52,
+      "stalls": 3,
+      "detections": 5,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          9,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 2,
+      "trials": 50,
+      "stalls": 0,
+      "detections": 3,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          11,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          10,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 3,
+      "trials": 49,
+      "stalls": 3,
+      "detections": 18,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 4,
+      "trials": 52,
+      "stalls": 6,
+      "detections": 26,
+      "true_detections": 6,
+      "repeat_after_motion_and_stall": [
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 0,
+      "trials": 54,
+      "stalls": 0,
+      "detections": 1,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          43,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          43,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 1,
+      "trials": 62,
+      "stalls": 6,
+      "detections": 19,
+      "true_detections": 6,
+      "repeat_after_motion_and_stall": [
+        [
+          49,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          38,
+          0
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 2,
+      "trials": 45,
+      "stalls": 3,
+      "detections": 10,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          33,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          28,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 3,
+      "trials": 45,
+      "stalls": 1,
+      "detections": 25,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          35,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          16,
+          0
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          14,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 44,
+      "action": 4,
+      "trials": 50,
+      "stalls": 4,
+      "detections": 15,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          31,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          24,
+          0
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 0,
+      "trials": 60,
+      "stalls": 5,
+      "detections": 7,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 1,
+      "trials": 48,
+      "stalls": 0,
+      "detections": 1,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 2,
+      "trials": 44,
+      "stalls": 1,
+      "detections": 4,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 3,
+      "trials": 60,
+      "stalls": 3,
+      "detections": 25,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 4,
+      "trials": 44,
+      "stalls": 3,
+      "detections": 19,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 0,
+      "trials": 54,
+      "stalls": 1,
+      "detections": 2,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          39,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 1,
+      "trials": 41,
+      "stalls": 1,
+      "detections": 13,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          29,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          21,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 2,
+      "trials": 46,
+      "stalls": 2,
+      "detections": 5,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          31,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          28,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 3,
+      "trials": 58,
+      "stalls": 2,
+      "detections": 11,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          40,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          34,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 4,
+      "trials": 57,
+      "stalls": 0,
+      "detections": 18,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          41,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          24,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 0,
+      "trials": 46,
+      "stalls": 9,
+      "detections": 11,
+      "true_detections": 9,
+      "repeat_after_motion_and_stall": [
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 1,
+      "trials": 53,
+      "stalls": 2,
+      "detections": 4,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 2,
+      "trials": 38,
+      "stalls": 0,
+      "detections": 3,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 3,
+      "trials": 53,
+      "stalls": 9,
+      "detections": 25,
+      "true_detections": 7,
+      "repeat_after_motion_and_stall": [
+        [
+          8,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 4,
+      "trials": 66,
+      "stalls": 5,
+      "detections": 30,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          18,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 0,
+      "trials": 55,
+      "stalls": 1,
+      "detections": 2,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          43,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          42,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 1,
+      "trials": 52,
+      "stalls": 1,
+      "detections": 6,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          41,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          36,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 2,
+      "trials": 68,
+      "stalls": 0,
+      "detections": 0,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          52,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          52,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 3,
+      "trials": 48,
+      "stalls": 1,
+      "detections": 16,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          39,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          26,
+          0
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 45,
+      "action": 4,
+      "trials": 33,
+      "stalls": 0,
+      "detections": 11,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          23,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          17,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 0,
+      "trials": 46,
+      "stalls": 8,
+      "detections": 8,
+      "true_detections": 8,
+      "repeat_after_motion_and_stall": [
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 1,
+      "trials": 47,
+      "stalls": 1,
+      "detections": 1,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 2,
+      "trials": 60,
+      "stalls": 4,
+      "detections": 4,
+      "true_detections": 4,
+      "repeat_after_motion_and_stall": [
+        [
+          14,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          14,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 3,
+      "trials": 48,
+      "stalls": 6,
+      "detections": 19,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 4,
+      "trials": 55,
+      "stalls": 12,
+      "detections": 25,
+      "true_detections": 12,
+      "repeat_after_motion_and_stall": [
+        [
+          8,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 0,
+      "trials": 52,
+      "stalls": 9,
+      "detections": 14,
+      "true_detections": 9,
+      "repeat_after_motion_and_stall": [
+        [
+          32,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          27,
+          2
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 1,
+      "trials": 56,
+      "stalls": 2,
+      "detections": 7,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          41,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          37,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 2,
+      "trials": 39,
+      "stalls": 0,
+      "detections": 0,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          29,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          29,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 3,
+      "trials": 67,
+      "stalls": 4,
+      "detections": 15,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          51,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          45,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 4,
+      "trials": 42,
+      "stalls": 8,
+      "detections": 16,
+      "true_detections": 8,
+      "repeat_after_motion_and_stall": [
+        [
+          23,
+          1
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          17,
+          1
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 0,
+      "trials": 50,
+      "stalls": 4,
+      "detections": 5,
+      "true_detections": 4,
+      "repeat_after_motion_and_stall": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 1,
+      "trials": 50,
+      "stalls": 0,
+      "detections": 3,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 2,
+      "trials": 56,
+      "stalls": 0,
+      "detections": 0,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 3,
+      "trials": 46,
+      "stalls": 1,
+      "detections": 12,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 4,
+      "trials": 54,
+      "stalls": 3,
+      "detections": 19,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          15,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 0,
+      "trials": 43,
+      "stalls": 0,
+      "detections": 9,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          34,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          26,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 1,
+      "trials": 41,
+      "stalls": 12,
+      "detections": 13,
+      "true_detections": 12,
+      "repeat_after_motion_and_stall": [
+        [
+          20,
+          0
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          20,
+          0
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 2,
+      "trials": 78,
+      "stalls": 5,
+      "detections": 12,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          59,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          53,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 3,
+      "trials": 49,
+      "stalls": 0,
+      "detections": 12,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          37,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          28,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 46,
+      "action": 4,
+      "trials": 45,
+      "stalls": 3,
+      "detections": 14,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          31,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          24,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 0,
+      "trials": 45,
+      "stalls": 2,
+      "detections": 2,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          11,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          11,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 1,
+      "trials": 67,
+      "stalls": 1,
+      "detections": 4,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 2,
+      "trials": 59,
+      "stalls": 2,
+      "detections": 7,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          14,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          13,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 3,
+      "trials": 49,
+      "stalls": 3,
+      "detections": 15,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          9,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 4,
+      "trials": 36,
+      "stalls": 0,
+      "detections": 9,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 0,
+      "trials": 38,
+      "stalls": 2,
+      "detections": 9,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          29,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          23,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 1,
+      "trials": 42,
+      "stalls": 0,
+      "detections": 7,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          32,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          27,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 2,
+      "trials": 61,
+      "stalls": 5,
+      "detections": 12,
+      "true_detections": 5,
+      "repeat_after_motion_and_stall": [
+        [
+          46,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          40,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 3,
+      "trials": 59,
+      "stalls": 1,
+      "detections": 30,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          47,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          21,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          18,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 4,
+      "trials": 56,
+      "stalls": 3,
+      "detections": 31,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          46,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          21,
+          1
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 0,
+      "trials": 50,
+      "stalls": 3,
+      "detections": 4,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          13,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          13,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 1,
+      "trials": 47,
+      "stalls": 2,
+      "detections": 8,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 2,
+      "trials": 61,
+      "stalls": 3,
+      "detections": 9,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          12,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          10,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 3,
+      "trials": 47,
+      "stalls": 4,
+      "detections": 22,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          11,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 4,
+      "trials": 51,
+      "stalls": 1,
+      "detections": 22,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          13,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          8,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 0,
+      "trials": 37,
+      "stalls": 3,
+      "detections": 6,
+      "true_detections": 3,
+      "repeat_after_motion_and_stall": [
+        [
+          24,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          22,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 1,
+      "trials": 50,
+      "stalls": 0,
+      "detections": 7,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          41,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          36,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 2,
+      "trials": 54,
+      "stalls": 2,
+      "detections": 7,
+      "true_detections": 2,
+      "repeat_after_motion_and_stall": [
+        [
+          40,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          38,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 3,
+      "trials": 35,
+      "stalls": 0,
+      "detections": 14,
+      "true_detections": 0,
+      "repeat_after_motion_and_stall": [
+        [
+          24,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          13,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 47,
+      "action": 4,
+      "trials": 80,
+      "stalls": 3,
+      "detections": 29,
+      "true_detections": 1,
+      "repeat_after_motion_and_stall": [
+        [
+          62,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "repeat_after_visual_evidence": [
+        [
+          43,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    }
+  ]
+}

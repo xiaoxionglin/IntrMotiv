@@ -85,11 +85,15 @@ class PoseModel(TransitionGraph):
         return self.solve_regions(flags, choice, horizon)
 
     def belief_action(self, belief, continuation, points, choice, *, arrival_moment=None,
-                      avoid_rival=True):
+                      avoid_rival=True, retry_risk=None):
         """Maximize expected first-arrival value across visual hypotheses."""
         active = self.goal_regions(points, choice, avoid_rival=avoid_rival) == -1
         weights = belief * active
         estimate = weights @ self.action_values(continuation)
+        if retry_risk is not None:
+            action, risk = retry_risk
+            holding = min(estimate[action], weights @ continuation)
+            estimate[action] = (1 - risk) * estimate[action] + risk * holding
         if arrival_moment is None:
             best = int(estimate.argmax())
         else:

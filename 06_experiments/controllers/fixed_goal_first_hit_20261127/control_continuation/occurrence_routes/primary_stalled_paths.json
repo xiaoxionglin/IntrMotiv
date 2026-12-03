@@ -1,0 +1,333 @@
+{
+  "packets": 64,
+  "pooled": {
+    "pose_graph": {
+      "arrival": {
+        "1": {
+          "first16": {
+            "transitions": 716,
+            "stalled": 24,
+            "paths": 49,
+            "paths_with_stall_run": 3,
+            "longest_run": 9,
+            "fallback_stalled": 5,
+            "graph_stalled": 19,
+            "repeat_after_two_stalls": 11,
+            "graph_repeat_after_two_stalls": 11,
+            "stall_runs": 3
+          },
+          "before_target": {
+            "transitions": 3591,
+            "stalled": 655,
+            "paths": 49,
+            "paths_with_stall_run": 14,
+            "longest_run": 107,
+            "fallback_stalled": 35,
+            "graph_stalled": 620,
+            "repeat_after_two_stalls": 572,
+            "graph_repeat_after_two_stalls": 546,
+            "stall_runs": 19,
+            "fallback_repeat_after_two_stalls": 26
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 716,
+            "stalled": 41,
+            "paths": 49,
+            "paths_with_stall_run": 3,
+            "longest_run": 9,
+            "fallback_stalled": 8,
+            "graph_stalled": 33,
+            "repeat_after_two_stalls": 11,
+            "graph_repeat_after_two_stalls": 11,
+            "stall_runs": 3
+          },
+          "before_target": {
+            "transitions": 3591,
+            "stalled": 915,
+            "paths": 49,
+            "paths_with_stall_run": 16,
+            "longest_run": 107,
+            "fallback_stalled": 64,
+            "graph_stalled": 851,
+            "repeat_after_two_stalls": 611,
+            "graph_repeat_after_two_stalls": 584,
+            "stall_runs": 24,
+            "fallback_repeat_after_two_stalls": 27
+          }
+        }
+      },
+      "miss": {
+        "1": {
+          "first16": {
+            "transitions": 1200,
+            "stalled": 49,
+            "paths": 75,
+            "paths_with_stall_run": 10,
+            "longest_run": 9,
+            "graph_stalled": 30,
+            "repeat_after_two_stalls": 21,
+            "graph_repeat_after_two_stalls": 15,
+            "stall_runs": 10,
+            "fallback_stalled": 19,
+            "fallback_repeat_after_two_stalls": 6
+          },
+          "before_target": {
+            "transitions": 9600,
+            "stalled": 1923,
+            "graph_stalled": 934,
+            "fallback_stalled": 989,
+            "paths": 75,
+            "paths_with_stall_run": 46,
+            "longest_run": 94,
+            "repeat_after_two_stalls": 1450,
+            "fallback_repeat_after_two_stalls": 771,
+            "stall_runs": 75,
+            "graph_repeat_after_two_stalls": 679
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 1200,
+            "stalled": 103,
+            "paths": 75,
+            "paths_with_stall_run": 10,
+            "longest_run": 9,
+            "fallback_stalled": 43,
+            "graph_stalled": 60,
+            "repeat_after_two_stalls": 22,
+            "graph_repeat_after_two_stalls": 15,
+            "stall_runs": 10,
+            "fallback_repeat_after_two_stalls": 7
+          },
+          "before_target": {
+            "transitions": 9600,
+            "stalled": 2677,
+            "graph_stalled": 1385,
+            "fallback_stalled": 1292,
+            "paths": 75,
+            "paths_with_stall_run": 54,
+            "longest_run": 94,
+            "repeat_after_two_stalls": 1534,
+            "graph_repeat_after_two_stalls": 748,
+            "stall_runs": 93,
+            "fallback_repeat_after_two_stalls": 786
+          }
+        }
+      }
+    },
+    "visual_graph": {
+      "arrival": {
+        "1": {
+          "first16": {
+            "transitions": 745,
+            "stalled": 32,
+            "paths": 51,
+            "paths_with_stall_run": 3,
+            "longest_run": 7,
+            "graph_stalled": 32,
+            "repeat_after_two_stalls": 9,
+            "graph_repeat_after_two_stalls": 9,
+            "stall_runs": 3
+          },
+          "before_target": {
+            "transitions": 3403,
+            "stalled": 377,
+            "paths": 51,
+            "paths_with_stall_run": 13,
+            "longest_run": 97,
+            "graph_stalled": 377,
+            "repeat_after_two_stalls": 179,
+            "graph_repeat_after_two_stalls": 179,
+            "stall_runs": 16
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 745,
+            "stalled": 45,
+            "paths": 51,
+            "paths_with_stall_run": 3,
+            "longest_run": 7,
+            "graph_stalled": 45,
+            "repeat_after_two_stalls": 9,
+            "graph_repeat_after_two_stalls": 9,
+            "stall_runs": 3
+          },
+          "before_target": {
+            "transitions": 3403,
+            "stalled": 511,
+            "paths": 51,
+            "paths_with_stall_run": 15,
+            "longest_run": 97,
+            "graph_stalled": 511,
+            "repeat_after_two_stalls": 187,
+            "graph_repeat_after_two_stalls": 187,
+            "stall_runs": 18
+          }
+        }
+      },
+      "miss": {
+        "1": {
+          "first16": {
+            "transitions": 1168,
+            "stalled": 65,
+            "paths": 73,
+            "paths_with_stall_run": 9,
+            "longest_run": 4,
+            "graph_stalled": 65,
+            "repeat_after_two_stalls": 17,
+            "graph_repeat_after_two_stalls": 17,
+            "stall_runs": 9
+          },
+          "before_target": {
+            "transitions": 9344,
+            "stalled": 1607,
+            "graph_stalled": 1553,
+            "repeat_after_two_stalls": 805,
+            "graph_repeat_after_two_stalls": 792,
+            "stall_runs": 90,
+            "paths": 73,
+            "paths_with_stall_run": 48,
+            "longest_run": 100,
+            "fallback_stalled": 54,
+            "fallback_repeat_after_two_stalls": 13
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 1168,
+            "stalled": 80,
+            "paths": 73,
+            "paths_with_stall_run": 9,
+            "longest_run": 4,
+            "graph_stalled": 80,
+            "repeat_after_two_stalls": 17,
+            "graph_repeat_after_two_stalls": 17,
+            "stall_runs": 9
+          },
+          "before_target": {
+            "transitions": 9344,
+            "stalled": 2143,
+            "graph_stalled": 2056,
+            "repeat_after_two_stalls": 848,
+            "graph_repeat_after_two_stalls": 829,
+            "stall_runs": 105,
+            "paths": 73,
+            "paths_with_stall_run": 51,
+            "longest_run": 100,
+            "fallback_stalled": 87,
+            "fallback_repeat_after_two_stalls": 19
+          }
+        }
+      }
+    },
+    "belief_graph": {
+      "arrival": {
+        "1": {
+          "first16": {
+            "transitions": 746,
+            "stalled": 18,
+            "paths": 53,
+            "paths_with_stall_run": 1,
+            "longest_run": 10,
+            "graph_stalled": 18,
+            "repeat_after_two_stalls": 8,
+            "graph_repeat_after_two_stalls": 8,
+            "stall_runs": 1
+          },
+          "before_target": {
+            "transitions": 3578,
+            "stalled": 785,
+            "graph_stalled": 785,
+            "repeat_after_two_stalls": 679,
+            "graph_repeat_after_two_stalls": 679,
+            "stall_runs": 28,
+            "paths": 53,
+            "paths_with_stall_run": 18,
+            "longest_run": 96
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 746,
+            "stalled": 39,
+            "paths": 53,
+            "paths_with_stall_run": 1,
+            "longest_run": 10,
+            "graph_stalled": 39,
+            "repeat_after_two_stalls": 8,
+            "graph_repeat_after_two_stalls": 8,
+            "stall_runs": 1
+          },
+          "before_target": {
+            "transitions": 3578,
+            "stalled": 974,
+            "graph_stalled": 974,
+            "repeat_after_two_stalls": 746,
+            "graph_repeat_after_two_stalls": 746,
+            "stall_runs": 33,
+            "paths": 53,
+            "paths_with_stall_run": 20,
+            "longest_run": 96
+          }
+        }
+      },
+      "miss": {
+        "1": {
+          "first16": {
+            "transitions": 1136,
+            "stalled": 31,
+            "paths": 71,
+            "paths_with_stall_run": 1,
+            "longest_run": 12,
+            "graph_stalled": 31,
+            "repeat_after_two_stalls": 10,
+            "graph_repeat_after_two_stalls": 10,
+            "stall_runs": 1
+          },
+          "before_target": {
+            "transitions": 9088,
+            "stalled": 1315,
+            "graph_stalled": 1270,
+            "paths": 71,
+            "paths_with_stall_run": 46,
+            "longest_run": 79,
+            "repeat_after_two_stalls": 878,
+            "graph_repeat_after_two_stalls": 857,
+            "stall_runs": 63,
+            "fallback_stalled": 45,
+            "fallback_repeat_after_two_stalls": 21
+          }
+        },
+        "5": {
+          "first16": {
+            "transitions": 1136,
+            "stalled": 89,
+            "graph_stalled": 89,
+            "paths": 71,
+            "paths_with_stall_run": 2,
+            "longest_run": 12,
+            "repeat_after_two_stalls": 14,
+            "graph_repeat_after_two_stalls": 14,
+            "stall_runs": 2
+          },
+          "before_target": {
+            "transitions": 9088,
+            "stalled": 1997,
+            "graph_stalled": 1936,
+            "paths": 71,
+            "paths_with_stall_run": 52,
+            "longest_run": 81,
+            "repeat_after_two_stalls": 1030,
+            "graph_repeat_after_two_stalls": 1007,
+            "stall_runs": 79,
+            "fallback_stalled": 61,
+            "fallback_repeat_after_two_stalls": 23
+          }
+        }
+      }
+    }
+  }
+}

@@ -47,3 +47,18 @@ def test_target_only_planning_can_cross_the_rival():
     assert (ordered[2, 0], probability[2, 0]) == (-1, 0)
     assert (target_only[2, 0], arrival[2, 0]) == (0, 1)
     assert model.belief_action(np.array([0., 1., 0.]), arrival[0], points, 0, avoid_rival=False) == 1
+
+
+def test_retry_risk_only_updates_the_attempted_action():
+    def tape(destination, action):
+        return dict(position=np.array([[400, 0], destination]),
+                    rotation=np.zeros((2, 3)), actions=[action])
+
+    model = PoseModel([tape([0, 0], 0), tape([800, 0], 1)])
+    belief = np.array([1., 0., 0.])
+    continuation = np.array([0.4, 1., 0.8])
+    points = [[0, 0], [1600, 0]]
+    assert model.belief_action(belief, continuation, points, 0) == 0
+    assert model.belief_action(belief, continuation, points, 0, retry_risk=(0, 0.1)) == 0
+    assert model.belief_action(belief, continuation, points, 0, retry_risk=(0, 0.7)) == 1
+    assert model.belief_action(belief, continuation, points, 0, retry_risk=(2, 0.7)) == 0
