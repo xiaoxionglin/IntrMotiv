@@ -20,5 +20,9 @@ R3 uses NEMO2 workspace directory `first_hit_control_20261127/downstream_belief_
 |---|---|
 | Archived-worker parity | 8992938 |
 | Matched rewarded smoke | 8992941 |
-| Production | 8992942–8992947 |
+| Production | 8992942, 8992943, 8993458, 8992945, 8992946, 8992947 |
 | Paired scoring | 8992948 |
+
+Job 8992941 passed all three paired rewarded smoke resets, with 384 decisions per arm. The verified checkpoint and rewarded level hashes were `f35464c7e058df3ac51b676d5560470aa3cddd3c57f02ed1c0012a5fbcfaed38` and `5528d7750b90f4252c6082f92fc7561a1b816c67a15fffd9aceac15d9d257369`.
+
+The original manager seed-2 run (8992944) required about 52 seconds per reset on its allocated CPU node. Its projected runtime exceeded the 150-minute limit. Slurm denied an in-place limit increase. The replacement 8993458 uses the same signed worker, seeds, and decision budget with a 210-minute limit. It depends on the original job ending and the scoring job now waits for the replacement.
