@@ -7,6 +7,7 @@ case "$variant" in
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns ;;
     visual_shared_turns) release=visual_shared_turns_r1; prefix=visual_shared_turns ;;
     target_only) release=target_only_native_r1; prefix=target_only ;;
+    arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack ;;
     spread_execution) release=spread_execution_r1; prefix=spread_execution ;;
     *) exit 2 ;;
 esac

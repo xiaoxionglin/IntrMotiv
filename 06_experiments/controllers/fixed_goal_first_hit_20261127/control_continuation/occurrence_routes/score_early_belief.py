@@ -20,6 +20,9 @@ def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
     elif variant == "lookahead":
         original = references[-2:]
         release, output, candidate = "lookahead_native_r1", "lookahead", "lookahead_graph"
+    elif variant == "arrival_slack":
+        original = references[-2:]
+        release, output, candidate = "arrival_slack_native_r1", "arrival_slack", "arrival_slack_graph"
     elif variant == "retry_risk":
         original = references[-2:]
         release, output, candidate = "retry_risk_native_r1", "retry_risk", "retry_risk_graph"
@@ -42,6 +45,8 @@ def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
         modes = (original[0]["mode"], "lookahead_graph", candidate)
     elif variant == "lookahead":
         modes += ("visual_shared_turns_graph",)
+    elif variant == "arrival_slack":
+        modes += ("arrival_slack_retry_graph",)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert original == paths[:2]
     if reuse_pilot:
@@ -70,7 +75,7 @@ if __name__ == "__main__":
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
     parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns",
-                                             "lookahead", "target_only", "retry_risk"),
+                                             "lookahead", "target_only", "retry_risk", "arrival_slack"),
                         default="early")
     parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()

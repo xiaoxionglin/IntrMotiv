@@ -19,12 +19,13 @@ from target import with_occurrence
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
         shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None,
-        target_only=False, retry_risk=False):
+        target_only=False, retry_risk=False, arrival_slack=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("retry_risk_native_r1.sha256" if retry_risk else
+    manifest = ("arrival_slack_native_r1.sha256" if arrival_slack else
+                "retry_risk_native_r1.sha256" if retry_risk else
                 "target_only_native_r1.sha256" if target_only else
                 "spread_execution_r1.sha256" if spread_replica is not None else
                 "lookahead_native_r1.sha256" if lookahead else
@@ -84,7 +85,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_model = PoseModel(archived)
         localizer = PoseBelief(visual, pose_key)
         assert pose_model.index == localizer.index
-        if retry_risk:
+        if retry_risk or arrival_slack:
             from stall_observation import RetryRisk, normalized_views
 
             retry_model = RetryRisk(visual)
@@ -152,7 +153,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("retry_risk" if retry_risk else "target_only" if target_only else "spread_execution" if coverage_arms else
+    output = ("arrival_slack" if arrival_slack else "retry_risk" if retry_risk else "target_only" if target_only else "spread_execution" if coverage_arms else
               "lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
               "shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
               "early_belief" if early_belief else
@@ -195,7 +196,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if retry_risk:
+            if arrival_slack:
+                names = ("belief_graph", "arrival_slack_graph", "arrival_slack_retry_graph")
+            elif retry_risk:
                 names = ("belief_graph", "retry_risk_graph")
             elif target_only:
                 names = ("belief_graph", "target_only_graph")
@@ -226,7 +229,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             policy = None
             prototype_mode = mode == "prototype_graph"
             filtered = mode in ("belief_graph", "early_belief_graph", "compatible_belief_graph",
-                                "visual_shared_turns_graph", "lookahead_graph", "target_only_graph", "retry_risk_graph") or mode in coverage_arms
+                                "visual_shared_turns_graph", "lookahead_graph", "target_only_graph", "retry_risk_graph",
+                                "arrival_slack_graph", "arrival_slack_retry_graph") or mode in coverage_arms
             position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             previous_visual = None
@@ -240,10 +244,13 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                 model = turn_model
             flags = prototypes.regions(target_views) if prototype_mode else None
             avoid_rival = mode != "target_only_graph"
+            use_slack = mode in ("arrival_slack_graph", "arrival_slack_retry_graph")
+            use_retry = mode in ("retry_risk_graph", "arrival_slack_retry_graph")
             if prototype_mode and flags is not None:
                 policy, values = prototypes.dynamics.solve_regions(flags, choice)
             elif model is not None and not prototype_mode:
-                policy, values = model.solve(points, choice, avoid_rival=avoid_rival)
+                options = {"arrival_slack": True} if use_slack else {}
+                policy, values = model.solve(points, choice, avoid_rival=avoid_rival, **options)
                 if mode == "early_belief_graph":
                     _, moments = model.arrival_moments(policy, values, prefer_early=True)
                 if mode == "lookahead_graph":
@@ -283,7 +290,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                     nonlocal belief, previous_visual
                     visual = buffer.pop().astype(np.float32)
                     risk = None
-                    if mode == "retry_risk_graph":
+                    if use_retry:
                         observed = normalized_views(visual)
                         risk = retry_model.estimate(previous_visual, observed, previous_action)
                         previous_visual = observed
@@ -313,7 +320,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                              route_feature=current_visual if mode == "visual_origin" else None,
                              pose_action=graph_action if policy is not None and not position_free else None,
                              sense_action=visual_action if position_free else None)
-            if mode == "retry_risk_graph":
+            if use_retry:
                 path["retry_adjustments"] = retry_adjustments
             if audit:
                 path["retrievals"] = path_plans
@@ -349,14 +356,15 @@ if __name__ == "__main__":
     variants.add_argument("--spread-replica", type=int, choices=range(4))
     variants.add_argument("--target-only", action="store_true")
     variants.add_argument("--retry-risk", action="store_true")
+    variants.add_argument("--arrival-slack", action="store_true")
     args = parser.parse_args()
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
               or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead
-              or args.spread_replica is not None or args.target_only or args.retry_risk)
+              or args.spread_replica is not None or args.target_only or args.retry_risk or args.arrival_slack)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
         pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief,
         compatible_belief=args.compatible_belief, shared_turns=args.shared_turns,
         visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead, spread_replica=args.spread_replica,
-        target_only=args.target_only, retry_risk=args.retry_risk)
+        target_only=args.target_only, retry_risk=args.retry_risk, arrival_slack=args.arrival_slack)

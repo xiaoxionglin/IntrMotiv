@@ -62,3 +62,29 @@ def test_retry_risk_only_updates_the_attempted_action():
     assert model.belief_action(belief, continuation, points, 0, retry_risk=(0, 0.1)) == 0
     assert model.belief_action(belief, continuation, points, 0, retry_risk=(0, 0.7)) == 1
     assert model.belief_action(belief, continuation, points, 0, retry_risk=(2, 0.7)) == 0
+
+
+def test_uniform_hidden_deadline_charges_for_waiting():
+    graph = TransitionGraph([0, 0], [0, 1], [0, 1], size=2, actions=2)
+    flags = np.array([-1, 0])
+    ordinary, p = graph.solve_regions(flags, choice=0, horizon=4)
+    anytime, score = graph.solve_regions(flags, choice=0, horizon=4, arrival_slack=True)
+    assert ordinary[4, 0] == 0 and p[4, 0] == 1
+    assert anytime[4, 0] == 1 and score[4, 0] == 4/5
+    assert score[3, 0] == 3/5
+
+
+def test_arrival_slack_makes_stalled_progress_lose_to_equal_length_alternative():
+    def tape(destination, action):
+        return dict(position=np.array([[400, 0], destination]),
+                    rotation=np.zeros((2, 3)), actions=[action])
+
+    model = PoseModel([tape([0, 0], 0), tape([0, 0], 1)])
+    points = [[0, 0], [1600, 0]]
+    belief = np.array([1., 0.])
+    _, baseline = model.solve(points, 0, horizon=4)
+    _, slack = model.solve(points, 0, horizon=4, arrival_slack=True)
+    adjustment = (0, 0.2)
+    assert model.belief_action(belief, baseline[3], points, 0, retry_risk=adjustment) == 0
+    assert model.belief_action(belief, slack[3], points, 0) == 0
+    assert model.belief_action(belief, slack[3], points, 0, retry_risk=adjustment) == 1

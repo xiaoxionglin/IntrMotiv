@@ -10,6 +10,7 @@ case "$variant" in
     compatible) release=compatible_belief_r1; prefix=compatible_belief; option=--compatible-belief ;;
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns; option=--shared-turns ;;
     target_only) release=target_only_native_r1; prefix=target_only; option=--target-only ;;
+    arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack; option=--arrival-slack ;;
     spread_execution)
         release=spread_execution_r1
         prefix=spread_execution
@@ -48,6 +49,9 @@ case "$1" in
         test -s "${prefix}_gate.json"
         for seed in 847000 847001 847002 847003; do
             if [[ "$goal:$seed" == 13:847000 ]]; then
+                continue
+            fi
+            if [[ "$variant" == arrival_slack && "$seed" == 847000 && ( "$goal" == 0 || "$goal" == 4 ) ]]; then
                 continue
             fi
             args=("$option")

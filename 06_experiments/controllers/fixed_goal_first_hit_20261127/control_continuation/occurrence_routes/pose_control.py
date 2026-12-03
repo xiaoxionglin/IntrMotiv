@@ -24,8 +24,11 @@ class TransitionGraph:
         summed = np.bincount(self.rows, weights=value[self.successors], minlength=len(self.counts))
         return (summed / np.maximum(self.counts, 1)).reshape(-1, self.actions)
 
-    def solve_regions(self, flags, choice, horizon=128):
-        value = (flags == choice).astype(np.float64)
+    def solve_regions(self, flags, choice, horizon=128, *, arrival_slack=False):
+        target = flags == choice
+        value = target.astype(np.float64)
+        if arrival_slack:
+            value /= horizon + 1
         decision = np.full((horizon + 1, self.size), -1, dtype=np.int16)
         probabilities = np.zeros_like(decision, dtype=np.float64)
         probabilities[0] = value
@@ -35,7 +38,7 @@ class TransitionGraph:
             value = estimates[np.arange(self.size), best]
             active = (flags == -1) & (value > 0)
             decision[remaining, active] = best[active]
-            value[flags == choice] = 1
+            value[target] = (remaining + 1) / (horizon + 1) if arrival_slack else 1
             value[flags == 1 - choice] = 0
             probabilities[remaining] = value
         return decision, probabilities
@@ -80,9 +83,9 @@ class PoseModel(TransitionGraph):
             flags[flags == 1 - choice] = -1
         return flags
 
-    def solve(self, points, choice, horizon=128, *, avoid_rival=True):
+    def solve(self, points, choice, horizon=128, *, avoid_rival=True, arrival_slack=False):
         flags = self.goal_regions(points, choice, avoid_rival=avoid_rival)
-        return self.solve_regions(flags, choice, horizon)
+        return self.solve_regions(flags, choice, horizon, arrival_slack=arrival_slack)
 
     def belief_action(self, belief, continuation, points, choice, *, arrival_moment=None,
                       avoid_rival=True, retry_risk=None):
