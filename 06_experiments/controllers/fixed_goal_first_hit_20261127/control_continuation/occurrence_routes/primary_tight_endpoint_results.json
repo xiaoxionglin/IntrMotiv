@@ -1,0 +1,2144 @@
+{
+  "output_sha256": "3bcf4ffa99d28d34d142f0d320be4a3cd650350cb30ee44e702cb0a6343d799b",
+  "packets": 64,
+  "pooled": {
+    "arrival_events_graph": {
+      "eligible": 124,
+      "intended_first": 71,
+      "rival_first": 16,
+      "neither": 37,
+      "eventual_target": 78,
+      "target_eligible": 126,
+      "eventual_from_outside_target": 80,
+      "changed_paths": 0,
+      "graph_target_entries": 71,
+      "precision": {
+        "within200": 78,
+        "within100": 44,
+        "within50": 22,
+        "dwell2": 77,
+        "dwell5": 67
+      }
+    },
+    "tight_endpoint_graph": {
+      "eligible": 124,
+      "intended_first": 69,
+      "rival_first": 20,
+      "neither": 35,
+      "eventual_target": 75,
+      "target_eligible": 126,
+      "eventual_from_outside_target": 76,
+      "changed_paths": 124,
+      "graph_target_entries": 69,
+      "precision": {
+        "within200": 75,
+        "within100": 63,
+        "within50": 37,
+        "dwell2": 73,
+        "dwell5": 70
+      }
+    }
+  },
+  "release_packet_counts": {
+    "e3272578e340db98e4e4c3a1a50ab28e11961f5b270fc6e2e5c1457cc61a4d19": 64
+  },
+  "by_seed": {
+    "847000": {
+      "arrival_events_graph": {
+        "eligible": 32,
+        "intended_first": 18,
+        "rival_first": 4,
+        "neither": 10,
+        "eventual_target": 20,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 20,
+        "changed_paths": 0,
+        "graph_target_entries": 18,
+        "precision": {
+          "within200": 20,
+          "within100": 15,
+          "within50": 10,
+          "dwell2": 19,
+          "dwell5": 16
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 32,
+        "intended_first": 18,
+        "rival_first": 5,
+        "neither": 9,
+        "eventual_target": 21,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 21,
+        "changed_paths": 32,
+        "graph_target_entries": 18,
+        "precision": {
+          "within200": 21,
+          "within100": 17,
+          "within50": 10,
+          "dwell2": 20,
+          "dwell5": 20
+        }
+      }
+    },
+    "847001": {
+      "arrival_events_graph": {
+        "eligible": 28,
+        "intended_first": 15,
+        "rival_first": 8,
+        "neither": 5,
+        "eventual_target": 19,
+        "target_eligible": 30,
+        "eventual_from_outside_target": 21,
+        "changed_paths": 0,
+        "graph_target_entries": 15,
+        "precision": {
+          "within200": 19,
+          "within100": 9,
+          "within50": 4,
+          "dwell2": 19,
+          "dwell5": 17
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 28,
+        "intended_first": 18,
+        "rival_first": 5,
+        "neither": 5,
+        "eventual_target": 19,
+        "target_eligible": 30,
+        "eventual_from_outside_target": 20,
+        "changed_paths": 28,
+        "graph_target_entries": 18,
+        "precision": {
+          "within200": 19,
+          "within100": 17,
+          "within50": 12,
+          "dwell2": 19,
+          "dwell5": 17
+        }
+      }
+    },
+    "847002": {
+      "arrival_events_graph": {
+        "eligible": 32,
+        "intended_first": 14,
+        "rival_first": 1,
+        "neither": 17,
+        "eventual_target": 15,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 15,
+        "changed_paths": 0,
+        "graph_target_entries": 14,
+        "precision": {
+          "within200": 15,
+          "within100": 6,
+          "within50": 1,
+          "dwell2": 15,
+          "dwell5": 12
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 32,
+        "intended_first": 13,
+        "rival_first": 3,
+        "neither": 16,
+        "eventual_target": 13,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 13,
+        "changed_paths": 32,
+        "graph_target_entries": 13,
+        "precision": {
+          "within200": 13,
+          "within100": 11,
+          "within50": 5,
+          "dwell2": 12,
+          "dwell5": 11
+        }
+      }
+    },
+    "847003": {
+      "arrival_events_graph": {
+        "eligible": 32,
+        "intended_first": 24,
+        "rival_first": 3,
+        "neither": 5,
+        "eventual_target": 24,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 24,
+        "changed_paths": 0,
+        "graph_target_entries": 24,
+        "precision": {
+          "within200": 24,
+          "within100": 14,
+          "within50": 7,
+          "dwell2": 24,
+          "dwell5": 22
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 32,
+        "intended_first": 20,
+        "rival_first": 7,
+        "neither": 5,
+        "eventual_target": 22,
+        "target_eligible": 32,
+        "eventual_from_outside_target": 22,
+        "changed_paths": 32,
+        "graph_target_entries": 20,
+        "precision": {
+          "within200": 22,
+          "within100": 18,
+          "within50": 10,
+          "dwell2": 22,
+          "dwell5": 22
+        }
+      }
+    }
+  },
+  "by_goal": {
+    "0": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 6,
+        "rival_first": 1,
+        "neither": 1,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 0,
+        "graph_target_entries": 6,
+        "precision": {
+          "within200": 6,
+          "within100": 2,
+          "within50": 2,
+          "dwell2": 6,
+          "dwell5": 5
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 5,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "1": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 2,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 2,
+        "precision": {
+          "within200": 2,
+          "within100": 1,
+          "within50": 1,
+          "dwell2": 2,
+          "dwell5": 2
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 1,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "2": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 0,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 6,
+          "within100": 2,
+          "within50": 0,
+          "dwell2": 6,
+          "dwell5": 6
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 3,
+        "neither": 1,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 4,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "3": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 6,
+        "rival_first": 1,
+        "neither": 1,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 0,
+        "graph_target_entries": 6,
+        "precision": {
+          "within200": 6,
+          "within100": 4,
+          "within50": 2,
+          "dwell2": 6,
+          "dwell5": 5
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 2,
+        "neither": 1,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 4,
+          "within50": 2,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "4": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 2,
+          "within50": 1,
+          "dwell2": 4,
+          "dwell5": 4
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 3,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "5": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 5,
+          "within100": 2,
+          "within50": 0,
+          "dwell2": 5,
+          "dwell5": 2
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2,
+        "precision": {
+          "within200": 3,
+          "within100": 3,
+          "within50": 3,
+          "dwell2": 3,
+          "dwell5": 3
+        }
+      }
+    },
+    "6": {
+      "arrival_events_graph": {
+        "eligible": 6,
+        "intended_first": 4,
+        "rival_first": 0,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 4,
+          "within100": 3,
+          "within50": 1,
+          "dwell2": 4,
+          "dwell5": 4
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 6,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 4,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 6,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 4,
+          "within100": 2,
+          "within50": 0,
+          "dwell2": 4,
+          "dwell5": 3
+        }
+      }
+    },
+    "7": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 4,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 4,
+          "within100": 2,
+          "within50": 1,
+          "dwell2": 4,
+          "dwell5": 4
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 4,
+          "within50": 2,
+          "dwell2": 5,
+          "dwell5": 4
+        }
+      }
+    },
+    "8": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 5,
+          "within100": 1,
+          "within50": 0,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 4,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "9": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 0,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 6,
+          "within100": 6,
+          "within50": 2,
+          "dwell2": 6,
+          "dwell5": 6
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 2,
+        "neither": 1,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 6,
+          "within100": 5,
+          "within50": 1,
+          "dwell2": 6,
+          "dwell5": 5
+        }
+      }
+    },
+    "10": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 5,
+          "within100": 1,
+          "within50": 0,
+          "dwell2": 5,
+          "dwell5": 4
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 3,
+          "within100": 3,
+          "within50": 1,
+          "dwell2": 3,
+          "dwell5": 3
+        }
+      }
+    },
+    "11": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 0,
+        "neither": 3,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 4,
+          "within50": 3,
+          "dwell2": 5,
+          "dwell5": 4
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 0,
+        "neither": 3,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 3,
+          "within50": 2,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "12": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 3,
+          "within100": 3,
+          "within50": 2,
+          "dwell2": 3,
+          "dwell5": 3
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 6,
+          "within100": 5,
+          "within50": 3,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "13": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 6,
+        "rival_first": 0,
+        "neither": 2,
+        "eventual_target": 6,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 6,
+        "changed_paths": 0,
+        "graph_target_entries": 6,
+        "precision": {
+          "within200": 6,
+          "within100": 4,
+          "within50": 2,
+          "dwell2": 6,
+          "dwell5": 6
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 4,
+        "precision": {
+          "within200": 5,
+          "within100": 3,
+          "within50": 2,
+          "dwell2": 4,
+          "dwell5": 4
+        }
+      }
+    },
+    "14": {
+      "arrival_events_graph": {
+        "eligible": 8,
+        "intended_first": 7,
+        "rival_first": 0,
+        "neither": 1,
+        "eventual_target": 7,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 7,
+        "changed_paths": 0,
+        "graph_target_entries": 7,
+        "precision": {
+          "within200": 7,
+          "within100": 5,
+          "within50": 4,
+          "dwell2": 7,
+          "dwell5": 5
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "target_eligible": 8,
+        "eventual_from_outside_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5,
+        "precision": {
+          "within200": 5,
+          "within100": 5,
+          "within50": 4,
+          "dwell2": 5,
+          "dwell5": 5
+        }
+      }
+    },
+    "15": {
+      "arrival_events_graph": {
+        "eligible": 6,
+        "intended_first": 3,
+        "rival_first": 0,
+        "neither": 3,
+        "eventual_target": 3,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 3,
+          "within100": 2,
+          "within50": 1,
+          "dwell2": 3,
+          "dwell5": 2
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 6,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 3,
+        "target_eligible": 7,
+        "eventual_from_outside_target": 3,
+        "changed_paths": 6,
+        "graph_target_entries": 3,
+        "precision": {
+          "within200": 3,
+          "within100": 1,
+          "within50": 0,
+          "dwell2": 3,
+          "dwell5": 3
+        }
+      }
+    }
+  },
+  "coverage": {
+    "arrival_events_graph": {
+      "occurrences": 32,
+      "paired_success": 19
+    },
+    "tight_endpoint_graph": {
+      "occurrences": 31,
+      "paired_success": 16
+    }
+  },
+  "paired": {
+    "arrival_events_graph": {
+      "intended_first_gained": 15,
+      "intended_first_lost": 17,
+      "eventual_target_gained": 16,
+      "eventual_target_lost": 19
+    }
+  },
+  "command_switch": {
+    "pooled": {
+      "arrival_events_graph": {
+        "matched_starts": 62,
+        "destination_pairs": 124,
+        "own_arrival": 78,
+        "swapped_arrival": 27,
+        "arrival_gain": 59,
+        "arrival_loss": 8,
+        "own_first": 71,
+        "swapped_first": 16,
+        "arrived_under_both": 19,
+        "earlier_when_requested": 6,
+        "later_when_requested": 9,
+        "both_exclusive_to_own_command": 14
+      },
+      "tight_endpoint_graph": {
+        "matched_starts": 62,
+        "destination_pairs": 124,
+        "own_arrival": 75,
+        "swapped_arrival": 33,
+        "arrival_gain": 51,
+        "arrival_loss": 9,
+        "own_first": 69,
+        "swapped_first": 20,
+        "arrived_under_both": 24,
+        "earlier_when_requested": 12,
+        "later_when_requested": 7,
+        "both_exclusive_to_own_command": 12
+      }
+    },
+    "by_seed": {
+      "847000": {
+        "arrival_events_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 20,
+          "swapped_arrival": 7,
+          "arrival_gain": 14,
+          "arrival_loss": 1,
+          "own_first": 18,
+          "swapped_first": 4,
+          "arrived_under_both": 6,
+          "earlier_when_requested": 1,
+          "later_when_requested": 4,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 21,
+          "swapped_arrival": 9,
+          "arrival_gain": 13,
+          "arrival_loss": 1,
+          "own_first": 18,
+          "swapped_first": 5,
+          "arrived_under_both": 8,
+          "earlier_when_requested": 5,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 3
+        }
+      },
+      "847001": {
+        "arrival_events_graph": {
+          "matched_starts": 14,
+          "destination_pairs": 28,
+          "own_arrival": 19,
+          "swapped_arrival": 9,
+          "arrival_gain": 12,
+          "arrival_loss": 2,
+          "own_first": 15,
+          "swapped_first": 8,
+          "arrived_under_both": 7,
+          "earlier_when_requested": 2,
+          "later_when_requested": 4,
+          "both_exclusive_to_own_command": 2
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 14,
+          "destination_pairs": 28,
+          "own_arrival": 19,
+          "swapped_arrival": 9,
+          "arrival_gain": 12,
+          "arrival_loss": 2,
+          "own_first": 18,
+          "swapped_first": 5,
+          "arrived_under_both": 7,
+          "earlier_when_requested": 3,
+          "later_when_requested": 3,
+          "both_exclusive_to_own_command": 3
+        }
+      },
+      "847002": {
+        "arrival_events_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 15,
+          "swapped_arrival": 2,
+          "arrival_gain": 15,
+          "arrival_loss": 2,
+          "own_first": 14,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 4
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 13,
+          "swapped_arrival": 4,
+          "arrival_gain": 12,
+          "arrival_loss": 3,
+          "own_first": 13,
+          "swapped_first": 3,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 2
+        }
+      },
+      "847003": {
+        "arrival_events_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 24,
+          "swapped_arrival": 9,
+          "arrival_gain": 18,
+          "arrival_loss": 3,
+          "own_first": 24,
+          "swapped_first": 3,
+          "arrived_under_both": 6,
+          "earlier_when_requested": 3,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 7
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 16,
+          "destination_pairs": 32,
+          "own_arrival": 22,
+          "swapped_arrival": 11,
+          "arrival_gain": 14,
+          "arrival_loss": 3,
+          "own_first": 20,
+          "swapped_first": 7,
+          "arrived_under_both": 8,
+          "earlier_when_requested": 3,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 4
+        }
+      }
+    },
+    "by_goal": {
+      "0": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 3,
+          "arrival_gain": 4,
+          "arrival_loss": 1,
+          "own_first": 6,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 3,
+          "arrival_gain": 3,
+          "arrival_loss": 1,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "1": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 2,
+          "swapped_arrival": 3,
+          "arrival_gain": 1,
+          "arrival_loss": 2,
+          "own_first": 2,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "2": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 2,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 6,
+          "arrival_gain": 1,
+          "arrival_loss": 2,
+          "own_first": 4,
+          "swapped_first": 3,
+          "arrived_under_both": 4,
+          "earlier_when_requested": 0,
+          "later_when_requested": 2,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "3": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 1,
+          "arrival_gain": 5,
+          "arrival_loss": 0,
+          "own_first": 6,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 2
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 2,
+          "arrival_gain": 4,
+          "arrival_loss": 1,
+          "own_first": 5,
+          "swapped_first": 2,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 2
+        }
+      },
+      "4": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "5": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 4,
+          "arrival_gain": 3,
+          "arrival_loss": 2,
+          "own_first": 3,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 3,
+          "arrival_gain": 1,
+          "arrival_loss": 1,
+          "own_first": 2,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "6": {
+        "arrival_events_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 4,
+          "swapped_arrival": 0,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "7": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "8": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 3,
+          "arrival_gain": 2,
+          "arrival_loss": 0,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 2,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "9": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 1,
+          "arrival_gain": 5,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 2,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 1,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "10": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 3,
+          "arrival_gain": 3,
+          "arrival_loss": 1,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "11": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 0,
+          "arrival_gain": 5,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 1,
+          "arrival_gain": 4,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 0,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "12": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 2,
+          "arrival_gain": 5,
+          "arrival_loss": 1,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "13": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 6,
+          "swapped_arrival": 1,
+          "arrival_gain": 5,
+          "arrival_loss": 0,
+          "own_first": 6,
+          "swapped_first": 0,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 0,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 2
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 4,
+          "arrival_gain": 2,
+          "arrival_loss": 1,
+          "own_first": 4,
+          "swapped_first": 2,
+          "arrived_under_both": 3,
+          "earlier_when_requested": 2,
+          "later_when_requested": 1,
+          "both_exclusive_to_own_command": 0
+        }
+      },
+      "14": {
+        "arrival_events_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 7,
+          "swapped_arrival": 2,
+          "arrival_gain": 6,
+          "arrival_loss": 1,
+          "own_first": 7,
+          "swapped_first": 0,
+          "arrived_under_both": 1,
+          "earlier_when_requested": 1,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 2
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 4,
+          "destination_pairs": 8,
+          "own_arrival": 5,
+          "swapped_arrival": 2,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 5,
+          "swapped_first": 1,
+          "arrived_under_both": 2,
+          "earlier_when_requested": 2,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      },
+      "15": {
+        "arrival_events_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "arrival_gain": 3,
+          "arrival_loss": 0,
+          "own_first": 3,
+          "swapped_first": 0,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        },
+        "tight_endpoint_graph": {
+          "matched_starts": 3,
+          "destination_pairs": 6,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "arrival_gain": 3,
+          "arrival_loss": 1,
+          "own_first": 3,
+          "swapped_first": 1,
+          "arrived_under_both": 0,
+          "earlier_when_requested": 0,
+          "later_when_requested": 0,
+          "both_exclusive_to_own_command": 1
+        }
+      }
+    },
+    "by_occurrence": {
+      "0:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 2,
+          "own_first": 4,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 2,
+          "own_first": 4,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "0:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 1,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 1
+        }
+      },
+      "1:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 2,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 2
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "own_first": 3,
+          "own_only": 3,
+          "swapped_only": 0
+        }
+      },
+      "1:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 1,
+          "own_first": 1,
+          "own_only": 0,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "2:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 1
+        }
+      },
+      "2:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 4,
+          "own_first": 2,
+          "own_only": 0,
+          "swapped_only": 1
+        }
+      },
+      "3:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "own_first": 4,
+          "own_only": 3,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "3:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 1
+        }
+      },
+      "4:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "4:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "5:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 2,
+          "own_first": 1,
+          "own_only": 0,
+          "swapped_only": 1
+        }
+      },
+      "5:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "6:0": {
+        "arrival_events_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "6:1": {
+        "arrival_events_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "7:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "own_first": 3,
+          "own_only": 3,
+          "swapped_only": 0
+        }
+      },
+      "7:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "8:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "own_first": 3,
+          "own_only": 3,
+          "swapped_only": 0
+        }
+      },
+      "8:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 3,
+          "own_first": 3,
+          "own_only": 0,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "9:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "9:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "own_first": 4,
+          "own_only": 3,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 2,
+          "own_first": 4,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "10:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 0,
+          "swapped_arrival": 1,
+          "own_first": 0,
+          "own_only": 0,
+          "swapped_only": 1
+        }
+      },
+      "10:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "11:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 0,
+          "own_first": 4,
+          "own_only": 4,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "11:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "12:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 0,
+          "own_first": 3,
+          "own_only": 4,
+          "swapped_only": 0
+        }
+      },
+      "12:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 2,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 1
+        }
+      },
+      "13:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 0,
+          "own_first": 3,
+          "own_only": 3,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 1,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "13:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 3,
+          "own_first": 2,
+          "own_only": 1,
+          "swapped_only": 1
+        }
+      },
+      "14:0": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 4,
+          "swapped_arrival": 1,
+          "own_first": 4,
+          "own_only": 3,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 2,
+          "own_first": 3,
+          "own_only": 1,
+          "swapped_only": 0
+        }
+      },
+      "14:1": {
+        "arrival_events_graph": {
+          "eligible": 4,
+          "own_arrival": 3,
+          "swapped_arrival": 1,
+          "own_first": 3,
+          "own_only": 3,
+          "swapped_only": 1
+        },
+        "tight_endpoint_graph": {
+          "eligible": 4,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      },
+      "15:0": {
+        "arrival_events_graph": {
+          "eligible": 3,
+          "own_arrival": 1,
+          "swapped_arrival": 0,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 3,
+          "own_arrival": 1,
+          "swapped_arrival": 1,
+          "own_first": 1,
+          "own_only": 1,
+          "swapped_only": 1
+        }
+      },
+      "15:1": {
+        "arrival_events_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        },
+        "tight_endpoint_graph": {
+          "eligible": 3,
+          "own_arrival": 2,
+          "swapped_arrival": 0,
+          "own_first": 2,
+          "own_only": 2,
+          "swapped_only": 0
+        }
+      }
+    }
+  },
+  "pilot_excluded": {
+    "packets": 61,
+    "excluded_packets": [
+      [
+        0,
+        847000
+      ],
+      [
+        4,
+        847000
+      ],
+      [
+        13,
+        847000
+      ]
+    ],
+    "pooled": {
+      "arrival_events_graph": {
+        "eligible": 118,
+        "intended_first": 66,
+        "rival_first": 16,
+        "neither": 36,
+        "eventual_target": 73,
+        "target_eligible": 120,
+        "eventual_from_outside_target": 75,
+        "changed_paths": 0,
+        "graph_target_entries": 66,
+        "precision": {
+          "within200": 73,
+          "within100": 41,
+          "within50": 19,
+          "dwell2": 73,
+          "dwell5": 64
+        }
+      },
+      "tight_endpoint_graph": {
+        "eligible": 118,
+        "intended_first": 64,
+        "rival_first": 19,
+        "neither": 35,
+        "eventual_target": 69,
+        "target_eligible": 120,
+        "eventual_from_outside_target": 70,
+        "changed_paths": 118,
+        "graph_target_entries": 64,
+        "precision": {
+          "within200": 69,
+          "within100": 58,
+          "within50": 32,
+          "dwell2": 67,
+          "dwell5": 64
+        }
+      }
+    },
+    "coverage": {
+      "arrival_events_graph": {
+        "occurrences": 32,
+        "paired_success": 17
+      },
+      "tight_endpoint_graph": {
+        "occurrences": 30,
+        "paired_success": 14
+      }
+    },
+    "paired": {
+      "arrival_events_graph": {
+        "intended_first_gained": 14,
+        "intended_first_lost": 16,
+        "eventual_target_gained": 15,
+        "eventual_target_lost": 19
+      }
+    },
+    "command_switch": {
+      "arrival_events_graph": {
+        "matched_starts": 59,
+        "destination_pairs": 118,
+        "own_arrival": 73,
+        "swapped_arrival": 25,
+        "arrival_gain": 56,
+        "arrival_loss": 8,
+        "own_first": 66,
+        "swapped_first": 16,
+        "arrived_under_both": 17,
+        "earlier_when_requested": 6,
+        "later_when_requested": 7,
+        "both_exclusive_to_own_command": 14
+      },
+      "tight_endpoint_graph": {
+        "matched_starts": 59,
+        "destination_pairs": 118,
+        "own_arrival": 69,
+        "swapped_arrival": 30,
+        "arrival_gain": 48,
+        "arrival_loss": 9,
+        "own_first": 64,
+        "swapped_first": 19,
+        "arrived_under_both": 21,
+        "earlier_when_requested": 10,
+        "later_when_requested": 6,
+        "both_exclusive_to_own_command": 11
+      }
+    }
+  }
+}

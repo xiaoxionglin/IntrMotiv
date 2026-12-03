@@ -1,0 +1,849 @@
+[
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847005,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 126,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 1,
+            "no_route": 0,
+            "supported": 15,
+            "exact_mass_sum": 9.231084368013628,
+            "spatial_mass_sum": 9.232344105740065,
+            "value_sum": 9.280361757105974,
+            "regret_sum": 1.8871662360034516,
+            "suboptimal": 3,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 27,
+            "no_route": 5,
+            "supported": 96,
+            "exact_mass_sum": 23.126038997865077,
+            "spatial_mass_sum": 30.442197240432154,
+            "value_sum": 32.05425623448003,
+            "regret_sum": 10.209663181446276,
+            "suboptimal": 45,
+            "fallback": 2
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          126
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 126,
+        "graph_before_first": 126,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 1,
+            "no_route": 0,
+            "supported": 15,
+            "exact_mass_sum": 9.231084368013628,
+            "spatial_mass_sum": 9.232344105740065,
+            "value_sum": 9.280361757105956,
+            "regret_sum": 1.8871662360034471,
+            "suboptimal": 3,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 126,
+            "unknown": 20,
+            "no_route": 0,
+            "supported": 106,
+            "exact_mass_sum": 27.907180286728344,
+            "spatial_mass_sum": 37.20759387914682,
+            "value_sum": 41.390710097587615,
+            "regret_sum": 14.07246025453465,
+            "suboptimal": 51,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 106,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 73,
+        "entry_action": null
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          85
+        ],
+        "changed_actions": 94,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 85,
+        "graph_before_first": 65,
+        "entry_action": "graph"
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847006,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          70
+        ],
+        "changed_actions": 0,
+        "outcome": "rival_first",
+        "target_arrived": false,
+        "decisions_before_first": 70,
+        "graph_before_first": 70,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 6,
+            "no_route": 0,
+            "supported": 10,
+            "exact_mass_sum": 5.395613171121,
+            "spatial_mass_sum": 5.439198639036468,
+            "value_sum": 6.630571705426366,
+            "regret_sum": 1.3487160852713198,
+            "suboptimal": 2,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 70,
+            "unknown": 17,
+            "no_route": 0,
+            "supported": 53,
+            "exact_mass_sum": 10.699469208840327,
+            "spatial_mass_sum": 12.472394624350269,
+            "value_sum": 22.782747221978354,
+            "regret_sum": 10.85644294761639,
+            "suboptimal": 31,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          56
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 56,
+        "graph_before_first": 56,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 6,
+            "no_route": 0,
+            "supported": 10,
+            "exact_mass_sum": 4.680388788289278,
+            "spatial_mass_sum": 4.723974256204746,
+            "value_sum": 7.015503875968999,
+            "regret_sum": 2.093023255813955,
+            "suboptimal": 3,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 56,
+            "unknown": 11,
+            "no_route": 0,
+            "supported": 45,
+            "exact_mass_sum": 25.11340631178739,
+            "spatial_mass_sum": 30.88460346691818,
+            "value_sum": 27.93027562446212,
+            "regret_sum": 6.669982773471092,
+            "suboptimal": 12,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 113,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 100,
+        "entry_action": null
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 105,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 63,
+        "entry_action": null
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847007,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 122,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 4,
+            "no_route": 0,
+            "supported": 12,
+            "exact_mass_sum": 0.004436447656721016,
+            "spatial_mass_sum": 0.004477891951373999,
+            "value_sum": 5.899224900375815,
+            "regret_sum": 4.282945829686213,
+            "suboptimal": 9,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 58,
+            "no_route": 7,
+            "supported": 63,
+            "exact_mass_sum": 20.999719935810596,
+            "spatial_mass_sum": 31.90157250229997,
+            "value_sum": 20.916885331121843,
+            "regret_sum": 9.727129144148401,
+            "suboptimal": 36,
+            "fallback": 6
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 120,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 4,
+            "no_route": 0,
+            "supported": 12,
+            "exact_mass_sum": 0.006852777811905989,
+            "spatial_mass_sum": 0.0073523025397237984,
+            "value_sum": 5.682170542636214,
+            "regret_sum": 1.899030979417753,
+            "suboptimal": 5,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 56,
+            "no_route": 18,
+            "supported": 54,
+            "exact_mass_sum": 16.238355962790756,
+            "spatial_mass_sum": 21.90883168735064,
+            "value_sum": 19.88871289425709,
+            "regret_sum": 7.074993984614706,
+            "suboptimal": 22,
+            "fallback": 8
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 104,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 102,
+        "entry_action": null
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 99,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 100,
+        "entry_action": null
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847008,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 14,
+            "no_route": 0,
+            "supported": 2,
+            "exact_mass_sum": 0.0,
+            "spatial_mass_sum": 0.9567222575676422,
+            "value_sum": 1.604651162790698,
+            "regret_sum": 1.604651162790698,
+            "suboptimal": 2,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 70,
+            "no_route": 0,
+            "supported": 58,
+            "exact_mass_sum": 11.277443519450001,
+            "spatial_mass_sum": 19.66489190280846,
+            "value_sum": 17.786861268694974,
+            "regret_sum": 10.01544911543009,
+            "suboptimal": 35,
+            "fallback": 1
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 14,
+            "no_route": 0,
+            "supported": 2,
+            "exact_mass_sum": 0.0,
+            "spatial_mass_sum": 0.9567222575676422,
+            "value_sum": 1.3100775193824103,
+            "regret_sum": 1.3100775193824103,
+            "suboptimal": 2,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 61,
+            "no_route": 11,
+            "supported": 56,
+            "exact_mass_sum": 5.837701180649638,
+            "spatial_mass_sum": 13.377363165392637,
+            "value_sum": 5.957581779993155,
+            "regret_sum": 4.21349545194332,
+            "suboptimal": 44,
+            "fallback": 1
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 105,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 81,
+        "entry_action": null
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          120
+        ],
+        "changed_actions": 101,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 120,
+        "graph_before_first": 74,
+        "entry_action": "graph"
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847009,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          84
+        ],
+        "changed_actions": 0,
+        "outcome": "rival_first",
+        "target_arrived": false,
+        "decisions_before_first": 84,
+        "graph_before_first": 84,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 8,
+            "no_route": 0,
+            "supported": 8,
+            "exact_mass_sum": 0.1400328417392949,
+            "spatial_mass_sum": 0.4465850892127677,
+            "value_sum": 4.790970920305218,
+            "regret_sum": 2.8946530908478456,
+            "suboptimal": 5,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 84,
+            "unknown": 30,
+            "no_route": 1,
+            "supported": 53,
+            "exact_mass_sum": 11.591709189727048,
+            "spatial_mass_sum": 14.59702642935108,
+            "value_sum": 24.989672316521098,
+            "regret_sum": 10.878072558408201,
+            "suboptimal": 27,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          104,
+          89
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 89,
+        "graph_before_first": 89,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 12,
+            "no_route": 0,
+            "supported": 4,
+            "exact_mass_sum": 1.821776911295363,
+            "spatial_mass_sum": 2.856099009814082,
+            "value_sum": 2.6395348837323818,
+            "regret_sum": 0.6201550387654157,
+            "suboptimal": 1,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 89,
+            "unknown": 26,
+            "no_route": 0,
+            "supported": 63,
+            "exact_mass_sum": 12.785040265555711,
+            "spatial_mass_sum": 15.448508590582184,
+            "value_sum": 30.193397387499875,
+            "regret_sum": 10.511460541575168,
+            "suboptimal": 43,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 101,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 69,
+        "entry_action": null
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 97,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 44,
+        "entry_action": null
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847010,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 125,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 8,
+            "no_route": 0,
+            "supported": 8,
+            "exact_mass_sum": 0.008997113593266898,
+            "spatial_mass_sum": 0.008997113593266898,
+            "value_sum": 4.583333333336691,
+            "regret_sum": 4.583333333336691,
+            "suboptimal": 8,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 65,
+            "no_route": 9,
+            "supported": 54,
+            "exact_mass_sum": 2.9381437496031477,
+            "spatial_mass_sum": 5.269076145868915,
+            "value_sum": 13.513499280945217,
+            "regret_sum": 9.988536238375255,
+            "suboptimal": 43,
+            "fallback": 3
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          100
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 100,
+        "graph_before_first": 100,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 13,
+            "no_route": 0,
+            "supported": 3,
+            "exact_mass_sum": 1.8537016593767481,
+            "spatial_mass_sum": 1.8802057549794076,
+            "value_sum": 1.5723514266188292,
+            "regret_sum": 0.5839793326302287,
+            "suboptimal": 3,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 100,
+            "unknown": 41,
+            "no_route": 2,
+            "supported": 57,
+            "exact_mass_sum": 20.281138528636827,
+            "spatial_mass_sum": 20.81569803707523,
+            "value_sum": 22.28553001714819,
+            "regret_sum": 7.1989665663882825,
+            "suboptimal": 28,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          70,
+          null
+        ],
+        "changed_actions": 105,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 70,
+        "graph_before_first": 38,
+        "entry_action": "fallback"
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 112,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 101,
+        "entry_action": null
+      }
+    ]
+  },
+  {
+    "binding": [
+      "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      2,
+      847011,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null,
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 6,
+            "no_route": 0,
+            "supported": 10,
+            "exact_mass_sum": 0.7924754532464031,
+            "spatial_mass_sum": 1.0532021456698235,
+            "value_sum": 6.344961240420984,
+            "regret_sum": 2.671511627912735,
+            "suboptimal": 5,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 128,
+            "unknown": 48,
+            "no_route": 12,
+            "supported": 68,
+            "exact_mass_sum": 17.63942449606347,
+            "spatial_mass_sum": 24.15939783722526,
+            "value_sum": 20.60554723425928,
+            "regret_sum": 9.922793758443005,
+            "suboptimal": 31,
+            "fallback": 1
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          128,
+          106
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 106,
+        "graph_before_first": 106,
+        "entry_action": "graph",
+        "visited": {
+          "first16": {
+            "decisions": 16,
+            "unknown": 2,
+            "no_route": 2,
+            "supported": 12,
+            "exact_mass_sum": 2.7559303531013226,
+            "spatial_mass_sum": 3.0167450451982347,
+            "value_sum": 6.55813953497194,
+            "regret_sum": 2.8953488372527794,
+            "suboptimal": 8,
+            "fallback": 0
+          },
+          "before_either": {
+            "decisions": 106,
+            "unknown": 23,
+            "no_route": 2,
+            "supported": 81,
+            "exact_mass_sum": 17.616170537178867,
+            "spatial_mass_sum": 21.20961295681267,
+            "value_sum": 28.282305908661264,
+            "regret_sum": 10.257692366366273,
+            "suboptimal": 46,
+            "fallback": 0
+          }
+        }
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 0,
+        "times": [
+          112,
+          null
+        ],
+        "changed_actions": 107,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 112,
+        "graph_before_first": 50,
+        "entry_action": "fallback"
+      },
+      {
+        "mode": "arrival_events_pose_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 107,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 63,
+        "entry_action": null
+      }
+    ]
+  }
+]
