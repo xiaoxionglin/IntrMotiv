@@ -1,0 +1,72 @@
+{
+  "binding": [
+    "3884ba1e52987cab543e89b66751a01ec3d9dd14a2e9c19088beabd8941209be",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    0,
+    847000
+  ],
+  "baseline_exact": true,
+  "rows": [
+    {
+      "mode": "target_first",
+      "choice": 0,
+      "physical": {
+        "times": [
+          12,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "decisions": 128,
+      "fallback_decisions": null,
+      "graph_decisions_before_first": null
+    },
+    {
+      "mode": "target_first",
+      "choice": 1,
+      "physical": {
+        "times": [
+          21,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "decisions": 128,
+      "fallback_decisions": null,
+      "graph_decisions_before_first": null
+    },
+    {
+      "mode": "pose_graph",
+      "choice": 0,
+      "physical": {
+        "times": [
+          18,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "decisions": 128,
+      "fallback_decisions": 27,
+      "graph_decisions_before_first": 11
+    },
+    {
+      "mode": "pose_graph",
+      "choice": 1,
+      "physical": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "decisions": 128,
+      "fallback_decisions": 24,
+      "graph_decisions_before_first": 104
+    }
+  ]
+}

@@ -177,3 +177,18 @@ The native diagnostic uses live position and yaw to locate a 100-world-unit by 1
 Analysis 8987790 authenticated all 64 packets and reproduced all 128 original position-labeled paths exactly. After removing four commands already inside one of the regions, the original rule gave 28 intended-first, 32 rival-first, and 36 eventual intended arrivals across 124 requests. The target-first filter gave 29 intended-first, 26 rival-first, and 31 eventual intended arrivals. Its matched intended-minus-rival change was +5.6 percentage points, with an exact four-seed bootstrap interval of [−2.3, +12.9]. The filter reduced rival-first entry but also reduced eventual target arrival.
 
 The original and filtered rules made their first lookup with fallback on 97/124 and 105/124 eligible commands, respectively. In the filtered arm, 16 of 26 rival-first arrivals followed a target-first predicted suffix and 10 followed fallback. Thus imposing correct recorded order addresses one selection failure while leaving a substantial live execution and coverage problem. [Authenticated aggregate and reset-level counts](primary_route_order_results.json)
+
+## Composed graph preflight and held-out transition support
+
+Native job 8987820 reproduced both original target-first DG0 baselines exactly. The graph controller reached region 0 first under request 0 at decision 18, with 11 graph decisions before entry. Under request 1, it reached neither region within 128 decisions, despite using graph actions on 104 decisions. The target-first baseline had reached the rival under that request. This is one matched start and provides no robust physical-control claim. [Authenticated native graph preflight](primary_pose_graph_preflight.json)
+
+Job 8987839 held out every exploration start block in turn and evaluated all 16,384 observed primitive transitions. It compared the actual successor with the empirical successor distribution for the same pose bin and action. The contextual arm also matched the last action. A known successor can have low modeled probability, so the report includes modal accuracy and probability assigned to the observed successor.
+
+| Pose width | Previous action | Known pose-action | Actual successor among known | Modal accuracy among known |
+|---|---|---:|---:|---:|
+| 50 units | no | 3,609/16,384 | 61.4% | 53.5% |
+| 50 units | yes | 1,625/16,384 | 65.8% | 62.5% |
+| 100 units | no | 6,113/16,384 | 70.4% | 60.2% |
+| 100 units | yes | 2,825/16,384 | 69.8% | 64.6% |
+
+At 100 units, requiring five reference transitions for a pose-action leaves 893 of 16,384 queries. The actual successor is in the recorded distribution for 836 of those 893. That threshold identifies a better-observed subset but leaves almost all queries outside it. This result identifies sparse transition support even with position and heading, rather than a failure attributable only to live visual localization. Increasing independent action coverage at relevant branch states is a separate intervention from adding state detail. [Per-start-block transition audit](primary_pose_calibration.json)
