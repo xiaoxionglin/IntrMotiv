@@ -1,0 +1,37 @@
+{
+  "release_sha256": "fc5d87a46b9c51a54f8895bb27c5a27a6ba2724ada15c18ee22c6739448e62cb",
+  "baseline": {
+    "queries": 4096,
+    "goal_first": 1063,
+    "goal_support": 3390,
+    "pose_first": 837,
+    "pose_support": 2490,
+    "observed_successor": 882,
+    "eligible_commands": 121600,
+    "supported_paths": 73344
+  },
+  "replicas": {
+    "0": {
+      "concentrated": {
+        "queries": 4096,
+        "goal_first": 1076,
+        "goal_support": 3385,
+        "pose_first": 854,
+        "pose_support": 2528,
+        "observed_successor": 972,
+        "eligible_commands": 121600,
+        "supported_paths": 74620
+      },
+      "spread": {
+        "queries": 4096,
+        "goal_first": 1069,
+        "goal_support": 3396,
+        "pose_first": 838,
+        "pose_support": 2540,
+        "observed_successor": 961,
+        "eligible_commands": 121600,
+        "supported_paths": 75476
+      }
+    }
+  }
+}

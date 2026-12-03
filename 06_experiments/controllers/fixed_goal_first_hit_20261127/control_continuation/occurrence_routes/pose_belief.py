@@ -19,7 +19,7 @@ def empirical_transitions(origins, successors, chosen, size):
 
 class PoseBelief:
     def __init__(self, packets, pose_keys, *, width=100, recovery=0.05, neighbors=32,
-                 reverse=False):
+                 reverse=False, distinct=False):
         self.recovery = recovery
         self.neighbors = neighbors
         self.index = {}
@@ -34,6 +34,11 @@ class PoseBelief:
         self.keys = np.asarray(list(self.index))
         self.view_nodes = np.asarray(origins)
         self.views = normalized_rows(np.concatenate(views).astype(np.float32))
+        self.distinct = distinct
+        if distinct:
+            self.view_order = np.argsort(self.view_nodes, kind="stable")
+            self.observed_nodes, self.first_view = np.unique(
+                self.view_nodes[self.view_order], return_index=True)
         origins, successors, chosen = map(np.asarray, (origins, successors, chosen))
         size = len(self.index)
         # A known origin contributes a normalized column. Recovery restores unsupported mass.
@@ -57,6 +62,12 @@ class PoseBelief:
         return neighbors, np.take_along_axis(similarity, neighbors, axis=1)
 
     def visual_candidates(self, feature):
+        if self.distinct:
+            query = normalized_rows(np.atleast_2d(feature).astype(np.float32))
+            frame_scores = query @ self.views.T
+            pose_scores = np.maximum.reduceat(frame_scores[:, self.view_order], self.first_view, axis=1)
+            order = np.argsort(-pose_scores, axis=1, kind="stable")[:, :self.neighbors]
+            return self.observed_nodes[order]
         neighbors, _ = self.visual_neighbors(feature)
         return self.view_nodes[neighbors]
 

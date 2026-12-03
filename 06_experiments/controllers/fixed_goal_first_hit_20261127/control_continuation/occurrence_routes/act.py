@@ -18,12 +18,13 @@ from target import with_occurrence
 
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
-        shared_turns=False, visual_shared_turns=False, lookahead=False):
+        shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("lookahead_native_r1.sha256" if lookahead else
+    manifest = ("spread_execution_r1.sha256" if spread_replica is not None else
+                "lookahead_native_r1.sha256" if lookahead else
                 "visual_shared_turns_r1.sha256" if visual_shared_turns else
                 "shared_turns_native_r1.sha256" if shared_turns else
                 "compatible_belief_r1.sha256" if compatible_belief else
@@ -56,6 +57,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     pose_model = None
     turn_model = None
     models = {}
+    coverage_arms = {}
     branch_receipt = None
     localizer = None
     lookahead_observation = lookahead_transitions = None
@@ -78,6 +80,15 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_model = PoseModel(archived)
         localizer = PoseBelief(visual, pose_key)
         assert pose_model.index == localizer.index
+        if spread_replica is not None:
+            from score_spread import verify
+
+            collection = root.parent / "occurrence_spread_20261203_r1"
+            for name, additions in verify(collection, spread_replica).items():
+                planning_graph = PoseModel(archived + additions)
+                inference = PoseBelief(visual + additions, pose_key)
+                assert planning_graph.index == inference.index
+                coverage_arms[f"{name}_graph"] = (planning_graph, inference)
         if shared_turns or visual_shared_turns or lookahead:
             from shared_turns import SharedTurns
 
@@ -133,13 +144,16 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
+    output = ("spread_execution" if coverage_arms else
+              "lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
               "shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
               "early_belief" if early_belief else
               "prototype_graph" if prototype_graph else "pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
               else "route_order" if audit else "execution")
     destination = (root / "branch_control" / f"{branch_replica}_{goal}_{seed}"
-                   if branch_replica is not None else root / output / f"{goal}_{seed}")
+                   if branch_replica is not None else
+                   root / output / f"{spread_replica}_{goal}_{seed}" if coverage_arms else
+                   root / output / f"{goal}_{seed}")
     destination.parent.mkdir(exist_ok=True)
     binding = [table.digest(root / manifest), table.digest(root / "physical_panel.json"),
                table.digest(member_release / "release.sha256"), goal, seed]
@@ -147,6 +161,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         binding.extend((branch_replica, branch_receipt))
     if visual_origin or pose_belief:
         binding.append(table.digest(capture / "release.sha256"))
+    if coverage_arms:
+        binding.extend((spread_replica, table.digest(collection / f"replica_{spread_replica}/receipt.json")))
     if destination.exists():
         engine.authenticated_packet(destination, binding)
         return
@@ -171,7 +187,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if lookahead:
+            if coverage_arms:
+                names = ("belief_graph", *coverage_arms)
+            elif lookahead:
                 names = ("belief_graph", "lookahead_graph", "visual_shared_turns_graph")
             elif visual_shared_turns:
                 names = ("belief_graph", "visual_shared_turns_graph")
@@ -196,12 +214,14 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             policy = None
             prototype_mode = mode == "prototype_graph"
             filtered = mode in ("belief_graph", "early_belief_graph", "compatible_belief_graph",
-                                "visual_shared_turns_graph", "lookahead_graph")
+                                "visual_shared_turns_graph", "lookahead_graph") or mode in coverage_arms
             position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             values = None
             moments = None
-            model = models.get(mode, pose_model if mode == "pose_graph" or position_free else None)
+            model, current_localizer = coverage_arms.get(
+                mode, (models.get(mode, pose_model if mode == "pose_graph" or position_free else None), localizer)
+            )
             if mode in ("shared_turns_graph", "visual_shared_turns_graph", "lookahead_graph"):
                 model = turn_model
             flags = prototypes.regions(target_views) if prototype_mode else None
@@ -238,8 +258,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                 library.routes.times = target_first_table(library.routes.times, goal, choice, regions, times)
             context = projection_inputs(api["actor"]) if mode == "visual_origin" or position_free else nullcontext()
             if position_free and not prototype_mode:
-                update_belief = (localizer.update_compatible if mode == "compatible_belief_graph"
-                                 else localizer.update)
+                update_belief = (current_localizer.update_compatible if mode == "compatible_belief_graph"
+                                 else current_localizer.update)
             with context as buffer:
                 def current_visual():
                     return normalized(buffer.pop().astype(np.float32)[None])[0]
@@ -251,7 +271,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                         decision = -1 if flags is None else prototypes.belief_action(
                             visual, values[remaining - 1], flags)
                     else:
-                        emission = localizer.likelihood(localizer.visual_candidates(visual)[0])
+                        emission = current_localizer.likelihood(current_localizer.visual_candidates(visual)[0])
                         belief = update_belief(emission, belief if filtered else None, previous_action)
                         if mode == "lookahead_graph" and remaining >= 2:
                             q = observation_backup(belief, lookahead_transitions, lookahead_observation,
@@ -301,12 +321,14 @@ if __name__ == "__main__":
     variants.add_argument("--shared-turns", action="store_true")
     variants.add_argument("--visual-shared-turns", action="store_true")
     variants.add_argument("--lookahead", action="store_true")
+    variants.add_argument("--spread-replica", type=int, choices=range(4))
     args = parser.parse_args()
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
-              or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead)
+              or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead
+              or args.spread_replica is not None)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
         pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief,
         compatible_belief=args.compatible_belief, shared_turns=args.shared_turns,
-        visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead)
+        visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead, spread_replica=args.spread_replica)

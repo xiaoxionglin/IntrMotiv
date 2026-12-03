@@ -47,12 +47,14 @@ def metrics(estimate, truth, fallback):
                 total_regret=float((best[active] - chosen).sum()))
 
 
-def score(data, panel, fallback, feature_arms=None):
+def score(data, panel, fallback, feature_arms=None, localizer_options=None):
     reference = [tape for block, tape in data if block < 44]
     control = PoseModel(reference)
     arms = feature_arms or {"": data}
+    options = localizer_options or {}
     localizers = {
-        name: PoseBelief([tape for block, tape in packets if block < 44], pose_key)
+        name: PoseBelief([tape for block, tape in packets if block < 44], pose_key,
+                         **options.get(name, {}))
         for name, packets in arms.items()
     }
     assert all(control.index == localizer.index for localizer in localizers.values())
