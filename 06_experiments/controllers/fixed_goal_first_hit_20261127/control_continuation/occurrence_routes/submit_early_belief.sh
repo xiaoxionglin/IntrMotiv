@@ -1,0 +1,61 @@
+#!/bin/bash
+set -euo pipefail
+sha256sum --quiet -c early_belief_r2.sha256
+sha256sum --quiet -c early_belief_panel.sha256
+cpu=(-p cpu -C milan --exclude=n3102,n3507 -o slurm/%j.out -e slurm/%j.err)
+worker=early_belief_panel/early_belief_panel.sh
+jobs=early_belief_jobs.tsv
+submit=false
+if [[ "${1:-}" == --submit ]]; then
+    submit=true
+    exec 9>early_belief_registration.lock
+    flock -n 9
+    touch "$jobs"
+fi
+
+register() {
+    local name=$1
+    shift
+    if ! $submit; then
+        printf '%q ' sbatch "$@" >&2
+        printf '\n' >&2
+        printf '%s\n' "$name"
+        return
+    fi
+    local id
+    id=$(awk -v name="$name" '$1 == name {print $2}' "$jobs")
+    if [[ -z "$id" ]]; then
+        id=$(sbatch --parsable "$@")
+        id=${id%%;*}
+        printf '%s %s\n' "$name" "$id" >> "$jobs"
+    fi
+    printf '%s\n' "$id"
+}
+
+pilot=$(cat early_belief_r2.job)
+pilot_dependency=(--dependency="afterok:$pilot" --kill-on-invalid-dep=yes)
+if $submit; then
+    case "$(sacct -X -n -P -j "$pilot" -o State)" in
+        COMPLETED) pilot_dependency=() ;;
+        RUNNING|PENDING) ;;
+        *) printf 'Pilot is unavailable or failed\n' >&2; exit 1 ;;
+    esac
+fi
+gate=$(register gate "${pilot_dependency[@]}" "${cpu[@]}" -c 1 --mem=2G -t 00:04:00 \
+                -J early_belief_gate "$worker" gate 13 847000)
+gate_dependency=(--dependency="afterok:$gate" --kill-on-invalid-dep=yes)
+if $submit && [[ -s early_belief_gate.json ]]; then
+    gate_dependency=()
+fi
+
+ids=()
+for goal in {0..15}; do
+    ids+=("$(register "$goal" "${gate_dependency[@]}" "${cpu[@]}" -c 2 --mem=12G -t 00:45:00 \
+                      -J "early_belief_$goal" "$worker" run "$goal")")
+done
+deps=$(IFS=:; printf '%s' "${ids[*]}")
+register aggregate --dependency="afterok:$deps" --kill-on-invalid-dep=yes "${cpu[@]}" \
+         -c 1 --mem=2G -t 00:05:00 -J early_belief_aggregate "$worker" aggregate
+if $submit; then
+    cat "$jobs"
+fi

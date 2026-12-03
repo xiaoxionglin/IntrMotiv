@@ -26,10 +26,18 @@ def run(root, goal, seed):
     ])
 
 
+def panel(root):
+    packets = [run(root, goal, seed) for seed in range(847000, 847004) for goal in range(16)]
+    return dict(packets=packets)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
-    parser.add_argument("goal", type=int, choices=range(16))
-    parser.add_argument("seed", type=int)
+    parser.add_argument("goal", type=int, nargs="?", choices=range(16))
+    parser.add_argument("seed", type=int, nargs="?")
     args = parser.parse_args()
-    print(json.dumps(run(args.root, args.goal, args.seed), indent=2))
+    if (args.goal is None) != (args.seed is None):
+        parser.error("Provide both a goal and seed, or neither to score the panel")
+    result = panel(args.root) if args.goal is None else run(args.root, args.goal, args.seed)
+    print(json.dumps(result, indent=2))
