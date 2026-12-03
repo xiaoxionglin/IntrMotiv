@@ -1,6 +1,8 @@
 """Score paired visual and privileged pose access to the exact-entry graph."""
+import argparse
 from collections import Counter
 import json
+from pathlib import Path
 
 import numpy as np
 
@@ -21,17 +23,28 @@ def trace_summary(trace):
 
 
 def run(root, goal, seed, variant="event_localization"):
-    baseline = score_original(root, goal, seed)
-    binding = [digest(root / f"{variant}_native_r1.sha256"), *baseline["binding"][1:]]
-    reference_binding = [digest(root / "arrival_events_native_r1.sha256"), *baseline["binding"][1:]]
+    points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
+    if seed >= 847004:
+        from endpoint_prospective import CONFIRMATION_SEEDS
+        from score_endpoint_prospective import read, source_binding
+
+        if variant != "event_localization" or seed not in CONFIRMATION_SEEDS:
+            raise ValueError("This fresh-start diagnostic only qualifies the matched pose intervention")
+        provenance = source_binding(root, goal, seed)
+        original = [{k: v for k, v in path.items() if k != "start_sha256"}
+                    for path in read(root, goal, seed, points)]
+    else:
+        baseline = score_original(root, goal, seed)
+        provenance = baseline["binding"][1:]
+        reference_binding = [digest(root / "arrival_events_native_r1.sha256"), *provenance]
+        original = read_packet(root / "arrival_events" / f"{goal}_{seed}", reference_binding)[-2:]
+    binding = [digest(root / f"{variant}_native_r1.sha256"), *provenance]
     paths = read_packet(root / variant / f"{goal}_{seed}", binding)
-    original = read_packet(root / "arrival_events" / f"{goal}_{seed}", reference_binding)[-2:]
     candidate = {"event_localization": "arrival_events_pose_graph", "heading_support": "heading_support_graph",
                  "tight_endpoint": "tight_endpoint_graph"}[variant]
     modes = ("arrival_events_graph", candidate)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert [{k: v for k, v in p.items() if k != "localization"} for p in paths[:2]] == original
-    points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
     result = []
     for path in paths:
         control = original[path["choice"]]
@@ -51,3 +64,13 @@ def run(root, goal, seed, variant="event_localization"):
             row["precision"] = outcome(np.asarray(path["position"]), np.asarray(points[path["choice"]]))
         result.append(row)
     return dict(binding=binding, baseline_parity=True, rows=result)
+
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path)
+    parser.add_argument("goal", type=int, choices=range(16))
+    parser.add_argument("seed", type=int)
+    args = parser.parse_args()
+    print(json.dumps(run(args.archive.resolve(), args.goal, args.seed), indent=2))

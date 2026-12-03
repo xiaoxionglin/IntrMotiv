@@ -1,0 +1,314 @@
+{
+  "pooled": {
+    "vote": {
+      "queries": 131072,
+      "positives": 4736,
+      "average_precision": 0.18451303994945478,
+      "brier": 0.03264522256823388,
+      "confidence": {
+        "0.1": {
+          "calls": 11803,
+          "true": 2041
+        },
+        "0.5": {
+          "calls": 615,
+          "true": 298
+        },
+        "0.9": {
+          "calls": 4,
+          "true": 0
+        }
+      }
+    },
+    "history1": {
+      "queries": 131072,
+      "positives": 4736,
+      "average_precision": 0.18703438032231287,
+      "brier": 0.03244143558976863,
+      "confidence": {
+        "0.1": {
+          "calls": 5360,
+          "true": 1296
+        },
+        "0.5": {
+          "calls": 461,
+          "true": 230
+        },
+        "0.9": {
+          "calls": 8,
+          "true": 2
+        }
+      }
+    },
+    "history4": {
+      "queries": 131072,
+      "positives": 4736,
+      "average_precision": 0.23735468348417293,
+      "brier": 0.03148112029254968,
+      "confidence": {
+        "0.1": {
+          "calls": 5107,
+          "true": 1504
+        },
+        "0.5": {
+          "calls": 715,
+          "true": 375
+        },
+        "0.9": {
+          "calls": 84,
+          "true": 40
+        }
+      }
+    }
+  },
+  "by_block": {
+    "44": {
+      "vote": {
+        "queries": 32768,
+        "positives": 1655,
+        "average_precision": 0.24661048880880865,
+        "brier": 0.04325832804366015,
+        "confidence": {
+          "0.1": {
+            "calls": 3076,
+            "true": 704
+          },
+          "0.5": {
+            "calls": 216,
+            "true": 118
+          },
+          "0.9": {
+            "calls": 0,
+            "true": 0
+          }
+        }
+      },
+      "history1": {
+        "queries": 32768,
+        "positives": 1655,
+        "average_precision": 0.24931689155245487,
+        "brier": 0.044043400375538964,
+        "confidence": {
+          "0.1": {
+            "calls": 1472,
+            "true": 448
+          },
+          "0.5": {
+            "calls": 158,
+            "true": 91
+          },
+          "0.9": {
+            "calls": 0,
+            "true": 0
+          }
+        }
+      },
+      "history4": {
+        "queries": 32768,
+        "positives": 1655,
+        "average_precision": 0.29912316740783773,
+        "brier": 0.042757295520871014,
+        "confidence": {
+          "0.1": {
+            "calls": 1489,
+            "true": 557
+          },
+          "0.5": {
+            "calls": 251,
+            "true": 136
+          },
+          "0.9": {
+            "calls": 37,
+            "true": 19
+          }
+        }
+      }
+    },
+    "45": {
+      "vote": {
+        "queries": 32768,
+        "positives": 1285,
+        "average_precision": 0.16860808128655255,
+        "brier": 0.03612560157733413,
+        "confidence": {
+          "0.1": {
+            "calls": 3070,
+            "true": 513
+          },
+          "0.5": {
+            "calls": 166,
+            "true": 79
+          },
+          "0.9": {
+            "calls": 0,
+            "true": 0
+          }
+        }
+      },
+      "history1": {
+        "queries": 32768,
+        "positives": 1285,
+        "average_precision": 0.17029866486484418,
+        "brier": 0.03569272800436116,
+        "confidence": {
+          "0.1": {
+            "calls": 1430,
+            "true": 345
+          },
+          "0.5": {
+            "calls": 128,
+            "true": 66
+          },
+          "0.9": {
+            "calls": 0,
+            "true": 0
+          }
+        }
+      },
+      "history4": {
+        "queries": 32768,
+        "positives": 1285,
+        "average_precision": 0.21141339875025975,
+        "brier": 0.03494948443109728,
+        "confidence": {
+          "0.1": {
+            "calls": 1388,
+            "true": 363
+          },
+          "0.5": {
+            "calls": 195,
+            "true": 99
+          },
+          "0.9": {
+            "calls": 14,
+            "true": 10
+          }
+        }
+      }
+    },
+    "46": {
+      "vote": {
+        "queries": 32768,
+        "positives": 634,
+        "average_precision": 0.1240070631613633,
+        "brier": 0.01937937131667387,
+        "confidence": {
+          "0.1": {
+            "calls": 2664,
+            "true": 303
+          },
+          "0.5": {
+            "calls": 80,
+            "true": 23
+          },
+          "0.9": {
+            "calls": 0,
+            "true": 0
+          }
+        }
+      },
+      "history1": {
+        "queries": 32768,
+        "positives": 634,
+        "average_precision": 0.12665370264666684,
+        "brier": 0.018286276244907838,
+        "confidence": {
+          "0.1": {
+            "calls": 1159,
+            "true": 174
+          },
+          "0.5": {
+            "calls": 58,
+            "true": 15
+          },
+          "0.9": {
+            "calls": 2,
+            "true": 0
+          }
+        }
+      },
+      "history4": {
+        "queries": 32768,
+        "positives": 634,
+        "average_precision": 0.1713979345308313,
+        "brier": 0.017821500073030308,
+        "confidence": {
+          "0.1": {
+            "calls": 1022,
+            "true": 211
+          },
+          "0.5": {
+            "calls": 104,
+            "true": 45
+          },
+          "0.9": {
+            "calls": 13,
+            "true": 0
+          }
+        }
+      }
+    },
+    "47": {
+      "vote": {
+        "queries": 32768,
+        "positives": 1162,
+        "average_precision": 0.18960228500103374,
+        "brier": 0.03181758933526738,
+        "confidence": {
+          "0.1": {
+            "calls": 2993,
+            "true": 521
+          },
+          "0.5": {
+            "calls": 153,
+            "true": 78
+          },
+          "0.9": {
+            "calls": 4,
+            "true": 0
+          }
+        }
+      },
+      "history1": {
+        "queries": 32768,
+        "positives": 1162,
+        "average_precision": 0.1919615977308852,
+        "brier": 0.03174333773426654,
+        "confidence": {
+          "0.1": {
+            "calls": 1299,
+            "true": 329
+          },
+          "0.5": {
+            "calls": 117,
+            "true": 58
+          },
+          "0.9": {
+            "calls": 6,
+            "true": 2
+          }
+        }
+      },
+      "history4": {
+        "queries": 32768,
+        "positives": 1162,
+        "average_precision": 0.254283413518157,
+        "brier": 0.030396201145200114,
+        "confidence": {
+          "0.1": {
+            "calls": 1208,
+            "true": 373
+          },
+          "0.5": {
+            "calls": 165,
+            "true": 95
+          },
+          "0.9": {
+            "calls": 20,
+            "true": 11
+          }
+        }
+      }
+    }
+  }
+}

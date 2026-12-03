@@ -1,0 +1,165 @@
+{
+  "goal": 2,
+  "choice": 0,
+  "rows": [
+    {
+      "seed": 847005,
+      "nominal": {
+        "times": [
+          null,
+          null
+        ],
+        "min_distance": 632.843311126401,
+        "fallback": 2
+      },
+      "witnesses": 1,
+      "first_witnesses": 0,
+      "fastest": {
+        "goal": 0,
+        "choice": 0,
+        "first": false,
+        "target_time": 105
+      }
+    },
+    {
+      "seed": 847006,
+      "nominal": {
+        "times": [
+          null,
+          70
+        ],
+        "min_distance": 509.920032593888,
+        "fallback": 2
+      },
+      "witnesses": 5,
+      "first_witnesses": 3,
+      "fastest": {
+        "goal": 13,
+        "choice": 0,
+        "first": true,
+        "target_time": 41
+      }
+    },
+    {
+      "seed": 847007,
+      "nominal": {
+        "times": [
+          null,
+          null
+        ],
+        "min_distance": 316.9388884304692,
+        "fallback": 6
+      },
+      "witnesses": 5,
+      "first_witnesses": 5,
+      "fastest": {
+        "goal": 6,
+        "choice": 1,
+        "first": true,
+        "target_time": 83
+      }
+    },
+    {
+      "seed": 847008,
+      "nominal": {
+        "times": [
+          null,
+          null
+        ],
+        "min_distance": 217.8811036164679,
+        "fallback": 1
+      },
+      "witnesses": 17,
+      "first_witnesses": 16,
+      "fastest": {
+        "goal": 3,
+        "choice": 0,
+        "first": true,
+        "target_time": 22
+      }
+    },
+    {
+      "seed": 847009,
+      "nominal": {
+        "times": [
+          null,
+          84
+        ],
+        "min_distance": 253.47236236840703,
+        "fallback": 10
+      },
+      "witnesses": 16,
+      "first_witnesses": 15,
+      "fastest": {
+        "goal": 13,
+        "choice": 1,
+        "first": true,
+        "target_time": 37
+      }
+    },
+    {
+      "seed": 847010,
+      "nominal": {
+        "times": [
+          null,
+          null
+        ],
+        "min_distance": 648.7349418021967,
+        "fallback": 3
+      },
+      "witnesses": 7,
+      "first_witnesses": 5,
+      "fastest": {
+        "goal": 6,
+        "choice": 1,
+        "first": true,
+        "target_time": 38
+      }
+    },
+    {
+      "seed": 847011,
+      "nominal": {
+        "times": [
+          null,
+          null
+        ],
+        "min_distance": 632.8433331893352,
+        "fallback": 1
+      },
+      "witnesses": 6,
+      "first_witnesses": 4,
+      "fastest": {
+        "goal": 7,
+        "choice": 0,
+        "first": true,
+        "target_time": 26
+      }
+    }
+  ],
+  "first_witness_frequency": {
+    "4:0": 2,
+    "7:0": 2,
+    "13:0": 3,
+    "3:0": 2,
+    "6:1": 4,
+    "11:0": 3,
+    "12:1": 4,
+    "15:1": 3,
+    "3:1": 1,
+    "4:1": 3,
+    "5:0": 2,
+    "5:1": 1,
+    "8:0": 2,
+    "9:0": 1,
+    "10:0": 2,
+    "10:1": 1,
+    "13:1": 2,
+    "14:1": 1,
+    "0:0": 1,
+    "0:1": 2,
+    "9:1": 2,
+    "14:0": 2,
+    "15:0": 1,
+    "8:1": 1
+  }
+}

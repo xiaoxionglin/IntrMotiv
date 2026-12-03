@@ -1,0 +1,140 @@
+[
+  {
+    "goal": 0,
+    "seed": 847000,
+    "exact_replay": true,
+    "rows": [
+      {
+        "choice": 0,
+        "first_physical": 51,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": 52,
+            "correct": true
+          },
+          "0.5": {
+            "step": 64,
+            "correct": true
+          },
+          "0.9": {
+            "step": 101,
+            "correct": true
+          }
+        }
+      },
+      {
+        "choice": 1,
+        "first_physical": 11,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": 13,
+            "correct": true
+          },
+          "0.5": {
+            "step": null,
+            "correct": false
+          },
+          "0.9": {
+            "step": null,
+            "correct": false
+          }
+        }
+      }
+    ],
+    "fit_sha256": "d520c6bdb05d01f476be47b224dff73b1e2eaaa2e126fd919c43a56a6f598e97"
+  },
+  {
+    "goal": 4,
+    "seed": 847000,
+    "exact_replay": true,
+    "rows": [
+      {
+        "choice": 0,
+        "first_physical": 21,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": 13,
+            "correct": false
+          },
+          "0.5": {
+            "step": null,
+            "correct": false
+          },
+          "0.9": {
+            "step": null,
+            "correct": false
+          }
+        }
+      },
+      {
+        "choice": 1,
+        "first_physical": null,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": null,
+            "correct": false
+          },
+          "0.5": {
+            "step": null,
+            "correct": false
+          },
+          "0.9": {
+            "step": null,
+            "correct": false
+          }
+        }
+      }
+    ],
+    "fit_sha256": "d520c6bdb05d01f476be47b224dff73b1e2eaaa2e126fd919c43a56a6f598e97"
+  },
+  {
+    "goal": 13,
+    "seed": 847000,
+    "exact_replay": true,
+    "rows": [
+      {
+        "choice": 0,
+        "first_physical": 12,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": 11,
+            "correct": false
+          },
+          "0.5": {
+            "step": 14,
+            "correct": true
+          },
+          "0.9": {
+            "step": null,
+            "correct": false
+          }
+        }
+      },
+      {
+        "choice": 1,
+        "first_physical": 69,
+        "decisions": 129,
+        "stops": {
+          "0.1": {
+            "step": 69,
+            "correct": true
+          },
+          "0.5": {
+            "step": 70,
+            "correct": true
+          },
+          "0.9": {
+            "step": 71,
+            "correct": true
+          }
+        }
+      }
+    ],
+    "fit_sha256": "d520c6bdb05d01f476be47b224dff73b1e2eaaa2e126fd919c43a56a6f598e97"
+  }
+]

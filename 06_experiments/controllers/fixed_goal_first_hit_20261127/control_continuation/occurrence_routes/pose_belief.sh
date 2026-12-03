@@ -16,6 +16,18 @@ export DMLAB_CACHE_DIR=$PWD/dmlab_cache WANDB_DIR=$PWD/wandb WANDB_DATA_DIR=$PWD
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$DMLAB_CACHE_DIR" "$WANDB_DIR" "$WANDB_DATA_DIR" "$WANDB_CACHE_DIR"
 sha256sum --quiet -c pose_belief.sha256
+if [[ "${1:-}" == --arrival-view-replay-tight ]]; then
+    shift
+    sha256sum --quiet -c arrival_view_replay_tight_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python arrival_view_replay_tight_native_r1/replay_arrival_view.py "$@" --variant tight_endpoint
+fi
+if [[ "${1:-}" == --arrival-view-replay ]]; then
+    shift
+    sha256sum --quiet -c arrival_view_replay_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python arrival_view_replay_native_r1/replay_arrival_view.py "$@"
+fi
 if [[ "${1:-}" == --tight-endpoint ]]; then
     shift
     sha256sum --quiet -c tight_endpoint_native_r1.sha256
