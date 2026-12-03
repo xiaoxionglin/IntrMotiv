@@ -1,0 +1,89 @@
+{
+  "binding": [
+    "9ccb30ed9fa515d63f340b6f1a3d737a22a83c3637e8959566bfba8925d702b9",
+    "b525bd391ce2a4c7eb597f0a99db46a730094c37ea213c4e7b7f2693caeaf3e4",
+    "c97498df13885086e0a832830cf53721028afa92306f5ebfcb452a97b35013d6",
+    "b370d8b117ab4918753014884a82938a816f8cdd1126d977e13919fe4de76470",
+    "45682acbac6157194f4a5cdbc192981ec1cc20a26d6d91862aeda36daae1b4ba",
+    "407a9179ebbfb125e595eeb538c0258482437438ea609bec903c85dc4651ed56",
+    "0947254fe0068d7f3a4a416fcf6edd14a14acd1e84195d1fe8914b95b425ed83",
+    "562a42795396e619a0fadfc21e3063cc52c655734283f524ed5116ca86321f93"
+  ],
+  "pooled": {
+    "transition": {
+      "samples": 1154,
+      "observed_error": 39040.76563183332,
+      "transported_error": 20123.448053916145,
+      "observed_contains": 832,
+      "transported_contains": 1016
+    },
+    "commands": {
+      "queries": 53112,
+      "changed": 13905,
+      "original_value": 37885.67636679953,
+      "transported_value": 39900.958161059956
+    }
+  },
+  "by_block": {
+    "44": {
+      "transition": {
+        "samples": 296,
+        "observed_error": 8775.023763776488,
+        "transported_error": 4885.229972910048,
+        "observed_contains": 231,
+        "transported_contains": 266
+      },
+      "commands": {
+        "queries": 12734,
+        "changed": 2540,
+        "original_value": 9932.391429189187,
+        "transported_value": 10148.338081243819
+      }
+    },
+    "45": {
+      "transition": {
+        "samples": 270,
+        "observed_error": 9818.555036698763,
+        "transported_error": 4680.776484655368,
+        "observed_contains": 183,
+        "transported_contains": 233
+      },
+      "commands": {
+        "queries": 13004,
+        "changed": 3754,
+        "original_value": 8793.081490592172,
+        "transported_value": 9693.95142456221
+      }
+    },
+    "46": {
+      "transition": {
+        "samples": 323,
+        "observed_error": 10030.293267107574,
+        "transported_error": 5331.131191811844,
+        "observed_contains": 240,
+        "transported_contains": 286
+      },
+      "commands": {
+        "queries": 14156,
+        "changed": 3563,
+        "original_value": 10127.789836644815,
+        "transported_value": 10512.545011394652
+      }
+    },
+    "47": {
+      "transition": {
+        "samples": 265,
+        "observed_error": 10416.893564250491,
+        "transported_error": 5226.310404538886,
+        "observed_contains": 178,
+        "transported_contains": 231
+      },
+      "commands": {
+        "queries": 13218,
+        "changed": 4048,
+        "original_value": 9032.41361037336,
+        "transported_value": 9546.123643859273
+      }
+    }
+  }
+}

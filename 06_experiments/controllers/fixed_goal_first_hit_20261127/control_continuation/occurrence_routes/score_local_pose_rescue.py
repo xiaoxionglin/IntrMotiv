@@ -27,8 +27,15 @@ def approach_step(positions, target, radius=300):
     return int(samples[0]) if len(samples) else None
 
 
-def run(root, goal, seed, *, union=False):
-    name = "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
+def release_name(union, transport):
+    if transport:
+        return "local_pose_transport_native_r1"
+    return "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
+
+
+def run(root, goal, seed, *, union=False, transport=False):
+    name = release_name(union, transport)
+    union = union or transport
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
@@ -46,6 +53,17 @@ def run(root, goal, seed, *, union=False):
     assert eligible
     arms = ("union",) if union else (None, "replay", "uniform")
     points, models, _, plans, fallback = load_endpoint_memory(root, goal, arms)
+    if transport:
+        from arrival_events import labels
+        from collect_branches import training_tapes
+        from score_endpoint_replay import load_supplements
+        from score_transport_observed_motion import action_rows, event_q, packet_rows, query_options
+
+        supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
+        memory = training_tapes(root) + supplements["replay"] + supplements["uniform"]
+        motions = packet_rows(memory)
+        indices = action_rows(models[0])
+        origin_events = labels(motions[0], points)
     sealed = score_pair(root, goal, seed)
     source = root / "endpoint_memory" / f"{goal}_{seed}"
     paths = read_packet(source, sealed["binding"])
@@ -85,7 +103,12 @@ def run(root, goal, seed, *, union=False):
                 if node is None:
                     status["absent"] += 1
                 else:
-                    values = graph.action_values(continuation[remaining - 1])[node]
+                    value = continuation[remaining - 1]
+                    if transport:
+                        options = query_options(model, motions, indices, position[:2], rotation[1], key)
+                        values = event_q([options], origin_events, points, choice, value)[0]
+                    else:
+                        values = graph.action_values(value)[node]
                     if values.max() > 0:
                         status["supported"] += 1
                         return int(values.argmax())
@@ -113,11 +136,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("goal", type=int, choices=range(16))
     parser.add_argument("seed", type=int, choices=range(847004, 847012))
-    parser.add_argument("--union", action="store_true")
+    variant = parser.add_mutually_exclusive_group()
+    variant.add_argument("--union", action="store_true")
+    variant.add_argument("--transport", action="store_true")
     args = parser.parse_args()
     root = Path.cwd()
-    result = run(root, args.goal, args.seed, union=args.union)
-    name = "local_pose_union_native_r1" if args.union else "local_pose_rescue_native_r1"
+    result = run(root, args.goal, args.seed, union=args.union, transport=args.transport)
+    name = release_name(args.union, args.transport)
     target = root / name / f"report_{args.goal}_{args.seed}.json"
     temporary = target.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
     temporary.write_text(json.dumps(result, indent=2))

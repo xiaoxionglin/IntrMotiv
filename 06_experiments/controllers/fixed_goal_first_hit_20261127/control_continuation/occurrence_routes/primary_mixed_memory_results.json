@@ -1,0 +1,1415 @@
+{
+  "release": "bc6d93f46a6437c73de0f83bfad6b67307a7acb6d60d1933a0c189608db23515",
+  "provenance": {
+    "report_0_847004.json": "3806dfc754ee6873ffd787809e62f62e28832de2cf6ee423a1523177c5f05b70",
+    "report_2_847004.json": "989e2a32d09cf0cb4acf400b8ffeb07101b1e2c17120a8774c4122542566026b",
+    "report_2_847005.json": "1d82e13b7f18d99e875869d0812314624c22900daaf9ed20f925141fd108efef",
+    "report_13_847004.json": "eb3113fa9ebe9b4f4c672ae0366c4622423e78d3c61c73439d91a9ec7d34e239"
+  },
+  "pooled": {
+    "trials": 24,
+    "eligible": 22,
+    "replay_arrival": 17,
+    "replay_first": 11,
+    "replay_gain_vs_replay": 0,
+    "replay_loss_vs_replay": 0,
+    "mixed_0_arrival": 14,
+    "mixed_0_first": 13,
+    "mixed_0_gain_vs_replay": 4,
+    "mixed_0_loss_vs_replay": 7,
+    "mixed_1_arrival": 16,
+    "mixed_1_first": 13,
+    "mixed_1_gain_vs_replay": 4,
+    "mixed_1_loss_vs_replay": 5,
+    "uniform_arrival": 15,
+    "uniform_first": 12,
+    "uniform_gain_vs_replay": 3,
+    "uniform_loss_vs_replay": 5,
+    "ineligible_at_start": 2
+  },
+  "by_goal": {
+    "0": {
+      "trials": 8,
+      "eligible": 8,
+      "replay_arrival": 7,
+      "replay_first": 6,
+      "replay_gain_vs_replay": 0,
+      "replay_loss_vs_replay": 0,
+      "mixed_0_arrival": 6,
+      "mixed_0_first": 5,
+      "mixed_0_gain_vs_replay": 1,
+      "mixed_0_loss_vs_replay": 2,
+      "mixed_1_arrival": 7,
+      "mixed_1_first": 6,
+      "mixed_1_gain_vs_replay": 1,
+      "mixed_1_loss_vs_replay": 1,
+      "uniform_arrival": 5,
+      "uniform_first": 4,
+      "uniform_gain_vs_replay": 0,
+      "uniform_loss_vs_replay": 2
+    },
+    "2": {
+      "trials": 8,
+      "ineligible_at_start": 2,
+      "eligible": 6,
+      "replay_arrival": 4,
+      "replay_first": 3,
+      "replay_gain_vs_replay": 0,
+      "replay_loss_vs_replay": 0,
+      "mixed_0_arrival": 2,
+      "mixed_0_first": 2,
+      "mixed_0_gain_vs_replay": 1,
+      "mixed_0_loss_vs_replay": 3,
+      "mixed_1_arrival": 3,
+      "mixed_1_first": 3,
+      "mixed_1_gain_vs_replay": 1,
+      "mixed_1_loss_vs_replay": 2,
+      "uniform_arrival": 5,
+      "uniform_first": 5,
+      "uniform_gain_vs_replay": 1,
+      "uniform_loss_vs_replay": 0
+    },
+    "13": {
+      "trials": 8,
+      "eligible": 8,
+      "replay_arrival": 6,
+      "replay_first": 2,
+      "replay_gain_vs_replay": 0,
+      "replay_loss_vs_replay": 0,
+      "mixed_0_arrival": 6,
+      "mixed_0_first": 6,
+      "mixed_0_gain_vs_replay": 2,
+      "mixed_0_loss_vs_replay": 2,
+      "mixed_1_arrival": 6,
+      "mixed_1_first": 4,
+      "mixed_1_gain_vs_replay": 2,
+      "mixed_1_loss_vs_replay": 2,
+      "uniform_arrival": 5,
+      "uniform_first": 3,
+      "uniform_gain_vs_replay": 2,
+      "uniform_loss_vs_replay": 3
+    }
+  },
+  "rows": [
+    {
+      "goal": 0,
+      "seed": 847004,
+      "choice": 0,
+      "source": "27781ab12b4c15bb55ca9a8407821b9270aae14ae82fa67902e0ab340ac25113",
+      "sealed": {
+        "arrival_events_graph": [
+          12,
+          41
+        ],
+        "replay_memory_graph": [
+          120,
+          null
+        ],
+        "uniform_memory_graph": [
+          19,
+          36
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              120,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              11,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 102
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              24,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 92
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847004,
+      "choice": 1,
+      "source": "27781ab12b4c15bb55ca9a8407821b9270aae14ae82fa67902e0ab340ac25113",
+      "sealed": {
+        "arrival_events_graph": [
+          27,
+          38
+        ],
+        "replay_memory_graph": [
+          null,
+          36
+        ],
+        "uniform_memory_graph": [
+          23,
+          115
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              36
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              14,
+              75
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 104
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              34
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 78
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847005,
+      "choice": 0,
+      "source": "0676572e2b4cd70584c86bd050733528c98cb01cae4a5dc004843818b1ad8c38",
+      "sealed": {
+        "arrival_events_graph": [
+          87,
+          null
+        ],
+        "replay_memory_graph": [
+          75,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              75,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              70,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 89
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              127,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 100
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847005,
+      "choice": 1,
+      "source": "0676572e2b4cd70584c86bd050733528c98cb01cae4a5dc004843818b1ad8c38",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          79
+        ],
+        "uniform_memory_graph": [
+          null,
+          56
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              79
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              61
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 83
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              58
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 99
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847006,
+      "choice": 0,
+      "source": "6e475fdf124f2b822403cf8d99c385c2651fbf05b09b98d06c8e315b07c96b6c",
+      "sealed": {
+        "arrival_events_graph": [
+          71,
+          null
+        ],
+        "replay_memory_graph": [
+          121,
+          60
+        ],
+        "uniform_memory_graph": [
+          54,
+          81
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              121,
+              60
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              69,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 100
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              92,
+              51
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 97
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847006,
+      "choice": 1,
+      "source": "6e475fdf124f2b822403cf8d99c385c2651fbf05b09b98d06c8e315b07c96b6c",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          88
+        ],
+        "uniform_memory_graph": [
+          66,
+          23
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              88
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              122,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 87
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              104,
+              23
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 99
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847007,
+      "choice": 0,
+      "source": "b35086bbd58a93964cdd0b883e065ea40e7b006ab9bd65d4a3c6285870ccc15c",
+      "sealed": {
+        "arrival_events_graph": [
+          122,
+          null
+        ],
+        "replay_memory_graph": [
+          116,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              116,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 93
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 100
+        }
+      }
+    },
+    {
+      "goal": 0,
+      "seed": 847007,
+      "choice": 1,
+      "source": "b35086bbd58a93964cdd0b883e065ea40e7b006ab9bd65d4a3c6285870ccc15c",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          86
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              73
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 87
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              62
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 88
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847004,
+      "choice": 0,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          0
+        ],
+        "replay_memory_graph": [
+          null,
+          0
+        ],
+        "uniform_memory_graph": [
+          16,
+          0
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              16,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 104
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              37,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 102
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847004,
+      "choice": 1,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "sealed": {
+        "arrival_events_graph": [
+          21,
+          0
+        ],
+        "replay_memory_graph": [
+          18,
+          0
+        ],
+        "uniform_memory_graph": [
+          50,
+          0
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              18,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 64
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              0
+            ],
+            "first": 1,
+            "already_inside": true
+          },
+          "changed_actions": 116
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847006,
+      "choice": 0,
+      "source": "3b3eae1650aa76c221f9c6920fdf852315e5d0eb7717c9dff3f21729688f5a98",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          70
+        ],
+        "replay_memory_graph": [
+          93,
+          null
+        ],
+        "uniform_memory_graph": [
+          54,
+          66
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              93,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 105
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              74
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 110
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847006,
+      "choice": 1,
+      "source": "3b3eae1650aa76c221f9c6920fdf852315e5d0eb7717c9dff3f21729688f5a98",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          56
+        ],
+        "replay_memory_graph": [
+          77,
+          94
+        ],
+        "uniform_memory_graph": [
+          null,
+          40
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              77,
+              94
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              69
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 94
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              64,
+              54
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 88
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847007,
+      "choice": 0,
+      "source": "6e3951f5e7cfd03bff6afde2c21c4d204a3138b31f8f89e36c10879b5c31d5e6",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          79,
+          102
+        ],
+        "uniform_memory_graph": [
+          106,
+          118
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              79,
+              102
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 92
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 97
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847007,
+      "choice": 1,
+      "source": "6e3951f5e7cfd03bff6afde2c21c4d204a3138b31f8f89e36c10879b5c31d5e6",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 95
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              124
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 98
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847005,
+      "choice": 0,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          124,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              73,
+              82
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 90
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 109
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847005,
+      "choice": 1,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          126
+        ],
+        "replay_memory_graph": [
+          null,
+          84
+        ],
+        "uniform_memory_graph": [
+          null,
+          126
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              84
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 104
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              92
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 99
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847004,
+      "choice": 0,
+      "source": "5f8db4e254b010c3a60f43166e6bb37829a29b83a70e5ef2d1b2a080e2b79e18",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          95
+        ],
+        "replay_memory_graph": [
+          17,
+          null
+        ],
+        "uniform_memory_graph": [
+          92,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              17,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              55,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 100
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              15,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 94
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847004,
+      "choice": 1,
+      "source": "5f8db4e254b010c3a60f43166e6bb37829a29b83a70e5ef2d1b2a080e2b79e18",
+      "sealed": {
+        "arrival_events_graph": [
+          7,
+          82
+        ],
+        "replay_memory_graph": [
+          16,
+          120
+        ],
+        "uniform_memory_graph": [
+          7,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              16,
+              120
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              7,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 102
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              7,
+              84
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 106
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847005,
+      "choice": 0,
+      "source": "0d8c3dcf38b4856ca2a7c1c02b0652bf59c0af266990cca53a85713a27f8e367",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          42
+        ],
+        "replay_memory_graph": [
+          124,
+          95
+        ],
+        "uniform_memory_graph": [
+          123,
+          58
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              124,
+              95
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              112,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 96
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              124
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 84
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847005,
+      "choice": 1,
+      "source": "0d8c3dcf38b4856ca2a7c1c02b0652bf59c0af266990cca53a85713a27f8e367",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          38
+        ],
+        "replay_memory_graph": [
+          null,
+          51
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              51
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              54
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 85
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              41
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 104
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847006,
+      "choice": 0,
+      "source": "9901da301ce340caf7bf95fcd54b2157d12c15d22dbec25b6a7fb74e88fec655",
+      "sealed": {
+        "arrival_events_graph": [
+          48,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          30,
+          17
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              34,
+              null
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 96
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              43,
+              17
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 91
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847006,
+      "choice": 1,
+      "source": "9901da301ce340caf7bf95fcd54b2157d12c15d22dbec25b6a7fb74e88fec655",
+      "sealed": {
+        "arrival_events_graph": [
+          31,
+          17
+        ],
+        "replay_memory_graph": [
+          87,
+          98
+        ],
+        "uniform_memory_graph": [
+          null,
+          16
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              87,
+              98
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              26
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 93
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              16
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 97
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847007,
+      "choice": 0,
+      "source": "07311072cfa9c844cee96d5180cfe75517880b3d9c3e60981f0b8298912a5774",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          125,
+          84
+        ],
+        "uniform_memory_graph": [
+          null,
+          104
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              125,
+              84
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              102
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 94
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 97
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "seed": 847007,
+      "choice": 1,
+      "source": "07311072cfa9c844cee96d5180cfe75517880b3d9c3e60981f0b8298912a5774",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          97
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              106
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 92
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              112
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 102
+        }
+      }
+    }
+  ]
+}

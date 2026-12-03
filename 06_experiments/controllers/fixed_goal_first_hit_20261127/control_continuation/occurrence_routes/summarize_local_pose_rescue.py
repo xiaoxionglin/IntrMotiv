@@ -5,11 +5,12 @@ from collections import Counter
 import json
 from pathlib import Path
 
+from score_local_pose_rescue import release_name
 from score_route_order import digest
 
 
-def run(root, *, union=False):
-    name = "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
+def run(root, *, union=False, transport=False):
+    name = release_name(union, transport)
     folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
@@ -35,11 +36,12 @@ def run(root, *, union=False):
                       arrived=int(truth["times"][choice] is not None), first=int(truth["first"] == choice))
         pooled.update(row["status"])
     report = dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
-    if union:
-        baseline_path = root / "local_pose_rescue_native_r1/summary.json"
+    if union or transport:
+        baseline_name = release_name(transport, False)
+        baseline_path = root / baseline_name / "summary.json"
         baseline = json.loads(baseline_path.read_text())
         assert baseline["cohort"] == digest(cohort)
-        assert baseline["release"] == digest(root / "local_pose_rescue_native_r1.sha256")
+        assert baseline["release"] == digest(root / f"{baseline_name}.sha256")
         comparisons = Counter()
         for old in baseline["rows"]:
             choice = old["choice"]
@@ -57,6 +59,8 @@ def run(root, *, union=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
-    parser.add_argument("--union", action="store_true")
+    variant = parser.add_mutually_exclusive_group()
+    variant.add_argument("--union", action="store_true")
+    variant.add_argument("--transport", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(run(args.archive.resolve(), union=args.union), indent=2))
+    print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport), indent=2))
