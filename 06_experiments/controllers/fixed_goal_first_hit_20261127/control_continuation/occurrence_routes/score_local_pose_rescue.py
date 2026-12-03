@@ -27,15 +27,17 @@ def approach_step(positions, target, radius=300):
     return int(samples[0]) if len(samples) else None
 
 
-def release_name(union, transport):
+def release_name(union, transport, refine=False):
+    if refine:
+        return "local_pose_refine_native_r1"
     if transport:
         return "local_pose_transport_native_r1"
     return "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
 
 
-def run(root, goal, seed, *, union=False, transport=False):
-    name = release_name(union, transport)
-    union = union or transport
+def run(root, goal, seed, *, union=False, transport=False, refine=False):
+    name = release_name(union, transport, refine)
+    union = union or transport or refine
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
@@ -53,14 +55,23 @@ def run(root, goal, seed, *, union=False, transport=False):
     assert eligible
     arms = ("union",) if union else (None, "replay", "uniform")
     points, models, _, plans, fallback = load_endpoint_memory(root, goal, arms)
-    if transport:
-        from arrival_events import labels
+    if transport or refine:
         from collect_branches import training_tapes
         from score_endpoint_replay import load_supplements
-        from score_transport_observed_motion import action_rows, event_q, packet_rows, query_options
 
         supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
         memory = training_tapes(root) + supplements["replay"] + supplements["uniform"]
+    if refine:
+        from adaptive_pose import AdaptiveArrivalEvents, AdaptivePose
+
+        model = AdaptivePose(memory, points, preserve_parent=True)
+        event = AdaptiveArrivalEvents(model, memory, backoff=True)
+        models = [model]
+        plans = [[event.solve(points, choice, arrival_slack=True) for choice in (0, 1)]]
+    if transport:
+        from arrival_events import labels
+        from score_transport_observed_motion import action_rows, event_q, packet_rows, query_options
+
         motions = packet_rows(memory)
         indices = action_rows(models[0])
         origin_events = labels(motions[0], points)
@@ -99,8 +110,8 @@ def run(root, goal, seed, *, union=False, transport=False):
                 if 128 - remaining < trigger:
                     return forced
                 key, = pose_key(position[None], rotation[None, 1], 100)
-                node = model.index.get(key)
-                if node is None:
+                node = model.lookup(position[:2], rotation[1]) if refine else model.index.get(key, -1)
+                if node < 0:
                     status["absent"] += 1
                 else:
                     value = continuation[remaining - 1]
@@ -139,10 +150,11 @@ if __name__ == "__main__":
     variant = parser.add_mutually_exclusive_group()
     variant.add_argument("--union", action="store_true")
     variant.add_argument("--transport", action="store_true")
+    variant.add_argument("--refine", action="store_true")
     args = parser.parse_args()
     root = Path.cwd()
-    result = run(root, args.goal, args.seed, union=args.union, transport=args.transport)
-    name = release_name(args.union, args.transport)
+    result = run(root, args.goal, args.seed, union=args.union, transport=args.transport, refine=args.refine)
+    name = release_name(args.union, args.transport, args.refine)
     target = root / name / f"report_{args.goal}_{args.seed}.json"
     temporary = target.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
     temporary.write_text(json.dumps(result, indent=2))

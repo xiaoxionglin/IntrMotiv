@@ -9,8 +9,8 @@ from score_local_pose_rescue import release_name
 from score_route_order import digest
 
 
-def run(root, *, union=False, transport=False):
-    name = release_name(union, transport)
+def run(root, *, union=False, transport=False, refine=False):
+    name = release_name(union, transport, refine)
     folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
@@ -36,8 +36,8 @@ def run(root, *, union=False, transport=False):
                       arrived=int(truth["times"][choice] is not None), first=int(truth["first"] == choice))
         pooled.update(row["status"])
     report = dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
-    if union or transport:
-        baseline_name = release_name(transport, False)
+    if union or transport or refine:
+        baseline_name = release_name(transport or refine, False)
         baseline_path = root / baseline_name / "summary.json"
         baseline = json.loads(baseline_path.read_text())
         assert baseline["cohort"] == digest(cohort)
@@ -62,5 +62,6 @@ if __name__ == "__main__":
     variant = parser.add_mutually_exclusive_group()
     variant.add_argument("--union", action="store_true")
     variant.add_argument("--transport", action="store_true")
+    variant.add_argument("--refine", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport), indent=2))
+    print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport, refine=args.refine), indent=2))

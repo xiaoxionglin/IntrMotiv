@@ -40,6 +40,12 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --local-pose-refine ]]; then
+    shift
+    sha256sum --quiet -c local_pose_refine_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_refine_native_r1/score_local_pose_rescue.py "$@" --refine
+fi
 if [[ "${1:-}" == --local-pose-transport ]]; then
     shift
     sha256sum --quiet -c local_pose_transport_native_r1.sha256
