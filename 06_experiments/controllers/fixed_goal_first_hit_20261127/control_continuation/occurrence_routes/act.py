@@ -16,12 +16,13 @@ from score import tapes
 from target import with_occurrence
 
 
-def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None):
+def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None, pose_belief=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("branch_control.sha256" if branch_replica is not None else
+    manifest = ("pose_belief.sha256" if pose_belief else
+                "branch_control.sha256" if branch_replica is not None else
                 "pose_graph.sha256" if pose_graph else "visual_origin.sha256" if visual_origin else
                 "route_order.sha256" if audit else "execution.sha256")
     subprocess.run(["sha256sum", "--quiet", "-c", manifest], cwd=root, check=True)
@@ -48,7 +49,25 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     pose_model = None
     models = {}
     branch_receipt = None
-    if pose_graph:
+    localizer = None
+    if pose_belief:
+        from recover import projection_inputs
+        from collect_branches import training_tapes
+        from pose_support import pose_key
+        from pose_belief import PoseBelief
+        from pose_control import PoseModel
+
+        capture = root.parent / "occurrence_projection_20261203_r1"
+        visual = training_tapes(capture)
+        archived = training_tapes(root)
+        for a, b in zip(archived, visual, strict=True):
+            for key in ("key", "actions", "position", "rotation"):
+                if not np.array_equal(a[key], b[key]):
+                    raise ValueError(f"Visual localization tape differs in {key}")
+        pose_model = PoseModel(archived)
+        localizer = PoseBelief(visual, pose_key)
+        assert pose_model.index == localizer.index
+    if pose_graph and not pose_belief:
         from pose_control import PoseModel
 
         if branch_replica is None:
@@ -87,7 +106,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("pose_graph" if pose_graph else "visual_origin" if visual_origin
+    output = ("pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
               else "route_order" if audit else "execution")
     destination = (root / "branch_control" / f"{branch_replica}_{goal}_{seed}"
                    if branch_replica is not None else root / output / f"{goal}_{seed}")
@@ -96,7 +115,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                table.digest(member_release / "release.sha256"), goal, seed]
     if branch_receipt is not None:
         binding.extend((branch_replica, branch_receipt))
-    if visual_origin:
+    if visual_origin or pose_belief:
         binding.append(table.digest(capture / "release.sha256"))
     if destination.exists():
         engine.authenticated_packet(destination, binding)
@@ -121,6 +140,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             modes = [(mode, choice) for mode in ("target_first", "visual_origin") for choice in (0, 1)]
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
+        if pose_belief:
+            modes = [(mode, choice) for mode in ("pose_graph", "visual_graph", "belief_graph") for choice in (0, 1)]
         if models:
             modes = [(mode, choice) for mode in models for choice in (0, 1)]
         original_routes = library.routes
@@ -129,9 +150,12 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             path_plans = []
             pose_fallback = []
             policy = None
-            model = models.get(mode, pose_model if mode == "pose_graph" else None)
+            position_free = mode in ("visual_graph", "belief_graph")
+            belief = None
+            values = None
+            model = models.get(mode, pose_model if mode == "pose_graph" or position_free else None)
             if model is not None:
-                policy, _ = model.solve(points, choice)
+                policy, values = model.solve(points, choice)
 
             def graph_action(xy, yaw, remaining, fallback_action):
                 decision = model.lookup(xy, yaw, remaining, policy)
@@ -152,15 +176,25 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                 )
             if mode in ("target_first", "visual_origin"):
                 library.routes.times = target_first_table(library.routes.times, goal, choice, regions, times)
-            context = projection_inputs(api["actor"]) if mode == "visual_origin" else nullcontext()
+            context = projection_inputs(api["actor"]) if mode == "visual_origin" or position_free else nullcontext()
             with context as buffer:
                 def current_visual():
                     return normalized(buffer.pop().astype(np.float32)[None])[0]
 
+                def visual_action(previous_action, remaining, fallback_action):
+                    nonlocal belief
+                    visual = buffer.pop().astype(np.float32)
+                    emission = localizer.likelihood(localizer.visual_candidates(visual)[0])
+                    belief = localizer.update(emission, belief if mode == "belief_graph" else None, previous_action)
+                    decision = model.belief_action(belief, values[remaining - 1], points, choice)
+                    pose_fallback.append(decision < 0)
+                    return fallback_action if decision < 0 else decision
+
                 path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start,
                              route_observer=observe_plan if audit else None,
-                             route_feature=current_visual if buffer is not None else None,
-                             pose_action=graph_action if policy is not None else None)
+                             route_feature=current_visual if mode == "visual_origin" else None,
+                             pose_action=graph_action if policy is not None and not position_free else None,
+                             sense_action=visual_action if position_free else None)
             if audit:
                 path["retrievals"] = path_plans
             if policy is not None:
@@ -184,7 +218,9 @@ if __name__ == "__main__":
     parser.add_argument("--visual-origin", action="store_true")
     parser.add_argument("--pose-graph", action="store_true")
     parser.add_argument("--branch-replica", type=int, choices=range(4))
+    parser.add_argument("--pose-belief", action="store_true")
     args = parser.parse_args()
-    graph = args.pose_graph or args.branch_replica is not None
+    graph = args.pose_graph or args.branch_replica is not None or args.pose_belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
-        visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica)
+        visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
+        pose_belief=args.pose_belief)

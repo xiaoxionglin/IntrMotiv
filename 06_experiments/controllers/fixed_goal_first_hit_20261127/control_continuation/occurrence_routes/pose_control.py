@@ -24,6 +24,17 @@ class PoseModel:
         self.rows = np.asarray(origins) * actions + np.asarray(chosen)
         self.counts = np.bincount(self.rows, minlength=len(index) * actions)
 
+    def action_values(self, value):
+        summed = np.bincount(self.rows, weights=value[self.successors], minlength=len(self.counts))
+        return (summed / np.maximum(self.counts, 1)).reshape(-1, self.actions)
+
+    def belief_action(self, belief, continuation, points, choice):
+        """Maximize expected first-arrival value across visual hypotheses."""
+        active = zone(self.position, points, self.width, choice) == -1
+        estimate = (belief * active) @ self.action_values(continuation)
+        best = int(estimate.argmax())
+        return best if estimate[best] > 0 else -1
+
     def solve(self, points, choice, horizon=128):
         flags = zone(self.position, points, self.width, choice)
         value = (flags == choice).astype(np.float64)
@@ -31,8 +42,7 @@ class PoseModel:
         probabilities = np.zeros_like(decision, dtype=np.float64)
         probabilities[0] = value
         for remaining in range(1, horizon + 1):
-            summed = np.bincount(self.rows, weights=value[self.successors], minlength=len(self.counts))
-            estimates = (summed / np.maximum(self.counts, 1)).reshape(-1, self.actions)
+            estimates = self.action_values(value)
             best = estimates.argmax(axis=1)
             value = estimates[np.arange(len(self.index)), best]
             active = (flags == -1) & (value > 0)

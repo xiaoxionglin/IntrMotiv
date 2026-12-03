@@ -1,0 +1,60 @@
+"""Localize graph state from visual matches and action-conditioned transitions."""
+import numpy as np
+from scipy.sparse import csr_matrix
+
+
+def normalized_rows(x):
+    return x / np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-12)
+
+
+class PoseBelief:
+    def __init__(self, packets, pose_keys, *, width=100, recovery=0.05, neighbors=32):
+        self.recovery = recovery
+        self.neighbors = neighbors
+        self.index = {}
+        origins, successors, chosen, views = [], [], [], []
+        for tape in packets:
+            keys = pose_keys(tape["position"], tape["rotation"][:, 1], width)
+            ids = [self.index.setdefault(key, len(self.index)) for key in keys]
+            origins.extend(ids[:-1])
+            successors.extend(ids[1:])
+            chosen.extend(tape["actions"])
+            views.append(tape["projection_input"][:-1])
+        self.keys = np.asarray(list(self.index))
+        self.view_nodes = np.asarray(origins)
+        self.views = normalized_rows(np.concatenate(views).astype(np.float32))
+        origins, successors, chosen = map(np.asarray, (origins, successors, chosen))
+        size = len(self.index)
+        self.transitions = []
+        for action in range(5):
+            take = chosen == action
+            count = np.bincount(origins[take], minlength=size)
+            mass = 1 / count[origins[take]]
+            # Store a normalized column for each known origin. Unknown mass
+            # disappears here and is restored by global observation recovery.
+            self.transitions.append(csr_matrix(
+                (mass, (successors[take], origins[take])), shape=(size, size)
+            ))
+
+    def visual_candidates(self, feature):
+        feature = normalized_rows(np.atleast_2d(feature).astype(np.float32))
+        similarity = feature @ self.views.T
+        k = min(self.neighbors, len(self.views))
+        sample = np.argpartition(-similarity, k - 1, axis=1)[:, :k]
+        order = np.argsort(-np.take_along_axis(similarity, sample, axis=1), axis=1)
+        return self.view_nodes[np.take_along_axis(sample, order, axis=1)]
+
+    def likelihood(self, nodes):
+        emission = np.zeros(len(self.index))
+        np.maximum.at(emission, nodes, 1 / np.arange(1, len(nodes) + 1))
+        return emission
+
+    def update(self, emission, previous=None, action=None):
+        if previous is None:
+            weights = emission
+        else:
+            prediction = self.transitions[action] @ previous
+            retained = (1 - self.recovery) * prediction
+            background = max(0., 1 - retained.sum()) / len(prediction)
+            weights = emission * (retained + background)
+        return weights / weights.sum()
