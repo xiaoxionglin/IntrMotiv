@@ -41,19 +41,20 @@ def replay_belief(localizer, tape):
     return prior
 
 
-def load_endpoint_memory(root, goal):
+def load_endpoint_memory(root, goal, arms=(None, "uniform")):
     panel = json.loads((root / "physical_panel.json").read_text())
     points = [t["position"] for t in panel[goal]["targets"]]
     archived = training_tapes(root)
     visual = training_tapes(root.parent / "occurrence_projection_20261203_r1")
     collection = root.parent / "occurrence_endpoint_replay_20261203_r2"
-    additions = load_supplements(collection)["uniform"]
-    models = [PoseModel(archived), PoseModel(archived + additions)]
-    localizers = [PoseBelief(visual, pose_key), PoseBelief(visual + additions, pose_key)]
+    supplements = load_supplements(collection)
+    additions = [supplements[arm] if arm is not None else [] for arm in arms]
+    models = [PoseModel(archived + part) for part in additions]
+    localizers = [PoseBelief(visual + part, pose_key) for part in additions]
     assert all(model.index == localizer.index for model, localizer in zip(models, localizers, strict=True))
-    values = [[ArrivalEvents(model, tapes).solve(points, choice, arrival_slack=True)
+    values = [[ArrivalEvents(model, archived + part).solve(points, choice, arrival_slack=True)
                for choice in (0, 1)]
-              for model, tapes in zip(models, (archived, archived + additions), strict=True)]
+              for model, part in zip(models, additions, strict=True)]
     with np.load(root.parent / "membership_prospective_all_20261201_r1/corrected.npz") as fit:
         fallback = fit["planned_action"]
     return points, models, localizers, values, fallback
