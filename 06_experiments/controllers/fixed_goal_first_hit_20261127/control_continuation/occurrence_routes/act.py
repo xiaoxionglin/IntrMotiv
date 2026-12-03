@@ -10,16 +10,18 @@ import numpy as np
 
 from bank import OccurrenceBank
 from rollout import arrival, drive
+from route_order import first_region, selected_suffix, target_first_table, zone
 from score import tapes
 from target import with_occurrence
 
 
-def run(root, goal, seed):
+def run(root, goal, seed, *, audit=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    subprocess.run(["sha256sum", "--quiet", "-c", "execution.sha256"], cwd=root, check=True)
+    manifest = "route_order.sha256" if audit else "execution.sha256"
+    subprocess.run(["sha256sum", "--quiet", "-c", manifest], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
         "occurrence_source_worker", root.parent / "action_model_native_20261130_r1/worker.py"
     )
@@ -38,12 +40,17 @@ def run(root, goal, seed):
     points = [t["position"] for t in targets]
     if np.linalg.norm(np.subtract(*points)) <= 400:
         raise ValueError("Physical command neighborhoods overlap")
-    library = OccurrenceBank((data for _, data in tapes(root)), MembershipRoutes)
+    packets = [data for _, data in tapes(root)]
+    library = OccurrenceBank(packets, MembershipRoutes)
+    regions = times = None
+    if audit:
+        starts = np.concatenate([p["position"][:-1, :2] for p in packets])
+        regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    destination = root / "execution" / f"{goal}_{seed}"
+    destination = root / ("route_order" if audit else "execution") / f"{goal}_{seed}"
     destination.parent.mkdir(exist_ok=True)
-    binding = [table.digest(root / "execution.sha256"), table.digest(root / "physical_panel.json"),
+    binding = [table.digest(root / manifest), table.digest(root / "physical_panel.json"),
                table.digest(member_release / "release.sha256"), goal, seed]
     if destination.exists():
         engine.authenticated_packet(destination, binding)
@@ -60,14 +67,31 @@ def run(root, goal, seed):
             elif not evaluator._same_signature(signature, current):
                 raise ValueError("Physical or recurrent reset differs between policies")
 
-        for mode, choice in [("identity", 0), ("sensory", 0), ("sensory", 1),
-                             ("physical", 0), ("physical", 1)]:
+        modes = ([("physical", choice) for choice in (0, 1)] +
+                 [("target_first", choice) for choice in (0, 1)]) if audit else [
+                     ("identity", 0), ("sensory", 0), ("sensory", 1), ("physical", 0), ("physical", 1),
+                 ]
+        for mode, choice in modes:
+            path_plans = []
+            last_retrieval = 0
+
+            def observe_plan(routes, step):
+                nonlocal last_retrieval
+                if routes.retrievals != last_retrieval:
+                    last_retrieval = routes.retrievals
+                    path_plans.append(dict(step=step, predicted=selected_suffix(routes, choice, regions, times)))
+
             if mode != "identity":
                 library.routes.times = with_occurrence(
                     library.identity_times, library.winner, library.terminal, goal,
-                    library.label(targets, choice, mode), future_hits,
+                    library.label(targets, choice, "physical" if mode == "target_first" else mode), future_hits,
                 )
-            path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start)
+            if mode == "target_first":
+                library.routes.times = target_first_table(library.routes.times, goal, choice, regions, times)
+            path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start,
+                         route_observer=observe_plan if audit else None)
+            if audit:
+                path["retrievals"] = path_plans
             paths.append(dict(mode=mode, choice=choice, physical=arrival(path, points), **path))
         engine.gate_state(api, adapter, evaluator, plan)
         with engine.packet(destination) as tmp:
@@ -83,5 +107,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("goal", type=int, choices=range(16))
     parser.add_argument("seed", type=int)
+    parser.add_argument("--audit-order", action="store_true")
     args = parser.parse_args()
-    run(Path.cwd(), args.goal, args.seed)
+    run(Path.cwd(), args.goal, args.seed, audit=args.audit_order)

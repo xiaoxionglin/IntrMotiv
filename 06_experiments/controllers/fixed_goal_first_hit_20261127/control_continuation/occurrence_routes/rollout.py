@@ -2,7 +2,7 @@
 import numpy as np
 
 
-def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None):
+def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None, route_observer=None):
     """Run one frozen command from an unscreened reset and retain decision-time poses."""
     obs, state = api["fresh"](seed)
     if common_start is not None:
@@ -21,6 +21,8 @@ def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_s
             break
         action = bank.routes.choose(bank.origin.apply(x[0, 1136:1149]), detail,
                                     winner, goal, horizon - step, int(fallback[detail, goal]))
+        if route_observer is not None:
+            route_observer(bank.routes, step)
         actions.append(action)
         obs, done = api["advance"](action)
         if done:
