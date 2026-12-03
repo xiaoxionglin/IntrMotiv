@@ -40,6 +40,12 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --memory-reset-value ]]; then
+    shift
+    sha256sum --quiet -c memory_reset_value_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_reset_value_native_r1/score_memory_reset_value.py "$@"
+fi
 if [[ "${1:-}" == --memory-divergence ]]; then
     shift
     sha256sum --quiet -c memory_divergence_native_r1.sha256
