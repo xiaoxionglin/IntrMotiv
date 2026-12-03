@@ -93,3 +93,16 @@ Preflight 8987688 captures the frozen projection input on the original authentic
 ## Matched pre-DG visual comparison
 
 Visual capture preflight 8987688 gates the remaining static replay blocks 8987694–8987708. Analysis 8987709 will compare standardized Euclidean distance and cosine similarity on the pre-DG projection input with the previous bypass-and-raw-logit descriptor. It uses exactly the same noninitial DG entries and leave-one-start-block-out reference cohorts. The scorer verifies action, frozen fingerprint, winner, original inputs, pose and orientation against all 64 sealed primary tapes. Captured vectors remain in the NEMO2 workspace. The aggregation for the separate all-identity steering panel is job 8987713 and depends on all 16 execution shards.
+
+## Pre-DG visual results and the remaining label error
+
+Analysis 8987709 verified all 64 feature captures against the primary tapes. On the same 4,013 held-out DG entries, the 3,843-channel pre-DG observation gave more physically local references.
+
+| Endpoint observation | Within 100 units | Within 200 units |
+|---|---:|---:|
+| Original bypass and raw DG logits | 292 (7.3%) | 417 (10.4%) |
+| Pre-DG input, cosine | 693 (17.3%) | 891 (22.2%) |
+| Pre-DG input, standardized Euclidean | 672 (16.7%) | 859 (21.4%) |
+| Privileged position reference | 3,557 (88.6%) | 3,877 (96.6%) |
+
+The improved nearest-reference result did not carry over in proportion to the actual two-exemplar target assignment. In job 8987731, changing the exemplar comparison to pre-DG cosine raised correct labels from 386 to 424 of 6,451 (6.0% to 6.6%). Rival assignments fell from 394 to 356. The 5,671 rows outside both physical regions were still assigned to one of the two targets. With the closest 10% kept, the pre-DG rule reached 10.3% precision and 8.1% recall. This distinguishes relative visual matching from detecting that a candidate belongs to either requested occurrence. A representation or prototype matcher must handle observations away from both targets while retaining valid views from different orientations. [Matched retrieval](primary_projection_scores.json) · [Per-target label audit](primary_projection_label_audit.json)

@@ -1,0 +1,277 @@
+{
+  "feature_width": 3843,
+  "by_goal": [
+    {
+      "goal": 0,
+      "queries": 1555,
+      "supported": 1555,
+      "within_100": {
+        "bypass_and_logits": 139,
+        "projection_cosine": 247,
+        "projection_standardized": 252,
+        "position": 1543
+      },
+      "within_200": {
+        "bypass_and_logits": 178,
+        "projection_cosine": 304,
+        "projection_standardized": 304,
+        "position": 1555
+      }
+    },
+    {
+      "goal": 1,
+      "queries": 67,
+      "supported": 67,
+      "within_100": {
+        "bypass_and_logits": 4,
+        "projection_cosine": 17,
+        "projection_standardized": 13,
+        "position": 37
+      },
+      "within_200": {
+        "bypass_and_logits": 5,
+        "projection_cosine": 22,
+        "projection_standardized": 16,
+        "position": 53
+      }
+    },
+    {
+      "goal": 2,
+      "queries": 80,
+      "supported": 80,
+      "within_100": {
+        "bypass_and_logits": 7,
+        "projection_cosine": 26,
+        "projection_standardized": 22,
+        "position": 46
+      },
+      "within_200": {
+        "bypass_and_logits": 10,
+        "projection_cosine": 32,
+        "projection_standardized": 30,
+        "position": 66
+      }
+    },
+    {
+      "goal": 3,
+      "queries": 79,
+      "supported": 79,
+      "within_100": {
+        "bypass_and_logits": 4,
+        "projection_cosine": 17,
+        "projection_standardized": 15,
+        "position": 38
+      },
+      "within_200": {
+        "bypass_and_logits": 5,
+        "projection_cosine": 24,
+        "projection_standardized": 20,
+        "position": 67
+      }
+    },
+    {
+      "goal": 4,
+      "queries": 68,
+      "supported": 68,
+      "within_100": {
+        "bypass_and_logits": 8,
+        "projection_cosine": 16,
+        "projection_standardized": 17,
+        "position": 39
+      },
+      "within_200": {
+        "bypass_and_logits": 10,
+        "projection_cosine": 18,
+        "projection_standardized": 19,
+        "position": 50
+      }
+    },
+    {
+      "goal": 5,
+      "queries": 144,
+      "supported": 144,
+      "within_100": {
+        "bypass_and_logits": 9,
+        "projection_cosine": 37,
+        "projection_standardized": 33,
+        "position": 104
+      },
+      "within_200": {
+        "bypass_and_logits": 18,
+        "projection_cosine": 51,
+        "projection_standardized": 48,
+        "position": 136
+      }
+    },
+    {
+      "goal": 6,
+      "queries": 100,
+      "supported": 100,
+      "within_100": {
+        "bypass_and_logits": 5,
+        "projection_cosine": 28,
+        "projection_standardized": 24,
+        "position": 65
+      },
+      "within_200": {
+        "bypass_and_logits": 9,
+        "projection_cosine": 38,
+        "projection_standardized": 34,
+        "position": 91
+      }
+    },
+    {
+      "goal": 7,
+      "queries": 104,
+      "supported": 104,
+      "within_100": {
+        "bypass_and_logits": 11,
+        "projection_cosine": 18,
+        "projection_standardized": 17,
+        "position": 65
+      },
+      "within_200": {
+        "bypass_and_logits": 13,
+        "projection_cosine": 25,
+        "projection_standardized": 23,
+        "position": 92
+      }
+    },
+    {
+      "goal": 8,
+      "queries": 86,
+      "supported": 86,
+      "within_100": {
+        "bypass_and_logits": 8,
+        "projection_cosine": 24,
+        "projection_standardized": 26,
+        "position": 54
+      },
+      "within_200": {
+        "bypass_and_logits": 13,
+        "projection_cosine": 28,
+        "projection_standardized": 31,
+        "position": 74
+      }
+    },
+    {
+      "goal": 9,
+      "queries": 318,
+      "supported": 318,
+      "within_100": {
+        "bypass_and_logits": 8,
+        "projection_cosine": 48,
+        "projection_standardized": 50,
+        "position": 305
+      },
+      "within_200": {
+        "bypass_and_logits": 14,
+        "projection_cosine": 64,
+        "projection_standardized": 67,
+        "position": 317
+      }
+    },
+    {
+      "goal": 10,
+      "queries": 68,
+      "supported": 68,
+      "within_100": {
+        "bypass_and_logits": 6,
+        "projection_cosine": 24,
+        "projection_standardized": 20,
+        "position": 42
+      },
+      "within_200": {
+        "bypass_and_logits": 10,
+        "projection_cosine": 28,
+        "projection_standardized": 25,
+        "position": 59
+      }
+    },
+    {
+      "goal": 11,
+      "queries": 795,
+      "supported": 795,
+      "within_100": {
+        "bypass_and_logits": 42,
+        "projection_cosine": 102,
+        "projection_standardized": 95,
+        "position": 783
+      },
+      "within_200": {
+        "bypass_and_logits": 66,
+        "projection_cosine": 140,
+        "projection_standardized": 129,
+        "position": 795
+      }
+    },
+    {
+      "goal": 12,
+      "queries": 87,
+      "supported": 87,
+      "within_100": {
+        "bypass_and_logits": 6,
+        "projection_cosine": 14,
+        "projection_standardized": 12,
+        "position": 51
+      },
+      "within_200": {
+        "bypass_and_logits": 11,
+        "projection_cosine": 19,
+        "projection_standardized": 14,
+        "position": 80
+      }
+    },
+    {
+      "goal": 13,
+      "queries": 100,
+      "supported": 100,
+      "within_100": {
+        "bypass_and_logits": 14,
+        "projection_cosine": 28,
+        "projection_standardized": 28,
+        "position": 79
+      },
+      "within_200": {
+        "bypass_and_logits": 20,
+        "projection_cosine": 38,
+        "projection_standardized": 35,
+        "position": 93
+      }
+    },
+    {
+      "goal": 14,
+      "queries": 117,
+      "supported": 117,
+      "within_100": {
+        "bypass_and_logits": 12,
+        "projection_cosine": 25,
+        "projection_standardized": 25,
+        "position": 91
+      },
+      "within_200": {
+        "bypass_and_logits": 15,
+        "projection_cosine": 27,
+        "projection_standardized": 28,
+        "position": 104
+      }
+    },
+    {
+      "goal": 15,
+      "queries": 245,
+      "supported": 245,
+      "within_100": {
+        "bypass_and_logits": 9,
+        "projection_cosine": 22,
+        "projection_standardized": 23,
+        "position": 215
+      },
+      "within_200": {
+        "bypass_and_logits": 20,
+        "projection_cosine": 33,
+        "projection_standardized": 36,
+        "position": 245
+      }
+    }
+  ]
+}

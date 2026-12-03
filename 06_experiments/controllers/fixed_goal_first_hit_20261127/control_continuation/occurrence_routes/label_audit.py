@@ -49,14 +49,21 @@ def audit(data, panel):
     kwargs = dict(balance=True)
     sensor, logits = (Transform.fit(data[name], **kwargs) for name in ("sensor", "logits"))
     features = np.column_stack((sensor.apply(data["sensor"]), logits.apply(data["logits"])))
+    def sensory_distances(targets):
+        exemplars = np.stack([np.concatenate((sensor.apply(t["sensor"]), logits.apply(t["logits"])))
+                              for t in targets])
+        return np.linalg.norm(features[:, None] - exemplars[None], axis=-1)
+
+    return score_labels(data, panel, sensory_distances)
+
+
+def score_labels(data, panel, sensory_distances):
     results = []
     for entry in panel:
         goal, targets = entry["goal"], entry["targets"]
         if len(targets) != 2:
             continue
-        exemplars = np.stack([np.concatenate((sensor.apply(t["sensor"]), logits.apply(t["logits"])))
-                              for t in targets])
-        distance = np.linalg.norm(features[:, None] - exemplars[None], axis=-1)
+        distance = sensory_distances(targets)
         centers = np.array([t["position"] for t in targets])
         pose_distance = np.linalg.norm(data["position"][:, None, :2] - centers[None], axis=-1)
         identity = data["winner"] == goal
@@ -78,7 +85,7 @@ def audit(data, panel):
             results.append(dict(goal=goal, choice=choice, actual=int((physical & unexposed).sum()),
                                 oracle_bank_origins=int(future_support(physical, data["terminal"]).sum()),
                                 thresholds=outcomes))
-    return dict(transitions=len(features), targets=results)
+    return dict(transitions=len(data["winner"]), targets=results)
 
 
 if __name__ == "__main__":

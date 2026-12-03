@@ -1,0 +1,1285 @@
+{
+  "transitions": 16384,
+  "targets": [
+    {
+      "goal": 0,
+      "choice": 0,
+      "actual": 190,
+      "oracle_bank_origins": 3408,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 192,
+          "correct": 5,
+          "rival": 5,
+          "neither": 182,
+          "supported_bank_origins": 9422
+        },
+        {
+          "retention": 0.5,
+          "predicted": 100,
+          "correct": 4,
+          "rival": 3,
+          "neither": 93,
+          "supported_bank_origins": 6698
+        },
+        {
+          "retention": 0.25,
+          "predicted": 49,
+          "correct": 3,
+          "rival": 2,
+          "neither": 44,
+          "supported_bank_origins": 3755
+        },
+        {
+          "retention": 0.1,
+          "predicted": 20,
+          "correct": 1,
+          "rival": 1,
+          "neither": 18,
+          "supported_bank_origins": 1968
+        }
+      ]
+    },
+    {
+      "goal": 0,
+      "choice": 1,
+      "actual": 115,
+      "oracle_bank_origins": 2277,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 2763,
+          "correct": 110,
+          "rival": 185,
+          "neither": 2468,
+          "supported_bank_origins": 15519
+        },
+        {
+          "retention": 0.5,
+          "predicted": 1324,
+          "correct": 66,
+          "rival": 119,
+          "neither": 1139,
+          "supported_bank_origins": 14045
+        },
+        {
+          "retention": 0.25,
+          "predicted": 682,
+          "correct": 11,
+          "rival": 38,
+          "neither": 633,
+          "supported_bank_origins": 12711
+        },
+        {
+          "retention": 0.1,
+          "predicted": 286,
+          "correct": 1,
+          "rival": 8,
+          "neither": 277,
+          "supported_bank_origins": 9285
+        }
+      ]
+    },
+    {
+      "goal": 1,
+      "choice": 0,
+      "actual": 6,
+      "oracle_bank_origins": 734,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 17,
+          "correct": 1,
+          "rival": 0,
+          "neither": 16,
+          "supported_bank_origins": 1429
+        },
+        {
+          "retention": 0.5,
+          "predicted": 6,
+          "correct": 0,
+          "rival": 0,
+          "neither": 6,
+          "supported_bank_origins": 637
+        },
+        {
+          "retention": 0.25,
+          "predicted": 1,
+          "correct": 0,
+          "rival": 0,
+          "neither": 1,
+          "supported_bank_origins": 238
+        },
+        {
+          "retention": 0.1,
+          "predicted": 1,
+          "correct": 0,
+          "rival": 0,
+          "neither": 1,
+          "supported_bank_origins": 238
+        }
+      ]
+    },
+    {
+      "goal": 1,
+      "choice": 1,
+      "actual": 10,
+      "oracle_bank_origins": 589,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 74,
+          "correct": 10,
+          "rival": 5,
+          "neither": 59,
+          "supported_bank_origins": 3616
+        },
+        {
+          "retention": 0.5,
+          "predicted": 36,
+          "correct": 10,
+          "rival": 2,
+          "neither": 24,
+          "supported_bank_origins": 1686
+        },
+        {
+          "retention": 0.25,
+          "predicted": 19,
+          "correct": 9,
+          "rival": 0,
+          "neither": 10,
+          "supported_bank_origins": 864
+        },
+        {
+          "retention": 0.1,
+          "predicted": 8,
+          "correct": 5,
+          "rival": 0,
+          "neither": 3,
+          "supported_bank_origins": 380
+        }
+      ]
+    },
+    {
+      "goal": 2,
+      "choice": 0,
+      "actual": 15,
+      "oracle_bank_origins": 862,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 107,
+          "correct": 14,
+          "rival": 7,
+          "neither": 86,
+          "supported_bank_origins": 4497
+        },
+        {
+          "retention": 0.5,
+          "predicted": 52,
+          "correct": 12,
+          "rival": 4,
+          "neither": 36,
+          "supported_bank_origins": 2655
+        },
+        {
+          "retention": 0.25,
+          "predicted": 27,
+          "correct": 9,
+          "rival": 3,
+          "neither": 15,
+          "supported_bank_origins": 1354
+        },
+        {
+          "retention": 0.1,
+          "predicted": 11,
+          "correct": 5,
+          "rival": 0,
+          "neither": 6,
+          "supported_bank_origins": 772
+        }
+      ]
+    },
+    {
+      "goal": 2,
+      "choice": 1,
+      "actual": 9,
+      "oracle_bank_origins": 607,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 17,
+          "correct": 2,
+          "rival": 1,
+          "neither": 14,
+          "supported_bank_origins": 1299
+        },
+        {
+          "retention": 0.5,
+          "predicted": 6,
+          "correct": 0,
+          "rival": 1,
+          "neither": 5,
+          "supported_bank_origins": 721
+        },
+        {
+          "retention": 0.25,
+          "predicted": 3,
+          "correct": 0,
+          "rival": 1,
+          "neither": 2,
+          "supported_bank_origins": 490
+        },
+        {
+          "retention": 0.1,
+          "predicted": 1,
+          "correct": 0,
+          "rival": 0,
+          "neither": 1,
+          "supported_bank_origins": 151
+        }
+      ]
+    },
+    {
+      "goal": 3,
+      "choice": 0,
+      "actual": 6,
+      "oracle_bank_origins": 652,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 87,
+          "correct": 4,
+          "rival": 3,
+          "neither": 80,
+          "supported_bank_origins": 3648
+        },
+        {
+          "retention": 0.5,
+          "predicted": 45,
+          "correct": 2,
+          "rival": 0,
+          "neither": 43,
+          "supported_bank_origins": 2042
+        },
+        {
+          "retention": 0.25,
+          "predicted": 19,
+          "correct": 1,
+          "rival": 0,
+          "neither": 18,
+          "supported_bank_origins": 1133
+        },
+        {
+          "retention": 0.1,
+          "predicted": 8,
+          "correct": 0,
+          "rival": 0,
+          "neither": 8,
+          "supported_bank_origins": 700
+        }
+      ]
+    },
+    {
+      "goal": 3,
+      "choice": 1,
+      "actual": 18,
+      "oracle_bank_origins": 571,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 83,
+          "correct": 15,
+          "rival": 2,
+          "neither": 66,
+          "supported_bank_origins": 2672
+        },
+        {
+          "retention": 0.5,
+          "predicted": 43,
+          "correct": 12,
+          "rival": 2,
+          "neither": 29,
+          "supported_bank_origins": 2266
+        },
+        {
+          "retention": 0.25,
+          "predicted": 21,
+          "correct": 6,
+          "rival": 2,
+          "neither": 13,
+          "supported_bank_origins": 1372
+        },
+        {
+          "retention": 0.1,
+          "predicted": 9,
+          "correct": 1,
+          "rival": 2,
+          "neither": 6,
+          "supported_bank_origins": 604
+        }
+      ]
+    },
+    {
+      "goal": 4,
+      "choice": 0,
+      "actual": 4,
+      "oracle_bank_origins": 406,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 6,
+          "correct": 0,
+          "rival": 0,
+          "neither": 6,
+          "supported_bank_origins": 606
+        },
+        {
+          "retention": 0.5,
+          "predicted": 3,
+          "correct": 0,
+          "rival": 0,
+          "neither": 3,
+          "supported_bank_origins": 453
+        },
+        {
+          "retention": 0.25,
+          "predicted": 1,
+          "correct": 0,
+          "rival": 0,
+          "neither": 1,
+          "supported_bank_origins": 256
+        },
+        {
+          "retention": 0.1,
+          "predicted": 0,
+          "correct": 0,
+          "rival": 0,
+          "neither": 0,
+          "supported_bank_origins": 128
+        }
+      ]
+    },
+    {
+      "goal": 4,
+      "choice": 1,
+      "actual": 5,
+      "oracle_bank_origins": 669,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 60,
+          "correct": 5,
+          "rival": 4,
+          "neither": 51,
+          "supported_bank_origins": 4529
+        },
+        {
+          "retention": 0.5,
+          "predicted": 29,
+          "correct": 2,
+          "rival": 0,
+          "neither": 27,
+          "supported_bank_origins": 2645
+        },
+        {
+          "retention": 0.25,
+          "predicted": 13,
+          "correct": 1,
+          "rival": 0,
+          "neither": 12,
+          "supported_bank_origins": 1565
+        },
+        {
+          "retention": 0.1,
+          "predicted": 4,
+          "correct": 1,
+          "rival": 0,
+          "neither": 3,
+          "supported_bank_origins": 716
+        }
+      ]
+    },
+    {
+      "goal": 5,
+      "choice": 0,
+      "actual": 8,
+      "oracle_bank_origins": 1258,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 161,
+          "correct": 2,
+          "rival": 0,
+          "neither": 159,
+          "supported_bank_origins": 5525
+        },
+        {
+          "retention": 0.5,
+          "predicted": 86,
+          "correct": 2,
+          "rival": 0,
+          "neither": 84,
+          "supported_bank_origins": 3754
+        },
+        {
+          "retention": 0.25,
+          "predicted": 42,
+          "correct": 2,
+          "rival": 0,
+          "neither": 40,
+          "supported_bank_origins": 2724
+        },
+        {
+          "retention": 0.1,
+          "predicted": 16,
+          "correct": 2,
+          "rival": 0,
+          "neither": 14,
+          "supported_bank_origins": 1109
+        }
+      ]
+    },
+    {
+      "goal": 5,
+      "choice": 1,
+      "actual": 14,
+      "oracle_bank_origins": 924,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 64,
+          "correct": 14,
+          "rival": 6,
+          "neither": 44,
+          "supported_bank_origins": 3666
+        },
+        {
+          "retention": 0.5,
+          "predicted": 28,
+          "correct": 13,
+          "rival": 1,
+          "neither": 14,
+          "supported_bank_origins": 1718
+        },
+        {
+          "retention": 0.25,
+          "predicted": 9,
+          "correct": 5,
+          "rival": 0,
+          "neither": 4,
+          "supported_bank_origins": 747
+        },
+        {
+          "retention": 0.1,
+          "predicted": 0,
+          "correct": 0,
+          "rival": 0,
+          "neither": 0,
+          "supported_bank_origins": 265
+        }
+      ]
+    },
+    {
+      "goal": 6,
+      "choice": 0,
+      "actual": 16,
+      "oracle_bank_origins": 1410,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 112,
+          "correct": 15,
+          "rival": 0,
+          "neither": 97,
+          "supported_bank_origins": 4068
+        },
+        {
+          "retention": 0.5,
+          "predicted": 47,
+          "correct": 7,
+          "rival": 0,
+          "neither": 40,
+          "supported_bank_origins": 1988
+        },
+        {
+          "retention": 0.25,
+          "predicted": 25,
+          "correct": 6,
+          "rival": 0,
+          "neither": 19,
+          "supported_bank_origins": 1689
+        },
+        {
+          "retention": 0.1,
+          "predicted": 10,
+          "correct": 5,
+          "rival": 0,
+          "neither": 5,
+          "supported_bank_origins": 822
+        }
+      ]
+    },
+    {
+      "goal": 6,
+      "choice": 1,
+      "actual": 7,
+      "oracle_bank_origins": 671,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 57,
+          "correct": 7,
+          "rival": 1,
+          "neither": 49,
+          "supported_bank_origins": 2753
+        },
+        {
+          "retention": 0.5,
+          "predicted": 26,
+          "correct": 7,
+          "rival": 0,
+          "neither": 19,
+          "supported_bank_origins": 1879
+        },
+        {
+          "retention": 0.25,
+          "predicted": 11,
+          "correct": 4,
+          "rival": 0,
+          "neither": 7,
+          "supported_bank_origins": 1074
+        },
+        {
+          "retention": 0.1,
+          "predicted": 3,
+          "correct": 1,
+          "rival": 0,
+          "neither": 2,
+          "supported_bank_origins": 488
+        }
+      ]
+    },
+    {
+      "goal": 7,
+      "choice": 0,
+      "actual": 16,
+      "oracle_bank_origins": 611,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 45,
+          "correct": 5,
+          "rival": 4,
+          "neither": 36,
+          "supported_bank_origins": 2113
+        },
+        {
+          "retention": 0.5,
+          "predicted": 22,
+          "correct": 2,
+          "rival": 4,
+          "neither": 16,
+          "supported_bank_origins": 1455
+        },
+        {
+          "retention": 0.25,
+          "predicted": 9,
+          "correct": 1,
+          "rival": 3,
+          "neither": 5,
+          "supported_bank_origins": 939
+        },
+        {
+          "retention": 0.1,
+          "predicted": 3,
+          "correct": 0,
+          "rival": 1,
+          "neither": 2,
+          "supported_bank_origins": 532
+        }
+      ]
+    },
+    {
+      "goal": 7,
+      "choice": 1,
+      "actual": 19,
+      "oracle_bank_origins": 895,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 152,
+          "correct": 15,
+          "rival": 11,
+          "neither": 126,
+          "supported_bank_origins": 4788
+        },
+        {
+          "retention": 0.5,
+          "predicted": 76,
+          "correct": 12,
+          "rival": 1,
+          "neither": 63,
+          "supported_bank_origins": 2858
+        },
+        {
+          "retention": 0.25,
+          "predicted": 34,
+          "correct": 7,
+          "rival": 1,
+          "neither": 26,
+          "supported_bank_origins": 2011
+        },
+        {
+          "retention": 0.1,
+          "predicted": 11,
+          "correct": 4,
+          "rival": 1,
+          "neither": 6,
+          "supported_bank_origins": 611
+        }
+      ]
+    },
+    {
+      "goal": 8,
+      "choice": 0,
+      "actual": 11,
+      "oracle_bank_origins": 773,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 53,
+          "correct": 8,
+          "rival": 1,
+          "neither": 44,
+          "supported_bank_origins": 2966
+        },
+        {
+          "retention": 0.5,
+          "predicted": 25,
+          "correct": 7,
+          "rival": 1,
+          "neither": 17,
+          "supported_bank_origins": 1545
+        },
+        {
+          "retention": 0.25,
+          "predicted": 9,
+          "correct": 5,
+          "rival": 0,
+          "neither": 4,
+          "supported_bank_origins": 813
+        },
+        {
+          "retention": 0.1,
+          "predicted": 3,
+          "correct": 3,
+          "rival": 0,
+          "neither": 0,
+          "supported_bank_origins": 410
+        }
+      ]
+    },
+    {
+      "goal": 8,
+      "choice": 1,
+      "actual": 9,
+      "oracle_bank_origins": 462,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 67,
+          "correct": 8,
+          "rival": 3,
+          "neither": 56,
+          "supported_bank_origins": 2769
+        },
+        {
+          "retention": 0.5,
+          "predicted": 31,
+          "correct": 7,
+          "rival": 2,
+          "neither": 22,
+          "supported_bank_origins": 1380
+        },
+        {
+          "retention": 0.25,
+          "predicted": 15,
+          "correct": 3,
+          "rival": 0,
+          "neither": 12,
+          "supported_bank_origins": 930
+        },
+        {
+          "retention": 0.1,
+          "predicted": 5,
+          "correct": 0,
+          "rival": 0,
+          "neither": 5,
+          "supported_bank_origins": 373
+        }
+      ]
+    },
+    {
+      "goal": 9,
+      "choice": 0,
+      "actual": 14,
+      "oracle_bank_origins": 988,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 169,
+          "correct": 10,
+          "rival": 6,
+          "neither": 153,
+          "supported_bank_origins": 8159
+        },
+        {
+          "retention": 0.5,
+          "predicted": 87,
+          "correct": 4,
+          "rival": 3,
+          "neither": 80,
+          "supported_bank_origins": 5905
+        },
+        {
+          "retention": 0.25,
+          "predicted": 44,
+          "correct": 1,
+          "rival": 2,
+          "neither": 41,
+          "supported_bank_origins": 3514
+        },
+        {
+          "retention": 0.1,
+          "predicted": 18,
+          "correct": 0,
+          "rival": 2,
+          "neither": 16,
+          "supported_bank_origins": 1724
+        }
+      ]
+    },
+    {
+      "goal": 9,
+      "choice": 1,
+      "actual": 25,
+      "oracle_bank_origins": 1841,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 207,
+          "correct": 19,
+          "rival": 4,
+          "neither": 184,
+          "supported_bank_origins": 8919
+        },
+        {
+          "retention": 0.5,
+          "predicted": 99,
+          "correct": 10,
+          "rival": 1,
+          "neither": 88,
+          "supported_bank_origins": 5683
+        },
+        {
+          "retention": 0.25,
+          "predicted": 47,
+          "correct": 6,
+          "rival": 0,
+          "neither": 41,
+          "supported_bank_origins": 3192
+        },
+        {
+          "retention": 0.1,
+          "predicted": 18,
+          "correct": 4,
+          "rival": 0,
+          "neither": 14,
+          "supported_bank_origins": 1606
+        }
+      ]
+    },
+    {
+      "goal": 10,
+      "choice": 0,
+      "actual": 5,
+      "oracle_bank_origins": 866,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 66,
+          "correct": 3,
+          "rival": 2,
+          "neither": 61,
+          "supported_bank_origins": 2886
+        },
+        {
+          "retention": 0.5,
+          "predicted": 29,
+          "correct": 2,
+          "rival": 1,
+          "neither": 26,
+          "supported_bank_origins": 1715
+        },
+        {
+          "retention": 0.25,
+          "predicted": 12,
+          "correct": 1,
+          "rival": 1,
+          "neither": 10,
+          "supported_bank_origins": 1216
+        },
+        {
+          "retention": 0.1,
+          "predicted": 5,
+          "correct": 1,
+          "rival": 1,
+          "neither": 3,
+          "supported_bank_origins": 658
+        }
+      ]
+    },
+    {
+      "goal": 10,
+      "choice": 1,
+      "actual": 4,
+      "oracle_bank_origins": 741,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 30,
+          "correct": 2,
+          "rival": 2,
+          "neither": 26,
+          "supported_bank_origins": 2347
+        },
+        {
+          "retention": 0.5,
+          "predicted": 11,
+          "correct": 1,
+          "rival": 2,
+          "neither": 8,
+          "supported_bank_origins": 1113
+        },
+        {
+          "retention": 0.25,
+          "predicted": 6,
+          "correct": 1,
+          "rival": 0,
+          "neither": 5,
+          "supported_bank_origins": 767
+        },
+        {
+          "retention": 0.1,
+          "predicted": 1,
+          "correct": 0,
+          "rival": 0,
+          "neither": 1,
+          "supported_bank_origins": 234
+        }
+      ]
+    },
+    {
+      "goal": 11,
+      "choice": 0,
+      "actual": 69,
+      "oracle_bank_origins": 2791,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 917,
+          "correct": 62,
+          "rival": 44,
+          "neither": 811,
+          "supported_bank_origins": 14493
+        },
+        {
+          "retention": 0.5,
+          "predicted": 454,
+          "correct": 42,
+          "rival": 15,
+          "neither": 397,
+          "supported_bank_origins": 12787
+        },
+        {
+          "retention": 0.25,
+          "predicted": 230,
+          "correct": 26,
+          "rival": 11,
+          "neither": 193,
+          "supported_bank_origins": 10706
+        },
+        {
+          "retention": 0.1,
+          "predicted": 92,
+          "correct": 12,
+          "rival": 4,
+          "neither": 76,
+          "supported_bank_origins": 6248
+        }
+      ]
+    },
+    {
+      "goal": 11,
+      "choice": 1,
+      "actual": 45,
+      "oracle_bank_origins": 2248,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 121,
+          "correct": 1,
+          "rival": 7,
+          "neither": 113,
+          "supported_bank_origins": 5975
+        },
+        {
+          "retention": 0.5,
+          "predicted": 58,
+          "correct": 0,
+          "rival": 1,
+          "neither": 57,
+          "supported_bank_origins": 3494
+        },
+        {
+          "retention": 0.25,
+          "predicted": 29,
+          "correct": 0,
+          "rival": 1,
+          "neither": 28,
+          "supported_bank_origins": 2141
+        },
+        {
+          "retention": 0.1,
+          "predicted": 11,
+          "correct": 0,
+          "rival": 0,
+          "neither": 11,
+          "supported_bank_origins": 1040
+        }
+      ]
+    },
+    {
+      "goal": 12,
+      "choice": 0,
+      "actual": 11,
+      "oracle_bank_origins": 781,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 27,
+          "correct": 2,
+          "rival": 2,
+          "neither": 23,
+          "supported_bank_origins": 2181
+        },
+        {
+          "retention": 0.5,
+          "predicted": 13,
+          "correct": 0,
+          "rival": 2,
+          "neither": 11,
+          "supported_bank_origins": 1632
+        },
+        {
+          "retention": 0.25,
+          "predicted": 7,
+          "correct": 0,
+          "rival": 1,
+          "neither": 6,
+          "supported_bank_origins": 898
+        },
+        {
+          "retention": 0.1,
+          "predicted": 2,
+          "correct": 0,
+          "rival": 1,
+          "neither": 1,
+          "supported_bank_origins": 512
+        }
+      ]
+    },
+    {
+      "goal": 12,
+      "choice": 1,
+      "actual": 17,
+      "oracle_bank_origins": 614,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 116,
+          "correct": 15,
+          "rival": 9,
+          "neither": 92,
+          "supported_bank_origins": 4794
+        },
+        {
+          "retention": 0.5,
+          "predicted": 56,
+          "correct": 8,
+          "rival": 4,
+          "neither": 44,
+          "supported_bank_origins": 2564
+        },
+        {
+          "retention": 0.25,
+          "predicted": 25,
+          "correct": 7,
+          "rival": 1,
+          "neither": 17,
+          "supported_bank_origins": 1679
+        },
+        {
+          "retention": 0.1,
+          "predicted": 7,
+          "correct": 3,
+          "rival": 0,
+          "neither": 4,
+          "supported_bank_origins": 727
+        }
+      ]
+    },
+    {
+      "goal": 13,
+      "choice": 0,
+      "actual": 11,
+      "oracle_bank_origins": 986,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 71,
+          "correct": 10,
+          "rival": 1,
+          "neither": 60,
+          "supported_bank_origins": 3660
+        },
+        {
+          "retention": 0.5,
+          "predicted": 34,
+          "correct": 6,
+          "rival": 0,
+          "neither": 28,
+          "supported_bank_origins": 2223
+        },
+        {
+          "retention": 0.25,
+          "predicted": 14,
+          "correct": 2,
+          "rival": 0,
+          "neither": 12,
+          "supported_bank_origins": 1049
+        },
+        {
+          "retention": 0.1,
+          "predicted": 4,
+          "correct": 2,
+          "rival": 0,
+          "neither": 2,
+          "supported_bank_origins": 587
+        }
+      ]
+    },
+    {
+      "goal": 13,
+      "choice": 1,
+      "actual": 20,
+      "oracle_bank_origins": 1229,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 101,
+          "correct": 19,
+          "rival": 1,
+          "neither": 81,
+          "supported_bank_origins": 4058
+        },
+        {
+          "retention": 0.5,
+          "predicted": 48,
+          "correct": 12,
+          "rival": 0,
+          "neither": 36,
+          "supported_bank_origins": 2615
+        },
+        {
+          "retention": 0.25,
+          "predicted": 24,
+          "correct": 9,
+          "rival": 0,
+          "neither": 15,
+          "supported_bank_origins": 1587
+        },
+        {
+          "retention": 0.1,
+          "predicted": 9,
+          "correct": 6,
+          "rival": 0,
+          "neither": 3,
+          "supported_bank_origins": 708
+        }
+      ]
+    },
+    {
+      "goal": 14,
+      "choice": 0,
+      "actual": 15,
+      "oracle_bank_origins": 816,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 68,
+          "correct": 5,
+          "rival": 6,
+          "neither": 57,
+          "supported_bank_origins": 4104
+        },
+        {
+          "retention": 0.5,
+          "predicted": 39,
+          "correct": 5,
+          "rival": 2,
+          "neither": 32,
+          "supported_bank_origins": 3179
+        },
+        {
+          "retention": 0.25,
+          "predicted": 19,
+          "correct": 5,
+          "rival": 0,
+          "neither": 14,
+          "supported_bank_origins": 1674
+        },
+        {
+          "retention": 0.1,
+          "predicted": 7,
+          "correct": 2,
+          "rival": 0,
+          "neither": 5,
+          "supported_bank_origins": 953
+        }
+      ]
+    },
+    {
+      "goal": 14,
+      "choice": 1,
+      "actual": 18,
+      "oracle_bank_origins": 796,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 91,
+          "correct": 12,
+          "rival": 10,
+          "neither": 69,
+          "supported_bank_origins": 4714
+        },
+        {
+          "retention": 0.5,
+          "predicted": 42,
+          "correct": 5,
+          "rival": 1,
+          "neither": 36,
+          "supported_bank_origins": 3120
+        },
+        {
+          "retention": 0.25,
+          "predicted": 20,
+          "correct": 5,
+          "rival": 0,
+          "neither": 15,
+          "supported_bank_origins": 1891
+        },
+        {
+          "retention": 0.1,
+          "predicted": 7,
+          "correct": 1,
+          "rival": 0,
+          "neither": 6,
+          "supported_bank_origins": 895
+        }
+      ]
+    },
+    {
+      "goal": 15,
+      "choice": 0,
+      "actual": 19,
+      "oracle_bank_origins": 1464,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 148,
+          "correct": 8,
+          "rival": 13,
+          "neither": 127,
+          "supported_bank_origins": 8962
+        },
+        {
+          "retention": 0.5,
+          "predicted": 71,
+          "correct": 5,
+          "rival": 9,
+          "neither": 57,
+          "supported_bank_origins": 6031
+        },
+        {
+          "retention": 0.25,
+          "predicted": 33,
+          "correct": 3,
+          "rival": 4,
+          "neither": 26,
+          "supported_bank_origins": 3192
+        },
+        {
+          "retention": 0.1,
+          "predicted": 11,
+          "correct": 1,
+          "rival": 4,
+          "neither": 6,
+          "supported_bank_origins": 1261
+        }
+      ]
+    },
+    {
+      "goal": 15,
+      "choice": 1,
+      "actual": 29,
+      "oracle_bank_origins": 1711,
+      "thresholds": [
+        {
+          "retention": 1.0,
+          "predicted": 202,
+          "correct": 16,
+          "rival": 11,
+          "neither": 175,
+          "supported_bank_origins": 9140
+        },
+        {
+          "retention": 0.5,
+          "predicted": 101,
+          "correct": 8,
+          "rival": 5,
+          "neither": 88,
+          "supported_bank_origins": 5756
+        },
+        {
+          "retention": 0.25,
+          "predicted": 51,
+          "correct": 4,
+          "rival": 0,
+          "neither": 47,
+          "supported_bank_origins": 3436
+        },
+        {
+          "retention": 0.1,
+          "predicted": 19,
+          "correct": 2,
+          "rival": 0,
+          "neither": 17,
+          "supported_bank_origins": 1683
+        }
+      ]
+    }
+  ]
+}
