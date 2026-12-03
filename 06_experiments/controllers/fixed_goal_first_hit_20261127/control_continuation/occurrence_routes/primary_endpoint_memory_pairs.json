@@ -1,0 +1,679 @@
+{
+  "source": "46019b16a4d0b0bc8b16949d06d1ca7faac33329b8b1129146f2b3ca0822af57",
+  "pooled": {
+    "replay_memory_graph": {
+      "paired": 242,
+      "gained_arrival": 58,
+      "lost_arrival": 41,
+      "gained_first": 57,
+      "lost_first": 53
+    },
+    "uniform_memory_graph": {
+      "paired": 242,
+      "gained_arrival": 57,
+      "lost_arrival": 53,
+      "gained_first": 55,
+      "lost_first": 49
+    }
+  },
+  "previously_uninspected": {
+    "replay_memory_graph": {
+      "paired": 224,
+      "gained_arrival": 51,
+      "lost_arrival": 39,
+      "gained_first": 51,
+      "lost_first": 50
+    },
+    "uniform_memory_graph": {
+      "paired": 224,
+      "gained_arrival": 49,
+      "lost_arrival": 49,
+      "gained_first": 48,
+      "lost_first": 45
+    }
+  },
+  "by_seed": {
+    "847004": {
+      "replay_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 8,
+        "lost_arrival": 3,
+        "gained_first": 6,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 8,
+        "lost_arrival": 2,
+        "gained_first": 8,
+        "lost_first": 1
+      }
+    },
+    "847005": {
+      "replay_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 5,
+        "lost_arrival": 2,
+        "gained_first": 5,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 9,
+        "lost_arrival": 8,
+        "gained_first": 7,
+        "lost_first": 7
+      }
+    },
+    "847006": {
+      "replay_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 6,
+        "lost_arrival": 4,
+        "gained_first": 7,
+        "lost_first": 10
+      },
+      "uniform_memory_graph": {
+        "paired": 28,
+        "gained_arrival": 6,
+        "lost_arrival": 4,
+        "gained_first": 7,
+        "lost_first": 4
+      }
+    },
+    "847007": {
+      "replay_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 10,
+        "lost_arrival": 8,
+        "gained_first": 7,
+        "lost_first": 8
+      },
+      "uniform_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 7,
+        "lost_arrival": 5,
+        "gained_first": 7,
+        "lost_first": 5
+      }
+    },
+    "847008": {
+      "replay_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 11,
+        "lost_arrival": 8,
+        "gained_first": 11,
+        "lost_first": 9
+      },
+      "uniform_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 10,
+        "lost_arrival": 6,
+        "gained_first": 7,
+        "lost_first": 5
+      }
+    },
+    "847009": {
+      "replay_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 6,
+        "lost_arrival": 7,
+        "gained_first": 6,
+        "lost_first": 9
+      },
+      "uniform_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 8,
+        "lost_arrival": 6,
+        "gained_first": 9,
+        "lost_first": 7
+      }
+    },
+    "847010": {
+      "replay_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 8,
+        "lost_arrival": 2,
+        "gained_first": 12,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 32,
+        "gained_arrival": 6,
+        "lost_arrival": 14,
+        "gained_first": 6,
+        "lost_first": 12
+      }
+    },
+    "847011": {
+      "replay_memory_graph": {
+        "paired": 30,
+        "gained_arrival": 4,
+        "lost_arrival": 7,
+        "gained_first": 3,
+        "lost_first": 8
+      },
+      "uniform_memory_graph": {
+        "paired": 30,
+        "gained_arrival": 3,
+        "lost_arrival": 8,
+        "gained_first": 4,
+        "lost_first": 8
+      }
+    }
+  },
+  "by_occurrence": {
+    "0:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 3,
+        "gained_first": 1,
+        "lost_first": 2
+      }
+    },
+    "0:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 3,
+        "gained_first": 3,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 2,
+        "gained_first": 2,
+        "lost_first": 3
+      }
+    },
+    "1:0": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 4,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 1
+      }
+    },
+    "1:1": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 1,
+        "lost_arrival": 2,
+        "gained_first": 1,
+        "lost_first": 3
+      }
+    },
+    "2:0": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 5,
+        "lost_arrival": 0,
+        "gained_first": 5,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 6,
+        "lost_arrival": 0,
+        "gained_first": 6,
+        "lost_first": 0
+      }
+    },
+    "2:1": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 2
+      }
+    },
+    "3:0": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 0,
+        "gained_first": 0,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 2
+      }
+    },
+    "3:1": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 3,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 0
+      }
+    },
+    "4:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 0,
+        "gained_first": 1,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 3,
+        "gained_first": 0,
+        "lost_first": 3
+      }
+    },
+    "4:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 3,
+        "gained_first": 1,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 2,
+        "lost_first": 2
+      }
+    },
+    "5:0": {
+      "replay_memory_graph": {
+        "paired": 6,
+        "gained_arrival": 1,
+        "lost_arrival": 3,
+        "gained_first": 0,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 6,
+        "gained_arrival": 2,
+        "lost_arrival": 2,
+        "gained_first": 2,
+        "lost_first": 2
+      }
+    },
+    "5:1": {
+      "replay_memory_graph": {
+        "paired": 6,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 0,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 6,
+        "gained_arrival": 0,
+        "lost_arrival": 0,
+        "gained_first": 0,
+        "lost_first": 0
+      }
+    },
+    "6:0": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 4,
+        "lost_arrival": 1,
+        "gained_first": 4,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 5,
+        "lost_arrival": 0,
+        "gained_first": 4,
+        "lost_first": 0
+      }
+    },
+    "6:1": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 0,
+        "lost_arrival": 1,
+        "gained_first": 1,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 1,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 0
+      }
+    },
+    "7:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 4,
+        "gained_first": 0,
+        "lost_first": 3
+      }
+    },
+    "7:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 1,
+        "gained_first": 0,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 5,
+        "gained_first": 0,
+        "lost_first": 3
+      }
+    },
+    "8:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 2,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 1
+      }
+    },
+    "8:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 3,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 0,
+        "gained_first": 2,
+        "lost_first": 0
+      }
+    },
+    "9:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 3,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 0,
+        "gained_first": 2,
+        "lost_first": 0
+      }
+    },
+    "9:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 0,
+        "gained_first": 4,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 1
+      }
+    },
+    "10:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 3,
+        "gained_first": 0,
+        "lost_first": 4
+      }
+    },
+    "10:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 3,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 1
+      }
+    },
+    "11:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 4,
+        "lost_arrival": 0,
+        "gained_first": 4,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 5,
+        "lost_arrival": 1,
+        "gained_first": 5,
+        "lost_first": 0
+      }
+    },
+    "11:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 1
+      }
+    },
+    "12:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 2
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 2
+      }
+    },
+    "12:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 3,
+        "gained_first": 1,
+        "lost_first": 4
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 1,
+        "lost_first": 0
+      }
+    },
+    "13:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 4,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 2,
+        "lost_first": 2
+      }
+    },
+    "13:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 2,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 2,
+        "gained_first": 3,
+        "lost_first": 2
+      }
+    },
+    "14:0": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 2,
+        "lost_arrival": 1,
+        "gained_first": 2,
+        "lost_first": 1
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 3,
+        "lost_arrival": 1,
+        "gained_first": 3,
+        "lost_first": 0
+      }
+    },
+    "14:1": {
+      "replay_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 0,
+        "lost_arrival": 2,
+        "gained_first": 0,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 8,
+        "gained_arrival": 1,
+        "lost_arrival": 3,
+        "gained_first": 0,
+        "lost_first": 5
+      }
+    },
+    "15:0": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 2,
+        "lost_arrival": 3,
+        "gained_first": 1,
+        "lost_first": 3
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 1,
+        "lost_arrival": 4,
+        "gained_first": 1,
+        "lost_first": 4
+      }
+    },
+    "15:1": {
+      "replay_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 2,
+        "lost_first": 0
+      },
+      "uniform_memory_graph": {
+        "paired": 7,
+        "gained_arrival": 2,
+        "lost_arrival": 0,
+        "gained_first": 2,
+        "lost_first": 0
+      }
+    }
+  }
+}
