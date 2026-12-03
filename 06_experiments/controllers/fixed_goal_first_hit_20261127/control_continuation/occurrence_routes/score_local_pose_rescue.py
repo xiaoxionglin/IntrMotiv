@@ -29,6 +29,10 @@ def approach_step(positions, target, radius=300):
 
 
 def release_name(union, transport, refine=False, relative=False, visual=None):
+    if visual == "posterior":
+        return "local_pose_relative_posterior_r1"
+    if visual == "audit":
+        return "local_pose_relative_audit_r1"
     if visual is not None:
         return "local_pose_visual_relative_native_r1"
     if relative:
@@ -42,7 +46,7 @@ def release_name(union, transport, refine=False, relative=False, visual=None):
 
 def run(root, goal, seed, *, union=False, transport=False, refine=False, relative=False, visual=None):
     name = release_name(union, transport, refine, relative, visual)
-    relative = relative or visual == "relative"
+    relative = relative or visual in ("relative", "posterior")
     union = union or transport or refine or relative or visual is not None
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
@@ -61,14 +65,14 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
     assert eligible
     arms = ("union",) if union else (None, "replay", "uniform")
     points, models, localizers, plans, fallback = load_endpoint_memory(root, goal, arms)
-    if transport or refine or relative:
+    if transport or refine or relative or visual == "audit":
         from collect_branches import training_tapes
         from score_endpoint_replay import load_supplements
 
         supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
         memory = training_tapes(root) + supplements["replay"] + supplements["uniform"]
-    if relative:
-        from relative_fallback import RelativeFallback, visual_fallback
+    if relative or visual == "audit":
+        from relative_fallback import RelativeFallback, add_local_arrivals, visual_fallback
 
         motor = RelativeFallback.from_tapes(memory, models[0].actions)
     if refine:
@@ -109,6 +113,8 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
             status = Counter()
             relative_actions = 0
             belief = None
+            audit_bins = []
+            arrival_cache = {}
 
             def verify_start(signature):
                 assert start_digest(signature) == reference[choice]["start_sha256"]
@@ -152,7 +158,10 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
                 if 128 - remaining < trigger:
                     return forced
                 q = graph.action_values(continuation[remaining - 1])[:model.size]
-                if relative:
+                if visual == "audit":
+                    node = belief.argmax()
+                    audit_bins.append((localizer.keys[node], q[node].max() > 0))
+                if visual == "relative":
                     node = belief.argmax()
                     action = visual_fallback(motor, localizer.keys[node], q[node], points[choice], remaining)
                     if action >= 0:
@@ -160,6 +169,26 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
                         relative_actions += 1
                         return action
                 expected = belief @ q
+                if visual == "posterior":
+                    eligible = np.flatnonzero((belief > 0) & (q.max(axis=1) <= 0))
+                    local_ids = []
+                    for node in eligible:
+                        key = localizer.keys[node]
+                        xy = key[:2] * 100
+                        if np.linalg.norm(xy - points[choice]) > 300:
+                            continue
+                        if node not in arrival_cache:
+                            arrival_cache[node] = motor.arrival_steps(
+                                xy, 15 * key[2], points[choice], points[1 - choice])
+                        local_ids.append(node)
+                    if local_ids:
+                        arrivals = np.stack([arrival_cache[node] for node in local_ids])
+                        updated = add_local_arrivals(expected, belief[local_ids], q[local_ids], arrivals, remaining)
+                        original = int(expected.argmax()) if expected.max() > 0 else int(fallback[details[-1], goal])
+                        if updated.max() > 0 and updated.argmax() != original:
+                            status["no_route"] += 1
+                            relative_actions += 1
+                            return int(updated.argmax())
                 if expected.max() > 0:
                     status["supported"] += 1
                     return int(expected.argmax())
@@ -183,6 +212,24 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False, relativ
             if visual:
                 rows[-1]["actions_sha256"] = hashlib.sha256(
                     np.asarray(tape["actions"], dtype=np.uint8).tobytes()).hexdigest()
+            if visual == "audit":
+                from relative_gate_audit import audit_row, summarize
+
+                end = physical["times"][choice]
+                stop = 128 if end is None else end
+                positions = tape["position"][trigger:stop, :2]
+                headings = tape["rotation"][trigger:stop, 1]
+                queries = []
+                for step, (xy, yaw, key, (map_key, supported)) in enumerate(zip(
+                    positions, headings, pose_key(positions, headings, 100),
+                    audit_bins[:stop-trigger], strict=True,
+                ), trigger):
+                    node = model.index.get(key, -1)
+                    q = graph.action_values(continuation[127 - step]) if node >= 0 else None
+                    queries.append(audit_row(motor, xy, yaw, key, map_key,
+                                             node >= 0 and q[node].max() > 0,
+                                             supported, points[choice], 128 - step))
+                rows[-1]["audit"] = summarize(queries)
         engine.gate_state(api, adapter, evaluator, plan)
 
     engine.native(table.WORK, plan, execute)
@@ -198,7 +245,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
-    variant.add_argument("--visual", choices=("baseline", "relative"))
+    variant.add_argument("--visual", choices=("baseline", "relative", "audit", "posterior"))
     args = parser.parse_args()
     root = Path.cwd()
     result = run(root, args.goal, args.seed, union=args.union, transport=args.transport,

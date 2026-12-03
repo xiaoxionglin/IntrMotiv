@@ -1,6 +1,6 @@
 import numpy as np
 
-from relative_fallback import RelativeFallback, visual_fallback
+from relative_fallback import RelativeFallback, add_local_arrivals, visual_fallback
 
 
 def test_identical_landmark_label_can_require_opposite_actions():
@@ -37,3 +37,25 @@ def test_visual_fallback_checks_local_graph_and_distance():
     assert visual_fallback(motor, (0, 0, 12), q, goal, 3) == 1
     assert visual_fallback(motor, (0, 0, 0), np.ones(3), goal, 2) == -1
     assert visual_fallback(motor, (-1, 0, 0), q, goal, 2) == -1
+
+
+def test_nonmodal_pose_supplies_local_route_with_bounded_deadline_value():
+    motor = RelativeFallback([[50, 0], [0, 0], [0, 0]], [0, 90, -90])
+    near = motor.arrival_steps(np.zeros(2), 0, np.array([240, 0]), np.array([-800, 0]))
+    assert near[0] == 1
+    belief = np.array([.6, .4])
+    rows = np.array([[0, .05, 0], [0, 0, 0]])
+    steps = np.stack([near, near])
+    baseline = belief @ rows
+    scores = add_local_arrivals(baseline, belief, rows, steps, 18)
+    assert np.isclose(scores[0], .4 * 18 / 129)
+    assert baseline.argmax() == 1 and scores.argmax() == 0
+    assert np.array_equal(add_local_arrivals(baseline, belief, rows, steps, 0), baseline)
+
+
+def test_local_arrival_values_exclude_entry_into_rival():
+    motor = RelativeFallback([[50, 0], [0, 0], [0, 0]], [0, 90, -90])
+    x = np.zeros(2)
+    target = np.array([80, 0])
+    assert motor.arrival_steps(x, 0, target, np.array([-100, 0]), radius=35)[0] == 1
+    assert np.isinf(motor.arrival_steps(x, 0, target, np.array([48, 0]), radius=35)[0])

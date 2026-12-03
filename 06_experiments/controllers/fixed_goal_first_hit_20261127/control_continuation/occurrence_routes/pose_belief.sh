@@ -40,6 +40,18 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --local-pose-relative-posterior ]]; then
+    shift
+    sha256sum --quiet -c local_pose_relative_posterior_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_relative_posterior_r1/score_local_pose_rescue.py "$@" --visual posterior
+fi
+if [[ "${1:-}" == --local-pose-relative-audit ]]; then
+    shift
+    sha256sum --quiet -c local_pose_relative_audit_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python local_pose_relative_audit_r1/score_local_pose_rescue.py "$@" --visual audit
+fi
 if [[ "${1:-}" == --local-pose-visual-relative ]]; then
     shift
     arm=$1

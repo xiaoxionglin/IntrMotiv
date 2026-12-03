@@ -16,6 +16,13 @@ def visual_fallback(motor, pose_key, graph_values, target, remaining):
     return motor.action(location, 15 * pose_key[2], target, remaining)
 
 
+def add_local_arrivals(expected, belief, graph_values, arrival_steps, remaining):
+    """Blend local first-hit predictions only where the graph gives no route."""
+    weight = belief * (graph_values.max(axis=1) <= 0)
+    slack = np.maximum(remaining + 1 - arrival_steps, 0) / 129
+    return expected + weight @ slack
+
+
 class RelativeFallback:
     def __init__(self, displacement, yaw_change):
         self.displacement = np.asarray(displacement, dtype=float)
@@ -32,14 +39,7 @@ class RelativeFallback:
         return cls([np.median(body[chosen == a], axis=0) for a in range(actions)],
                    [np.median(change[chosen == a]) for a in range(actions)])
 
-    def action(self, position, yaw, target, remaining, radius=200):
-        """Return the first primitive of the best short route, or -1."""
-        if remaining <= 0:
-            return -1
-        distance = np.linalg.norm(target - position)
-        if distance <= radius:
-            return -1
-
+    def candidates(self, position, yaw, target, remaining, radius, rival=None):
         # The zero-turn case enumerates all possible first primitives.
         prefixes = [(position, yaw, 0, -1)]
         for turn in dict.fromkeys((int(self.yaw_change.argmin()), int(self.yaw_change.argmax()))):
@@ -51,19 +51,40 @@ class RelativeFallback:
             for count in range(1, turns + 1):
                 current = current + rotate(self.displacement[turn], heading)
                 heading += self.yaw_change[turn]
+                if rival is not None and np.linalg.norm(rival - current) <= radius:
+                    break
                 prefixes.append((current, heading, count, turn))
                 if np.linalg.norm(target - current) <= radius:
                     break
 
-        best = (True, distance, 0, -1)
         for current, heading, count, turn in prefixes:
             if count and np.linalg.norm(target - current) <= radius:
-                best = min(best, (False, count, 0, turn))
+                yield turn, count, 0
                 continue
             endpoints = current + rotate(self.displacement, heading)
             for action, error in enumerate(np.linalg.norm(endpoints - target, axis=1)):
+                if rival is not None and np.linalg.norm(endpoints[action] - rival) <= radius:
+                    continue
                 first = action if count == 0 else turn
-                score = (False, count + 1, error, first) if error <= radius else (
-                    True, error, count + 1, first)
-                best = min(best, score)
+                yield first, count + 1, error
+
+    def action(self, position, yaw, target, remaining, radius=200):
+        """Return the first primitive of the best short route, or -1."""
+        distance = np.linalg.norm(target - position)
+        if remaining <= 0 or distance <= radius:
+            return -1
+        best = (True, distance, 0, -1)
+        for action, time, error in self.candidates(position, yaw, target, remaining, radius):
+            score = (False, time, error, action) if error <= radius else (True, error, time, action)
+            best = min(best, score)
         return best[-1]
+
+    def arrival_steps(self, position, yaw, target, rival, horizon=128, radius=200):
+        """Return the earliest modeled entry time conditional on each first act."""
+        times = np.full(len(self.displacement), np.inf)
+        if np.linalg.norm(position - target) <= radius or np.linalg.norm(position - rival) <= radius:
+            return times
+        for action, time, error in self.candidates(position, yaw, target, horizon, radius, rival):
+            if error <= radius:
+                times[action] = min(times[action], time)
+        return times

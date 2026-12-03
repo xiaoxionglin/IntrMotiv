@@ -11,7 +11,7 @@ from score_route_order import digest
 
 def run(root, *, union=False, transport=False, refine=False, relative=False, visual=None):
     name = release_name(union, transport, refine, relative, visual)
-    relative = relative or visual == "relative"
+    relative = relative or visual in ("relative", "posterior")
     folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
@@ -42,7 +42,7 @@ def run(root, *, union=False, transport=False, refine=False, relative=False, vis
             pooled.update(relative_actions=row["relative_actions"])
     report = dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
     if union or transport or refine or relative:
-        baseline_name = release_name(transport or refine or relative, False, visual=visual)
+        baseline_name = release_name(transport or refine or relative, False, visual="baseline" if visual else None)
         baseline_path = root / baseline_name / ("baseline.json" if visual else "summary.json")
         baseline = json.loads(baseline_path.read_text())
         assert baseline["cohort"] == digest(cohort)
@@ -72,7 +72,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
-    variant.add_argument("--visual", choices=("baseline", "relative"))
+    variant.add_argument("--visual", choices=("baseline", "relative", "posterior"))
     args = parser.parse_args()
     print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport,
                          refine=args.refine, relative=args.relative, visual=args.visual), indent=2))
