@@ -8,7 +8,7 @@ from score_branch_control import summarize_command
 from score_route_order import digest, read_packet
 
 
-def run(root, goal, seed, variant="early"):
+def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
     baseline = score_original(root, goal, seed)
     references = read_packet(root / "pose_belief" / f"{goal}_{seed}", baseline["binding"])
     if variant == "shared_turns":
@@ -24,13 +24,22 @@ def run(root, goal, seed, variant="early"):
         original = references[-2:]
         release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
         output, candidate = f"{variant}_belief", f"{variant}_belief_graph"
+    reuse_pilot = pilot_from_lookahead and (goal, seed) == (13, 847000)
+    if reuse_pilot:
+        if variant != "visual_shared_turns":
+            raise ValueError("Only the visual shared-turn comparison can reuse the lookahead pilot")
+        release, output = "lookahead_native_r1", "lookahead"
     binding = [digest(root / f"{release}.sha256"), *baseline["binding"][1:]]
     paths = read_packet(root / output / f"{goal}_{seed}", binding)
     modes = (original[0]["mode"], candidate)
-    if variant == "lookahead":
+    if reuse_pilot:
+        modes = (original[0]["mode"], "lookahead_graph", candidate)
+    elif variant == "lookahead":
         modes += ("visual_shared_turns_graph",)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert original == paths[:2]
+    if reuse_pilot:
+        paths = paths[:2] + paths[-2:]
     points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
     assert all(p["position"][0] == paths[0]["position"][0] for p in paths)
     if variant == "compatible":
@@ -42,8 +51,9 @@ def run(root, goal, seed, variant="early"):
     ])
 
 
-def panel(root, variant="early"):
-    packets = [run(root, goal, seed, variant) for seed in range(847000, 847004) for goal in range(16)]
+def panel(root, variant="early", *, pilot_from_lookahead=False):
+    packets = [run(root, goal, seed, variant, pilot_from_lookahead=pilot_from_lookahead)
+               for seed in range(847000, 847004) for goal in range(16)]
     return dict(packets=packets)
 
 
@@ -54,8 +64,13 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int, nargs="?")
     parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns", "lookahead"),
                         default="early")
+    parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()
     if (args.goal is None) != (args.seed is None):
         parser.error("Provide both a goal and seed, or neither to score the panel")
-    result = panel(args.root, args.variant) if args.goal is None else run(args.root, args.goal, args.seed, args.variant)
+    options = dict(pilot_from_lookahead=args.pilot_from_lookahead)
+    if args.goal is None:
+        result = panel(args.root, args.variant, **options)
+    else:
+        result = run(args.root, args.goal, args.seed, args.variant, **options)
     print(json.dumps(result, indent=2))

@@ -59,6 +59,7 @@ def summarize(raw):
                               paired_success=sum((g, s, 0) in successful and (g, s, 1) in successful
                                                  for g, s in expected))
     return dict(output_sha256=hashlib.sha256(raw).hexdigest(), packets=len(packets), pooled=counts(data),
+                release_packet_counts=dict(Counter(p["binding"][0] for p in packets)),
                 by_seed={s: counts([key for key in data if key[1] == s]) for s in range(847000, 847004)},
                 by_goal={g: counts([key for key in data if key[0] == g]) for g in range(16)},
                 coverage=coverage, paired=paired)

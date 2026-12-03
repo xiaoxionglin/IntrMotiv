@@ -21,10 +21,10 @@ def local_motion(origin, successor):
 
 
 def apply_motion(origin, motion):
-    angle = np.deg2rad(origin[2])
+    angle = np.deg2rad(origin[..., 2])
     c, s = np.cos(angle), np.sin(angle)
     dx, dy, yaw = motion.T
-    return origin + np.column_stack((c * dx - s * dy, s * dx + c * dy, yaw))
+    return origin + np.stack((c * dx - s * dy, s * dx + c * dy, yaw), axis=-1)
 
 
 def key(poses):

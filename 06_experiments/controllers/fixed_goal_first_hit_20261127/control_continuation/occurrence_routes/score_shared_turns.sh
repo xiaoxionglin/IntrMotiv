@@ -5,6 +5,6 @@ export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
 study=$(dirname "$(dirname "$PWD")")
 export PYTHONUSERBASE=$study/native_runtime_scipy_20261130_r1/userbase
 sha256sum --quiet -c release.sha256
-/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python score_shared_turns.py "$PWD/.." \
+/home/fr/fr_xl1014/.conda/envs/SFgit/bin/python score_shared_turns.py "$PWD/.." "$@" \
     > "shared_turns.$SLURM_JOB_ID.tmp"
 mv "shared_turns.$SLURM_JOB_ID.tmp" shared_turns.json

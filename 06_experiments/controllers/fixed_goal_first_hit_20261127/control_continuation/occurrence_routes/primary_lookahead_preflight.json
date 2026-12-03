@@ -1,0 +1,97 @@
+{
+  "binding": [
+    "2bbad88b624bc922c9e563daa60ebbf2f74e8246c95d749d1010979c51df39a3",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    13,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "baseline_parity": true,
+  "rows": [
+    {
+      "mode": "belief_graph",
+      "choice": 0,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 127,
+      "entry_action": null
+    },
+    {
+      "mode": "belief_graph",
+      "choice": 1,
+      "times": [
+        26,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 26,
+      "graph_before_first": 26,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "lookahead_graph",
+      "choice": 0,
+      "times": [
+        null,
+        41
+      ],
+      "changed_actions": 110,
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 41,
+      "graph_before_first": 41,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "lookahead_graph",
+      "choice": 1,
+      "times": [
+        73,
+        null
+      ],
+      "changed_actions": 107,
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 73,
+      "graph_before_first": 73,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "visual_shared_turns_graph",
+      "choice": 0,
+      "times": [
+        59,
+        null
+      ],
+      "changed_actions": 90,
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 59,
+      "graph_before_first": 59,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "visual_shared_turns_graph",
+      "choice": 1,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 101,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 113,
+      "entry_action": null
+    }
+  ]
+}

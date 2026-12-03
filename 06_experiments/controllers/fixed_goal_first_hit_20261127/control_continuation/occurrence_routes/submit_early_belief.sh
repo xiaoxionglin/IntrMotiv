@@ -5,6 +5,7 @@ case "$variant" in
     early) release=early_belief_r2; prefix=early_belief ;;
     compatible) release=compatible_belief_r1; prefix=compatible_belief ;;
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns ;;
+    visual_shared_turns) release=visual_shared_turns_r1; prefix=visual_shared_turns ;;
     *) exit 2 ;;
 esac
 sha256sum --quiet -c "$release.sha256"
@@ -39,7 +40,11 @@ register() {
     printf '%s\n' "$id"
 }
 
-pilot=$(cat "$release.job")
+if [[ "$variant" == visual_shared_turns ]]; then
+    pilot=$(cat lookahead_native_r1.job)
+else
+    pilot=$(cat "$release.job")
+fi
 pilot_dependency=(--dependency="afterok:$pilot" --kill-on-invalid-dep=yes)
 if $submit; then
     case "$(sacct -X -n -P -j "$pilot" -o State)" in
