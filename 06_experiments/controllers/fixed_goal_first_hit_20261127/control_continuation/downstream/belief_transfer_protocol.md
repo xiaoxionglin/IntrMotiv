@@ -29,6 +29,8 @@ Blind seed-3 job 8994962 aborted inside DMLab with a buffer-overflow error befor
 
 Manager jobs 8994957 and 8994959 also aborted with native buffer-overflow exit 134 late in evaluation, before either wrote its results. The four complete arms, including the reassembled blind seed 3, are preserved. Recovery jobs 8995897 and 8995898 repeat manager seeds 1 and 2 under the same controller, reset schedule and action budget. Each trial commits atomically. Every 24 resets a fresh process reconstructs the manager's posterior and random-number stream by replaying the committed choices and outcomes before resuming native interaction. The scorer checks the manager choice on every reset and now waits for both recovery jobs. The manager recovery release manifest SHA-256 is `25ba6856c5e6cd36a6925c7e42ae1934eef9bc4ee1ea0e0fe46df8ffac61c86a`.
 
+The interim paired audit for seed 3 passed all start, budget, schedule and reward checks. The manager saw three training pickups, selected DG7 and picked up the reward on 1/64 held-out resets. Blind dispatch saw three training pickups and picked up the reward on 4/64 held-out resets. This is one of the three prescribed pairs. The panel estimate requires the two restarted managers and the full paired scorer.
+
 ## Earlier whole-cell panel
 
 The R1 replay (8992921) diverged on the second occurrence when reusing one DMLab object for the same reset seed. No R1 production runs were released. The archived evaluator recreates its DMLab object for each replay. R2 created a fresh object for each parity trial (8992934) and reproduced all four reference trajectories. R3 applies the same contract to every trial. Its parity job 8992938 reproduced the full 128 decisions of each reference trajectory.
