@@ -1,0 +1,113 @@
+{
+  "output_sha256": "f5c467f49989f6bb250930226e72e96336e046cfd8df5f7a2d044c656310368a",
+  "packets": 64,
+  "summary": {
+    "physical": {
+      "intended_first": 28,
+      "rival_first": 32,
+      "no_region": 64,
+      "intended_arrivals": 36,
+      "initially_inside": 4,
+      "first_lookup": {
+        "fallback": 97,
+        "target": 19,
+        "rival": 4,
+        "already_inside": 4
+      },
+      "target_plan_outcomes": {
+        "neither": 9,
+        "rival": 5,
+        "target": 5
+      },
+      "rival_entries_by_last_plan": {
+        "target": 16,
+        "fallback": 9,
+        "rival": 2,
+        "already_inside": 5
+      }
+    },
+    "target_first": {
+      "intended_first": 29,
+      "rival_first": 26,
+      "no_region": 69,
+      "intended_arrivals": 31,
+      "initially_inside": 4,
+      "first_lookup": {
+        "fallback": 105,
+        "target": 19
+      },
+      "target_plan_outcomes": {
+        "neither": 11,
+        "target": 6,
+        "rival": 2
+      },
+      "rival_entries_by_last_plan": {
+        "target": 16,
+        "fallback": 10
+      }
+    }
+  },
+  "by_seed": {
+    "847000": {
+      "physical": {
+        "target": 12,
+        "rival": 9,
+        "neither": 11,
+        "already_inside": 0
+      },
+      "target_first": {
+        "target": 12,
+        "rival": 11,
+        "neither": 9,
+        "already_inside": 0
+      }
+    },
+    "847001": {
+      "physical": {
+        "target": 7,
+        "rival": 7,
+        "neither": 14,
+        "already_inside": 4
+      },
+      "target_first": {
+        "target": 9,
+        "rival": 8,
+        "neither": 11,
+        "already_inside": 4
+      }
+    },
+    "847002": {
+      "physical": {
+        "target": 2,
+        "rival": 10,
+        "neither": 20,
+        "already_inside": 0
+      },
+      "target_first": {
+        "target": 2,
+        "rival": 5,
+        "neither": 25,
+        "already_inside": 0
+      }
+    },
+    "847003": {
+      "physical": {
+        "target": 7,
+        "rival": 6,
+        "neither": 19,
+        "already_inside": 0
+      },
+      "target_first": {
+        "target": 6,
+        "rival": 2,
+        "neither": 24,
+        "already_inside": 0
+      }
+    }
+  },
+  "paired_order_delta": 0.056451612903225805,
+  "paired_seed_interval": [
+    -0.0234375,
+    0.12903225806451613
+  ]
+}

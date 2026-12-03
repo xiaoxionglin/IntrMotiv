@@ -33,9 +33,10 @@ def reachable(graph, targets, blocked, horizon=128):
         node = queue.popleft()
         if distance[node] == horizon:
             continue
-        for prev in graph[node] - blocked - distance.keys():
-            distance[prev] = distance[node] + 1
-            queue.append(prev)
+        for prev in graph[node]:
+            if prev not in blocked and prev not in distance:
+                distance[prev] = distance[node] + 1
+                queue.append(prev)
     return distance
 
 
