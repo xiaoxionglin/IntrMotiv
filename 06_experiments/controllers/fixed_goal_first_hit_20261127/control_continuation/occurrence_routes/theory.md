@@ -272,3 +272,9 @@ Analysis 8987998 considered 73,344 held-out origin–command pairs for which the
 | Average over the action-filtered belief | 43,483 | 29,662 | 0.404 |
 
 Averaging across visual hypotheses can preserve action value even when pose identification is ambiguous. Filtering with current action dynamics removes most of that gain. The [preflight scorer](score_belief_control.py) checks exact parity of the privileged graph trajectories against the archive-only arm already executed at the same reset and scores both visual arms without using pose for action selection. [Held-out action audit](primary_belief_actions.json)
+
+## First native vision-only graph steering witness
+
+Preflight 8987992 exactly reproduced the privileged graph trajectories from the archive-only DG0 trial. The privileged graph reached region 0 in 18 decisions and neither region under request 1. The framewise visual belief reached each intended region first at decision 11 from the same reset, using graph-selected actions on all 11 decisions in both runs. The action-filtered controller reached region 0 first under request 0 at decision 57. Under request 1 it entered region 0 first at decision 11 and reached region 1 at decision 35. This is a matched witness that inference from visual observations can support graph steering without live pose on one start. The model still learns its graph and associates observations with bins from recorded privileged pose. [Verified native visual pilot](primary_belief_control_preflight.json)
+
+Jobs 8988007–8988022 compare the three modes across all 16 DG identities, both physical requests and the four prespecified resets. They reuse the sealed pilot and verify the same starts within each three-mode comparison. The privileged arm can be checked against the sealed archive-only graph from the previous panel. This measures generalization over DG and reset rather than selecting the successful witness.

@@ -1,0 +1,91 @@
+{
+  "binding": [
+    "5b6307a3e22fa6ec55d55fccfb3197bd1d919c2068b2025013b9f6c45893b941",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    0,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "oracle_parity": true,
+  "rows": [
+    {
+      "mode": "pose_graph",
+      "choice": 0,
+      "times": [
+        18,
+        null
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 18,
+      "graph_before_first": 10,
+      "entry_action": "fallback"
+    },
+    {
+      "mode": "pose_graph",
+      "choice": 1,
+      "times": [
+        null,
+        null
+      ],
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 84,
+      "entry_action": null
+    },
+    {
+      "mode": "visual_graph",
+      "choice": 0,
+      "times": [
+        11,
+        null
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 11,
+      "graph_before_first": 11,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "visual_graph",
+      "choice": 1,
+      "times": [
+        116,
+        11
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 11,
+      "graph_before_first": 11,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "belief_graph",
+      "choice": 0,
+      "times": [
+        57,
+        null
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 57,
+      "graph_before_first": 57,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "belief_graph",
+      "choice": 1,
+      "times": [
+        11,
+        35
+      ],
+      "outcome": "rival_first",
+      "target_arrived": true,
+      "decisions_before_first": 11,
+      "graph_before_first": 11,
+      "entry_action": "graph"
+    }
+  ]
+}
