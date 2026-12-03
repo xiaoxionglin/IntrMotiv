@@ -1,0 +1,64 @@
+{
+  "archive_sha256": "66278d22c0b920d4f7a8d2eaf6af91daeee859c371ee5c9a716df25ac33b6b4c",
+  "train_resets": 48,
+  "held_out_resets": 48,
+  "dg": {
+    "eligible": 720,
+    "direct": 679,
+    "blind": 644,
+    "uniform_dispatch": 584.25,
+    "witnessed": 720,
+    "neighbors": null,
+    "calibration": {
+      "3": 665,
+      "5": 665,
+      "9": 663,
+      "17": 662,
+      "None": 669
+    },
+    "by_route": {
+      "fixed": {
+        "arrived": 678,
+        "overrides": 96,
+        "gained": 6,
+        "lost": 7
+      },
+      "contextual": {
+        "arrived": 678,
+        "overrides": 96,
+        "gained": 6,
+        "lost": 7
+      }
+    }
+  },
+  "physical": {
+    "trials": 48,
+    "default_command": 12,
+    "default_pickups": 0,
+    "blind": 1,
+    "uniform_dispatch": 1.625,
+    "witnessed": 11,
+    "neighbors": 3,
+    "calibration": {
+      "3": 1,
+      "5": 0,
+      "9": 0,
+      "17": 0,
+      "None": 0
+    },
+    "by_route": {
+      "fixed": {
+        "pickups": 0,
+        "overrides": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "contextual": {
+        "pickups": 0,
+        "overrides": 1,
+        "gained": 0,
+        "lost": 0
+      }
+    }
+  }
+}

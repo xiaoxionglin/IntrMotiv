@@ -7,7 +7,7 @@ import numpy as np
 from scipy.stats import binomtest
 
 
-def score(folder):
+def load_panel(folder):
     blind = json.loads((folder / "panel_blind_0.json").read_text())
     rows = []
     for mode, goal in [("blind", 0), *(("member", g) for g in range(16))]:
@@ -26,6 +26,11 @@ def score(folder):
             if trial["first_hit"] is not None:
                 assert 1 <= trial["first_hit"] == trial["first_end"] <= 128
         rows.append(trials)
+    return rows
+
+
+def score(folder):
+    rows = load_panel(folder)
     hits = np.array([[r["first_hit"] is not None for r in trials] for trials in rows], dtype=bool)
     selected = int(hits[1:, :48].sum(axis=1).argmax())
     delta = hits[1 + selected, 48:].astype(int) - hits[0, 48:]
