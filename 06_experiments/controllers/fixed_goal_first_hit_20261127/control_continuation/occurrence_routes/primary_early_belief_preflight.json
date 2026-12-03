@@ -1,0 +1,69 @@
+{
+  "binding": [
+    "7161d684a33841ae8751f95fd378c1e880ff8c20d932deb3187c0c3db1284c08",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    13,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "baseline_parity": true,
+  "rows": [
+    {
+      "mode": "belief_graph",
+      "choice": 0,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 127,
+      "entry_action": null
+    },
+    {
+      "mode": "belief_graph",
+      "choice": 1,
+      "times": [
+        26,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 26,
+      "graph_before_first": 26,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "early_belief_graph",
+      "choice": 0,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 127,
+      "entry_action": null
+    },
+    {
+      "mode": "early_belief_graph",
+      "choice": 1,
+      "times": [
+        26,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 26,
+      "graph_before_first": 26,
+      "entry_action": "graph"
+    }
+  ]
+}
