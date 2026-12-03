@@ -10,7 +10,7 @@ class StochasticContingency:
         self.actions = tuple(actions)
         self.goal = goal
 
-    def split(self, belief, action):
+    def named_split(self, belief, action):
         children = defaultdict(lambda: defaultdict(float))
         hit = 0.
         for state, weight in belief:
@@ -22,7 +22,11 @@ class StochasticContingency:
                     for observed, likelihood in self.emissions.get(successor, {}).items():
                         if likelihood:
                             children[observed][successor] += mass * likelihood
-        return hit, [tuple(sorted(child.items())) for child in children.values()]
+        return hit, {symbol: tuple(sorted(child.items())) for symbol, child in children.items()}
+
+    def split(self, belief, action):
+        hit, children = self.named_split(belief, action)
+        return hit, list(children.values())
 
     @lru_cache(maxsize=None)
     def known_value(self, state, horizon):

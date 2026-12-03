@@ -26,11 +26,12 @@ def test_contingent_score_requires_the_authenticated_original_baseline(tmp_path)
             prior = [dict(mode="union_visual", choice=choice, start=str(seed), changes=0,
                           actions=[0] * HORIZON, position=[[0, 0]] * (HORIZON + 1)) for choice in (0, 1)]
             repeat = [dict(row, mode="repeat_visual") for row in prior]
-            contingent = [dict(row, mode="contingent_visual") for row in prior]
+            contingent = [dict(row, mode="contingent_visual", certificates=[]) for row in prior]
             if goal == 0:
                 target = panel[goal]["targets"][0]["position"]
                 contingent[0].update(changes=1, actions=[1] + [0] * (HORIZON - 1),
-                                     position=[[0, 0]] + [target] * HORIZON)
+                                     position=[[0, 0]] + [target] * HORIZON,
+                                     certificates=[dict(step=0, incumbent=0, selected=1, lower=.6, upper=.4)])
             write_packet(tmp_path, RELEASE, goal, seed, prior + repeat)
             write_packet(tmp_path, CONTINGENT_RELEASE, goal, seed, prior + contingent)
 
@@ -39,6 +40,7 @@ def test_contingent_score_requires_the_authenticated_original_baseline(tmp_path)
     assert outcome["pooled"]["contingent_visual"]["own_arrival"] == len(SEEDS)
     assert outcome["paired"]["own_arrival_gained"] == len(SEEDS)
     assert outcome["blind_draws_per_query"] == 32
+    assert sum(row["certificates_before_arrival"] for row in outcome["by_seed"].values()) == len(SEEDS)
 
     target = tmp_path / CONTINGENT_RELEASE / f"0_{SEEDS[0]}" / "paths.json"
     tampered = json.loads(target.read_text())

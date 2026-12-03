@@ -1,0 +1,132 @@
+{
+  "nominated": "inspect",
+  "incumbent": "rush",
+  "predicted": 0.6,
+  "shifts": [
+    {
+      "reliability": 0.2,
+      "blockage": 0.0,
+      "nominated": 0.13333333333333333,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.2,
+      "blockage": 0.3,
+      "nominated": 0.09333333333333332,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.2,
+      "blockage": 0.6,
+      "nominated": 0.05333333333333334,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.5,
+      "blockage": 0.0,
+      "nominated": 0.3333333333333333,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.5,
+      "blockage": 0.3,
+      "nominated": 0.2333333333333333,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.5,
+      "blockage": 0.6,
+      "nominated": 0.13333333333333333,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.75,
+      "blockage": 0.0,
+      "nominated": 0.5,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.75,
+      "blockage": 0.3,
+      "nominated": 0.35,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.75,
+      "blockage": 0.6,
+      "nominated": 0.2,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.9,
+      "blockage": 0.0,
+      "nominated": 0.6,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.9,
+      "blockage": 0.3,
+      "nominated": 0.42,
+      "incumbent": 0.3333333333333333
+    },
+    {
+      "reliability": 0.9,
+      "blockage": 0.6,
+      "nominated": 0.24,
+      "incumbent": 0.3333333333333333
+    }
+  ],
+  "guarded": {
+    "clean": {
+      "family": [
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.9,
+          0.1
+        ]
+      ],
+      "override": true,
+      "model_margins": [
+        0.16666666666666669,
+        0.20666666666666672
+      ]
+    },
+    "cue_shift": {
+      "family": [
+        [
+          0.2,
+          0.0
+        ],
+        [
+          0.9,
+          0.0
+        ]
+      ],
+      "override": false,
+      "model_margins": [
+        -0.19999999999999998,
+        0.26666666666666666
+      ]
+    },
+    "contact_shift": {
+      "family": [
+        [
+          0.9,
+          0.0
+        ],
+        [
+          0.9,
+          0.6
+        ]
+      ],
+      "override": false,
+      "model_margins": [
+        0.26666666666666666,
+        -0.09333333333333332
+      ]
+    }
+  }
+}

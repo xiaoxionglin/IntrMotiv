@@ -92,6 +92,7 @@ def run(root, goal, seeds, *, contingent=False):
                 for choice, (graph, continuation) in enumerate(event_plans):
                     belief = None
                     changes = 0
+                    certificates = []
                     detail = None
                     cache = {}
 
@@ -114,6 +115,10 @@ def run(root, goal, seeds, *, contingent=False):
                                                    lower_q=lower_q, max_expansions=SEARCH_EXPANSIONS_PER_ACTION)
                             decision = prefer_certified_improvement(bounds, default)
                             changes += int(decision != default)
+                            if decision != default:
+                                certificates.append(dict(step=HORIZON - remaining, incumbent=default,
+                                                         selected=decision, lower=float(bounds[decision, 0]),
+                                                         upper=float(bounds[default, 1])))
                             return decision
                         if mode == "repeat_visual":
                             updated = complete_action_values(expected, belief, q, localizer.keys, points[choice],
@@ -129,6 +134,8 @@ def run(root, goal, seeds, *, contingent=False):
                                        goal=goal, observe=observe, action_policy=choose)
                     rows.append(dict(mode=mode, choice=choice, start=next(iter(starts)), changes=changes,
                                      actions=tape["actions"].tolist(), position=tape["position"][:, :2].tolist()))
+                    if contingent:
+                        rows[-1]["certificates"] = certificates
             engine.gate_state(api, adapter, evaluator, plan)
             with engine.packet(destination) as tmp:
                 engine.write(tmp / "paths.json", rows)
@@ -153,12 +160,26 @@ def score(root, *, contingent=False):
         starts = set()
         initial = None
         changes = 0
+        before_arrival = 0
         for goal in range(len(points)):
             rows = read_packet(root / release / f"{goal}_{seed}", binding(root, goal, seed, release))
             assert [(r["mode"], r["choice"]) for r in rows] == [(m, c) for m in modes for c in (0, 1)]
             if contingent:
                 old = read_packet(root / RELEASE / f"{goal}_{seed}", binding(root, goal, seed))
                 assert rows[:2] == [row for row in old if row["mode"] == "union_visual"]
+                for row in rows[2:]:
+                    proofs = row["certificates"]
+                    assert len(proofs) == row["changes"]
+                    steps = [proof["step"] for proof in proofs]
+                    assert steps == sorted(set(steps))
+                    for proof in proofs:
+                        t = proof["step"]
+                        assert 0 <= t < HORIZON
+                        assert row["actions"][t] == proof["selected"] != proof["incumbent"]
+                        assert proof["lower"] > proof["upper"]
+                    target = points[goal][row["choice"]]
+                    entries = np.flatnonzero(np.linalg.norm(np.asarray(row["position"]) - target, axis=1) <= 200)
+                    before_arrival += sum(t < (entries[0] if len(entries) else HORIZON) for t in steps)
             for row in rows:
                 trace = np.asarray(row["position"])
                 assert trace.shape == (HORIZON + 1, 2) and len(row["actions"]) == HORIZON
@@ -172,6 +193,8 @@ def score(root, *, contingent=False):
                 if not new["changes"]:
                     assert old["actions"] == new["actions"] and old["position"] == new["position"]
         by_seed[seed] = {"changed_decisions": changes}
+        if contingent:
+            by_seed[seed]["certificates_before_arrival"] = int(before_arrival)
         scored = {mode: dispatch(grid, points, initial) for mode, grid in traces.items()}
         for mode, trials in scored.items():
             counts = Counter()
