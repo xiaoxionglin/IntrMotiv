@@ -3,9 +3,11 @@ set -euo pipefail
 sha256sum --quiet -c release.sha256
 kind=${2:-spread}
 collect_args=()
+replicas=(1 2 3)
 case "$kind" in
     spread) scorer=score_spread ;;
     policy) scorer=score_policy_collection; collect_args+=(--policy) ;;
+    endpoint_replay) scorer=score_endpoint_replay; collect_args+=(--endpoint-replay); replicas=(0 1 2 3) ;;
     *) exit 2 ;;
 esac
 sha256sum --quiet -c "$scorer.sha256"
@@ -51,7 +53,7 @@ fi
 gate=$(register gate "${pilot_dependency[@]}" "${cpu[@]}" "${log[@]}" -c 2 --mem=8G \
                 -t 00:08:00 -J "${kind}_gate" "$scorer.sh" --pilot)
 ids=()
-for replica in 1 2 3; do
+for replica in "${replicas[@]}"; do
     ids+=("$(register "$replica" --dependency="afterok:$gate" --kill-on-invalid-dep=yes \
         "${cpu[@]}" "${log[@]}" -c 2 --mem=12G -t 00:35:00 \
         -J "${kind}_collection_$replica" collect_spread.sh "${collect_args[@]}" "$replica")")

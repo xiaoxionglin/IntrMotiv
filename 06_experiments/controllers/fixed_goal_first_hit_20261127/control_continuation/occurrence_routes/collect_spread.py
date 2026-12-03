@@ -22,13 +22,15 @@ def plan(replica):
     return concentrated, spread
 
 
-def capture(api, reset, actions, check_start, features, *, action_policy=None):
+def capture(api, reset, actions, check_start, features, *, action_policy=None, goal=0, observe=None):
     obs, state = api["fresh"](reset)
     check_start(api["signature"](obs, state))
     data = {"position": [], "rotation": [], "projection_input": []}
     executed = []
     for step in range(len(actions) + 1):
-        _, _, state = api["encode"](obs, state, 0)
+        _, core, state = api["encode"](obs, state, goal)
+        if observe is not None:
+            observe(step, core)
         position, rotation = api["pose"](obs)
         data["position"].append(np.asarray(position).reshape(-1).copy())
         data["rotation"].append(np.asarray(rotation).reshape(-1).copy())

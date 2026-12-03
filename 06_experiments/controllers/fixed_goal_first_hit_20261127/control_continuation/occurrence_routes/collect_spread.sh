@@ -11,6 +11,11 @@ if [[ "${1:-}" == --policy ]]; then
     version=r2
     shift
 fi
+if [[ "${1:-}" == --endpoint-replay ]]; then
+    kind=endpoint_replay
+    version=r2
+    shift
+fi
 [[ "$PWD" == "$study"/occurrence_"${kind}"_20261203_"$version" ]]
 export INTRMOTIV_WORKSPACE_ROOT=/work/classic/fr_xl1014-corridor-geometry
 export INTRMOTIV_RUNTIME_SOURCE=$project/source_first_hit_control_20261127_r3
