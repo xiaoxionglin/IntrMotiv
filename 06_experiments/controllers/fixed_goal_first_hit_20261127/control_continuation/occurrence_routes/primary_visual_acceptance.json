@@ -1,0 +1,1266 @@
+[
+  {
+    "goal": 0,
+    "queries": 2955,
+    "true_labels": 305,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 11,
+        "rival": 7,
+        "neither": 273,
+        "accepted": 291
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 33,
+        "rival": 12,
+        "neither": 528,
+        "accepted": 573
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 87,
+        "rival": 63,
+        "neither": 1099,
+        "accepted": 1249
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 10,
+        "rival": 11,
+        "neither": 278,
+        "accepted": 299
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 34,
+        "rival": 23,
+        "neither": 536,
+        "accepted": 593
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 83,
+        "rival": 46,
+        "neither": 1217,
+        "accepted": 1346
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 13,
+        "rival": 5,
+        "neither": 280,
+        "accepted": 298
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 25,
+        "rival": 13,
+        "neither": 556,
+        "accepted": 594
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 79,
+        "rival": 40,
+        "neither": 1246,
+        "accepted": 1365
+      }
+    ]
+  },
+  {
+    "goal": 1,
+    "queries": 91,
+    "true_labels": 16,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 5,
+        "rival": 0,
+        "neither": 8,
+        "accepted": 13
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 0,
+        "neither": 17,
+        "accepted": 23
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 10,
+        "rival": 1,
+        "neither": 37,
+        "accepted": 48
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 5,
+        "rival": 0,
+        "neither": 8,
+        "accepted": 13
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 0,
+        "neither": 15,
+        "accepted": 21
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 8,
+        "rival": 1,
+        "neither": 30,
+        "accepted": 39
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 5,
+        "rival": 1,
+        "neither": 7,
+        "accepted": 13
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 2,
+        "neither": 12,
+        "accepted": 20
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 7,
+        "rival": 2,
+        "neither": 30,
+        "accepted": 39
+      }
+    ]
+  },
+  {
+    "goal": 2,
+    "queries": 124,
+    "true_labels": 24,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 1,
+        "neither": 9,
+        "accepted": 12
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 7,
+        "rival": 1,
+        "neither": 17,
+        "accepted": 25
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 4,
+        "neither": 37,
+        "accepted": 55
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 1,
+        "neither": 11,
+        "accepted": 14
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 7,
+        "rival": 1,
+        "neither": 15,
+        "accepted": 23
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 3,
+        "neither": 35,
+        "accepted": 51
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 7,
+        "rival": 1,
+        "neither": 3,
+        "accepted": 11
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 10,
+        "rival": 2,
+        "neither": 10,
+        "accepted": 22
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 12,
+        "rival": 5,
+        "neither": 32,
+        "accepted": 49
+      }
+    ]
+  },
+  {
+    "goal": 3,
+    "queries": 170,
+    "true_labels": 24,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 1,
+        "rival": 0,
+        "neither": 20,
+        "accepted": 21
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 1,
+        "rival": 3,
+        "neither": 27,
+        "accepted": 31
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 7,
+        "rival": 3,
+        "neither": 57,
+        "accepted": 67
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 1,
+        "rival": 0,
+        "neither": 19,
+        "accepted": 20
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 1,
+        "rival": 3,
+        "neither": 29,
+        "accepted": 33
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 6,
+        "rival": 3,
+        "neither": 57,
+        "accepted": 66
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 1,
+        "rival": 0,
+        "neither": 19,
+        "accepted": 20
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 1,
+        "rival": 3,
+        "neither": 29,
+        "accepted": 33
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 6,
+        "rival": 3,
+        "neither": 57,
+        "accepted": 66
+      }
+    ]
+  },
+  {
+    "goal": 4,
+    "queries": 66,
+    "true_labels": 9,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 1,
+        "rival": 0,
+        "neither": 7,
+        "accepted": 8
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 1,
+        "rival": 0,
+        "neither": 14,
+        "accepted": 15
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 1,
+        "rival": 0,
+        "neither": 32,
+        "accepted": 33
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 1,
+        "rival": 0,
+        "neither": 7,
+        "accepted": 8
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 1,
+        "rival": 0,
+        "neither": 13,
+        "accepted": 14
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 2,
+        "rival": 1,
+        "neither": 20,
+        "accepted": 23
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 0,
+        "neither": 4,
+        "accepted": 6
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 2,
+        "rival": 0,
+        "neither": 13,
+        "accepted": 15
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 3,
+        "rival": 1,
+        "neither": 21,
+        "accepted": 25
+      }
+    ]
+  },
+  {
+    "goal": 5,
+    "queries": 225,
+    "true_labels": 22,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 16,
+        "accepted": 25
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 13,
+        "rival": 0,
+        "neither": 29,
+        "accepted": 42
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 15,
+        "rival": 6,
+        "neither": 93,
+        "accepted": 114
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 11,
+        "rival": 0,
+        "neither": 18,
+        "accepted": 29
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 15,
+        "rival": 0,
+        "neither": 27,
+        "accepted": 42
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 16,
+        "rival": 4,
+        "neither": 90,
+        "accepted": 110
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 11,
+        "rival": 0,
+        "neither": 18,
+        "accepted": 29
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 15,
+        "rival": 0,
+        "neither": 27,
+        "accepted": 42
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 16,
+        "rival": 4,
+        "neither": 90,
+        "accepted": 110
+      }
+    ]
+  },
+  {
+    "goal": 6,
+    "queries": 169,
+    "true_labels": 23,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 9,
+        "accepted": 18
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 0,
+        "neither": 25,
+        "accepted": 36
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 1,
+        "neither": 63,
+        "accepted": 77
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 10,
+        "accepted": 19
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 9,
+        "rival": 0,
+        "neither": 22,
+        "accepted": 31
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 12,
+        "rival": 3,
+        "neither": 52,
+        "accepted": 67
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 10,
+        "accepted": 19
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 9,
+        "rival": 0,
+        "neither": 22,
+        "accepted": 31
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 3,
+        "neither": 50,
+        "accepted": 66
+      }
+    ]
+  },
+  {
+    "goal": 7,
+    "queries": 197,
+    "true_labels": 35,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 4,
+        "rival": 4,
+        "neither": 14,
+        "accepted": 22
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 9,
+        "rival": 5,
+        "neither": 29,
+        "accepted": 43
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 15,
+        "rival": 6,
+        "neither": 77,
+        "accepted": 98
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 8,
+        "rival": 1,
+        "neither": 11,
+        "accepted": 20
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 1,
+        "neither": 28,
+        "accepted": 40
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 3,
+        "neither": 67,
+        "accepted": 84
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 6,
+        "rival": 1,
+        "neither": 10,
+        "accepted": 17
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 3,
+        "neither": 26,
+        "accepted": 40
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 6,
+        "neither": 65,
+        "accepted": 84
+      }
+    ]
+  },
+  {
+    "goal": 8,
+    "queries": 120,
+    "true_labels": 20,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 6,
+        "rival": 0,
+        "neither": 8,
+        "accepted": 14
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 0,
+        "neither": 17,
+        "accepted": 23
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 15,
+        "rival": 1,
+        "neither": 37,
+        "accepted": 53
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 8,
+        "rival": 0,
+        "neither": 8,
+        "accepted": 16
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 0,
+        "neither": 15,
+        "accepted": 27
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 2,
+        "neither": 41,
+        "accepted": 57
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 8,
+        "rival": 0,
+        "neither": 8,
+        "accepted": 16
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 0,
+        "neither": 15,
+        "accepted": 27
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 2,
+        "neither": 40,
+        "accepted": 56
+      }
+    ]
+  },
+  {
+    "goal": 9,
+    "queries": 376,
+    "true_labels": 39,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 4,
+        "rival": 2,
+        "neither": 32,
+        "accepted": 38
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 2,
+        "neither": 68,
+        "accepted": 76
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 4,
+        "neither": 164,
+        "accepted": 181
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 1,
+        "neither": 28,
+        "accepted": 38
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 2,
+        "neither": 61,
+        "accepted": 75
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 16,
+        "rival": 4,
+        "neither": 159,
+        "accepted": 179
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 1,
+        "neither": 28,
+        "accepted": 38
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 2,
+        "neither": 62,
+        "accepted": 76
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 16,
+        "rival": 4,
+        "neither": 158,
+        "accepted": 178
+      }
+    ]
+  },
+  {
+    "goal": 10,
+    "queries": 96,
+    "true_labels": 9,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 1,
+        "neither": 8,
+        "accepted": 11
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 2,
+        "rival": 1,
+        "neither": 15,
+        "accepted": 18
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 2,
+        "rival": 3,
+        "neither": 29,
+        "accepted": 34
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 1,
+        "neither": 6,
+        "accepted": 9
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 2,
+        "rival": 2,
+        "neither": 9,
+        "accepted": 13
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 2,
+        "rival": 3,
+        "neither": 28,
+        "accepted": 33
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 2,
+        "rival": 1,
+        "neither": 6,
+        "accepted": 9
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 2,
+        "rival": 2,
+        "neither": 9,
+        "accepted": 13
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 2,
+        "rival": 3,
+        "neither": 28,
+        "accepted": 33
+      }
+    ]
+  },
+  {
+    "goal": 11,
+    "queries": 1038,
+    "true_labels": 114,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 7,
+        "rival": 3,
+        "neither": 96,
+        "accepted": 106
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 13,
+        "rival": 8,
+        "neither": 189,
+        "accepted": 210
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 30,
+        "rival": 23,
+        "neither": 444,
+        "accepted": 497
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 7,
+        "rival": 6,
+        "neither": 92,
+        "accepted": 105
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 8,
+        "neither": 192,
+        "accepted": 211
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 24,
+        "rival": 25,
+        "neither": 450,
+        "accepted": 499
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 7,
+        "rival": 5,
+        "neither": 94,
+        "accepted": 106
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 9,
+        "neither": 182,
+        "accepted": 203
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 26,
+        "rival": 22,
+        "neither": 412,
+        "accepted": 460
+      }
+    ]
+  },
+  {
+    "goal": 12,
+    "queries": 143,
+    "true_labels": 28,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 3,
+        "rival": 1,
+        "neither": 10,
+        "accepted": 14
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 3,
+        "neither": 22,
+        "accepted": 31
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 3,
+        "neither": 51,
+        "accepted": 68
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 4,
+        "rival": 1,
+        "neither": 9,
+        "accepted": 14
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 7,
+        "rival": 3,
+        "neither": 22,
+        "accepted": 32
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 12,
+        "rival": 3,
+        "neither": 51,
+        "accepted": 66
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 3,
+        "rival": 2,
+        "neither": 7,
+        "accepted": 12
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 3,
+        "neither": 23,
+        "accepted": 32
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 7,
+        "rival": 4,
+        "neither": 45,
+        "accepted": 56
+      }
+    ]
+  },
+  {
+    "goal": 13,
+    "queries": 172,
+    "true_labels": 31,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 7,
+        "rival": 0,
+        "neither": 14,
+        "accepted": 21
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 0,
+        "neither": 22,
+        "accepted": 33
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 0,
+        "neither": 37,
+        "accepted": 50
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 9,
+        "accepted": 18
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 0,
+        "neither": 22,
+        "accepted": 34
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 15,
+        "rival": 0,
+        "neither": 38,
+        "accepted": 53
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 9,
+        "rival": 0,
+        "neither": 9,
+        "accepted": 18
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 12,
+        "rival": 0,
+        "neither": 19,
+        "accepted": 31
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 15,
+        "rival": 0,
+        "neither": 40,
+        "accepted": 55
+      }
+    ]
+  },
+  {
+    "goal": 14,
+    "queries": 159,
+    "true_labels": 33,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 4,
+        "rival": 0,
+        "neither": 14,
+        "accepted": 18
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 10,
+        "rival": 0,
+        "neither": 22,
+        "accepted": 32
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 10,
+        "rival": 2,
+        "neither": 55,
+        "accepted": 67
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 8,
+        "rival": 0,
+        "neither": 11,
+        "accepted": 19
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 11,
+        "rival": 0,
+        "neither": 20,
+        "accepted": 31
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 17,
+        "rival": 1,
+        "neither": 57,
+        "accepted": 75
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 8,
+        "rival": 0,
+        "neither": 11,
+        "accepted": 19
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 9,
+        "rival": 0,
+        "neither": 20,
+        "accepted": 29
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 17,
+        "rival": 2,
+        "neither": 56,
+        "accepted": 75
+      }
+    ]
+  },
+  {
+    "goal": 15,
+    "queries": 350,
+    "true_labels": 48,
+    "configurations": [
+      {
+        "radius": 0,
+        "background_fraction": 0.05,
+        "correct": 3,
+        "rival": 4,
+        "neither": 31,
+        "accepted": 38
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.1,
+        "correct": 5,
+        "rival": 4,
+        "neither": 64,
+        "accepted": 73
+      },
+      {
+        "radius": 0,
+        "background_fraction": 0.25,
+        "correct": 13,
+        "rival": 13,
+        "neither": 136,
+        "accepted": 162
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.05,
+        "correct": 3,
+        "rival": 4,
+        "neither": 29,
+        "accepted": 36
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.1,
+        "correct": 8,
+        "rival": 6,
+        "neither": 57,
+        "accepted": 71
+      },
+      {
+        "radius": 2,
+        "background_fraction": 0.25,
+        "correct": 16,
+        "rival": 15,
+        "neither": 136,
+        "accepted": 167
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.05,
+        "correct": 4,
+        "rival": 4,
+        "neither": 29,
+        "accepted": 37
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.1,
+        "correct": 6,
+        "rival": 4,
+        "neither": 62,
+        "accepted": 72
+      },
+      {
+        "radius": 4,
+        "background_fraction": 0.25,
+        "correct": 14,
+        "rival": 14,
+        "neither": 139,
+        "accepted": 167
+      }
+    ]
+  }
+]
