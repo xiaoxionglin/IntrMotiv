@@ -163,7 +163,24 @@ def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrenc
                 trajectory=positions, graph_fallback=graph_fallback)
 
 
-def run(arm, seed, mode, variant, blind_range=None):
+def replay_manager(manager, rows, seeds):
+    """Reconstruct the posterior and the RNG stream from committed trials."""
+    for i, row in enumerate(rows):
+        training = i < TRAIN
+        assert row["reset_seed"] == seeds[i] and row["training"] == training
+        goal = manager.choose(training)
+        assert row["goal"] == goal
+        if training:
+            manager.update(goal, row["first_hit"] is not None)
+
+
+def publish(path, result):
+    tmp = path.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
+    tmp.write_text(json.dumps(result))
+    tmp.replace(path)
+
+
+def run(arm, seed, mode, variant, blind_range=None, manager_batch=None):
     import deepmind_lab
     from sample_factory.algo.utils.make_env import make_env_func_batched
     from sf_working_directories.IntrMotiv.evaluation import target_control_interventions as engine
@@ -238,6 +255,26 @@ def run(arm, seed, mode, variant, blind_range=None):
         if blind_range is not None:
             indices = range(*blind_range)
         seeds = reset_seeds(seed)
+        identity = dict(arm=arm, seed=seed, horizon=HORIZON, frameskip=cfg.env_frameskip,
+                        checkpoint=manifest["source_checkpoint_sha256"], actor=module_hash(actor),
+                        level=table.digest(levels / (name + ".lua")), inputs=worker_releases(variant))
+        progress = WORK / f"checkpoint_manager_{seed}.json"
+        if manager_batch is not None:
+            if (WORK / f"result_manager_{seed}.json").exists():
+                raise FileExistsError(f"Manager {seed} already has a completed result")
+            if progress.exists():
+                previous = json.loads(progress.read_text())
+                assert all(previous[key] == value for key, value in identity.items())
+                rows = previous["rows"]
+                assert 0 < len(rows) <= TRAIN + TEST
+                replay_manager(manager, rows, seeds)
+                assert previous["attempts"] == manager.attempts.tolist()
+                assert previous["hits"] == manager.hits.tolist()
+            indices = range(len(rows), min(len(rows) + manager_batch, TRAIN + TEST))
+
+        def result_from_rows():
+            return dict(identity, attempts=manager.attempts.tolist(), hits=manager.hits.tolist(), rows=rows)
+
         for i in indices:
             training = i < TRAIN
             goal = manager.choose(training) if arm == "manager" else int(schedule[i])
@@ -245,18 +282,17 @@ def run(arm, seed, mode, variant, blind_range=None):
             if training and arm == "manager":
                 manager.update(goal, row["first_hit"] is not None)
             rows.append(dict(training=training, **row))
+            if manager_batch is not None:
+                publish(progress, result_from_rows())
             if len(rows) % 16 == 0:
                 print(f"{arm} seed {seed}: {len(rows)} resets; {sum(r['first_hit'] is not None for r in rows)} initial pickups", flush=True)
-        result = dict(arm=arm, seed=seed, horizon=HORIZON, frameskip=cfg.env_frameskip,
-                      checkpoint=manifest["source_checkpoint_sha256"], actor=module_hash(actor),
-                      level=table.digest(levels / (name + ".lua")), inputs=worker_releases(variant),
-                      attempts=manager.attempts.tolist(), hits=manager.hits.tolist(), rows=rows)
+        result = result_from_rows()
     assert module_hash(actor) == plan["expected_frozen"]["actor"]
+    if manager_batch is not None and len(rows) < TRAIN + TEST:
+        return
     suffix = "" if blind_range is None else f"_{blind_range[0]}_{blind_range[1]}"
     path = WORK / f"{mode}_{arm}_{seed}{suffix}.json"
-    tmp = path.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
-    tmp.write_text(json.dumps(result))
-    tmp.replace(path)
+    publish(path, result)
 
 
 if __name__ == "__main__":
@@ -265,10 +301,16 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int, choices=(1, 2, 3))
     parser.add_argument("mode", choices=("parity", "smoke", "result"))
     parser.add_argument("--worker", choices=("endpoint", "whole-cell"), required=True)
-    parser.add_argument("--blind-range", type=int, nargs=2, metavar=("START", "STOP"))
+    slicing = parser.add_mutually_exclusive_group()
+    slicing.add_argument("--blind-range", type=int, nargs=2, metavar=("START", "STOP"))
+    slicing.add_argument("--manager-batch", type=int, metavar="TRIALS")
     args = parser.parse_args()
     if args.blind_range is not None:
         start, stop = args.blind_range
         if args.arm != "blind" or args.mode != "result" or not 0 <= start < stop <= TRAIN + TEST:
             parser.error("--blind-range requires a valid half-open range for a blind result")
-    run(args.arm, args.seed, args.mode, args.worker, args.blind_range)
+    if args.manager_batch is not None and (
+        args.arm != "manager" or args.mode != "result" or not 1 <= args.manager_batch <= TRAIN + TEST
+    ):
+        parser.error("--manager-batch requires a positive batch size for a manager result")
+    run(args.arm, args.seed, args.mode, args.worker, args.blind_range, args.manager_batch)
