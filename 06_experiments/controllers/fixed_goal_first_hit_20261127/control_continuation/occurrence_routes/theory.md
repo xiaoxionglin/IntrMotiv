@@ -29,3 +29,17 @@ The execution preflight 8987484 is queued behind the analysis job. It uses the l
 NEMO2 analysis 8987510 completed on 32 authenticated uniform exploration tapes from 16 independent reset seeds. Both tapes from the query seed were held out. The 1,989 noninitial DG entries all had a same-winner reference in another seed. Across all entries, nearest rectified DG scores retrieved a location within 200 world units on 94/1,989 queries (4.7%), versus 5.3% expected from uniformly choosing a same-winner reference. A same-winner reference existed within that distance for 1,841/1,989 queries (92.6%), as measured with privileged positions. At radius 100, the corresponding percentages were 2.8%, 2.7%, and 84.3%. The position reference shows support in this archive, while the rectified DG vector did not reliably identify the nearby occurrence with this retrieval rule. DG0 contributes 1,024 entries, so the pooled result is weighted toward it. The [per-DG output](archived_rectified.json) reports every denominator. This archive lacks the bypass and raw-logit observations under test in the primary panel.
 
 The original replay's node n3102 reported `MIXED+COMPLETING+NOT_RESPONDING` and Slurm could not retrieve its counters. The [registered recovery](recover_node.sh) excludes that node and is conditional on the original preflight failing. It preserves any sealed tapes, then runs analysis and a single execution preflight. The recovery uses jobs 8987492–8987509. The original and recovery pipelines cannot both release their replay stages.
+
+## Archive-only test of short observation and action history
+
+NEMO2 analysis 8987517 used the same 32 authenticated uniform tapes and held out both tapes from each reset seed. The comparison used the 1,860 DG entry queries with at least 16 recorded prior decisions and a same-DG reference in another seed. The history arm appends rectified scores at lags 1, 2, 4, 8, and 16. The motor arm also appends the one-hot earlier actions at those lags. All features precede the query action. Candidate references, scaling splits, and physical thresholds are matched across arms.
+
+| Endpoint observation | Within 100 units | Within 200 units |
+|---|---:|---:|
+| Uniform same-DG reference, expected | 2.7% | 5.2% |
+| Current rectified DG | 3.2% | 5.3% |
+| Current and earlier DG observations | 3.8% | 5.9% |
+| Current and earlier DG observations plus earlier actions | 4.2% | 6.6% |
+| Privileged position reference | 84.8% | 92.3% |
+
+Adding this short history raised the 200-unit count from 99 to 123. A nearby example was available for 1,717 of the same queries. These are descriptive estimates from one frozen donor and its uniform behavior data. This test leaves raw visual features and learned temporal embeddings untested. [Per-DG history results](archived_history.json)

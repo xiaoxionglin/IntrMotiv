@@ -9,8 +9,7 @@ import numpy as np
 from score import entry_indices, score
 
 
-def run(root, manifest):
-    pools = {k: [] for k in ("block", "winner", "pose", "sensor", "logits")}
+def signed_uniform_tapes(root, manifest):
     records = json.loads(manifest.read_text())["records"]
     assert {row["block"] for row in records} == set(range(32))
     seeds = sorted({row["seed"] for row in records})
@@ -21,15 +20,23 @@ def run(root, manifest):
         tape = root / "tapes" / str(row["block"]) / "tape.npz"
         assert hashlib.sha256(tape.read_bytes()).hexdigest() == row["tape_sha256"]
         with np.load(tape) as data:
-            scores = data["scores"]
-            assert scores.shape == (row["observed_successors"] + 1, 16)
-            winner = np.where(scores.max(axis=1) > 0, scores.argmax(axis=1), 16)
-            i = entry_indices(winner)
-            pools["block"].append(np.full(len(i), 32 + seeds.index(row["seed"])))
-            pools["winner"].append(winner[i])
-            pools["pose"].append(data["position"][i, :2])
-            pools["sensor"].append(scores[i])
-            pools["logits"].append(np.zeros((len(i), 1)))
+            assert data["scores"].shape == (row["observed_successors"] + 1, 16)
+            yield seeds.index(row["seed"]), dict(data)
+
+
+def run(root, manifest):
+    pools = {k: [] for k in ("block", "winner", "pose", "sensor", "logits")}
+    count = 0
+    for seed, data in signed_uniform_tapes(root, manifest):
+        count += 1
+        scores = data["scores"]
+        winner = np.where(scores.max(axis=1) > 0, scores.argmax(axis=1), 16)
+        i = entry_indices(winner)
+        pools["block"].append(np.full(len(i), 32 + seed))
+        pools["winner"].append(winner[i])
+        pools["pose"].append(data["position"][i, :2])
+        pools["sensor"].append(scores[i])
+        pools["logits"].append(np.zeros((len(i), 1)))
     result = score({key: np.concatenate(value) for key, value in pools.items()})
     for row in result:
         for radius in (100, 200):
@@ -38,7 +45,7 @@ def run(root, manifest):
                 counts["rectified_DG"] = counts.pop("bypass")
                 assert counts.pop("bypass_and_logits") == counts["rectified_DG"]
     return dict(manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest(),
-                executed_tapes=sum(row["attained"] for row in records), by_goal=result)
+                executed_tapes=count, by_goal=result)
 
 
 if __name__ == "__main__":

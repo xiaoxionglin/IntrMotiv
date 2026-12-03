@@ -1,0 +1,348 @@
+{
+  "manifest_sha256": "98da1a1edee3b178e98663a4c4a887511c913041aff151158eb0cf4feba4a95e",
+  "history_lags": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "by_goal": [
+    {
+      "goal": 0,
+      "queries": 984,
+      "supported": 984,
+      "counts": {
+        "100": {
+          "position": 956,
+          "current": 25,
+          "DG_history": 36,
+          "DG_and_motor_history": 48,
+          "identity": 29.63639011250146
+        },
+        "200": {
+          "position": 982,
+          "current": 42,
+          "DG_history": 57,
+          "DG_and_motor_history": 72,
+          "identity": 53.35614630369523
+        }
+      }
+    },
+    {
+      "goal": 1,
+      "queries": 27,
+      "supported": 27,
+      "counts": {
+        "100": {
+          "position": 9,
+          "current": 0,
+          "DG_history": 2,
+          "DG_and_motor_history": 1,
+          "identity": 0.8460144927536231
+        },
+        "200": {
+          "position": 15,
+          "current": 1,
+          "DG_history": 2,
+          "DG_and_motor_history": 1,
+          "identity": 1.4317224080267559
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "queries": 28,
+      "supported": 28,
+      "counts": {
+        "100": {
+          "position": 9,
+          "current": 2,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.6272364672364672
+        },
+        "200": {
+          "position": 11,
+          "current": 2,
+          "DG_history": 1,
+          "DG_and_motor_history": 0,
+          "identity": 0.9739743589743588
+        }
+      }
+    },
+    {
+      "goal": 3,
+      "queries": 19,
+      "supported": 19,
+      "counts": {
+        "100": {
+          "position": 6,
+          "current": 2,
+          "DG_history": 1,
+          "DG_and_motor_history": 1,
+          "identity": 0.7904761904761904
+        },
+        "200": {
+          "position": 11,
+          "current": 3,
+          "DG_history": 4,
+          "DG_and_motor_history": 5,
+          "identity": 2.7716153127917833
+        }
+      }
+    },
+    {
+      "goal": 4,
+      "queries": 65,
+      "supported": 65,
+      "counts": {
+        "100": {
+          "position": 57,
+          "current": 4,
+          "DG_history": 2,
+          "DG_and_motor_history": 2,
+          "identity": 3.0403462289570924
+        },
+        "200": {
+          "position": 60,
+          "current": 4,
+          "DG_history": 3,
+          "DG_and_motor_history": 4,
+          "identity": 4.5325307493410785
+        }
+      }
+    },
+    {
+      "goal": 5,
+      "queries": 16,
+      "supported": 16,
+      "counts": {
+        "100": {
+          "position": 2,
+          "current": 2,
+          "DG_history": 1,
+          "DG_and_motor_history": 1,
+          "identity": 0.1380952380952381
+        },
+        "200": {
+          "position": 6,
+          "current": 2,
+          "DG_history": 1,
+          "DG_and_motor_history": 1,
+          "identity": 0.6967032967032968
+        }
+      }
+    },
+    {
+      "goal": 6,
+      "queries": 14,
+      "supported": 14,
+      "counts": {
+        "100": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        },
+        "200": {
+          "position": 3,
+          "current": 0,
+          "DG_history": 1,
+          "DG_and_motor_history": 1,
+          "identity": 0.3435897435897436
+        }
+      }
+    },
+    {
+      "goal": 7,
+      "queries": 38,
+      "supported": 38,
+      "counts": {
+        "100": {
+          "position": 14,
+          "current": 2,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.6817593501298435
+        },
+        "200": {
+          "position": 24,
+          "current": 5,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 1.9455256835237862
+        }
+      }
+    },
+    {
+      "goal": 8,
+      "queries": 5,
+      "supported": 5,
+      "counts": {
+        "100": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        },
+        "200": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        }
+      }
+    },
+    {
+      "goal": 9,
+      "queries": 113,
+      "supported": 113,
+      "counts": {
+        "100": {
+          "position": 80,
+          "current": 0,
+          "DG_history": 1,
+          "DG_and_motor_history": 0,
+          "identity": 2.046319612898368
+        },
+        "200": {
+          "position": 101,
+          "current": 6,
+          "DG_history": 5,
+          "DG_and_motor_history": 2,
+          "identity": 4.92768040034607
+        }
+      }
+    },
+    {
+      "goal": 10,
+      "queries": 9,
+      "supported": 9,
+      "counts": {
+        "100": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        },
+        "200": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        }
+      }
+    },
+    {
+      "goal": 11,
+      "queries": 418,
+      "supported": 418,
+      "counts": {
+        "100": {
+          "position": 379,
+          "current": 18,
+          "DG_history": 19,
+          "DG_and_motor_history": 19,
+          "identity": 10.994240303391134
+        },
+        "200": {
+          "position": 412,
+          "current": 28,
+          "DG_history": 27,
+          "DG_and_motor_history": 31,
+          "identity": 20.34843065776598
+        }
+      }
+    },
+    {
+      "goal": 12,
+      "queries": 7,
+      "supported": 7,
+      "counts": {
+        "100": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        },
+        "200": {
+          "position": 0,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.0
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "queries": 24,
+      "supported": 24,
+      "counts": {
+        "100": {
+          "position": 8,
+          "current": 1,
+          "DG_history": 3,
+          "DG_and_motor_history": 2,
+          "identity": 0.5085440874914559
+        },
+        "200": {
+          "position": 14,
+          "current": 1,
+          "DG_history": 3,
+          "DG_and_motor_history": 2,
+          "identity": 1.5185988687132852
+        }
+      }
+    },
+    {
+      "goal": 14,
+      "queries": 23,
+      "supported": 23,
+      "counts": {
+        "100": {
+          "position": 9,
+          "current": 0,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 0.4818523581681477
+        },
+        "200": {
+          "position": 15,
+          "current": 1,
+          "DG_history": 0,
+          "DG_and_motor_history": 0,
+          "identity": 1.0524493050808839
+        }
+      }
+    },
+    {
+      "goal": 15,
+      "queries": 70,
+      "supported": 70,
+      "counts": {
+        "100": {
+          "position": 48,
+          "current": 3,
+          "DG_history": 5,
+          "DG_and_motor_history": 4,
+          "identity": 1.12776531794601
+        },
+        "200": {
+          "position": 63,
+          "current": 4,
+          "DG_history": 6,
+          "DG_and_motor_history": 4,
+          "identity": 2.4353140693714765
+        }
+      }
+    }
+  ]
+}
