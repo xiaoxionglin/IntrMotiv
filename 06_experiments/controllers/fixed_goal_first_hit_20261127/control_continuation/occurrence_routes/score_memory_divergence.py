@@ -41,17 +41,7 @@ def replay_belief(localizer, tape):
     return prior
 
 
-def run(root, seeds):
-    release = root / "memory_divergence_native_r1.sha256"
-    subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
-    spec = importlib.util.spec_from_file_location(
-        "memory_divergence_worker", root.parent / "action_model_native_20261130_r1/worker.py")
-    table = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(table)
-    engine, plan, _, _ = table.environment()
-    from hpc_runs.first_hit_control.randomized_action_adapter import state_codes
-
-    goal = 2
+def load_endpoint_memory(root, goal):
     panel = json.loads((root / "physical_panel.json").read_text())
     points = [t["position"] for t in panel[goal]["targets"]]
     archived = training_tapes(root)
@@ -66,6 +56,21 @@ def run(root, seeds):
               for model, tapes in zip(models, (archived, archived + additions), strict=True)]
     with np.load(root.parent / "membership_prospective_all_20261201_r1/corrected.npz") as fit:
         fallback = fit["planned_action"]
+    return points, models, localizers, values, fallback
+
+
+def run(root, seeds):
+    release = root / "memory_divergence_native_r1.sha256"
+    subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
+    spec = importlib.util.spec_from_file_location(
+        "memory_divergence_worker", root.parent / "action_model_native_20261130_r1/worker.py")
+    table = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(table)
+    engine, plan, _, _ = table.environment()
+    from hpc_runs.first_hit_control.randomized_action_adapter import state_codes
+
+    goal = 2
+    points, models, localizers, values, fallback = load_endpoint_memory(root, goal)
     transfers = [[align_belief(localizer.index, model.index) for model in models] for localizer in localizers]
     report = []
 
