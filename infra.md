@@ -61,6 +61,8 @@ The [sixteen-move follow-up](06_experiments/controllers/fixed_goal_first_hit_202
 
 The exact-start follow-up first loaded the physical-scoring package ahead of the immutable native evaluator. Its source check stopped job 8978191 before any command ran. Keep the native runtime first during execution, then score the sealed paths in a separate process with the physical-analysis package. The [recall worker](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/route_context/prospective/witness/recall/run.sh) records this separation and uses the same fixed acquisition tapes.
 
+The [early-arrival pilot](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/occurrence_routes/theory.md#prefer-earlier-arrival-at-equal-modeled-success-probability) exposed a related import-name collision. Job 8988511 loaded a legacy `recover.py` from the workspace before native execution and could not import the frozen feature-capture hook. The corrected release maps imports to the three pinned modules from the successful baseline and includes their bytes in the manifest. An exact parity check on the repeated baseline path is the acceptance gate before the all-DG experiment.
+
 ### Archive source bytes before concurrent scientific runs — 2026-11-27
 
 - **Evidence:** During the [first-hit graph study](06_experiments/controllers/fixed_goal_first_hit_20261127/README.md), concurrent finite-evaluator reporting and runtime-adapter docstring edits changed two pre-run hashes while a neural fit was executing. Exact originals were recovered; used finite functions were AST-equivalent and the adapter difference was a docstring. Reconstruction was avoidable work.

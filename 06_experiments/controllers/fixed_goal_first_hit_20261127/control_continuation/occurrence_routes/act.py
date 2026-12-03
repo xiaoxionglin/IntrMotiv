@@ -16,12 +16,14 @@ from score import tapes
 from target import with_occurrence
 
 
-def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None, pose_belief=False, prototype_graph=False):
+def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
+        pose_belief=False, prototype_graph=False, early_belief=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("prototype_graph.sha256" if prototype_graph else "pose_belief.sha256" if pose_belief else
+    manifest = ("early_belief_r2.sha256" if early_belief else
+                "prototype_graph.sha256" if prototype_graph else "pose_belief.sha256" if pose_belief else
                 "branch_control.sha256" if branch_replica is not None else
                 "pose_graph.sha256" if pose_graph else "visual_origin.sha256" if visual_origin else
                 "route_order.sha256" if audit else "execution.sha256")
@@ -115,7 +117,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("prototype_graph" if prototype_graph else "pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
+    output = ("early_belief" if early_belief else
+              "prototype_graph" if prototype_graph else "pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
               else "route_order" if audit else "execution")
     destination = (root / "branch_control" / f"{branch_replica}_{goal}_{seed}"
                    if branch_replica is not None else root / output / f"{goal}_{seed}")
@@ -150,8 +153,12 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            names = ("visual_graph", "prototype_graph") if prototype_graph else (
-                "pose_graph", "visual_graph", "belief_graph")
+            if early_belief:
+                names = ("belief_graph", "early_belief_graph")
+            elif prototype_graph:
+                names = ("visual_graph", "prototype_graph")
+            else:
+                names = ("pose_graph", "visual_graph", "belief_graph")
             modes = [(mode, choice) for mode in names for choice in (0, 1)]
         if models:
             modes = [(mode, choice) for mode in models for choice in (0, 1)]
@@ -162,15 +169,19 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             pose_fallback = []
             policy = None
             prototype_mode = mode == "prototype_graph"
-            position_free = mode in ("visual_graph", "belief_graph") or prototype_mode
+            filtered = mode in ("belief_graph", "early_belief_graph")
+            position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             values = None
+            moments = None
             model = models.get(mode, pose_model if mode == "pose_graph" or position_free else None)
             flags = prototypes.regions(target_views) if prototype_mode else None
             if prototype_mode and flags is not None:
                 policy, values = prototypes.dynamics.solve_regions(flags, choice)
             elif model is not None and not prototype_mode:
                 policy, values = model.solve(points, choice)
+                if mode == "early_belief_graph":
+                    _, moments = model.arrival_moments(policy, values, prefer_early=True)
 
             def graph_action(xy, yaw, remaining, fallback_action):
                 decision = model.lookup(xy, yaw, remaining, policy)
@@ -204,8 +215,11 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                             visual, values[remaining - 1], flags)
                     else:
                         emission = localizer.likelihood(localizer.visual_candidates(visual)[0])
-                        belief = localizer.update(emission, belief if mode == "belief_graph" else None, previous_action)
-                        decision = model.belief_action(belief, values[remaining - 1], points, choice)
+                        belief = localizer.update(emission, belief if filtered else None, previous_action)
+                        decision = model.belief_action(
+                            belief, values[remaining - 1], points, choice,
+                            arrival_moment=None if moments is None else moments[remaining - 1],
+                        )
                     pose_fallback.append(decision < 0)
                     return fallback_action if decision < 0 else decision
 
@@ -239,9 +253,10 @@ if __name__ == "__main__":
     parser.add_argument("--branch-replica", type=int, choices=range(4))
     parser.add_argument("--pose-belief", action="store_true")
     parser.add_argument("--prototype-graph", action="store_true")
+    parser.add_argument("--early-belief", action="store_true")
     args = parser.parse_args()
-    belief = args.pose_belief or args.prototype_graph
+    belief = args.pose_belief or args.prototype_graph or args.early_belief
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
-        pose_belief=belief, prototype_graph=args.prototype_graph)
+        pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief)

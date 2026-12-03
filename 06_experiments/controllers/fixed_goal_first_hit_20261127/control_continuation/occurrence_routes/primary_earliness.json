@@ -1,0 +1,326 @@
+{
+  "native_sha256": "3684bbfb7df29b661dc9bea247f68bf516014ee7f365a0e11e691e031e53ed18",
+  "missed_occurrences": [
+    {
+      "goal": 5,
+      "choice": 1,
+      "arms": {
+        "pose_graph": {
+          "eligible": 4,
+          "intended_first": 1,
+          "eventual_target": 2
+        },
+        "visual_graph": {
+          "eligible": 4,
+          "intended_first": 2,
+          "eventual_target": 2
+        },
+        "belief_graph": {
+          "eligible": 4,
+          "intended_first": 0,
+          "eventual_target": 0
+        }
+      }
+    },
+    {
+      "goal": 13,
+      "choice": 1,
+      "arms": {
+        "pose_graph": {
+          "eligible": 4,
+          "intended_first": 0,
+          "eventual_target": 0
+        },
+        "visual_graph": {
+          "eligible": 4,
+          "intended_first": 2,
+          "eventual_target": 2
+        },
+        "belief_graph": {
+          "eligible": 4,
+          "intended_first": 0,
+          "eventual_target": 1
+        }
+      }
+    },
+    {
+      "goal": 15,
+      "choice": 0,
+      "arms": {
+        "pose_graph": {
+          "eligible": 3,
+          "intended_first": 1,
+          "eventual_target": 1
+        },
+        "visual_graph": {
+          "eligible": 3,
+          "intended_first": 1,
+          "eventual_target": 1
+        },
+        "belief_graph": {
+          "eligible": 3,
+          "intended_first": 0,
+          "eventual_target": 0
+        }
+      }
+    }
+  ],
+  "earliness": [
+    {
+      "goal": 0,
+      "choice": 0,
+      "supported": 2374,
+      "changed_first_action": 1102,
+      "improved_time": 2373,
+      "sum_conditional_decisions_saved": 190670.51246164454
+    },
+    {
+      "goal": 0,
+      "choice": 1,
+      "supported": 2382,
+      "changed_first_action": 1099,
+      "improved_time": 2379,
+      "sum_conditional_decisions_saved": 211984.02472225443
+    },
+    {
+      "goal": 1,
+      "choice": 0,
+      "supported": 2488,
+      "changed_first_action": 1122,
+      "improved_time": 2485,
+      "sum_conditional_decisions_saved": 203273.3254473402
+    },
+    {
+      "goal": 1,
+      "choice": 1,
+      "supported": 2433,
+      "changed_first_action": 957,
+      "improved_time": 2422,
+      "sum_conditional_decisions_saved": 190941.7623074808
+    },
+    {
+      "goal": 2,
+      "choice": 0,
+      "supported": 2387,
+      "changed_first_action": 1123,
+      "improved_time": 2374,
+      "sum_conditional_decisions_saved": 125699.08605626585
+    },
+    {
+      "goal": 2,
+      "choice": 1,
+      "supported": 2426,
+      "changed_first_action": 1073,
+      "improved_time": 2413,
+      "sum_conditional_decisions_saved": 191816.7847456782
+    },
+    {
+      "goal": 3,
+      "choice": 0,
+      "supported": 2317,
+      "changed_first_action": 911,
+      "improved_time": 2290,
+      "sum_conditional_decisions_saved": 189481.98562799185
+    },
+    {
+      "goal": 3,
+      "choice": 1,
+      "supported": 2271,
+      "changed_first_action": 1117,
+      "improved_time": 2255,
+      "sum_conditional_decisions_saved": 192703.02159570364
+    },
+    {
+      "goal": 4,
+      "choice": 0,
+      "supported": 2392,
+      "changed_first_action": 1149,
+      "improved_time": 2391,
+      "sum_conditional_decisions_saved": 213599.290909054
+    },
+    {
+      "goal": 4,
+      "choice": 1,
+      "supported": 2296,
+      "changed_first_action": 1194,
+      "improved_time": 2288,
+      "sum_conditional_decisions_saved": 196791.68864328595
+    },
+    {
+      "goal": 5,
+      "choice": 0,
+      "supported": 2365,
+      "changed_first_action": 856,
+      "improved_time": 2348,
+      "sum_conditional_decisions_saved": 197127.1705262156
+    },
+    {
+      "goal": 5,
+      "choice": 1,
+      "supported": 2110,
+      "changed_first_action": 471,
+      "improved_time": 2092,
+      "sum_conditional_decisions_saved": 153214.26827061048
+    },
+    {
+      "goal": 6,
+      "choice": 0,
+      "supported": 2354,
+      "changed_first_action": 1071,
+      "improved_time": 2346,
+      "sum_conditional_decisions_saved": 208395.03051394955
+    },
+    {
+      "goal": 6,
+      "choice": 1,
+      "supported": 2271,
+      "changed_first_action": 486,
+      "improved_time": 2261,
+      "sum_conditional_decisions_saved": 188747.4059246663
+    },
+    {
+      "goal": 7,
+      "choice": 0,
+      "supported": 2434,
+      "changed_first_action": 1075,
+      "improved_time": 2429,
+      "sum_conditional_decisions_saved": 198649.2596537909
+    },
+    {
+      "goal": 7,
+      "choice": 1,
+      "supported": 2457,
+      "changed_first_action": 1202,
+      "improved_time": 2456,
+      "sum_conditional_decisions_saved": 218741.9228664693
+    },
+    {
+      "goal": 8,
+      "choice": 0,
+      "supported": 2393,
+      "changed_first_action": 1065,
+      "improved_time": 2366,
+      "sum_conditional_decisions_saved": 209378.92583654393
+    },
+    {
+      "goal": 8,
+      "choice": 1,
+      "supported": 2292,
+      "changed_first_action": 561,
+      "improved_time": 2268,
+      "sum_conditional_decisions_saved": 138540.36794652755
+    },
+    {
+      "goal": 9,
+      "choice": 0,
+      "supported": 2086,
+      "changed_first_action": 1027,
+      "improved_time": 2074,
+      "sum_conditional_decisions_saved": 154164.41491402232
+    },
+    {
+      "goal": 9,
+      "choice": 1,
+      "supported": 2205,
+      "changed_first_action": 1029,
+      "improved_time": 2183,
+      "sum_conditional_decisions_saved": 192977.9500004013
+    },
+    {
+      "goal": 10,
+      "choice": 0,
+      "supported": 2504,
+      "changed_first_action": 985,
+      "improved_time": 2503,
+      "sum_conditional_decisions_saved": 204987.341657136
+    },
+    {
+      "goal": 10,
+      "choice": 1,
+      "supported": 2491,
+      "changed_first_action": 419,
+      "improved_time": 2486,
+      "sum_conditional_decisions_saved": 179704.91571105242
+    },
+    {
+      "goal": 11,
+      "choice": 0,
+      "supported": 2130,
+      "changed_first_action": 779,
+      "improved_time": 2108,
+      "sum_conditional_decisions_saved": 178860.61105695812
+    },
+    {
+      "goal": 11,
+      "choice": 1,
+      "supported": 1998,
+      "changed_first_action": 866,
+      "improved_time": 1988,
+      "sum_conditional_decisions_saved": 181619.0935600149
+    },
+    {
+      "goal": 12,
+      "choice": 0,
+      "supported": 2381,
+      "changed_first_action": 1169,
+      "improved_time": 2379,
+      "sum_conditional_decisions_saved": 216844.6373512139
+    },
+    {
+      "goal": 12,
+      "choice": 1,
+      "supported": 2391,
+      "changed_first_action": 1265,
+      "improved_time": 2374,
+      "sum_conditional_decisions_saved": 201874.5518510569
+    },
+    {
+      "goal": 13,
+      "choice": 0,
+      "supported": 2222,
+      "changed_first_action": 516,
+      "improved_time": 2198,
+      "sum_conditional_decisions_saved": 139977.47631678233
+    },
+    {
+      "goal": 13,
+      "choice": 1,
+      "supported": 2299,
+      "changed_first_action": 1045,
+      "improved_time": 2293,
+      "sum_conditional_decisions_saved": 198784.81140082996
+    },
+    {
+      "goal": 14,
+      "choice": 0,
+      "supported": 2081,
+      "changed_first_action": 378,
+      "improved_time": 2077,
+      "sum_conditional_decisions_saved": 146860.36915071594
+    },
+    {
+      "goal": 14,
+      "choice": 1,
+      "supported": 2208,
+      "changed_first_action": 965,
+      "improved_time": 2192,
+      "sum_conditional_decisions_saved": 181673.8313581629
+    },
+    {
+      "goal": 15,
+      "choice": 0,
+      "supported": 1922,
+      "changed_first_action": 700,
+      "improved_time": 1922,
+      "sum_conditional_decisions_saved": 169843.4319161863
+    },
+    {
+      "goal": 15,
+      "choice": 1,
+      "supported": 1984,
+      "changed_first_action": 825,
+      "improved_time": 1950,
+      "sum_conditional_decisions_saved": 175768.1098735292
+    }
+  ]
+}

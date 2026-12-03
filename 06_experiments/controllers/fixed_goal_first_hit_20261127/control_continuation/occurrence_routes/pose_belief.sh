@@ -16,4 +16,10 @@ export DMLAB_CACHE_DIR=$PWD/dmlab_cache WANDB_DIR=$PWD/wandb WANDB_DATA_DIR=$PWD
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$DMLAB_CACHE_DIR" "$WANDB_DIR" "$WANDB_DATA_DIR" "$WANDB_CACHE_DIR"
 sha256sum --quiet -c pose_belief.sha256
+if [[ "${1:-}" == --early-belief ]]; then
+    shift
+    sha256sum --quiet -c early_belief_r2.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python early_belief_r2/act.py "$@" --early-belief
+fi
 exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python belief_act.py "$@" --pose-belief

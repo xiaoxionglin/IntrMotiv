@@ -1,6 +1,6 @@
 import numpy as np
 
-from pose_control import PoseModel
+from pose_control import PoseModel, TransitionGraph
 
 
 def test_composed_policy_prefers_reliable_actions_and_avoids_rival():
@@ -18,3 +18,20 @@ def test_composed_policy_prefers_reliable_actions_and_avoids_rival():
     assert model.lookup([x, 0], 0, 2, policy) == 1
     assert model.lookup([10000, 0], 0, 2, policy) == -1
     assert values[2].max() == 1
+
+
+def test_earliest_policy_spends_no_slack_waiting():
+    graph = TransitionGraph([0, 0], [0, 1], [0, 1], size=2, actions=2)
+    policy, probability = graph.solve_regions(np.array([-1, 0]), choice=0, horizon=8)
+    _, original_time = graph.arrival_moments(policy, probability)
+    early, early_time = graph.arrival_moments(policy, probability, prefer_early=True)
+    assert probability[8, 0] == 1
+    assert (policy[8, 0], original_time[8, 0]) == (0, 8)
+    assert (early[8, 0], early_time[8, 0]) == (1, 1)
+
+
+def test_earliest_policy_retains_a_slower_more_reliable_action():
+    graph = TransitionGraph([0, 0, 0, 1], [2, 3, 1, 2], [0, 0, 1, 1], size=4, actions=2)
+    policy, probability = graph.solve_regions(np.array([-1, -1, 0, 1]), choice=0, horizon=2)
+    early, moment = graph.arrival_moments(policy, probability, prefer_early=True)
+    assert (early[2, 0], probability[2, 0], moment[2, 0]) == (1, 1, 2)

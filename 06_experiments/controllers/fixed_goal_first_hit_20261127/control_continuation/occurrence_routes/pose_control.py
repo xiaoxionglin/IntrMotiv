@@ -4,6 +4,12 @@ import numpy as np
 from pose_support import pose_key, zone
 
 
+def earliest_maximizer(probability, moment):
+    """Prefer the earliest successful arrival among probability-maximizing actions."""
+    tied = probability == np.max(probability, axis=-1, keepdims=True)
+    return np.argmin(np.where(tied, moment, np.inf), axis=-1)
+
+
 class TransitionGraph:
     """Empirical finite-horizon first-arrival dynamics on discrete states."""
 
@@ -34,6 +40,22 @@ class TransitionGraph:
             probabilities[remaining] = value
         return decision, probabilities
 
+    def arrival_moments(self, policy, probabilities, *, prefer_early=False):
+        """Evaluate success-weighted arrival time, optionally improving probability ties."""
+        decision = policy.copy()
+        moments = np.zeros_like(probabilities)
+        states = np.arange(self.size)
+        for remaining in range(1, len(probabilities)):
+            previous = remaining - 1
+            step_cost = self.action_values(moments[previous] + probabilities[previous])
+            active = policy[remaining] >= 0
+            if prefer_early:
+                probability = self.action_values(probabilities[previous])
+                best = earliest_maximizer(probability, step_cost)
+                decision[remaining, active] = best[active]
+            moments[remaining, active] = step_cost[states[active], decision[remaining, active]]
+        return decision, moments
+
 
 class PoseModel(TransitionGraph):
     """An oracle-localized diagnostic with the same primitive action interface."""
@@ -56,11 +78,16 @@ class PoseModel(TransitionGraph):
         flags = zone(self.position, points, self.width, choice)
         return self.solve_regions(flags, choice, horizon)
 
-    def belief_action(self, belief, continuation, points, choice):
+    def belief_action(self, belief, continuation, points, choice, *, arrival_moment=None):
         """Maximize expected first-arrival value across visual hypotheses."""
         active = zone(self.position, points, self.width, choice) == -1
-        estimate = (belief * active) @ self.action_values(continuation)
-        best = int(estimate.argmax())
+        weights = belief * active
+        estimate = weights @ self.action_values(continuation)
+        if arrival_moment is None:
+            best = int(estimate.argmax())
+        else:
+            cost = weights @ self.action_values(arrival_moment + continuation)
+            best = int(earliest_maximizer(estimate, cost))
         return best if estimate[best] > 0 else -1
 
     def lookup(self, xy, yaw, remaining, policy):
