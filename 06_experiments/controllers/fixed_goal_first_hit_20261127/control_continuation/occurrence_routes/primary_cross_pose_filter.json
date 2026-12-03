@@ -1,0 +1,364 @@
+{
+  "binding": [
+    "9ccb30ed9fa515d63f340b6f1a3d737a22a83c3637e8959566bfba8925d702b9",
+    "b525bd391ce2a4c7eb597f0a99db46a730094c37ea213c4e7b7f2693caeaf3e4",
+    "c97498df13885086e0a832830cf53721028afa92306f5ebfcb452a97b35013d6",
+    "b370d8b117ab4918753014884a82938a816f8cdd1126d977e13919fe4de76470",
+    "45682acbac6157194f4a5cdbc192981ec1cc20a26d6d91862aeda36daae1b4ba",
+    "407a9179ebbfb125e595eeb538c0258482437438ea609bec903c85dc4651ed56",
+    "0947254fe0068d7f3a4a416fcf6edd14a14acd1e84195d1fe8914b95b425ed83",
+    "562a42795396e619a0fadfc21e3063cc52c655734283f524ed5116ca86321f93"
+  ],
+  "by_block": {
+    "44": {
+      "old_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 649,
+          "in_visual_shortlist": 383,
+          "exact_map": 136,
+          "close_map": 211,
+          "true_pose_mass": 122.12330803524998
+        },
+        "control": {
+          "queries": 18125,
+          "optimal": 7538,
+          "zero_value": 7081,
+          "fallback": 0,
+          "total_regret": 5424.337663535884
+        }
+      },
+      "old_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 649,
+          "in_visual_shortlist": 383,
+          "exact_map": 142,
+          "close_map": 218,
+          "true_pose_mass": 129.20155487519327
+        },
+        "control": {
+          "queries": 18125,
+          "optimal": 7731,
+          "zero_value": 6964,
+          "fallback": 0,
+          "total_regret": 5333.571241536743
+        }
+      },
+      "new_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 709,
+          "in_visual_shortlist": 428,
+          "exact_map": 140,
+          "close_map": 218,
+          "true_pose_mass": 128.1017271565002
+        },
+        "control": {
+          "queries": 18125,
+          "optimal": 7720,
+          "zero_value": 7067,
+          "fallback": 0,
+          "total_regret": 5412.091024059118
+        }
+      },
+      "new_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 709,
+          "in_visual_shortlist": 428,
+          "exact_map": 146,
+          "close_map": 222,
+          "true_pose_mass": 131.89460196748666
+        },
+        "control": {
+          "queries": 18125,
+          "optimal": 7964,
+          "zero_value": 6883,
+          "fallback": 0,
+          "total_regret": 5270.636318749509
+        }
+      }
+    },
+    "45": {
+      "old_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 623,
+          "in_visual_shortlist": 325,
+          "exact_map": 57,
+          "close_map": 149,
+          "true_pose_mass": 45.38504972060895
+        },
+        "control": {
+          "queries": 18128,
+          "optimal": 6108,
+          "zero_value": 7954,
+          "fallback": 0,
+          "total_regret": 5990.460785599339
+        }
+      },
+      "old_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 623,
+          "in_visual_shortlist": 325,
+          "exact_map": 57,
+          "close_map": 155,
+          "true_pose_mass": 45.72001487807367
+        },
+        "control": {
+          "queries": 18128,
+          "optimal": 6022,
+          "zero_value": 8098,
+          "fallback": 0,
+          "total_regret": 6084.94561775121
+        }
+      },
+      "new_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 685,
+          "in_visual_shortlist": 354,
+          "exact_map": 60,
+          "close_map": 152,
+          "true_pose_mass": 46.643262375969556
+        },
+        "control": {
+          "queries": 18128,
+          "optimal": 5987,
+          "zero_value": 7889,
+          "fallback": 0,
+          "total_regret": 5939.428675774265
+        }
+      },
+      "new_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 685,
+          "in_visual_shortlist": 354,
+          "exact_map": 59,
+          "close_map": 156,
+          "true_pose_mass": 46.85768150904191
+        },
+        "control": {
+          "queries": 18128,
+          "optimal": 6196,
+          "zero_value": 7877,
+          "fallback": 0,
+          "total_regret": 5928.0059676429255
+        }
+      }
+    },
+    "46": {
+      "old_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 677,
+          "in_visual_shortlist": 342,
+          "exact_map": 67,
+          "close_map": 119,
+          "true_pose_mass": 54.54789828170808
+        },
+        "control": {
+          "queries": 20771,
+          "optimal": 7745,
+          "zero_value": 7651,
+          "fallback": 0,
+          "total_regret": 5617.726164041238
+        }
+      },
+      "old_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 677,
+          "in_visual_shortlist": 342,
+          "exact_map": 68,
+          "close_map": 122,
+          "true_pose_mass": 58.809891785505016
+        },
+        "control": {
+          "queries": 20771,
+          "optimal": 7943,
+          "zero_value": 7325,
+          "fallback": 0,
+          "total_regret": 5389.861342855241
+        }
+      },
+      "new_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 761,
+          "in_visual_shortlist": 429,
+          "exact_map": 85,
+          "close_map": 150,
+          "true_pose_mass": 70.06315311623007
+        },
+        "control": {
+          "queries": 20771,
+          "optimal": 8128,
+          "zero_value": 7221,
+          "fallback": 0,
+          "total_regret": 5319.78424391671
+        }
+      },
+      "new_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 761,
+          "in_visual_shortlist": 429,
+          "exact_map": 110,
+          "close_map": 190,
+          "true_pose_mass": 97.07954630575996
+        },
+        "control": {
+          "queries": 20771,
+          "optimal": 8905,
+          "zero_value": 6872,
+          "fallback": 0,
+          "total_regret": 5075.542074799515
+        }
+      }
+    },
+    "47": {
+      "old_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 640,
+          "in_visual_shortlist": 301,
+          "exact_map": 73,
+          "close_map": 168,
+          "true_pose_mass": 62.8935806493307
+        },
+        "control": {
+          "queries": 18333,
+          "optimal": 6714,
+          "zero_value": 7863,
+          "fallback": 0,
+          "total_regret": 5787.520978128161
+        }
+      },
+      "old_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 640,
+          "in_visual_shortlist": 301,
+          "exact_map": 83,
+          "close_map": 180,
+          "true_pose_mass": 71.75394556898297
+        },
+        "control": {
+          "queries": 18333,
+          "optimal": 6955,
+          "zero_value": 7629,
+          "fallback": 0,
+          "total_regret": 5625.890715083175
+        }
+      },
+      "new_views_old_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 697,
+          "in_visual_shortlist": 347,
+          "exact_map": 74,
+          "close_map": 189,
+          "true_pose_mass": 63.53555100226032
+        },
+        "control": {
+          "queries": 18333,
+          "optimal": 6737,
+          "zero_value": 7695,
+          "fallback": 0,
+          "total_regret": 5696.898855661886
+        }
+      },
+      "new_views_new_dynamics": {
+        "localization": {
+          "queries": 1024,
+          "true_pose_in_memory": 697,
+          "in_visual_shortlist": 347,
+          "exact_map": 90,
+          "close_map": 210,
+          "true_pose_mass": 74.25943917279349
+        },
+        "control": {
+          "queries": 18333,
+          "optimal": 7261,
+          "zero_value": 7381,
+          "fallback": 0,
+          "total_regret": 5477.579869695637
+        }
+      }
+    }
+  },
+  "pooled": {
+    "old_views_old_dynamics": {
+      "localization": {
+        "queries": 4096,
+        "true_pose_in_memory": 2589,
+        "in_visual_shortlist": 1351,
+        "exact_map": 333,
+        "close_map": 647,
+        "true_pose_mass": 284.9498366868977
+      },
+      "control": {
+        "queries": 75357,
+        "optimal": 28105,
+        "zero_value": 30549,
+        "fallback": 0,
+        "total_regret": 22820.045591304617
+      }
+    },
+    "old_views_new_dynamics": {
+      "localization": {
+        "queries": 4096,
+        "true_pose_in_memory": 2589,
+        "in_visual_shortlist": 1351,
+        "exact_map": 350,
+        "close_map": 675,
+        "true_pose_mass": 305.4854071077549
+      },
+      "control": {
+        "queries": 75357,
+        "optimal": 28651,
+        "zero_value": 30016,
+        "fallback": 0,
+        "total_regret": 22434.26891722637
+      }
+    },
+    "new_views_old_dynamics": {
+      "localization": {
+        "queries": 4096,
+        "true_pose_in_memory": 2852,
+        "in_visual_shortlist": 1558,
+        "exact_map": 359,
+        "close_map": 709,
+        "true_pose_mass": 308.3436936509602
+      },
+      "control": {
+        "queries": 75357,
+        "optimal": 28572,
+        "zero_value": 29872,
+        "fallback": 0,
+        "total_regret": 22368.202799411978
+      }
+    },
+    "new_views_new_dynamics": {
+      "localization": {
+        "queries": 4096,
+        "true_pose_in_memory": 2852,
+        "in_visual_shortlist": 1558,
+        "exact_map": 405,
+        "close_map": 778,
+        "true_pose_mass": 350.091268955082
+      },
+      "control": {
+        "queries": 75357,
+        "optimal": 30326,
+        "zero_value": 29013,
+        "fallback": 0,
+        "total_regret": 21751.764230887587
+      }
+    }
+  }
+}
