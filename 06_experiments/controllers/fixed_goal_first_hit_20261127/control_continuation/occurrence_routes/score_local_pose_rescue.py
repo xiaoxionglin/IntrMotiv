@@ -1,0 +1,119 @@
+"""Measure whether correct pose information rescues a missed local approach."""
+
+import argparse
+from collections import Counter
+import importlib.util
+import json
+import os
+from pathlib import Path
+import subprocess
+
+import numpy as np
+
+from collect_spread import capture
+from endpoint_prospective import start_digest
+from pose_support import pose_key
+from recover import projection_inputs
+from rollout import arrival
+from score_endpoint_memory import run as score_pair
+from score_endpoint_memory_panel import MODES
+from score_endpoint_prospective import read as read_original
+from score_memory_divergence import load_endpoint_memory
+from score_route_order import digest, read_packet
+
+
+def approach_step(positions, target, radius=300):
+    samples = np.flatnonzero(np.linalg.norm(np.asarray(positions) - target, axis=1) <= radius)
+    return int(samples[0]) if len(samples) else None
+
+
+def run(root, goal, seed):
+    release = root / "local_pose_rescue_native_r1.sha256"
+    subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
+    spec = importlib.util.spec_from_file_location(
+        "local_pose_source", root.parent / "action_model_native_20261130_r1/worker.py")
+    table = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(table)
+    engine, plan, _, _ = table.environment()
+    from hpc_runs.first_hit_control.randomized_action_adapter import state_codes
+
+    audit = root / "endpoint_memory_native_r1/miss_score.json"
+    misses = json.loads(audit.read_text())
+    assert misses["source"] == digest(root / "endpoint_memory_panel.json")
+    eligible = [r for r in misses["failures"] if r["goal"] == goal and r["seed"] == seed
+                and min(p["minimum"] for p in r["own"]) <= 300]
+    assert eligible
+    points, models, _, plans, fallback = load_endpoint_memory(root, goal, (None, "replay", "uniform"))
+    sealed = score_pair(root, goal, seed)
+    source = root / "endpoint_memory" / f"{goal}_{seed}"
+    paths = read_packet(source, sealed["binding"])
+    reference = read_original(root, goal, seed, points)
+    rows = []
+
+    def execute(api, adapter, evaluator):
+        for miss in eligible:
+            choice = miss["choice"]
+            possibilities = [p for p in paths if p["choice"] == choice]
+            assert [p["mode"] for p in possibilities] == list(MODES)
+            entries = [(step, i) for i, p in enumerate(possibilities)
+                       if (step := approach_step(p["position"], points[choice])) is not None]
+            trigger, i = min(entries)
+            archived = possibilities[i]
+            assert len(archived["actions"]) == 128 and not archived["native_done"]
+            assert archived["physical"]["times"][choice] is None
+            graph, continuation = plans[i][choice]
+            model = models[i]
+            winners, details = [], []
+            status = Counter()
+
+            def verify_start(signature):
+                assert start_digest(signature) == reference[choice]["start_sha256"]
+
+            def observe(_, core):
+                winner, detail = state_codes(core.detach().cpu().numpy(), 16, 71)
+                winners.append(int(winner[0]))
+                details.append(int(detail[0]))
+
+            def decide(position, rotation, remaining, forced):
+                if 128 - remaining < trigger:
+                    return forced
+                key, = pose_key(position[None], rotation[None, 1], 100)
+                node = model.index.get(key)
+                if node is None:
+                    status["absent"] += 1
+                else:
+                    values = graph.action_values(continuation[remaining - 1])[node]
+                    if values.max() > 0:
+                        status["supported"] += 1
+                        return int(values.argmax())
+                    status["no_route"] += 1
+                return int(fallback[details[-1], goal])
+
+            with projection_inputs(api["actor"]) as buffer:
+                tape = capture(api, seed, archived["actions"], verify_start, buffer,
+                               goal=goal, observe=observe, pose_policy=decide)
+            assert np.array_equal(tape["position"][:trigger + 1, :2], archived["position"][:trigger + 1])
+            assert winners[:trigger + 1] == archived["winners"][:trigger + 1]
+            assert tape["actions"][:trigger].tolist() == archived["actions"][:trigger]
+            physical = arrival(dict(position=tape["position"][:, :2].tolist()), points)
+            rows.append(dict(goal=goal, seed=seed, choice=choice, worker=archived["mode"], trigger=trigger,
+                             original_times=archived["physical"]["times"], physical=physical,
+                             status=status, closest=float(np.linalg.norm(
+                                 tape["position"][:, :2] - points[choice], axis=1).min())))
+        engine.gate_state(api, adapter, evaluator, plan)
+
+    engine.native(table.WORK, plan, execute)
+    return dict(release=digest(release), cohort=digest(audit), source=digest(source / "paths.json"), rows=rows)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("goal", type=int, choices=range(16))
+    parser.add_argument("seed", type=int, choices=range(847004, 847012))
+    args = parser.parse_args()
+    root = Path.cwd()
+    result = run(root, args.goal, args.seed)
+    target = root / "local_pose_rescue_native_r1" / f"report_{args.goal}_{args.seed}.json"
+    temporary = target.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
+    temporary.write_text(json.dumps(result, indent=2))
+    temporary.replace(target)

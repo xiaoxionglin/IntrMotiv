@@ -1,0 +1,2834 @@
+{
+  "source": "46019b16a4d0b0bc8b16949d06d1ca7faac33329b8b1129146f2b3ca0822af57",
+  "pooled": {
+    "eligible": 242,
+    "failures": 16,
+    "within_250": 7,
+    "within_300": 11,
+    "within_400": 13,
+    "entered_rival": 8,
+    "same_dg_witness": 8
+  },
+  "failures": [
+    {
+      "seed": 847004,
+      "goal": 4,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 609.6046470039532,
+          "minimum": 206.73091048088284,
+          "closest_step": 122,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 609.6046470039532,
+          "minimum": 226.2411978146486,
+          "closest_step": 28,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 609.6046470039532,
+          "minimum": 205.3177177647643,
+          "closest_step": 50,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 42
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 41
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 55
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 121
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 34
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 1,
+          "choice": 1,
+          "time": 23
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 67
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 49
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 26
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 32
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 20
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 34
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 19
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 25
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 21
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 32
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 32
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 90
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 23
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 34
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 23
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 23
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 102
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 121
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 42
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 102
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 111
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 32
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 37
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 53
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 29
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 32
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 23
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 50
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 101
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 68
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 125
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 124
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 125
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 115
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 82
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 66
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 62
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 21
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 21
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 65
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 50
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 111
+        }
+      ]
+    },
+    {
+      "seed": 847004,
+      "goal": 5,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1756.6534494466352,
+          "minimum": 889.188676328392,
+          "closest_step": 118,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1756.6534494466352,
+          "minimum": 1200.0944386833553,
+          "closest_step": 42,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": 92,
+          "initial": 1756.6534494466352,
+          "minimum": 479.0093524166697,
+          "closest_step": 94,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 64
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 104
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 72
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 123
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 104
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 114
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 113
+        }
+      ]
+    },
+    {
+      "seed": 847004,
+      "goal": 7,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": 21,
+          "initial": 1203.9305664681563,
+          "minimum": 705.7822438529797,
+          "closest_step": 40,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1203.9305664681563,
+          "minimum": 743.344202197327,
+          "closest_step": 104,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1203.9305664681563,
+          "minimum": 248.2966376601174,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 80
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 84
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 105
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 85
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 106
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 77
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 115
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 118
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 58
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 54
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 67
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 69
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 63
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 86
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 73
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 40
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 87
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 86
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 108
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 80
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 58
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 77
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 102
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 96
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 53
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 96
+        }
+      ]
+    },
+    {
+      "seed": 847004,
+      "goal": 11,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1711.032524692595,
+          "minimum": 840.8361933636645,
+          "closest_step": 126,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": 8,
+          "initial": 1711.032524692595,
+          "minimum": 590.6039406631809,
+          "closest_step": 77,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": 15,
+          "initial": 1711.032524692595,
+          "minimum": 218.090239558613,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 66
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 110
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 122
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 70
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 85
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 74
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 84
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 114
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 110
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 123
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 64
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 121
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 109
+        }
+      ]
+    },
+    {
+      "seed": 847005,
+      "goal": 12,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": 34,
+          "initial": 1542.8203030463528,
+          "minimum": 320.6905245224071,
+          "closest_step": 125,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": 120,
+          "initial": 1542.8203030463528,
+          "minimum": 463.5027605997733,
+          "closest_step": 56,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": 110,
+          "initial": 1542.8203030463528,
+          "minimum": 846.7045624993694,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 92
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 97
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 126
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 67
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 97
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 122
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 108
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 94
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 102
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 128
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 105
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 103
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 79
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 120
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 64
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 82
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 121
+        }
+      ]
+    },
+    {
+      "seed": 847007,
+      "goal": 2,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1914.4724400942328,
+          "minimum": 873.6532052204325,
+          "closest_step": 90,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1914.4724400942328,
+          "minimum": 674.3237774938588,
+          "closest_step": 119,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1914.4724400942328,
+          "minimum": 683.6514903303275,
+          "closest_step": 112,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 102
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 118
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 116
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 78
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 78
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 90
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 104
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 124
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 123
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 98
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 77
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 89
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 69
+        }
+      ]
+    },
+    {
+      "seed": 847007,
+      "goal": 5,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1595.7097431295374,
+          "minimum": 933.2280971272933,
+          "closest_step": 128,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1595.7097431295374,
+          "minimum": 688.7317152109998,
+          "closest_step": 128,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1595.7097431295374,
+          "minimum": 1361.4531718534488,
+          "closest_step": 68,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 116
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 56
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 95
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 78
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 98
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 100
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 69
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 91
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 86
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 87
+        }
+      ]
+    },
+    {
+      "seed": 847007,
+      "goal": 5,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": 95,
+          "initial": 1262.8880079031146,
+          "minimum": 315.1438090606523,
+          "closest_step": 98,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1262.8880079031146,
+          "minimum": 984.0827637288518,
+          "closest_step": 57,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1262.8880079031146,
+          "minimum": 984.0830078767559,
+          "closest_step": 124,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 63
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 78
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 101
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 46
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 112
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 69
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 92
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 39
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 78
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 126
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 88
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 97
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 90
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 81
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 47
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 75
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 74
+        }
+      ]
+    },
+    {
+      "seed": 847007,
+      "goal": 6,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 2037.5805021787978,
+          "minimum": 258.06661234152864,
+          "closest_step": 92,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": 103,
+          "initial": 2037.5805021787978,
+          "minimum": 282.64703277955397,
+          "closest_step": 128,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 2037.5805021787978,
+          "minimum": 506.18376018545604,
+          "closest_step": 125,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 108
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 122
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 120
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 83
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 104
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 120
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 101
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 94
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 73
+        }
+      ]
+    },
+    {
+      "seed": 847007,
+      "goal": 9,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1446.3457299103325,
+          "minimum": 728.560134522914,
+          "closest_step": 78,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1446.3457299103325,
+          "minimum": 218.26411912175917,
+          "closest_step": 120,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1446.3457299103325,
+          "minimum": 852.4676965253437,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "replay_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 87
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 118
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 99
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 56
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 74
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 82
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 58
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 62
+        }
+      ]
+    },
+    {
+      "seed": 847008,
+      "goal": 2,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 976.107325048418,
+          "minimum": 548.0090598004565,
+          "closest_step": 128,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 976.107325048418,
+          "minimum": 282.9757478684149,
+          "closest_step": 60,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": 34,
+          "initial": 976.107325048418,
+          "minimum": 338.0040820666792,
+          "closest_step": 40,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 84
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 65
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 112
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 123
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 45
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 104
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 38
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 46
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 123
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 48
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 31
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 59
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 43
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 33
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 93
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 124
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 46
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 83
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 98
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 36
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 53
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 34
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 33
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 36
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 64
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 64
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 41
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 41
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 34
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 47
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 35
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 54
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 31
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 102
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 65
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 33
+        }
+      ]
+    },
+    {
+      "seed": 847009,
+      "goal": 3,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1310.565156254775,
+          "minimum": 906.8949927774389,
+          "closest_step": 30,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1310.565156254775,
+          "minimum": 433.8929248040572,
+          "closest_step": 70,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1310.565156254775,
+          "minimum": 285.86632721032265,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 51
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 90
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 89
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 108
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 36
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 87
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 110
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 105
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 122
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 62
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 86
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 98
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 46
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 99
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 105
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 50
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 91
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 97
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 60
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 63
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 73
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 55
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 49
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 51
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 71
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 67
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 92
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 116
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 51
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 67
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 105
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 53
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 65
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 87
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 53
+        }
+      ]
+    },
+    {
+      "seed": 847009,
+      "goal": 6,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 926.7602343338976,
+          "minimum": 296.46380404656895,
+          "closest_step": 70,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 926.7602343338976,
+          "minimum": 213.11730598929,
+          "closest_step": 128,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 926.7602343338976,
+          "minimum": 610.9630558935389,
+          "closest_step": 128,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 35
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 36
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 60
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 73
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 96
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 87
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 32
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 37
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 66
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 1,
+          "time": 55
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 37
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 41
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 113
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 1,
+          "time": 32
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 27
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 90
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 47
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 111
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 90
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 41
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 41
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 40
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 113
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 116
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 35
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 81
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 39
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 37
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 57
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 111
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 40
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 29
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 69
+        }
+      ]
+    },
+    {
+      "seed": 847009,
+      "goal": 13,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1234.4926958489903,
+          "minimum": 279.91039745878805,
+          "closest_step": 44,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": 104,
+          "initial": 1234.4926958489903,
+          "minimum": 213.60256641459392,
+          "closest_step": 124,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": 123,
+          "initial": 1234.4926958489903,
+          "minimum": 396.5294210918412,
+          "closest_step": 43,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 104
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 97
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 77
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 89
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 1,
+          "choice": 1,
+          "time": 72
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 103
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 126
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 33
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 55
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 119
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 55
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 109
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 84
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 83
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 46
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 74
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 104
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 50
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 81
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 1,
+          "time": 60
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 61
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 54
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 11,
+          "choice": 1,
+          "time": 46
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 52
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 70
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 63
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 94
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 51
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 65
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 51
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 64
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 51
+        }
+      ]
+    },
+    {
+      "seed": 847010,
+      "goal": 8,
+      "choice": 1,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 1471.0242346656157,
+          "minimum": 280.87358220681176,
+          "closest_step": 65,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 1471.0242346656157,
+          "minimum": 781.167197008518,
+          "closest_step": 34,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 1471.0242346656157,
+          "minimum": 769.0641879348051,
+          "closest_step": 69,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 93
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 86
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 0,
+          "time": 54
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 57
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 118
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 118
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 2,
+          "choice": 1,
+          "time": 97
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 48
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 121
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 63
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 0,
+          "time": 126
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 78
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 71
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 43
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 71
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 106
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 124
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 73
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 66
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 10,
+          "choice": 0,
+          "time": 49
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 113
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 11,
+          "choice": 0,
+          "time": 97
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 80
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 105
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 86
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 97
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 125
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 48
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 13,
+          "choice": 1,
+          "time": 56
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 58
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 15,
+          "choice": 0,
+          "time": 84
+        }
+      ]
+    },
+    {
+      "seed": 847011,
+      "goal": 4,
+      "choice": 0,
+      "own": [
+        {
+          "mode": "arrival_events_graph",
+          "rival_entry": null,
+          "initial": 215.66463282592127,
+          "minimum": 215.66463282592127,
+          "closest_step": 0,
+          "entry": null
+        },
+        {
+          "mode": "replay_memory_graph",
+          "rival_entry": null,
+          "initial": 215.66463282592127,
+          "minimum": 215.66463282592127,
+          "closest_step": 0,
+          "entry": null
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "rival_entry": null,
+          "initial": 215.66463282592127,
+          "minimum": 215.66463282592127,
+          "closest_step": 0,
+          "entry": null
+        }
+      ],
+      "witnesses": [
+        {
+          "mode": "arrival_events_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 53
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 0,
+          "choice": 1,
+          "time": 21
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 1,
+          "choice": 0,
+          "time": 60
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 107
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 2,
+          "choice": 0,
+          "time": 19
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 36
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 3,
+          "choice": 0,
+          "time": 113
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 4,
+          "choice": 1,
+          "time": 56
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 37
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 74
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 5,
+          "choice": 0,
+          "time": 39
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 111
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 6,
+          "choice": 1,
+          "time": 55
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 6,
+          "choice": 0,
+          "time": 83
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 71
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 7,
+          "choice": 1,
+          "time": 77
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 7,
+          "choice": 0,
+          "time": 59
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 84
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 45
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 8,
+          "choice": 1,
+          "time": 54
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 8,
+          "choice": 0,
+          "time": 93
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 88
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 9,
+          "choice": 0,
+          "time": 109
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 10,
+          "choice": 1,
+          "time": 124
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 12,
+          "choice": 1,
+          "time": 66
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 88
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 12,
+          "choice": 0,
+          "time": 106
+        },
+        {
+          "mode": "replay_memory_graph",
+          "goal": 13,
+          "choice": 0,
+          "time": 54
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 14,
+          "choice": 0,
+          "time": 55
+        },
+        {
+          "mode": "uniform_memory_graph",
+          "goal": 14,
+          "choice": 1,
+          "time": 44
+        },
+        {
+          "mode": "arrival_events_graph",
+          "goal": 15,
+          "choice": 1,
+          "time": 65
+        }
+      ]
+    }
+  ]
+}

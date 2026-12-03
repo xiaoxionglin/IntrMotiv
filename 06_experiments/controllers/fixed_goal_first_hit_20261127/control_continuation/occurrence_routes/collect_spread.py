@@ -22,7 +22,9 @@ def plan(replica):
     return concentrated, spread
 
 
-def capture(api, reset, actions, check_start, features, *, action_policy=None, goal=0, observe=None):
+def capture(api, reset, actions, check_start, features, *, action_policy=None, goal=0, observe=None, pose_policy=None):
+    if action_policy is not None and pose_policy is not None:
+        raise ValueError("Choose one action callback")
     obs, state = api["fresh"](reset)
     check_start(api["signature"](obs, state))
     data = {"position": [], "rotation": [], "projection_input": []}
@@ -40,6 +42,9 @@ def capture(api, reset, actions, check_start, features, *, action_policy=None, g
             if action_policy is not None:
                 action = action_policy(data["projection_input"][-1], executed[-1] if executed else None,
                                        len(actions) - step, action)
+            if pose_policy is not None:
+                action = pose_policy(data["position"][-1], data["rotation"][-1],
+                                     len(actions) - step, action)
             executed.append(action)
             obs, done = api["advance"](action)
             if done:

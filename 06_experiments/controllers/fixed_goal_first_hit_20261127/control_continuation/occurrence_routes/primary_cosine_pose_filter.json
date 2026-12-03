@@ -1,0 +1,281 @@
+{
+  "binding": [
+    "9ccb30ed9fa515d63f340b6f1a3d737a22a83c3637e8959566bfba8925d702b9",
+    "b525bd391ce2a4c7eb597f0a99db46a730094c37ea213c4e7b7f2693caeaf3e4",
+    "c97498df13885086e0a832830cf53721028afa92306f5ebfcb452a97b35013d6",
+    "b370d8b117ab4918753014884a82938a816f8cdd1126d977e13919fe4de76470",
+    "45682acbac6157194f4a5cdbc192981ec1cc20a26d6d91862aeda36daae1b4ba",
+    "407a9179ebbfb125e595eeb538c0258482437438ea609bec903c85dc4651ed56",
+    "0947254fe0068d7f3a4a416fcf6edd14a14acd1e84195d1fe8914b95b425ed83",
+    "562a42795396e619a0fadfc21e3063cc52c655734283f524ed5116ca86321f93"
+  ],
+  "scale": 61.09710416303148,
+  "calibration_queries": 2437,
+  "pooled": {
+    "rank32": {
+      "localization": {
+        "queries": 4096,
+        "known": 2921,
+        "exact": 365,
+        "nearby": 716,
+        "true_mass": 322.59714306898474,
+        "positive_true_mass": 1525
+      },
+      "control": {
+        "queries": 84188,
+        "optimal": 33236,
+        "zero_value": 32091,
+        "fallback": 0,
+        "total_regret": 24706.384175543986
+      }
+    },
+    "cosine32": {
+      "localization": {
+        "queries": 4096,
+        "known": 2921,
+        "exact": 361,
+        "nearby": 708,
+        "true_mass": 310.107254271232,
+        "positive_true_mass": 1525
+      },
+      "control": {
+        "queries": 84188,
+        "optimal": 33100,
+        "zero_value": 32073,
+        "fallback": 0,
+        "total_regret": 24689.69360564959
+      }
+    },
+    "cosine_full": {
+      "localization": {
+        "queries": 4096,
+        "known": 2921,
+        "exact": 392,
+        "nearby": 773,
+        "true_mass": 342.19123991889,
+        "positive_true_mass": 2909
+      },
+      "control": {
+        "queries": 84188,
+        "optimal": 34122,
+        "zero_value": 31956,
+        "fallback": 0,
+        "total_regret": 24626.215473450673
+      }
+    }
+  },
+  "by_block": {
+    "44": {
+      "rank32": {
+        "localization": {
+          "queries": 1024,
+          "known": 733,
+          "exact": 144,
+          "nearby": 233,
+          "true_mass": 132.38657324008733,
+          "positive_true_mass": 438
+        },
+        "control": {
+          "queries": 20271,
+          "optimal": 8719,
+          "zero_value": 7693,
+          "fallback": 0,
+          "total_regret": 6052.621975373979
+        }
+      },
+      "cosine32": {
+        "localization": {
+          "queries": 1024,
+          "known": 733,
+          "exact": 142,
+          "nearby": 231,
+          "true_mass": 126.93013861347951,
+          "positive_true_mass": 438
+        },
+        "control": {
+          "queries": 20271,
+          "optimal": 8688,
+          "zero_value": 7651,
+          "fallback": 0,
+          "total_regret": 6010.3339142463155
+        }
+      },
+      "cosine_full": {
+        "localization": {
+          "queries": 1024,
+          "known": 733,
+          "exact": 155,
+          "nearby": 248,
+          "true_mass": 141.39035229763434,
+          "positive_true_mass": 733
+        },
+        "control": {
+          "queries": 20271,
+          "optimal": 9198,
+          "zero_value": 7553,
+          "fallback": 0,
+          "total_regret": 5932.648492809903
+        }
+      }
+    },
+    "45": {
+      "rank32": {
+        "localization": {
+          "queries": 1024,
+          "known": 744,
+          "exact": 64,
+          "nearby": 168,
+          "true_mass": 49.98500529619213,
+          "positive_true_mass": 373
+        },
+        "control": {
+          "queries": 21134,
+          "optimal": 7121,
+          "zero_value": 8738,
+          "fallback": 0,
+          "total_regret": 6758.192468899644
+        }
+      },
+      "cosine32": {
+        "localization": {
+          "queries": 1024,
+          "known": 744,
+          "exact": 64,
+          "nearby": 163,
+          "true_mass": 48.728982769441004,
+          "positive_true_mass": 373
+        },
+        "control": {
+          "queries": 21134,
+          "optimal": 7072,
+          "zero_value": 8781,
+          "fallback": 0,
+          "total_regret": 6795.286104126753
+        }
+      },
+      "cosine_full": {
+        "localization": {
+          "queries": 1024,
+          "known": 744,
+          "exact": 57,
+          "nearby": 167,
+          "true_mass": 45.76081202535929,
+          "positive_true_mass": 735
+        },
+        "control": {
+          "queries": 21134,
+          "optimal": 6835,
+          "zero_value": 8991,
+          "fallback": 0,
+          "total_regret": 6956.330763484332
+        }
+      }
+    },
+    "46": {
+      "rank32": {
+        "localization": {
+          "queries": 1024,
+          "known": 740,
+          "exact": 68,
+          "nearby": 118,
+          "true_mass": 63.96921052368004,
+          "positive_true_mass": 365
+        },
+        "control": {
+          "queries": 22571,
+          "optimal": 9346,
+          "zero_value": 7728,
+          "fallback": 0,
+          "total_regret": 5915.964566296407
+        }
+      },
+      "cosine32": {
+        "localization": {
+          "queries": 1024,
+          "known": 740,
+          "exact": 65,
+          "nearby": 117,
+          "true_mass": 58.74687654639304,
+          "positive_true_mass": 365
+        },
+        "control": {
+          "queries": 22571,
+          "optimal": 9309,
+          "zero_value": 7673,
+          "fallback": 0,
+          "total_regret": 5865.883157939475
+        }
+      },
+      "cosine_full": {
+        "localization": {
+          "queries": 1024,
+          "known": 740,
+          "exact": 86,
+          "nearby": 151,
+          "true_mass": 76.00788815242723,
+          "positive_true_mass": 740
+        },
+        "control": {
+          "queries": 22571,
+          "optimal": 9916,
+          "zero_value": 7243,
+          "fallback": 0,
+          "total_regret": 5587.459682027978
+        }
+      }
+    },
+    "47": {
+      "rank32": {
+        "localization": {
+          "queries": 1024,
+          "known": 704,
+          "exact": 89,
+          "nearby": 197,
+          "true_mass": 76.25635400902524,
+          "positive_true_mass": 349
+        },
+        "control": {
+          "queries": 20212,
+          "optimal": 8050,
+          "zero_value": 7932,
+          "fallback": 0,
+          "total_regret": 5979.605164973955
+        }
+      },
+      "cosine32": {
+        "localization": {
+          "queries": 1024,
+          "known": 704,
+          "exact": 90,
+          "nearby": 197,
+          "true_mass": 75.70125634191845,
+          "positive_true_mass": 349
+        },
+        "control": {
+          "queries": 20212,
+          "optimal": 8031,
+          "zero_value": 7968,
+          "fallback": 0,
+          "total_regret": 6018.190429337045
+        }
+      },
+      "cosine_full": {
+        "localization": {
+          "queries": 1024,
+          "known": 704,
+          "exact": 94,
+          "nearby": 207,
+          "true_mass": 79.03218744346918,
+          "positive_true_mass": 701
+        },
+        "control": {
+          "queries": 20212,
+          "optimal": 8173,
+          "zero_value": 8169,
+          "fallback": 0,
+          "total_regret": 6149.7765351284625
+        }
+      }
+    }
+  }
+}
