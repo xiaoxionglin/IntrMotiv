@@ -58,3 +58,5 @@ NEMO2 analysis 8987523 compared all representations on the same 1,474 queries wi
 | Privileged position reference | 84.1% | 92.1% |
 
 The longer history contributed 16 additional matches over the short history at radius 200 and zero at radius 100. No tested event or action summary approached the physical support of this archive. This analysis uses fixed descriptors and nearest-reference retrieval. It cannot establish the ceiling of a learned temporal encoder. [Per-DG results](archived_events.json)
+
+Slurm accounting marked the original preflight `TIMEOUT` while the controller retained `COMPLETING` on n3102, leaving the replacement dependency unfulfilled. The [guarded release](release_timeout.sh) verified both states, the node health flag, and the replacement's node exclusion before removing the dependency from the already submitted job. Recovery 8987492 acquired the replay lock on n3103, compiled the map and published its first authenticated tapes. No duplicate job was submitted.
