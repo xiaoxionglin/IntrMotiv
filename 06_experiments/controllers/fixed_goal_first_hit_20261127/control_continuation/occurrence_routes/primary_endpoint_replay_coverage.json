@@ -1,0 +1,72 @@
+{
+  "fresh_commands": 242,
+  "decisions_per_arm": 4096,
+  "baseline": {
+    "observed_queries": 815,
+    "probe_queries": 2704,
+    "observed_outcomes": 581,
+    "probe_outcomes": 3243,
+    "prospective": {
+      "first16": {
+        "graph/unobserved_successor": 733,
+        "graph/observed_at_some_heading": 2922,
+        "graph/unobserved_action": 217
+      },
+      "before_region": {
+        "graph/unobserved_successor": 3834,
+        "graph/observed_at_some_heading": 14184,
+        "graph/unobserved_action": 1128,
+        "fallback/observed_at_some_heading": 211,
+        "fallback/unobserved_successor": 74,
+        "fallback/unobserved_action": 13,
+        "graph/unknown_cell": 4
+      }
+    }
+  },
+  "supplements": {
+    "replay": {
+      "observed_queries": 959,
+      "probe_queries": 2704,
+      "observed_outcomes": 677,
+      "probe_outcomes": 3243,
+      "prospective": {
+        "first16": {
+          "graph/unobserved_successor": 652,
+          "graph/observed_at_some_heading": 3159,
+          "graph/unobserved_action": 61
+        },
+        "before_region": {
+          "graph/unobserved_successor": 3424,
+          "graph/observed_at_some_heading": 15086,
+          "graph/unobserved_action": 636,
+          "fallback/observed_at_some_heading": 216,
+          "fallback/unobserved_successor": 72,
+          "graph/unknown_cell": 4,
+          "fallback/unobserved_action": 10
+        }
+      }
+    },
+    "uniform": {
+      "observed_queries": 1008,
+      "probe_queries": 2704,
+      "observed_outcomes": 733,
+      "probe_outcomes": 3243,
+      "prospective": {
+        "first16": {
+          "graph/observed_at_some_heading": 3069,
+          "graph/unobserved_successor": 639,
+          "graph/unobserved_action": 164
+        },
+        "before_region": {
+          "graph/observed_at_some_heading": 15022,
+          "graph/unobserved_successor": 3422,
+          "graph/unobserved_action": 702,
+          "fallback/observed_at_some_heading": 229,
+          "fallback/unobserved_successor": 62,
+          "fallback/unobserved_action": 7,
+          "graph/unknown_cell": 4
+        }
+      }
+    }
+  }
+}

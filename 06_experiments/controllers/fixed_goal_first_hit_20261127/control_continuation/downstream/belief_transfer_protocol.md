@@ -23,7 +23,7 @@ NEMO2 workspace directory `first_hit_control_20261127/downstream_endpoint_loc3_2
 | Production | 8994957–8994962 |
 | Paired scoring | 8994963 |
 
-Production requires the parity and rewarded smoke gates to pass. Each arm has a four-hour scheduler limit based on the earlier whole-cell runtimes. The interaction budget is identical across arms and panels.
+Parity job 8994955 reproduced all 128 decisions on each of the four archived DG4 and DG13 occurrence trajectories, including the action, winner, pose and fallback traces. Rewarded gate 8994956 verified three matched resets and 384 decisions per arm with the same checkpoint and rewarded level hashes as the whole-cell panel. All six production jobs started after the gate passed. Each arm has a four-hour scheduler limit based on the earlier whole-cell runtimes. The interaction budget is identical across arms and panels.
 
 ## Earlier whole-cell panel
 
