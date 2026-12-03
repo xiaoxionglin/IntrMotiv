@@ -1,0 +1,115 @@
+{
+  "release": "bc6d93f46a6437c73de0f83bfad6b67307a7acb6d60d1933a0c189608db23515",
+  "rows": [
+    {
+      "goal": 2,
+      "seed": 847005,
+      "choice": 0,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          124,
+          null
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              73,
+              82
+            ],
+            "first": 0,
+            "already_inside": false
+          },
+          "changed_actions": 90
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 109
+        }
+      }
+    },
+    {
+      "goal": 2,
+      "seed": 847005,
+      "choice": 1,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "sealed": {
+        "arrival_events_graph": [
+          null,
+          126
+        ],
+        "replay_memory_graph": [
+          null,
+          84
+        ],
+        "uniform_memory_graph": [
+          null,
+          126
+        ]
+      },
+      "outcomes": {
+        "replay": {
+          "physical": {
+            "times": [
+              null,
+              84
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 0
+        },
+        "mixed_0": {
+          "physical": {
+            "times": [
+              null,
+              null
+            ],
+            "first": null,
+            "already_inside": false
+          },
+          "changed_actions": 104
+        },
+        "mixed_1": {
+          "physical": {
+            "times": [
+              null,
+              92
+            ],
+            "first": 1,
+            "already_inside": false
+          },
+          "changed_actions": 99
+        }
+      }
+    }
+  ]
+}
