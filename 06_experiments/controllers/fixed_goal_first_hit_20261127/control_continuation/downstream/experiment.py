@@ -41,7 +41,7 @@ def load_module(name, path):
     return module
 
 
-def run(mode, seed, smoke, *, panel_goal=None):
+def run(mode, seed, smoke, *, panel_goal=None, second_goal=None):
     import torch
 
     if not os.environ.get("SLURM_JOB_ID"):
@@ -94,14 +94,20 @@ def run(mode, seed, smoke, *, panel_goal=None):
     rows = []
     horizon = 128
     panel = panel_goal is not None
-    train, test = (48, 48) if panel else ((2, 1) if smoke else (64, 32))
+    switching_panel = second_goal is not None
+    if switching_panel:
+        assert panel and mode == "member"
+        train, test = (1, 1) if smoke else (32, 48)
+    else:
+        train, test = (48, 48) if panel else ((2, 1) if smoke else (64, 32))
     env = make_env_func_batched(cfg, env_config=engine.AttrDict(worker_index=0, vector_index=0, env_id=0), render_mode=None)
     env.unwrapped.reset_on_init = False
     for i in range(train + test):
         training = i < train
         if panel:
             goal = panel_goal
-            reset_seed = (843000 + i) if training else (844000 + i - train)
+            selection_start = 846000 if switching_panel else 843000
+            reset_seed = (selection_start + i) if training else (844000 + i - train)
         else:
             goal = manager.choose(training)
             reset_seed = 810000 + seed * 1000 + (i if training else 500 + i - train)
@@ -116,13 +122,20 @@ def run(mode, seed, smoke, *, panel_goal=None):
         first_hit = None
         raw_scores = []
         dg_times = [None] * 16
-        ids = torch.tensor([goal], device=device)
+        command = goal
+        ids = torch.tensor([command], device=device)
+        prefix_actions = []
         with torch.no_grad():
             for t in range(horizon):
+                if switching_panel and t == horizon // 2 and second_goal != command:
+                    # Discard the old destination, preserving the worker's observation history.
+                    routes.cursor = None
+                    command = second_goal
+                    ids = torch.tensor([command], device=device)
                 head = actor.forward_head(engine.prepare_and_normalize_obs(actor, obs))
                 core, state = actor.forward_core(head, state)
                 # The blind worker has no command input through its observation features.
-                conditioned = engine.condition_for_target(actor, core, -1, goal)
+                conditioned = engine.condition_for_target(actor, core, -1, command)
                 x = fixed_goal_input(conditioned, ids, layout).cpu().numpy()
                 w, s = state_codes(x, 16, report["expanded"])
                 if first_end is None and w[0] < 16 and dg_times[w[0]] is None:
@@ -131,7 +144,9 @@ def run(mode, seed, smoke, *, panel_goal=None):
                 if mode == "blind" and (int(lo) <= layout.goal_start < int(hi) or int(lo) < layout.goal_start + 16 <= int(hi)):
                     mask = np.arange(int(lo), int(hi))[active]
                     assert not np.any((mask >= layout.goal_start) & (mask < layout.goal_start + 16))
-                action = routes.choose(feature, int(s[0]), int(w[0]), goal, horizon-t, int(weights[s[0],goal]))
+                action = routes.choose(feature, int(s[0]), int(w[0]), command, horizon-t, int(weights[s[0],command]))
+                if t < horizon // 2 and first_end is None:
+                    prefix_actions.append(action)
                 obs, _, term, trunc, infos = env.step(engine.preprocess_actions(info, torch.tensor([[action]], device=device)))
                 if bool(engine.make_dones(term, trunc)[0]):
                     stats = infos[0]["episode_extra_stats"]
@@ -149,13 +164,18 @@ def run(mode, seed, smoke, *, panel_goal=None):
         rows.append(dict(training=training, reset_seed=reset_seed, image_hash=signature,
                          position=np.asarray(position).tolist(), rotation=np.asarray(rotation).tolist(),
                          goal=goal, first_hit=first_hit, first_end=first_end, raw_scores=raw_scores,
-                         dg_times=dg_times))
+                         dg_times=dg_times,
+                         prefix_actions_sha256=hashlib.sha256(bytes(prefix_actions)).hexdigest()))
     assert module_hash(actor) == plan["expected_frozen"]["actor"]
     env.close()
     result = dict(mode=mode, seed=seed, horizon=horizon, checkpoint=manifest["source_checkpoint_sha256"],
                   release=table.digest(release/"release.sha256"), level=table.digest(levels/(name+".lua")),
                   frameskip=cfg.env_frameskip, attempts=manager.attempts.tolist(), hits=manager.hits.tolist(), rows=rows)
     filename = f"panel_{mode}_{panel_goal}.json" if panel else f"{'smoke' if smoke else 'result'}_{mode}_{seed}.json"
+    if switching_panel:
+        result["second_goal"] = second_goal
+        result["switch_after"] = horizon // 2
+        filename = f"switch_{panel_goal}_{second_goal}.json" if not smoke else "switch_smoke.json"
     temp = work / (filename + f".{os.environ['SLURM_JOB_ID']}.tmp")
     temp.write_text(json.dumps(result))
     temp.replace(work / filename)
@@ -167,5 +187,6 @@ if __name__ == "__main__":
     p.add_argument("seed", type=int)
     p.add_argument("--smoke", action="store_true")
     p.add_argument("--panel-goal", type=int, choices=range(16))
+    p.add_argument("--second-goal", type=int, choices=range(16))
     args = p.parse_args()
-    run(args.mode, args.seed, args.smoke, panel_goal=args.panel_goal)
+    run(args.mode, args.seed, args.smoke, panel_goal=args.panel_goal, second_goal=args.second_goal)

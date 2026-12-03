@@ -1,0 +1,11 @@
+# A single command switch while keeping the route worker frozen
+
+The exact toy check in the [command-panel study](command_panel.md) shows that the set of destinations reachable in two requests can strictly contain the destinations reachable by any sustained request. The native intervention issues a first request for 64 decisions, replaces it with a second request, and stops scoring at decision 128. At a genuine command change it invalidates the pending route cursor and preserves the worker's recurrent state, previous observation/action key and encounter history. A repeated request preserves the cursor. The same first command must produce identical actions up to the handoff or first termination.
+
+Screen all ordered pairs of DG0, DG8, DG12 and DG14, including the four sustained diagonals. These were the top four by pickups in the preceding selection cohort, independent of the confirmation ranking. Use 32 new selection resets beginning at seed 846000. Select the switched pair with the most pickups, breaking ties lexicographically. Score that pair on the previously enrolled 48 confirmation starts from the sustained-request panel. No switching outcomes from those starts enter selection. The sustained comparison outcomes on those starts were examined in aggregate before this study. Compare against (1) the new matched sustained first-command diagonal, (2) the archived blind controller, and (3) the complete archived union of all 16 sustained requests on those same starts. Report how many starts outside that union are recovered by the selected pair and by any tested pair. The latter is a retrospective coverage estimate. All policies have the same maximum interaction budget per trial and the same native physical pickup endpoint.
+
+This screen tests the added action of switching at fixed time. It does not train a manager to choose handoffs. The 12 explored switched pairs also sample only a subset of possible orderings.
+
+## Provenance
+
+NEMO2 preflight 8987393 completed. Production jobs 8987395–8987410 run independently under the print-reviewed matrix in `downstream_switch_20261203_r1`. The scorer checks matching pre-switch actions against each new sustained diagonal and exact physical/image starts against the previous panel. It also checks that the new diagonals reproduce the archived pickup times on the shared cohort.
