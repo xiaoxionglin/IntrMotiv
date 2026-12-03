@@ -286,3 +286,18 @@ The [visual graph](visual_graph.py) fits a prefix of farthest-first cosine proto
 Audit 8988028 compared three prespecified prototype resolutions using blocks 32–43 for the graph and 44–47 for held-out observations. With 128, 512 and 1,024 prototypes, observed successor support was 3,684, 2,587 and 1,826 of 4,096 transitions. The nearest prototype's recorded pose was within 100 world units and 20 degrees on 93, 180 and 292 queries, respectively. On the registered occurrence commands, assigned prototype observations were physically local on 380/4,927, 116/1,105 and 49/416 held-out assignments. Two DG pairs merged at 128 prototypes, one at 512, and zero at 1,024. Greater resolution improves physical specificity but loses some empirical transition support. Even 1,024 prototypes left a wide gap to physical localization. High held-out discrete transition support in the coarse graph can coexist with spatial aliasing. [Matched graph audit](primary_visual_graph.json)
 
 Native preflight 8988040 tests the middle 512-node resolution on DG0, whose two exemplars remain distinct. It compares with the already studied pose-labeled graph using framewise visual belief, then checks physical arrival from the same reset and decision budget. The prototype graph receives frozen observations and primitive actions for graph construction, and two archive view exemplars for its commands. The physical atlas was used to enroll and score the comparison. The graph builder and live action selection do not receive coordinates. Analysis 8988026 remains queued behind the separate all-DG vision panel, with parity checks against all earlier privileged trajectories.
+
+## Short visual context and native observation-only control
+
+Job 8988044 evaluated 512 visual prototypes on 4,096 held-out transitions, giving all arms the same successor label space. The contextual models used the preceding action, preceding visual prototype, or both. Each contextual action estimate needed evidence from at least two exploration tapes; otherwise it fell back to the current-visual model.
+
+| Context | Contextual transition used | Mean probability of observed successor | Modal successor accuracy | Nearby matching reference |
+|---|---:|---:|---:|---:|
+| Current visual prototype | 3,991 | 17.7% | 27.5% | 716/4,096 |
+| Previous action | 2,990 | 18.6% | 26.3% | 429/4,096 |
+| Previous visual prototype | 1,628 | 19.2% | 26.0% | 466/4,096 |
+| Previous view and action | 1,007 | 19.0% | 26.6% | 467/4,096 |
+
+The current-visual arm uses all observed action records, including those from one tape. Adding short context modestly raised the probability assigned to the observed successor but reduced modal prediction and 100-unit, 20-degree physical matching. No tested context resolves visual aliasing reliably. A qualifier that only improves transition likelihood can still degrade the geometry required for navigation. [Held-out per-tape results](primary_visual_context.json)
+
+Native job 8988040 exactly reproduced both earlier framewise vision paths using the graph built from recorded pose. Both reached their requested regions first at decision 11. The graph built directly from visual prototypes chose the same physical region under both requests at decision 15. It was correct for one occurrence and rival-first for the other, and it never entered the other region in either run. Every action before those entries came from the graph rather than fallback. This establishes loss of physical command discrimination in this matched start after removing pose labels during graph construction. The all-DG evaluation of the pose-labeled, vision-at-execution graph continues separately. [Verified native comparison](primary_prototype_graph_preflight.json)

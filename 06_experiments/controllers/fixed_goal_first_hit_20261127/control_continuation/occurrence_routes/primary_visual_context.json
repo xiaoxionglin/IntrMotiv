@@ -1,0 +1,661 @@
+{
+  "prototypes": 512,
+  "tapes": [
+    {
+      "tape": 0,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 52,
+          "transition_known": 249,
+          "successor_mass": 42.19060079508325,
+          "modal_successor": 63.19444444444446,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 251,
+          "close": 31,
+          "transition_known": 165,
+          "successor_mass": 47.872646259939714,
+          "modal_successor": 65.14444444444445,
+          "fallback": 91
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 211,
+          "close": 28,
+          "transition_known": 95,
+          "successor_mass": 44.592112573938344,
+          "modal_successor": 61.52777777777779,
+          "fallback": 161
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 168,
+          "close": 29,
+          "transition_known": 46,
+          "successor_mass": 43.514537597259206,
+          "modal_successor": 63.86111111111112,
+          "fallback": 210
+        }
+      }
+    },
+    {
+      "tape": 1,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 37,
+          "transition_known": 246,
+          "successor_mass": 39.231608892764086,
+          "modal_successor": 64.41111111111113,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 243,
+          "close": 20,
+          "transition_known": 188,
+          "successor_mass": 40.871876905614286,
+          "modal_successor": 62.41666666666667,
+          "fallback": 68
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 155,
+          "close": 29,
+          "transition_known": 82,
+          "successor_mass": 40.31922612108973,
+          "modal_successor": 54.90000000000002,
+          "fallback": 174
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 132,
+          "close": 26,
+          "transition_known": 58,
+          "successor_mass": 39.46622179570302,
+          "modal_successor": 55.966666666666676,
+          "fallback": 198
+        }
+      }
+    },
+    {
+      "tape": 2,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 80,
+          "transition_known": 256,
+          "successor_mass": 43.27338021112596,
+          "modal_successor": 70.58333333333333,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 64,
+          "transition_known": 187,
+          "successor_mass": 47.75500624065899,
+          "modal_successor": 67.47619047619047,
+          "fallback": 69
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 220,
+          "close": 58,
+          "transition_known": 116,
+          "successor_mass": 44.779521123751756,
+          "modal_successor": 65.41666666666667,
+          "fallback": 140
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 181,
+          "close": 62,
+          "transition_known": 66,
+          "successor_mass": 47.51311217414623,
+          "modal_successor": 66.75,
+          "fallback": 190
+        }
+      }
+    },
+    {
+      "tape": 3,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 27,
+          "transition_known": 247,
+          "successor_mass": 54.70006883779955,
+          "modal_successor": 83.16666666666669,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 245,
+          "close": 19,
+          "transition_known": 196,
+          "successor_mass": 53.67284732545611,
+          "modal_successor": 75.775,
+          "fallback": 60
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 193,
+          "close": 20,
+          "transition_known": 96,
+          "successor_mass": 59.58860911060491,
+          "modal_successor": 82.53333333333335,
+          "fallback": 160
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 158,
+          "close": 20,
+          "transition_known": 75,
+          "successor_mass": 57.81276262470939,
+          "modal_successor": 78.74999999999999,
+          "fallback": 181
+        }
+      }
+    },
+    {
+      "tape": 4,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 41,
+          "transition_known": 253,
+          "successor_mass": 47.39129020154118,
+          "modal_successor": 81.90833333333333,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 251,
+          "close": 25,
+          "transition_known": 188,
+          "successor_mass": 54.41560062149134,
+          "modal_successor": 78.825,
+          "fallback": 68
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 229,
+          "close": 26,
+          "transition_known": 117,
+          "successor_mass": 49.50377081109362,
+          "modal_successor": 68.36666666666669,
+          "fallback": 139
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 185,
+          "close": 25,
+          "transition_known": 50,
+          "successor_mass": 50.12985271004619,
+          "modal_successor": 78.40833333333333,
+          "fallback": 206
+        }
+      }
+    },
+    {
+      "tape": 5,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 36,
+          "transition_known": 241,
+          "successor_mass": 35.82750831755713,
+          "modal_successor": 53.15833333333334,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 245,
+          "close": 15,
+          "transition_known": 174,
+          "successor_mass": 36.77578393236289,
+          "modal_successor": 49.233333333333334,
+          "fallback": 82
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 161,
+          "close": 27,
+          "transition_known": 64,
+          "successor_mass": 37.5814624460723,
+          "modal_successor": 50.491666666666674,
+          "fallback": 192
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 125,
+          "close": 21,
+          "transition_known": 37,
+          "successor_mass": 35.198076194093034,
+          "modal_successor": 50.991666666666674,
+          "fallback": 219
+        }
+      }
+    },
+    {
+      "tape": 6,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 42,
+          "transition_known": 248,
+          "successor_mass": 50.82782571213014,
+          "modal_successor": 77.36666666666667,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 244,
+          "close": 28,
+          "transition_known": 166,
+          "successor_mass": 54.731348003223864,
+          "modal_successor": 75.175,
+          "fallback": 90
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 199,
+          "close": 31,
+          "transition_known": 104,
+          "successor_mass": 51.071282871609036,
+          "modal_successor": 68.7,
+          "fallback": 152
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 165,
+          "close": 34,
+          "transition_known": 59,
+          "successor_mass": 55.32545713187288,
+          "modal_successor": 78.53333333333333,
+          "fallback": 197
+        }
+      }
+    },
+    {
+      "tape": 7,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 51,
+          "transition_known": 245,
+          "successor_mass": 64.24705197266347,
+          "modal_successor": 94.69999999999999,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 251,
+          "close": 15,
+          "transition_known": 192,
+          "successor_mass": 67.62714990699776,
+          "modal_successor": 95.16666666666666,
+          "fallback": 64
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 185,
+          "close": 32,
+          "transition_known": 106,
+          "successor_mass": 69.91027024119288,
+          "modal_successor": 94.76666666666668,
+          "fallback": 150
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 153,
+          "close": 31,
+          "transition_known": 89,
+          "successor_mass": 68.08371052884355,
+          "modal_successor": 93.98333333333332,
+          "fallback": 167
+        }
+      }
+    },
+    {
+      "tape": 8,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 39,
+          "transition_known": 253,
+          "successor_mass": 36.616500984873795,
+          "modal_successor": 51.95,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 250,
+          "close": 20,
+          "transition_known": 192,
+          "successor_mass": 37.88739429179638,
+          "modal_successor": 48.916666666666664,
+          "fallback": 64
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 220,
+          "close": 24,
+          "transition_known": 125,
+          "successor_mass": 44.45794175358697,
+          "modal_successor": 52.7,
+          "fallback": 131
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 181,
+          "close": 21,
+          "transition_known": 64,
+          "successor_mass": 41.235646503103986,
+          "modal_successor": 53.28333333333333,
+          "fallback": 192
+        }
+      }
+    },
+    {
+      "tape": 9,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 45,
+          "transition_known": 249,
+          "successor_mass": 48.26501620366968,
+          "modal_successor": 77.71785714285713,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 250,
+          "close": 25,
+          "transition_known": 200,
+          "successor_mass": 50.06893040131736,
+          "modal_successor": 77.06071428571425,
+          "fallback": 56
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 180,
+          "close": 24,
+          "transition_known": 106,
+          "successor_mass": 52.52606993632047,
+          "modal_successor": 71.91785714285714,
+          "fallback": 150
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 150,
+          "close": 25,
+          "transition_known": 72,
+          "successor_mass": 51.92036187602799,
+          "modal_successor": 75.46785714285713,
+          "fallback": 184
+        }
+      }
+    },
+    {
+      "tape": 10,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 40,
+          "transition_known": 250,
+          "successor_mass": 38.15640702759763,
+          "modal_successor": 60.87500000000001,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 248,
+          "close": 35,
+          "transition_known": 195,
+          "successor_mass": 40.47138448413714,
+          "modal_successor": 58.97619047619048,
+          "fallback": 61
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 219,
+          "close": 23,
+          "transition_known": 139,
+          "successor_mass": 42.91858022008042,
+          "modal_successor": 52.208333333333336,
+          "fallback": 117
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 192,
+          "close": 31,
+          "transition_known": 67,
+          "successor_mass": 42.40785301280068,
+          "modal_successor": 53.40833333333334,
+          "fallback": 189
+        }
+      }
+    },
+    {
+      "tape": 11,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 51,
+          "transition_known": 254,
+          "successor_mass": 50.865396487971005,
+          "modal_successor": 86.91666666666666,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 250,
+          "close": 22,
+          "transition_known": 206,
+          "successor_mass": 50.381287957280335,
+          "modal_successor": 74.71666666666667,
+          "fallback": 50
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 185,
+          "close": 38,
+          "transition_known": 113,
+          "successor_mass": 57.03023137706066,
+          "modal_successor": 83.41666666666667,
+          "fallback": 143
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 156,
+          "close": 33,
+          "transition_known": 93,
+          "successor_mass": 55.504243223270116,
+          "modal_successor": 78.11666666666667,
+          "fallback": 163
+        }
+      }
+    },
+    {
+      "tape": 12,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 49,
+          "transition_known": 251,
+          "successor_mass": 38.51091341746045,
+          "modal_successor": 62.89285714285715,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 247,
+          "close": 34,
+          "transition_known": 171,
+          "successor_mass": 41.5191824115435,
+          "modal_successor": 56.05952380952381,
+          "fallback": 85
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 209,
+          "close": 29,
+          "transition_known": 92,
+          "successor_mass": 42.714242868505934,
+          "modal_successor": 60.72619047619049,
+          "fallback": 164
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 171,
+          "close": 31,
+          "transition_known": 46,
+          "successor_mass": 42.77860233985347,
+          "modal_successor": 59.22619047619048,
+          "fallback": 210
+        }
+      }
+    },
+    {
+      "tape": 13,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 56,
+          "transition_known": 251,
+          "successor_mass": 45.355447977716345,
+          "modal_successor": 64.08333333333334,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 252,
+          "close": 39,
+          "transition_known": 204,
+          "successor_mass": 47.25284008617541,
+          "modal_successor": 65.33333333333334,
+          "fallback": 52
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 179,
+          "close": 43,
+          "transition_known": 99,
+          "successor_mass": 50.30655532011604,
+          "modal_successor": 64.83333333333334,
+          "fallback": 157
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 156,
+          "close": 35,
+          "transition_known": 75,
+          "successor_mass": 49.45705103482363,
+          "modal_successor": 65.58333333333334,
+          "fallback": 181
+        }
+      }
+    },
+    {
+      "tape": 14,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 28,
+          "transition_known": 245,
+          "successor_mass": 42.87985969691476,
+          "modal_successor": 68.36666666666667,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 243,
+          "close": 16,
+          "transition_known": 167,
+          "successor_mass": 43.49734486811857,
+          "modal_successor": 60.90952380952382,
+          "fallback": 89
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 199,
+          "close": 16,
+          "transition_known": 92,
+          "successor_mass": 46.43340562030072,
+          "modal_successor": 64.61666666666667,
+          "fallback": 164
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 165,
+          "close": 19,
+          "transition_known": 45,
+          "successor_mass": 46.951376230552924,
+          "modal_successor": 69.45,
+          "fallback": 211
+        }
+      }
+    },
+    {
+      "tape": 15,
+      "results": {
+        "visual": {
+          "queries": 256,
+          "context_known": 256,
+          "close": 42,
+          "transition_known": 253,
+          "successor_mass": 45.92095804272908,
+          "modal_successor": 66.91666666666666,
+          "fallback": 0
+        },
+        "action": {
+          "queries": 256,
+          "context_known": 246,
+          "close": 21,
+          "transition_known": 199,
+          "successor_mass": 47.09779384796113,
+          "modal_successor": 64.36666666666667,
+          "fallback": 57
+        },
+        "view": {
+          "queries": 256,
+          "context_known": 178,
+          "close": 18,
+          "transition_known": 82,
+          "successor_mass": 51.72537853829037,
+          "modal_successor": 67.5,
+          "fallback": 174
+        },
+        "view_action": {
+          "queries": 256,
+          "context_known": 137,
+          "close": 24,
+          "transition_known": 65,
+          "successor_mass": 50.72122030189075,
+          "modal_successor": 67.75,
+          "fallback": 191
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "binding": [
+    "ab4fdc4d02bb33af01671b184eef980049087925d834c5c7df229fcf269b5abb",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    0,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "visual_control_parity": true,
+  "rows": [
+    {
+      "mode": "visual_graph",
+      "choice": 0,
+      "times": [
+        11,
+        null
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 11,
+      "graph_before_first": 11,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "visual_graph",
+      "choice": 1,
+      "times": [
+        116,
+        11
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 11,
+      "graph_before_first": 11,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "prototype_graph",
+      "choice": 0,
+      "times": [
+        null,
+        15
+      ],
+      "outcome": "rival_first",
+      "target_arrived": false,
+      "decisions_before_first": 15,
+      "graph_before_first": 15,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "prototype_graph",
+      "choice": 1,
+      "times": [
+        null,
+        15
+      ],
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 15,
+      "graph_before_first": 15,
+      "entry_action": "graph"
+    }
+  ]
+}
