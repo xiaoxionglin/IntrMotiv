@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.sparse import csr_matrix
 
-from contingent_bounds import action_bounds, action_kernels, certified_action
+from contingent_bounds import action_bounds, action_kernels, certified_action, prefer_certified_improvement, reactive_lower_values
 from pose_control import TransitionGraph
 from score_contingent_goal import diagnostic_fork
 from stochastic_contingency import StochasticContingency
@@ -28,6 +28,17 @@ def test_pruned_bounds_are_conservative_and_full_search_resolves_action():
 
 def test_overlap_remains_unresolved():
     assert certified_action(np.array([[.2, .8], [.3, .7]])) == -1
+
+
+def test_stochastic_successor_weights_and_unresolved_outcomes_keep_their_mass():
+    graph = TransitionGraph(np.array([0] * 4 + [1]), np.array([1, 2, 1, 2, 2]),
+                            np.array([0, 0, 0, 0, 0]), size=3, actions=2)
+    _, continuation = graph.solve_regions(np.array([-1, -1, 0]), choice=0, horizon=2)
+    belief = np.array([.6, .4])
+    kernels = action_kernels(graph)
+    assert np.allclose(kernels[0] @ np.r_[belief, 0.], [0., .3, .7])
+    q = action_bounds(belief, 2, 2, 0., kernels, csr_matrix([[1., 1.]]), continuation, 2)
+    assert np.allclose(q, [[1., 1.], [0., 0.]])
 
 
 def test_sparse_search_matches_noisy_fork_oracle_at_all_depths():
@@ -58,3 +69,12 @@ def test_sparse_search_matches_noisy_fork_oracle_at_all_depths():
         assert np.allclose(bounds[:, 1], oracle.action_values(prior, horizon, depth))
     assert np.allclose(bounds[:, 0], bounds[:, 1])
     assert certified_action(bounds) == actions.index("inspect")
+    reactive = reactive_lower_values(kernels, sparse, continuation, np.full(target, 1 / target))
+    for cap in (0, 1, 8, None):
+        limited = action_bounds(belief, horizon, 3, .02, kernels, sparse, continuation, target,
+                                lower_q=reactive, max_expansions=cap)
+        assert np.all(limited[:, 0] <= bounds[:, 0] + 1e-12)
+        assert np.all(limited[:, 1] + 1e-12 >= bounds[:, 1])
+        assert np.all(limited[:, 0] <= limited[:, 1] + 1e-12)
+    assert prefer_certified_improvement(limited, actions.index("rush")) == actions.index("inspect")
+    assert prefer_certified_improvement(np.array([[.2, .8], [.3, .7]]), 0) == 0

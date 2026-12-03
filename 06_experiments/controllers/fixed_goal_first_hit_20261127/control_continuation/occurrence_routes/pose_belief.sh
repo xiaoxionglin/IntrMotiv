@@ -40,6 +40,12 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --contingent-prospective ]]; then
+    shift
+    sha256sum --quiet -c contingent_prospective_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python contingent_prospective_r1/relative_prospective.py "$@" --contingent
+fi
 if [[ "${1:-}" == --relative-prospective ]]; then
     shift
     sha256sum --quiet -c relative_prospective_r1.sha256
