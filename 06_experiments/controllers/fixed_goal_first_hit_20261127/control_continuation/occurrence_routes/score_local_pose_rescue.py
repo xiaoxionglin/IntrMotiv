@@ -27,7 +27,9 @@ def approach_step(positions, target, radius=300):
     return int(samples[0]) if len(samples) else None
 
 
-def release_name(union, transport, refine=False):
+def release_name(union, transport, refine=False, relative=False):
+    if relative:
+        return "local_pose_relative_native_r1"
     if refine:
         return "local_pose_refine_native_r1"
     if transport:
@@ -35,9 +37,9 @@ def release_name(union, transport, refine=False):
     return "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
 
 
-def run(root, goal, seed, *, union=False, transport=False, refine=False):
-    name = release_name(union, transport, refine)
-    union = union or transport or refine
+def run(root, goal, seed, *, union=False, transport=False, refine=False, relative=False):
+    name = release_name(union, transport, refine, relative)
+    union = union or transport or refine or relative
     release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
@@ -55,12 +57,16 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False):
     assert eligible
     arms = ("union",) if union else (None, "replay", "uniform")
     points, models, _, plans, fallback = load_endpoint_memory(root, goal, arms)
-    if transport or refine:
+    if transport or refine or relative:
         from collect_branches import training_tapes
         from score_endpoint_replay import load_supplements
 
         supplements = load_supplements(root.parent / "occurrence_endpoint_replay_20261203_r2")
         memory = training_tapes(root) + supplements["replay"] + supplements["uniform"]
+    if relative:
+        from relative_fallback import RelativeFallback
+
+        motor = RelativeFallback.from_tapes(memory, models[0].actions)
     if refine:
         from adaptive_pose import AdaptiveArrivalEvents, AdaptivePose
 
@@ -97,6 +103,7 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False):
             model = models[model_index]
             winners, details = [], []
             status = Counter()
+            relative_actions = 0
 
             def verify_start(signature):
                 assert start_digest(signature) == reference[choice]["start_sha256"]
@@ -107,6 +114,7 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False):
                 details.append(int(detail[0]))
 
             def decide(position, rotation, remaining, forced):
+                nonlocal relative_actions
                 if 128 - remaining < trigger:
                     return forced
                 key, = pose_key(position[None], rotation[None, 1], 100)
@@ -124,6 +132,11 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False):
                         status["supported"] += 1
                         return int(values.argmax())
                     status["no_route"] += 1
+                if relative and np.linalg.norm(position[:2] - points[choice]) <= 300:
+                    action = motor.action(position[:2], rotation[1], points[choice], remaining)
+                    if action >= 0:
+                        relative_actions += 1
+                        return action
                 return int(fallback[details[-1], goal])
 
             with projection_inputs(api["actor"]) as buffer:
@@ -137,6 +150,8 @@ def run(root, goal, seed, *, union=False, transport=False, refine=False):
                              original_times=archived["physical"]["times"], physical=physical,
                              status=status, closest=float(np.linalg.norm(
                                  tape["position"][:, :2] - points[choice], axis=1).min())))
+            if relative:
+                rows[-1]["relative_actions"] = relative_actions
         engine.gate_state(api, adapter, evaluator, plan)
 
     engine.native(table.WORK, plan, execute)
@@ -151,10 +166,12 @@ if __name__ == "__main__":
     variant.add_argument("--union", action="store_true")
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
+    variant.add_argument("--relative", action="store_true")
     args = parser.parse_args()
     root = Path.cwd()
-    result = run(root, args.goal, args.seed, union=args.union, transport=args.transport, refine=args.refine)
-    name = release_name(args.union, args.transport, args.refine)
+    result = run(root, args.goal, args.seed, union=args.union, transport=args.transport,
+                 refine=args.refine, relative=args.relative)
+    name = release_name(args.union, args.transport, args.refine, args.relative)
     target = root / name / f"report_{args.goal}_{args.seed}.json"
     temporary = target.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
     temporary.write_text(json.dumps(result, indent=2))
