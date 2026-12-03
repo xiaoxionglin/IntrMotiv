@@ -1,4 +1,7 @@
+from types import SimpleNamespace
+
 import numpy as np
+from scipy.sparse import csr_matrix
 
 from pose_control import PoseModel
 from shared_turns import SharedTurns
@@ -21,3 +24,15 @@ def test_missing_turn_opens_a_route_without_renormalizing_failure():
     assert policy[2, origin] == 0
     assert base.solve([[0, 0], [1200, 0]], choice=0, horizon=2)[1][2, origin] == 0
     assert not np.intersect1d(filled.turn_rows, np.flatnonzero(base.counts)).size
+    counts = np.asarray(filled.counts)
+    observed_turn = filled.rows % filled.actions == 0
+    origins = filled.rows[observed_turn] // filled.actions
+    localizer = SimpleNamespace(
+        index=filled.index,
+        transitions=[csr_matrix((1 / counts[filled.rows[observed_turn]],
+                                 (filled.successors[observed_turn], origins)),
+                                shape=(filled.size, filled.size))],
+    )
+    extended = filled.extend_filter(localizer)[0]
+    assert extended[filled.index[(3, 0, 1)], origin] == .5
+    assert (extended[:, origins] != localizer.transitions[0][:, origins]).nnz == 0

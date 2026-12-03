@@ -1,0 +1,214 @@
+{
+  "job": 8989771,
+  "output_sha256": "4ec20d8d3ea44cd18598a7b440e876b39b802eddcca0eda437d1b5a075f79047",
+  "release_sha256": "78773a94e161ddac46ff7bb88413345aa1b500728dcbe91d2d58bde6534d1029",
+  "localization_queries": 4096,
+  "localization": {
+    "pooled": {
+      "original": {
+        "exact": 333,
+        "near": 647
+      },
+      "turns": {
+        "exact": 325,
+        "near": 640
+      }
+    },
+    "by_block": {
+      "44": {
+        "original": {
+          "exact": 136,
+          "near": 211
+        },
+        "turns": {
+          "exact": 134,
+          "near": 211
+        }
+      },
+      "45": {
+        "original": {
+          "exact": 57,
+          "near": 149
+        },
+        "turns": {
+          "exact": 57,
+          "near": 147
+        }
+      },
+      "46": {
+        "original": {
+          "exact": 67,
+          "near": 119
+        },
+        "turns": {
+          "exact": 65,
+          "near": 120
+        }
+      },
+      "47": {
+        "original": {
+          "exact": 73,
+          "near": 168
+        },
+        "turns": {
+          "exact": 69,
+          "near": 162
+        }
+      }
+    }
+  },
+  "actions": {
+    "pooled": {
+      "original/original": {
+        "queries": 73344,
+        "optimal": 43483,
+        "zero_value": 29662,
+        "fallback": 0,
+        "total_regret": 29626.930990515775
+      },
+      "original/turns": {
+        "queries": 73344,
+        "optimal": 44605,
+        "zero_value": 28545,
+        "fallback": 0,
+        "total_regret": 28512.85763496965
+      },
+      "turns/original": {
+        "queries": 73344,
+        "optimal": 43293,
+        "zero_value": 29854,
+        "fallback": 0,
+        "total_regret": 29819.692922384478
+      },
+      "turns/turns": {
+        "queries": 73344,
+        "optimal": 44808,
+        "zero_value": 28319,
+        "fallback": 0,
+        "total_regret": 28299.82051312064
+      }
+    },
+    "by_block": {
+      "44": {
+        "original/original": {
+          "queries": 17431,
+          "optimal": 10727,
+          "zero_value": 6656,
+          "fallback": 0,
+          "total_regret": 6652.225300409056
+        },
+        "original/turns": {
+          "queries": 17431,
+          "optimal": 11124,
+          "zero_value": 6255,
+          "fallback": 0,
+          "total_regret": 6250.690604523083
+        },
+        "turns/original": {
+          "queries": 17431,
+          "optimal": 10607,
+          "zero_value": 6775,
+          "fallback": 0,
+          "total_regret": 6771.227353527106
+        },
+        "turns/turns": {
+          "queries": 17431,
+          "optimal": 11199,
+          "zero_value": 6181,
+          "fallback": 0,
+          "total_regret": 6176.390081906329
+        }
+      },
+      "45": {
+        "original/original": {
+          "queries": 17612,
+          "optimal": 9905,
+          "zero_value": 7623,
+          "fallback": 0,
+          "total_regret": 7638.7650507467415
+        },
+        "original/turns": {
+          "queries": 17612,
+          "optimal": 10211,
+          "zero_value": 7318,
+          "fallback": 0,
+          "total_regret": 7336.717289033616
+        },
+        "turns/original": {
+          "queries": 17612,
+          "optimal": 9926,
+          "zero_value": 7602,
+          "fallback": 0,
+          "total_regret": 7617.431798315738
+        },
+        "turns/turns": {
+          "queries": 17612,
+          "optimal": 10289,
+          "zero_value": 7237,
+          "fallback": 0,
+          "total_regret": 7254.717383742276
+        }
+      },
+      "46": {
+        "original/original": {
+          "queries": 20500,
+          "optimal": 12611,
+          "zero_value": 7858,
+          "fallback": 0,
+          "total_regret": 7850.342838485744
+        },
+        "original/turns": {
+          "queries": 20500,
+          "optimal": 12934,
+          "zero_value": 7534,
+          "fallback": 0,
+          "total_regret": 7527.530328827046
+        },
+        "turns/original": {
+          "queries": 20500,
+          "optimal": 12615,
+          "zero_value": 7849,
+          "fallback": 0,
+          "total_regret": 7843.481144975963
+        },
+        "turns/turns": {
+          "queries": 20500,
+          "optimal": 12971,
+          "zero_value": 7495,
+          "fallback": 0,
+          "total_regret": 7491.043634274325
+        }
+      },
+      "47": {
+        "original/original": {
+          "queries": 17801,
+          "optimal": 10240,
+          "zero_value": 7525,
+          "fallback": 0,
+          "total_regret": 7485.597800874249
+        },
+        "original/turns": {
+          "queries": 17801,
+          "optimal": 10336,
+          "zero_value": 7438,
+          "fallback": 0,
+          "total_regret": 7397.919412585905
+        },
+        "turns/original": {
+          "queries": 17801,
+          "optimal": 10145,
+          "zero_value": 7628,
+          "fallback": 0,
+          "total_regret": 7587.552625565676
+        },
+        "turns/turns": {
+          "queries": 17801,
+          "optimal": 10349,
+          "zero_value": 7406,
+          "fallback": 0,
+          "total_regret": 7377.669413197733
+        }
+      }
+    }
+  }
+}

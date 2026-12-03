@@ -63,6 +63,8 @@ The exact-start follow-up first loaded the physical-scoring package ahead of the
 
 The [early-arrival pilot](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/occurrence_routes/theory.md#prefer-earlier-arrival-at-equal-modeled-success-probability) exposed a related import-name collision. Job 8988511 loaded a legacy `recover.py` from the workspace before native execution and could not import the frozen feature-capture hook. The corrected release maps imports to the three pinned modules from the successful baseline and includes their bytes in the manifest. An exact parity check on the repeated baseline path is the acceptance gate before the all-DG experiment.
 
+For these occurrence panels, the [shared summarizer](06_experiments/controllers/fixed_goal_first_hit_20261127/control_continuation/occurrence_routes/summarize_belief_variant.py) replaces repeated manual pooling. It validates all 64 goal-reset keys, arm order, initial eligibility parity and baseline replay parity, then reports paired gains and losses and occurrence coverage with a checksum of the upstream aggregate. Keep the trajectories and full aggregate on NEMO2. The recovery summary reproduces both control counts from the independently archived physical panel.
+
 ### Archive source bytes before concurrent scientific runs — 2026-11-27
 
 - **Evidence:** During the [first-hit graph study](06_experiments/controllers/fixed_goal_first_hit_20261127/README.md), concurrent finite-evaluator reporting and runtime-adapter docstring edits changed two pre-run hashes while a neural fit was executing. Exact originals were recovered; used finite functions were AST-equivalent and the adapter difference was a docstring. Reconstruction was avoidable work.

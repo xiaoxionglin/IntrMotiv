@@ -1,5 +1,6 @@
 """Extend missing pose-action rows with demonstrated in-place turn effects."""
 import numpy as np
+from scipy.sparse import csr_matrix
 
 from pose_control import PoseModel
 
@@ -35,3 +36,16 @@ class SharedTurns(PoseModel):
         turn = np.bincount(self.turn_rows, weights=self.turn_mass * value[self.turn_destinations],
                            minlength=self.size * self.actions)
         return observed + turn.reshape(observed.shape)
+
+    def extend_filter(self, localizer):
+        """Return the witnessed filter kernels with missing turn columns filled."""
+        if self.index != localizer.index:
+            raise ValueError("Planning graph and visual filter must use the same pose index")
+        origins, actions = np.divmod(self.turn_rows, self.actions)
+        kernels = []
+        for action, matrix in enumerate(localizer.transitions):
+            use = actions == action
+            addition = csr_matrix((self.turn_mass[use], (self.turn_destinations[use], origins[use])),
+                                  shape=matrix.shape)
+            kernels.append(matrix + addition)
+        return kernels

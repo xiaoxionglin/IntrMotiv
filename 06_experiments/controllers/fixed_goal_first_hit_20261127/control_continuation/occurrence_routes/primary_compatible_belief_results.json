@@ -1,0 +1,645 @@
+{
+  "output_sha256": "dfe7422c7eb4d21cd56a3bfe528ba49c9ecd70608f76caded609641db42e6c75",
+  "packets": 64,
+  "pooled": {
+    "belief_graph": {
+      "eligible": 124,
+      "intended_first": 45,
+      "rival_first": 24,
+      "neither": 55,
+      "eventual_target": 53,
+      "changed_paths": 0,
+      "graph_target_entries": 44
+    },
+    "compatible_belief_graph": {
+      "eligible": 124,
+      "intended_first": 39,
+      "rival_first": 26,
+      "neither": 59,
+      "eventual_target": 45,
+      "changed_paths": 124,
+      "graph_target_entries": 37
+    },
+    "visual_graph": {
+      "eligible": 124,
+      "intended_first": 39,
+      "rival_first": 32,
+      "neither": 53,
+      "eventual_target": 51,
+      "changed_paths": 124,
+      "graph_target_entries": 39
+    }
+  },
+  "by_seed": {
+    "847000": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 15,
+        "rival_first": 8,
+        "neither": 9,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 15
+      },
+      "compatible_belief_graph": {
+        "eligible": 32,
+        "intended_first": 12,
+        "rival_first": 12,
+        "neither": 8,
+        "eventual_target": 17,
+        "changed_paths": 32,
+        "graph_target_entries": 12
+      },
+      "visual_graph": {
+        "eligible": 32,
+        "intended_first": 11,
+        "rival_first": 8,
+        "neither": 13,
+        "eventual_target": 16,
+        "changed_paths": 32,
+        "graph_target_entries": 11
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "rival_first": 9,
+        "neither": 7,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 11
+      },
+      "compatible_belief_graph": {
+        "eligible": 28,
+        "intended_first": 7,
+        "rival_first": 6,
+        "neither": 15,
+        "eventual_target": 7,
+        "changed_paths": 28,
+        "graph_target_entries": 7
+      },
+      "visual_graph": {
+        "eligible": 28,
+        "intended_first": 7,
+        "rival_first": 8,
+        "neither": 13,
+        "eventual_target": 9,
+        "changed_paths": 28,
+        "graph_target_entries": 7
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 10,
+        "rival_first": 2,
+        "neither": 20,
+        "eventual_target": 11,
+        "changed_paths": 0,
+        "graph_target_entries": 10
+      },
+      "compatible_belief_graph": {
+        "eligible": 32,
+        "intended_first": 8,
+        "rival_first": 4,
+        "neither": 20,
+        "eventual_target": 9,
+        "changed_paths": 32,
+        "graph_target_entries": 7
+      },
+      "visual_graph": {
+        "eligible": 32,
+        "intended_first": 12,
+        "rival_first": 6,
+        "neither": 14,
+        "eventual_target": 12,
+        "changed_paths": 32,
+        "graph_target_entries": 12
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 8,
+        "rival_first": 5,
+        "neither": 19,
+        "eventual_target": 10,
+        "changed_paths": 0,
+        "graph_target_entries": 8
+      },
+      "compatible_belief_graph": {
+        "eligible": 32,
+        "intended_first": 12,
+        "rival_first": 4,
+        "neither": 16,
+        "eventual_target": 12,
+        "changed_paths": 32,
+        "graph_target_entries": 11
+      },
+      "visual_graph": {
+        "eligible": 32,
+        "intended_first": 9,
+        "rival_first": 10,
+        "neither": 13,
+        "eventual_target": 14,
+        "changed_paths": 32,
+        "graph_target_entries": 9
+      }
+    }
+  },
+  "by_goal": {
+    "0": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5
+      }
+    },
+    "1": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 4,
+        "neither": 3,
+        "eventual_target": 1,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "2": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 3,
+        "neither": 4,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      }
+    },
+    "3": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "4": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 5,
+        "neither": 2,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      }
+    },
+    "5": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 1,
+        "neither": 6,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 7,
+        "eventual_target": 1,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "6": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 2
+      },
+      "compatible_belief_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 1
+      },
+      "visual_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 1
+      }
+    },
+    "7": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 0,
+        "rival_first": 2,
+        "neither": 6,
+        "eventual_target": 0,
+        "changed_paths": 8,
+        "graph_target_entries": 0
+      }
+    },
+    "8": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "9": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 5
+      }
+    },
+    "10": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "11": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      }
+    },
+    "12": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "13": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 0,
+        "rival_first": 2,
+        "neither": 6,
+        "eventual_target": 1,
+        "changed_paths": 8,
+        "graph_target_entries": 0
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      }
+    },
+    "14": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "compatible_belief_graph": {
+        "eligible": 8,
+        "intended_first": 5,
+        "rival_first": 3,
+        "neither": 0,
+        "eventual_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      },
+      "visual_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 3,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      }
+    },
+    "15": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 5,
+        "eventual_target": 1,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "compatible_belief_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 0,
+        "neither": 4,
+        "eventual_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 2
+      },
+      "visual_graph": {
+        "eligible": 6,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 2,
+        "eventual_target": 3,
+        "changed_paths": 6,
+        "graph_target_entries": 3
+      }
+    }
+  },
+  "coverage": {
+    "belief_graph": {
+      "occurrences": 29,
+      "paired_success": 6
+    },
+    "compatible_belief_graph": {
+      "occurrences": 25,
+      "paired_success": 6
+    },
+    "visual_graph": {
+      "occurrences": 25,
+      "paired_success": 3
+    }
+  },
+  "paired": {
+    "belief_graph": {
+      "intended_first_gained": 17,
+      "intended_first_lost": 23,
+      "eventual_target_gained": 17,
+      "eventual_target_lost": 25
+    },
+    "visual_graph": {
+      "intended_first_gained": 21,
+      "intended_first_lost": 21,
+      "eventual_target_gained": 18,
+      "eventual_target_lost": 24
+    }
+  }
+}
