@@ -48,6 +48,10 @@ def load_endpoint_memory(root, goal, arms=(None, "uniform")):
     visual = training_tapes(root.parent / "occurrence_projection_20261203_r1")
     collection = root.parent / "occurrence_endpoint_replay_20261203_r2"
     supplements = load_supplements(collection)
+    if any(arm in ("mixed_0", "mixed_1") for arm in arms):
+        from mixed_endpoint_memory import mix_supplements
+
+        supplements.update(mix_supplements(supplements))
     additions = [supplements[arm] if arm is not None else [] for arm in arms]
     models = [PoseModel(archived + part) for part in additions]
     localizers = [PoseBelief(visual + part, pose_key) for part in additions]

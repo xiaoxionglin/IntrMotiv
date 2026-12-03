@@ -40,6 +40,12 @@ if [[ "${1:-}" == --memory-splice ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_splice_native_r1/score_memory_splice.py "$@"
 fi
+if [[ "${1:-}" == --mixed-memory ]]; then
+    shift
+    sha256sum --quiet -c mixed_memory_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python mixed_memory_native_r1/score_mixed_memory_native.py "$@"
+fi
 if [[ "${1:-}" == --raw-worker ]]; then
     shift
     sha256sum --quiet -c raw_worker_native_r1.sha256
