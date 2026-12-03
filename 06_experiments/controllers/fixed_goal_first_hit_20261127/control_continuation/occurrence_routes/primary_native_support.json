@@ -1,0 +1,409 @@
+{
+  "packets": 64,
+  "eligible_paths": 372,
+  "pooled": {
+    "pose_graph": {
+      "paths": 124,
+      "first16": {
+        "fallback/unobserved_successor": 363,
+        "graph/observed_at_some_heading": 890,
+        "fallback/observed_at_some_heading": 533,
+        "graph/unobserved_successor": 151,
+        "fallback/unobserved_action": 47
+      },
+      "before_region": {
+        "fallback/unobserved_successor": 1332,
+        "graph/observed_at_some_heading": 6493,
+        "fallback/observed_at_some_heading": 3017,
+        "graph/unobserved_successor": 666,
+        "fallback/unobserved_action": 410
+      }
+    },
+    "visual_graph": {
+      "paths": 124,
+      "first16": {
+        "graph/unobserved_action": 34,
+        "graph/observed_at_some_heading": 1478,
+        "graph/unobserved_successor": 472
+      },
+      "before_region": {
+        "graph/unobserved_action": 369,
+        "graph/observed_at_some_heading": 8155,
+        "graph/unobserved_successor": 1721,
+        "fallback/observed_at_some_heading": 232,
+        "fallback/unobserved_successor": 46,
+        "fallback/unobserved_action": 12
+      }
+    },
+    "belief_graph": {
+      "paths": 124,
+      "first16": {
+        "graph/unobserved_action": 82,
+        "graph/observed_at_some_heading": 1342,
+        "graph/unobserved_successor": 560
+      },
+      "before_region": {
+        "graph/unobserved_action": 518,
+        "graph/observed_at_some_heading": 8237,
+        "graph/unobserved_successor": 2063,
+        "fallback/unobserved_successor": 55,
+        "fallback/observed_at_some_heading": 206,
+        "fallback/unobserved_action": 11
+      }
+    }
+  },
+  "by_seed": {
+    "847000": {
+      "pose_graph": {
+        "paths": 32,
+        "first16": {
+          "fallback/unobserved_successor": 64,
+          "graph/observed_at_some_heading": 261,
+          "fallback/observed_at_some_heading": 135,
+          "graph/unobserved_successor": 31,
+          "fallback/unobserved_action": 21
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 162,
+          "graph/observed_at_some_heading": 1338,
+          "fallback/observed_at_some_heading": 389,
+          "graph/unobserved_successor": 113,
+          "fallback/unobserved_action": 83
+        }
+      },
+      "visual_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/unobserved_action": 26,
+          "graph/observed_at_some_heading": 388,
+          "graph/unobserved_successor": 98
+        },
+        "before_region": {
+          "graph/unobserved_action": 81,
+          "graph/observed_at_some_heading": 1701,
+          "graph/unobserved_successor": 315,
+          "fallback/observed_at_some_heading": 71,
+          "fallback/unobserved_successor": 11,
+          "fallback/unobserved_action": 5
+        }
+      },
+      "belief_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/unobserved_action": 34,
+          "graph/observed_at_some_heading": 353,
+          "graph/unobserved_successor": 125
+        },
+        "before_region": {
+          "graph/unobserved_action": 78,
+          "graph/observed_at_some_heading": 1779,
+          "graph/unobserved_successor": 341,
+          "fallback/unobserved_successor": 8,
+          "fallback/observed_at_some_heading": 27
+        }
+      }
+    },
+    "847001": {
+      "pose_graph": {
+        "paths": 28,
+        "first16": {
+          "fallback/observed_at_some_heading": 80,
+          "graph/observed_at_some_heading": 264,
+          "graph/unobserved_successor": 41,
+          "fallback/unobserved_action": 16,
+          "fallback/unobserved_successor": 47
+        },
+        "before_region": {
+          "fallback/observed_at_some_heading": 411,
+          "graph/observed_at_some_heading": 1831,
+          "graph/unobserved_successor": 160,
+          "fallback/unobserved_action": 123,
+          "fallback/unobserved_successor": 197
+        }
+      },
+      "visual_graph": {
+        "paths": 28,
+        "first16": {
+          "graph/unobserved_successor": 51,
+          "graph/observed_at_some_heading": 395,
+          "graph/unobserved_action": 2
+        },
+        "before_region": {
+          "graph/unobserved_successor": 231,
+          "graph/observed_at_some_heading": 2190,
+          "fallback/observed_at_some_heading": 54,
+          "graph/unobserved_action": 25,
+          "fallback/unobserved_action": 4,
+          "fallback/unobserved_successor": 6
+        }
+      },
+      "belief_graph": {
+        "paths": 28,
+        "first16": {
+          "graph/unobserved_successor": 125,
+          "graph/observed_at_some_heading": 322,
+          "graph/unobserved_action": 1
+        },
+        "before_region": {
+          "graph/unobserved_successor": 210,
+          "graph/observed_at_some_heading": 1677,
+          "graph/unobserved_action": 48,
+          "fallback/observed_at_some_heading": 37,
+          "fallback/unobserved_successor": 11,
+          "fallback/unobserved_action": 3
+        }
+      }
+    },
+    "847002": {
+      "pose_graph": {
+        "paths": 32,
+        "first16": {
+          "fallback/unobserved_successor": 151,
+          "graph/observed_at_some_heading": 179,
+          "fallback/observed_at_some_heading": 164,
+          "graph/unobserved_successor": 18
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 623,
+          "graph/observed_at_some_heading": 1404,
+          "fallback/observed_at_some_heading": 1269,
+          "fallback/unobserved_action": 143,
+          "graph/unobserved_successor": 172
+        }
+      },
+      "visual_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/unobserved_successor": 178,
+          "graph/observed_at_some_heading": 331,
+          "graph/unobserved_action": 3
+        },
+        "before_region": {
+          "graph/unobserved_successor": 655,
+          "graph/observed_at_some_heading": 2197,
+          "graph/unobserved_action": 139,
+          "fallback/unobserved_successor": 16,
+          "fallback/observed_at_some_heading": 45,
+          "fallback/unobserved_action": 1
+        }
+      },
+      "belief_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/unobserved_successor": 167,
+          "graph/observed_at_some_heading": 302,
+          "graph/unobserved_action": 43
+        },
+        "before_region": {
+          "graph/unobserved_successor": 798,
+          "graph/observed_at_some_heading": 2395,
+          "graph/unobserved_action": 224,
+          "fallback/observed_at_some_heading": 72,
+          "fallback/unobserved_successor": 16,
+          "fallback/unobserved_action": 5
+        }
+      }
+    },
+    "847003": {
+      "pose_graph": {
+        "paths": 32,
+        "first16": {
+          "fallback/unobserved_successor": 101,
+          "graph/observed_at_some_heading": 186,
+          "graph/unobserved_successor": 61,
+          "fallback/observed_at_some_heading": 154,
+          "fallback/unobserved_action": 10
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 350,
+          "graph/observed_at_some_heading": 1920,
+          "graph/unobserved_successor": 221,
+          "fallback/observed_at_some_heading": 948,
+          "fallback/unobserved_action": 61
+        }
+      },
+      "visual_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/observed_at_some_heading": 364,
+          "graph/unobserved_successor": 145,
+          "graph/unobserved_action": 3
+        },
+        "before_region": {
+          "graph/observed_at_some_heading": 2067,
+          "graph/unobserved_successor": 520,
+          "graph/unobserved_action": 124,
+          "fallback/observed_at_some_heading": 62,
+          "fallback/unobserved_successor": 13,
+          "fallback/unobserved_action": 2
+        }
+      },
+      "belief_graph": {
+        "paths": 32,
+        "first16": {
+          "graph/observed_at_some_heading": 365,
+          "graph/unobserved_successor": 143,
+          "graph/unobserved_action": 4
+        },
+        "before_region": {
+          "graph/observed_at_some_heading": 2386,
+          "graph/unobserved_successor": 714,
+          "graph/unobserved_action": 168,
+          "fallback/observed_at_some_heading": 70,
+          "fallback/unobserved_successor": 20,
+          "fallback/unobserved_action": 3
+        }
+      }
+    }
+  },
+  "by_outcome": {
+    "pose_graph": {
+      "intended_first": {
+        "paths": 43,
+        "first16": {
+          "fallback/unobserved_successor": 110,
+          "graph/observed_at_some_heading": 343,
+          "fallback/observed_at_some_heading": 171,
+          "graph/unobserved_successor": 52,
+          "fallback/unobserved_action": 12
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 291,
+          "graph/observed_at_some_heading": 2152,
+          "fallback/observed_at_some_heading": 420,
+          "graph/unobserved_successor": 175,
+          "fallback/unobserved_action": 47
+        }
+      },
+      "neither": {
+        "paths": 61,
+        "first16": {
+          "fallback/unobserved_successor": 197,
+          "graph/observed_at_some_heading": 447,
+          "fallback/observed_at_some_heading": 217,
+          "graph/unobserved_successor": 87,
+          "fallback/unobserved_action": 28
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 914,
+          "graph/observed_at_some_heading": 3928,
+          "fallback/observed_at_some_heading": 2180,
+          "graph/unobserved_successor": 449,
+          "fallback/unobserved_action": 337
+        }
+      },
+      "rival_first": {
+        "paths": 20,
+        "first16": {
+          "fallback/unobserved_successor": 56,
+          "fallback/unobserved_action": 7,
+          "fallback/observed_at_some_heading": 145,
+          "graph/observed_at_some_heading": 100,
+          "graph/unobserved_successor": 12
+        },
+        "before_region": {
+          "fallback/unobserved_successor": 127,
+          "fallback/unobserved_action": 26,
+          "fallback/observed_at_some_heading": 417,
+          "graph/observed_at_some_heading": 413,
+          "graph/unobserved_successor": 42
+        }
+      }
+    },
+    "visual_graph": {
+      "intended_first": {
+        "paths": 39,
+        "first16": {
+          "graph/unobserved_action": 9,
+          "graph/observed_at_some_heading": 446,
+          "graph/unobserved_successor": 169
+        },
+        "before_region": {
+          "graph/unobserved_action": 98,
+          "graph/observed_at_some_heading": 1735,
+          "graph/unobserved_successor": 437,
+          "fallback/observed_at_some_heading": 1
+        }
+      },
+      "neither": {
+        "paths": 53,
+        "first16": {
+          "graph/unobserved_action": 15,
+          "graph/observed_at_some_heading": 639,
+          "graph/unobserved_successor": 194
+        },
+        "before_region": {
+          "graph/unobserved_action": 192,
+          "graph/observed_at_some_heading": 5294,
+          "graph/unobserved_successor": 1018,
+          "fallback/observed_at_some_heading": 223,
+          "fallback/unobserved_successor": 45,
+          "fallback/unobserved_action": 12
+        }
+      },
+      "rival_first": {
+        "paths": 32,
+        "first16": {
+          "graph/observed_at_some_heading": 393,
+          "graph/unobserved_action": 10,
+          "graph/unobserved_successor": 109
+        },
+        "before_region": {
+          "graph/observed_at_some_heading": 1126,
+          "graph/unobserved_successor": 266,
+          "graph/unobserved_action": 79,
+          "fallback/observed_at_some_heading": 8,
+          "fallback/unobserved_successor": 1
+        }
+      }
+    },
+    "belief_graph": {
+      "intended_first": {
+        "paths": 45,
+        "first16": {
+          "graph/unobserved_action": 27,
+          "graph/observed_at_some_heading": 497,
+          "graph/unobserved_successor": 196
+        },
+        "before_region": {
+          "graph/unobserved_action": 151,
+          "graph/observed_at_some_heading": 2341,
+          "graph/unobserved_successor": 518,
+          "fallback/observed_at_some_heading": 5,
+          "fallback/unobserved_successor": 2
+        }
+      },
+      "rival_first": {
+        "paths": 24,
+        "first16": {
+          "graph/observed_at_some_heading": 266,
+          "graph/unobserved_successor": 102,
+          "graph/unobserved_action": 16
+        },
+        "before_region": {
+          "graph/observed_at_some_heading": 787,
+          "graph/unobserved_successor": 214,
+          "graph/unobserved_action": 29,
+          "fallback/unobserved_successor": 1,
+          "fallback/observed_at_some_heading": 2
+        }
+      },
+      "neither": {
+        "paths": 55,
+        "first16": {
+          "graph/unobserved_action": 39,
+          "graph/observed_at_some_heading": 579,
+          "graph/unobserved_successor": 262
+        },
+        "before_region": {
+          "graph/unobserved_action": 338,
+          "graph/observed_at_some_heading": 5109,
+          "graph/unobserved_successor": 1331,
+          "fallback/unobserved_successor": 52,
+          "fallback/observed_at_some_heading": 199,
+          "fallback/unobserved_action": 11
+        }
+      }
+    }
+  }
+}

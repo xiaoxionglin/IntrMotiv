@@ -22,10 +22,11 @@ def plan(replica):
     return concentrated, spread
 
 
-def capture(api, reset, actions, check_start, features):
+def capture(api, reset, actions, check_start, features, *, action_policy=None):
     obs, state = api["fresh"](reset)
     check_start(api["signature"](obs, state))
     data = {"position": [], "rotation": [], "projection_input": []}
+    executed = []
     for step in range(len(actions) + 1):
         _, _, state = api["encode"](obs, state, 0)
         position, rotation = api["pose"](obs)
@@ -33,10 +34,15 @@ def capture(api, reset, actions, check_start, features):
         data["rotation"].append(np.asarray(rotation).reshape(-1).copy())
         data["projection_input"].append(features.pop())
         if step < len(actions):
-            obs, done = api["advance"](int(actions[step]))
+            action = int(actions[step])
+            if action_policy is not None:
+                action = action_policy(data["projection_input"][-1], executed[-1] if executed else None,
+                                       len(actions) - step, action)
+            executed.append(action)
+            obs, done = api["advance"](action)
             if done:
                 raise ValueError("Unexpected terminal in the fixed reward-free collection")
-    return dict(actions=actions, **{name: np.stack(values) for name, values in data.items()})
+    return dict(actions=np.asarray(executed), **{name: np.stack(values) for name, values in data.items()})
 
 
 def run(root, replica):

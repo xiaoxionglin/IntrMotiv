@@ -1,15 +1,22 @@
 #!/bin/bash
 set -euo pipefail
 sha256sum --quiet -c release.sha256
-sha256sum --quiet -c score_spread.sha256
-pilot=$(cat spread_pilot.job)
+kind=${2:-spread}
+collect_args=()
+case "$kind" in
+    spread) scorer=score_spread ;;
+    policy) scorer=score_policy_collection; collect_args+=(--policy) ;;
+    *) exit 2 ;;
+esac
+sha256sum --quiet -c "$scorer.sha256"
+pilot=$(cat "${kind}_pilot.job")
 log=(-o slurm/%j.out -e slurm/%j.err)
 cpu=(-p cpu -C milan --exclude=n3102,n3107,n3507)
-jobs=spread_jobs.tsv
+jobs=${kind}_jobs.tsv
 submit=false
 if [[ "${1:-}" == --submit ]]; then
     submit=true
-    exec 9>spread_registration.lock
+    exec 9>"${kind}_registration.lock"
     flock -n 9
     touch "$jobs"
 fi
@@ -42,16 +49,16 @@ if $submit; then
     esac
 fi
 gate=$(register gate "${pilot_dependency[@]}" "${cpu[@]}" "${log[@]}" -c 2 --mem=8G \
-                -t 00:08:00 -J spread_gate score_spread.sh --pilot)
+                -t 00:08:00 -J "${kind}_gate" "$scorer.sh" --pilot)
 ids=()
 for replica in 1 2 3; do
     ids+=("$(register "$replica" --dependency="afterok:$gate" --kill-on-invalid-dep=yes \
         "${cpu[@]}" "${log[@]}" -c 2 --mem=12G -t 00:35:00 \
-        -J "spread_collection_$replica" collect_spread.sh "$replica")")
+        -J "${kind}_collection_$replica" collect_spread.sh "${collect_args[@]}" "$replica")")
 done
 deps=$(IFS=:; printf '%s' "${ids[*]}")
 register aggregate --dependency="afterok:$deps" --kill-on-invalid-dep=yes "${cpu[@]}" "${log[@]}" \
-    -c 2 --mem=8G -t 00:15:00 -J spread_aggregate score_spread.sh
+    -c 2 --mem=8G -t 00:15:00 -J "${kind}_aggregate" "$scorer.sh"
 if $submit; then
     cat "$jobs"
 fi

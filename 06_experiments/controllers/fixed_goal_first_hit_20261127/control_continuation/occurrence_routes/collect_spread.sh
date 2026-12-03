@@ -4,7 +4,14 @@ set -euo pipefail
 project=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv
 study=$project/SF_hipposlam/train_dir/analysis/first_hit_control_20261127
 runtime=$project/SF_hipposlam/runtime
-[[ "$PWD" == "$study"/occurrence_spread_20261203_r1 ]]
+kind=spread
+version=r1
+if [[ "${1:-}" == --policy ]]; then
+    kind=policy
+    version=r2
+    shift
+fi
+[[ "$PWD" == "$study"/occurrence_"${kind}"_20261203_"$version" ]]
 export INTRMOTIV_WORKSPACE_ROOT=/work/classic/fr_xl1014-corridor-geometry
 export INTRMOTIV_RUNTIME_SOURCE=$project/source_first_hit_control_20261127_r3
 export PYTHONPATH=$INTRMOTIV_RUNTIME_SOURCE:$runtime/torch_cuda_2_9_1:$runtime/controller_terminal_binding_v1
@@ -16,4 +23,4 @@ export DMLAB_CACHE_DIR=$PWD/dmlab_cache WANDB_DIR=$PWD/wandb WANDB_DATA_DIR=$PWD
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$DMLAB_CACHE_DIR" "$WANDB_DIR" "$WANDB_DATA_DIR" "$WANDB_CACHE_DIR"
 sha256sum --quiet -c release.sha256
-exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python collect_spread.py "$@"
+exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python "collect_${kind}.py" "$@"
