@@ -1,0 +1,91 @@
+{
+  "receipt": {
+    "binding": [
+      "9eefc7a33c25f5ced07db940580c73df295e5744a9f5a38104054e568875a96a",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      0,
+      847000
+    ],
+    "files": {
+      "paths.json": "feaf05dec7d8ee50baa9c57daab8eaf2224c8fa9a9c83e5dce9f27e689d8556b"
+    }
+  },
+  "rows": [
+    {
+      "mode": "identity",
+      "choice": 0,
+      "physical": {
+        "times": [
+          25,
+          13
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "native_done": false,
+      "decisions": 128,
+      "action_delta_from_identity": 0
+    },
+    {
+      "mode": "sensory",
+      "choice": 0,
+      "physical": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "native_done": false,
+      "decisions": 128,
+      "action_delta_from_identity": 113
+    },
+    {
+      "mode": "sensory",
+      "choice": 1,
+      "physical": {
+        "times": [
+          58,
+          13
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "native_done": false,
+      "decisions": 128,
+      "action_delta_from_identity": 81
+    },
+    {
+      "mode": "physical",
+      "choice": 0,
+      "physical": {
+        "times": [
+          13,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "native_done": false,
+      "decisions": 128,
+      "action_delta_from_identity": 70
+    },
+    {
+      "mode": "physical",
+      "choice": 1,
+      "physical": {
+        "times": [
+          null,
+          15
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "native_done": false,
+      "decisions": 128,
+      "action_delta_from_identity": 115
+    }
+  ]
+}

@@ -77,3 +77,9 @@ Bypass plus raw logits improved physical endpoint retrieval under the same query
 ## All-identity execution qualification
 
 Jobs 8987649–8987664 cover every registered DG pair on the first four prespecified resets, 847000–847003. The matrix was printed and checked before submission. The 16 ordinary Slurm jobs are gated on successful completion of the five-path parity preflight and reuse its sealed DG0 packet. Each identity contributes four matched starts, including initially occupied regions in the accounting. This first wave tests all identities at limited start coverage. The complete 16-seed panel remains the independent-start target of the execution protocol. The scorer can audit this wave with `--seed-count 4` or the full panel with its default. Estimate per-DG behavior alongside pooled matched differences.
+
+## First native physical steering result
+
+Preflight 8987509 passed the full initial observation and recurrent-state parity check and completed five 128-decision trajectories for DG0 at reset 847000. The identity-only trajectory entered region 1 at decision 13 and region 0 at decision 25. The sensory request for region 1 entered it first at decision 13. The sensory request for region 0 entered neither region. The position-labeled route selected region 0 first at decision 13 under its request and region 1 first at decision 15 under the alternate request. In each position-labeled trial the rival region remained unvisited. Live origin sensing and action selection were the same across modes. Only the occurrence labels on recorded route successors differed.
+
+This is a matched physical steering witness for the position-labeled route on one unscreened start. The sensory pair changed actions but recovered only one of its two physical targets. The all-identity qualification is running to estimate how often the witness generalizes. [Verified preflight summary](steering_preflight.json)
