@@ -1,0 +1,939 @@
+{
+  "release": "9f32943fd2b7cbca75484aa66d0035ca39facd14b270a6ad935a6a3683813e81",
+  "provenance": {
+    "report_0_847004.json": "05e7ce6d6debb58f78b044df9d41f9b02ed6ba6e096be1aeb2fd80248149eb98",
+    "report_2_847004.json": "b5dc8cc88e4206165eb1f4a404d8abd596af18f550d03d24131bb851f73651ec",
+    "report_2_847005.json": "5949a320907b6cc0184693eee6cae99ed054d6efb83b07d4700177afa0fcab26",
+    "report_13_847004.json": "3e03e54364c602cb5ae8b87146f9dc84210cdd1a8d33c54153e6c47eddddcce5"
+  },
+  "pooled": {
+    "trials": 24,
+    "eligible": 22,
+    "switches": 1015,
+    "dynamic_arrival": 16,
+    "dynamic_first": 14,
+    "static_arrival": 17,
+    "static_first": 14,
+    "replay_arrival": 17,
+    "replay_first": 11,
+    "dynamic_gain_vs_static": 3,
+    "dynamic_loss_vs_static": 4,
+    "dynamic_gain_vs_replay": 3,
+    "dynamic_loss_vs_replay": 4,
+    "ineligible_at_start": 2
+  },
+  "by_goal": {
+    "0": {
+      "trials": 8,
+      "eligible": 8,
+      "switches": 358,
+      "dynamic_arrival": 7,
+      "dynamic_first": 7,
+      "static_arrival": 6,
+      "static_first": 5,
+      "replay_arrival": 7,
+      "replay_first": 6,
+      "dynamic_gain_vs_static": 2,
+      "dynamic_loss_vs_static": 1,
+      "dynamic_gain_vs_replay": 1,
+      "dynamic_loss_vs_replay": 1
+    },
+    "2": {
+      "trials": 8,
+      "ineligible_at_start": 2,
+      "eligible": 6,
+      "switches": 277,
+      "dynamic_arrival": 2,
+      "dynamic_first": 2,
+      "static_arrival": 4,
+      "static_first": 4,
+      "replay_arrival": 4,
+      "replay_first": 3,
+      "dynamic_gain_vs_static": 0,
+      "dynamic_loss_vs_static": 2,
+      "dynamic_gain_vs_replay": 0,
+      "dynamic_loss_vs_replay": 2
+    },
+    "13": {
+      "trials": 8,
+      "eligible": 8,
+      "switches": 380,
+      "dynamic_arrival": 7,
+      "dynamic_first": 5,
+      "static_arrival": 7,
+      "static_first": 5,
+      "replay_arrival": 6,
+      "replay_first": 2,
+      "dynamic_gain_vs_static": 1,
+      "dynamic_loss_vs_static": 1,
+      "dynamic_gain_vs_replay": 2,
+      "dynamic_loss_vs_replay": 1
+    }
+  },
+  "rows": [
+    {
+      "seed": 847004,
+      "goal": 0,
+      "choice": 0,
+      "source": "27781ab12b4c15bb55ca9a8407821b9270aae14ae82fa67902e0ab340ac25113",
+      "rows": {
+        "arrival_events_graph": [
+          12,
+          41
+        ],
+        "replay_memory_graph": [
+          120,
+          null
+        ],
+        "uniform_memory_graph": [
+          19,
+          36
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          24,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 71,
+        "replay_memory_graph": 29,
+        "arrival_events_graph": 28
+      },
+      "switches": 46,
+      "first_changed_decision": 7
+    },
+    {
+      "seed": 847004,
+      "goal": 0,
+      "choice": 1,
+      "source": "27781ab12b4c15bb55ca9a8407821b9270aae14ae82fa67902e0ab340ac25113",
+      "rows": {
+        "arrival_events_graph": [
+          27,
+          38
+        ],
+        "replay_memory_graph": [
+          null,
+          36
+        ],
+        "uniform_memory_graph": [
+          23,
+          115
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          73,
+          61
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 61,
+        "replay_memory_graph": 59,
+        "arrival_events_graph": 8
+      },
+      "switches": 51,
+      "first_changed_decision": 15
+    },
+    {
+      "seed": 847005,
+      "goal": 0,
+      "choice": 0,
+      "source": "0676572e2b4cd70584c86bd050733528c98cb01cae4a5dc004843818b1ad8c38",
+      "rows": {
+        "arrival_events_graph": [
+          87,
+          null
+        ],
+        "replay_memory_graph": [
+          75,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          104,
+          128
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 83,
+        "arrival_events_graph": 11,
+        "uniform_memory_graph": 34
+      },
+      "switches": 39,
+      "first_changed_decision": 23
+    },
+    {
+      "seed": 847005,
+      "goal": 0,
+      "choice": 1,
+      "source": "0676572e2b4cd70584c86bd050733528c98cb01cae4a5dc004843818b1ad8c38",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          79
+        ],
+        "uniform_memory_graph": [
+          null,
+          56
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          100
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 65,
+        "arrival_events_graph": 24,
+        "uniform_memory_graph": 39
+      },
+      "switches": 56,
+      "first_changed_decision": 20
+    },
+    {
+      "seed": 847006,
+      "goal": 0,
+      "choice": 0,
+      "source": "6e475fdf124f2b822403cf8d99c385c2651fbf05b09b98d06c8e315b07c96b6c",
+      "rows": {
+        "arrival_events_graph": [
+          71,
+          null
+        ],
+        "replay_memory_graph": [
+          121,
+          60
+        ],
+        "uniform_memory_graph": [
+          54,
+          81
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 60,
+        "replay_memory_graph": 40,
+        "arrival_events_graph": 28
+      },
+      "switches": 45,
+      "first_changed_decision": 23
+    },
+    {
+      "seed": 847006,
+      "goal": 0,
+      "choice": 1,
+      "source": "6e475fdf124f2b822403cf8d99c385c2651fbf05b09b98d06c8e315b07c96b6c",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          88
+        ],
+        "uniform_memory_graph": [
+          66,
+          23
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          79,
+          23
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 80,
+        "replay_memory_graph": 39,
+        "arrival_events_graph": 9
+      },
+      "switches": 28,
+      "first_changed_decision": 26
+    },
+    {
+      "seed": 847007,
+      "goal": 0,
+      "choice": 0,
+      "source": "b35086bbd58a93964cdd0b883e065ea40e7b006ab9bd65d4a3c6285870ccc15c",
+      "rows": {
+        "arrival_events_graph": [
+          122,
+          null
+        ],
+        "replay_memory_graph": [
+          116,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          95,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 54,
+        "replay_memory_graph": 58,
+        "arrival_events_graph": 16
+      },
+      "switches": 49,
+      "first_changed_decision": 3
+    },
+    {
+      "seed": 847007,
+      "goal": 0,
+      "choice": 1,
+      "source": "b35086bbd58a93964cdd0b883e065ea40e7b006ab9bd65d4a3c6285870ccc15c",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          86
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          85
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 71,
+        "arrival_events_graph": 13,
+        "uniform_memory_graph": 44
+      },
+      "switches": 44,
+      "first_changed_decision": 3
+    },
+    {
+      "seed": 847004,
+      "goal": 2,
+      "choice": 0,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          0
+        ],
+        "replay_memory_graph": [
+          null,
+          0
+        ],
+        "uniform_memory_graph": [
+          16,
+          0
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          65,
+          0
+        ],
+        "first": 1,
+        "already_inside": true
+      },
+      "workers": {
+        "uniform_memory_graph": 28,
+        "arrival_events_graph": 41,
+        "replay_memory_graph": 59
+      },
+      "switches": 59,
+      "first_changed_decision": 4
+    },
+    {
+      "seed": 847004,
+      "goal": 2,
+      "choice": 1,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "rows": {
+        "arrival_events_graph": [
+          21,
+          0
+        ],
+        "replay_memory_graph": [
+          18,
+          0
+        ],
+        "uniform_memory_graph": [
+          50,
+          0
+        ]
+      },
+      "static_worker": "arrival_events_graph",
+      "dynamic": {
+        "times": [
+          63,
+          0
+        ],
+        "first": 1,
+        "already_inside": true
+      },
+      "workers": {
+        "arrival_events_graph": 25,
+        "replay_memory_graph": 77,
+        "uniform_memory_graph": 26
+      },
+      "switches": 39,
+      "first_changed_decision": 6
+    },
+    {
+      "seed": 847005,
+      "goal": 2,
+      "choice": 0,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          124,
+          null
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          81
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 54,
+        "uniform_memory_graph": 37,
+        "arrival_events_graph": 37
+      },
+      "switches": 51,
+      "first_changed_decision": 20
+    },
+    {
+      "seed": 847005,
+      "goal": 2,
+      "choice": 1,
+      "source": "e64137af4880288cc68a097bb8e8614c5a849bd77cc584d5216e51b5953ec016",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          126
+        ],
+        "replay_memory_graph": [
+          null,
+          84
+        ],
+        "uniform_memory_graph": [
+          null,
+          126
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 74,
+        "uniform_memory_graph": 47,
+        "arrival_events_graph": 7
+      },
+      "switches": 36,
+      "first_changed_decision": 23
+    },
+    {
+      "seed": 847006,
+      "goal": 2,
+      "choice": 0,
+      "source": "3b3eae1650aa76c221f9c6920fdf852315e5d0eb7717c9dff3f21729688f5a98",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          70
+        ],
+        "replay_memory_graph": [
+          93,
+          null
+        ],
+        "uniform_memory_graph": [
+          54,
+          66
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          124
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 41,
+        "arrival_events_graph": 33,
+        "replay_memory_graph": 54
+      },
+      "switches": 33,
+      "first_changed_decision": 33
+    },
+    {
+      "seed": 847006,
+      "goal": 2,
+      "choice": 1,
+      "source": "3b3eae1650aa76c221f9c6920fdf852315e5d0eb7717c9dff3f21729688f5a98",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          56
+        ],
+        "replay_memory_graph": [
+          77,
+          94
+        ],
+        "uniform_memory_graph": [
+          null,
+          40
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          43
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 50,
+        "replay_memory_graph": 33,
+        "arrival_events_graph": 45
+      },
+      "switches": 68,
+      "first_changed_decision": 29
+    },
+    {
+      "seed": 847007,
+      "goal": 2,
+      "choice": 0,
+      "source": "6e3951f5e7cfd03bff6afde2c21c4d204a3138b31f8f89e36c10879b5c31d5e6",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          79,
+          102
+        ],
+        "uniform_memory_graph": [
+          106,
+          118
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          125,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 55,
+        "arrival_events_graph": 32,
+        "uniform_memory_graph": 41
+      },
+      "switches": 54,
+      "first_changed_decision": 5
+    },
+    {
+      "seed": 847007,
+      "goal": 2,
+      "choice": 1,
+      "source": "6e3951f5e7cfd03bff6afde2c21c4d204a3138b31f8f89e36c10879b5c31d5e6",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 33,
+        "uniform_memory_graph": 79,
+        "arrival_events_graph": 16
+      },
+      "switches": 35,
+      "first_changed_decision": 3
+    },
+    {
+      "seed": 847004,
+      "goal": 13,
+      "choice": 0,
+      "source": "5f8db4e254b010c3a60f43166e6bb37829a29b83a70e5ef2d1b2a080e2b79e18",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          95
+        ],
+        "replay_memory_graph": [
+          17,
+          null
+        ],
+        "uniform_memory_graph": [
+          92,
+          null
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          84,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 56,
+        "replay_memory_graph": 61,
+        "arrival_events_graph": 11
+      },
+      "switches": 43,
+      "first_changed_decision": 7
+    },
+    {
+      "seed": 847004,
+      "goal": 13,
+      "choice": 1,
+      "source": "5f8db4e254b010c3a60f43166e6bb37829a29b83a70e5ef2d1b2a080e2b79e18",
+      "rows": {
+        "arrival_events_graph": [
+          7,
+          82
+        ],
+        "replay_memory_graph": [
+          16,
+          120
+        ],
+        "uniform_memory_graph": [
+          7,
+          null
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          7,
+          104
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 42,
+        "arrival_events_graph": 26,
+        "replay_memory_graph": 60
+      },
+      "switches": 56,
+      "first_changed_decision": 18
+    },
+    {
+      "seed": 847005,
+      "goal": 13,
+      "choice": 0,
+      "source": "0d8c3dcf38b4856ca2a7c1c02b0652bf59c0af266990cca53a85713a27f8e367",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          42
+        ],
+        "replay_memory_graph": [
+          124,
+          95
+        ],
+        "uniform_memory_graph": [
+          123,
+          58
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          80,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 54,
+        "uniform_memory_graph": 62,
+        "arrival_events_graph": 12
+      },
+      "switches": 44,
+      "first_changed_decision": 9
+    },
+    {
+      "seed": 847005,
+      "goal": 13,
+      "choice": 1,
+      "source": "0d8c3dcf38b4856ca2a7c1c02b0652bf59c0af266990cca53a85713a27f8e367",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          38
+        ],
+        "replay_memory_graph": [
+          null,
+          51
+        ],
+        "uniform_memory_graph": [
+          null,
+          null
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          45
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 65,
+        "arrival_events_graph": 23,
+        "uniform_memory_graph": 40
+      },
+      "switches": 52,
+      "first_changed_decision": 30
+    },
+    {
+      "seed": 847006,
+      "goal": 13,
+      "choice": 0,
+      "source": "9901da301ce340caf7bf95fcd54b2157d12c15d22dbec25b6a7fb74e88fec655",
+      "rows": {
+        "arrival_events_graph": [
+          48,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          30,
+          17
+        ]
+      },
+      "static_worker": "arrival_events_graph",
+      "dynamic": {
+        "times": [
+          29,
+          17
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "arrival_events_graph": 28,
+        "uniform_memory_graph": 48,
+        "replay_memory_graph": 52
+      },
+      "switches": 39,
+      "first_changed_decision": 6
+    },
+    {
+      "seed": 847006,
+      "goal": 13,
+      "choice": 1,
+      "source": "9901da301ce340caf7bf95fcd54b2157d12c15d22dbec25b6a7fb74e88fec655",
+      "rows": {
+        "arrival_events_graph": [
+          31,
+          17
+        ],
+        "replay_memory_graph": [
+          87,
+          98
+        ],
+        "uniform_memory_graph": [
+          null,
+          16
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          61
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 53,
+        "replay_memory_graph": 52,
+        "arrival_events_graph": 23
+      },
+      "switches": 49,
+      "first_changed_decision": 6
+    },
+    {
+      "seed": 847007,
+      "goal": 13,
+      "choice": 0,
+      "source": "07311072cfa9c844cee96d5180cfe75517880b3d9c3e60981f0b8298912a5774",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          125,
+          84
+        ],
+        "uniform_memory_graph": [
+          null,
+          104
+        ]
+      },
+      "static_worker": "replay_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "workers": {
+        "replay_memory_graph": 33,
+        "arrival_events_graph": 14,
+        "uniform_memory_graph": 81
+      },
+      "switches": 40,
+      "first_changed_decision": 3
+    },
+    {
+      "seed": 847007,
+      "goal": 13,
+      "choice": 1,
+      "source": "07311072cfa9c844cee96d5180cfe75517880b3d9c3e60981f0b8298912a5774",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          null
+        ],
+        "replay_memory_graph": [
+          null,
+          null
+        ],
+        "uniform_memory_graph": [
+          null,
+          97
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          null,
+          87
+        ],
+        "first": 1,
+        "already_inside": false
+      },
+      "workers": {
+        "uniform_memory_graph": 56,
+        "replay_memory_graph": 51,
+        "arrival_events_graph": 21
+      },
+      "switches": 57,
+      "first_changed_decision": 3
+    }
+  ]
+}
