@@ -30,12 +30,12 @@ job() {
         printf '%s\n' "$name"
     fi
 }
-gate=$(job dg-belief-gate --time=00:20:00 --dependency="afterok:$parity" belief_transfer_panel.sh gate)
+gate=$(job dg-endpoint-gate --time=00:20:00 --dependency="afterok:$parity" belief_transfer_panel.sh gate)
 results=()
 for seed in 1 2 3; do
     for arm in manager blind; do
-        results+=("$(job "dg-belief-$arm-$seed" --time=02:30:00 --dependency="afterok:$gate" belief_transfer_panel.sh result "$arm" "$seed")")
+        results+=("$(job "dg-endpoint-$arm-$seed" --time=04:00:00 --dependency="afterok:$gate" belief_transfer_panel.sh result "$arm" "$seed")")
     done
 done
 dependency=$(IFS=:; printf '%s' "${results[*]}")
-job dg-belief-aggregate --time=00:05:00 --dependency="afterok:$dependency" belief_transfer_panel.sh aggregate
+job dg-endpoint-aggregate --time=00:05:00 --dependency="afterok:$dependency" belief_transfer_panel.sh aggregate

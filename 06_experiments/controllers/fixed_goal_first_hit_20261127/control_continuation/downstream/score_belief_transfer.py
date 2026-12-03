@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from belief_transfer import ARMS, HORIZON, RELEASES, TEST, TRAIN, blind_commands, reset_seeds
+from belief_transfer import ARMS, HORIZON, TEST, TRAIN, blind_commands, reset_seeds, worker_releases
 from experiment import Manager
 
 
@@ -20,7 +20,7 @@ def validate_trial(row):
     assert hit is None or hit == end
 
 
-def read_pair(folder, seed, mode):
+def read_pair(folder, seed, mode, worker):
     pair = [json.loads((folder / f"{mode}_{arm}_{seed}.json").read_text()) for arm in ARMS]
     for field in ("checkpoint", "level", "inputs", "actor", "horizon", "frameskip"):
         assert pair[0][field] == pair[1][field]
@@ -30,7 +30,7 @@ def read_pair(folder, seed, mode):
     resets = reset_seeds(seed)
     for arm, source in zip(ARMS, pair, strict=True):
         assert (source["arm"], source["seed"], source["horizon"], source["frameskip"]) == (arm, seed, HORIZON, 8)
-        assert source["inputs"] == RELEASES
+        assert source["inputs"] == worker_releases(worker)
         for i, row in zip(indices, source["rows"], strict=True):
             validate_trial(row)
             training = i < TRAIN
@@ -64,11 +64,11 @@ def summary(rows, targets):
                 initial_episode_decisions=len(trace))
 
 
-def score(folder, panel):
+def score(folder, panel, worker):
     targets = [entry["targets"][0]["position"] for entry in panel]
     summaries, pairs = [], []
     for seed in (1, 2, 3):
-        data = read_pair(folder, seed, "result")
+        data = read_pair(folder, seed, "result", worker)
         result = {arm: {phase: summary([r for r in source["rows"] if r["training"] == is_train], targets)
                         for phase, is_train in (("train", True), ("test", False))}
                   for arm, source in zip(ARMS, data, strict=True)}
@@ -82,7 +82,7 @@ def score(folder, panel):
     rng = np.random.default_rng(20261203)
     bootstrap = rng.integers(TEST, size=(len(delta), 10000, TEST))
     samples = np.take_along_axis(delta[:, None, :], bootstrap, axis=2).mean(axis=(0, 2))
-    return dict(per_seed=summaries, test_each=int(delta.size),
+    return dict(worker=worker, per_seed=summaries, test_each=int(delta.size),
                 manager_pickups=sum(s["manager"]["test"]["pickups"] for s in summaries),
                 blind_pickups=sum(s["blind"]["test"]["pickups"] for s in summaries),
                 manager_only=int((delta == 1).sum()), blind_only=int((delta == -1).sum()),
@@ -95,10 +95,11 @@ if __name__ == "__main__":
     parser.add_argument("folder", type=Path)
     parser.add_argument("--panel", type=Path)
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument("--worker", choices=("endpoint", "whole-cell"), required=True)
     args = parser.parse_args()
     if args.smoke:
-        pair = read_pair(args.folder, 1, "smoke")
-        print(json.dumps({"paired_smoke_resets": len(pair[0]["rows"]), "decisions_per_arm": 3 * HORIZON,
+        pair = read_pair(args.folder, 1, "smoke", args.worker)
+        print(json.dumps({"worker": args.worker, "paired_smoke_resets": len(pair[0]["rows"]), "decisions_per_arm": 3 * HORIZON,
                           "checkpoint": pair[0]["checkpoint"], "level": pair[0]["level"]}))
     else:
-        print(json.dumps(score(args.folder, json.loads(args.panel.read_text())), indent=2))
+        print(json.dumps(score(args.folder, json.loads(args.panel.read_text()), args.worker), indent=2))

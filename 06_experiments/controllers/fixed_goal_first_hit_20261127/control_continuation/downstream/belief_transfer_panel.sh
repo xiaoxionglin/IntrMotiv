@@ -9,11 +9,11 @@ case "$1" in
         test -s parity_manager_1.json
         bash belief_transfer.sh manager 1 smoke
         bash belief_transfer.sh blind 1 smoke
-        "$python" score_belief_transfer.py . --smoke > "gate.$SLURM_JOB_ID.tmp"
+        "$python" score_belief_transfer.py . --worker endpoint --smoke > "gate.$SLURM_JOB_ID.tmp"
         mv "gate.$SLURM_JOB_ID.tmp" gate.json
         ;;
     aggregate)
-        "$python" score_belief_transfer.py . \
+        "$python" score_belief_transfer.py . --worker endpoint \
             --panel ../occurrence_bank_20261203_r1/physical_panel.json > "aggregate.$SLURM_JOB_ID.tmp"
         mv "aggregate.$SLURM_JOB_ID.tmp" aggregate.json
         ;;

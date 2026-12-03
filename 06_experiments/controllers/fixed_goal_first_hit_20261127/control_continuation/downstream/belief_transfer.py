@@ -25,6 +25,18 @@ RELEASES = {
 }
 
 
+ENDPOINT_RELEASE = {
+    "occurrence_bank_20261203_r1/arrival_events_native_r1.sha256":
+        "b295cb2fcd0a01b67c3846e7ab9d0cd9e48d0b99cae0f4e5ca835715265d35a9",
+}
+
+
+def worker_releases(worker):
+    if worker not in ("endpoint", "whole-cell"):
+        raise ValueError(f"Unknown worker {worker}")
+    return RELEASES | (ENDPOINT_RELEASE if worker == "endpoint" else {})
+
+
 def blind_commands(seed):
     """Balanced, reward-independent DG schedule, drawn before either phase."""
     rng = np.random.default_rng(seed)
@@ -35,8 +47,8 @@ def reset_seeds(seed):
     return [860000 + 1000 * seed + i for i in range(TRAIN + TEST)]
 
 
-def frozen_worker(base, table):
-    for name, digest in RELEASES.items():
+def frozen_worker(base, table, worker):
+    for name, digest in worker_releases(worker).items():
         path = base / name
         if table.digest(path) != digest:
             raise ValueError(f"Changed frozen input {name}")
@@ -46,7 +58,13 @@ def frozen_worker(base, table):
     root = base / "occurrence_bank_20261203_r1"
     capture = base / "occurrence_projection_20261203_r1"
     sys.path.insert(0, str(root))
-    from belief_training import training_tapes
+    if worker == "endpoint":
+        sys.path.insert(0, str(root / "arrival_events_native_r1"))
+        from collect_branches import training_tapes
+        from recover import projection_inputs
+    else:
+        from belief_training import training_tapes
+        from visual_recover import projection_inputs
     from pose_belief import PoseBelief
     from pose_control import PoseModel
     from pose_support import pose_key
@@ -61,10 +79,26 @@ def frozen_worker(base, table):
     panel = json.loads((root / "physical_panel.json").read_text())
     assert [entry["goal"] for entry in panel] == list(range(16))
     points = [[target["position"] for target in entry["targets"]] for entry in panel]
-    plans = [[model.solve(targets, choice)[1] for choice in (0, 1)] for targets in points]
+    if worker == "endpoint":
+        from arrival_events import ArrivalEvents
+
+        events = ArrivalEvents(model, archived)
+        plans = [[events.solve(targets, choice, arrival_slack=True) for choice in (0, 1)]
+                 for targets in points]
+
+        def plan_action(belief, command, occurrence, steps):
+            graph, values = plans[command][occurrence]
+            return events.belief_action(belief, graph, values[steps - 1])
+    else:
+        plans = [[model.solve(targets, choice)[1] for choice in (0, 1)] for targets in points]
+
+        def plan_action(belief, command, occurrence, steps):
+            return model.belief_action(
+                belief, plans[command][occurrence][steps - 1], points[command], occurrence)
+
     with np.load(base / "membership_prospective_all_20261201_r1/corrected.npz") as fit:
         fallback = fit["planned_action"]
-    return model, localizer, points, plans, fallback
+    return localizer, plan_action, fallback, projection_inputs
 
 
 def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrence=0, stop=False):
@@ -72,9 +106,8 @@ def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrenc
 
     from hpc_runs.first_hit_control.randomized_action_adapter import state_codes
     from sf_working_directories.IntrMotiv.evaluation import target_control_interventions as engine
-    from visual_recover import projection_inputs
 
-    model, localizer, points, plans, fallback = worker
+    localizer, plan_action, fallback, projection_inputs = worker
     env.unwrapped.seed(seed)
     torch.manual_seed(seed)
     obs, _ = env.reset()
@@ -95,8 +128,7 @@ def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrenc
             visual = buffer.pop().astype(np.float32)
             emission = localizer.likelihood(localizer.visual_candidates(visual)[0])
             belief = localizer.update(emission, belief, previous)
-            decision = model.belief_action(
-                belief, plans[command][occurrence][HORIZON - t - 1], points[command], occurrence)
+            decision = plan_action(belief, command, occurrence, HORIZON - t)
             action = int(fallback[detail, command]) if decision < 0 else decision
             if first_end is None:
                 graph_fallback.append(decision < 0)
@@ -131,7 +163,7 @@ def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrenc
                 trajectory=positions, graph_fallback=graph_fallback)
 
 
-def run(arm, seed, mode):
+def run(arm, seed, mode, variant):
     import deepmind_lab
     from sample_factory.algo.utils.make_env import make_env_func_batched
     from sf_working_directories.IntrMotiv.evaluation import target_control_interventions as engine
@@ -140,7 +172,7 @@ def run(arm, seed, mode):
     base = WORK.parent
     table = load_module("transfer_table", base / "action_model_native_20261130_r1/worker.py")
     _, plan, _, manifest = table.environment()
-    worker = frozen_worker(base, table)
+    worker = frozen_worker(base, table, variant)
     cfg_src = json.loads((table.WORK / "loader/config.json").read_text())
     runfiles = Path(cfg_src["dmlab_runfiles_path"])
     name = "openfield_map2_fixed_loc3"
@@ -176,12 +208,16 @@ def run(arm, seed, mode):
     if mode == "parity":
         parity = []
         root = base / "occurrence_bank_20261203_r1"
+        archive_dir, expected_mode = (
+            ("arrival_events", "arrival_events_graph") if variant == "endpoint"
+            else ("pose_belief", "belief_graph")
+        )
         for goal in (4, 13):
-            archive = root / "pose_belief" / f"{goal}_847000"
+            archive = root / archive_dir / f"{goal}_847000"
             receipt = json.loads((archive / "receipt.json").read_text())
             assert table.digest(archive / "paths.json") == receipt["files"]["paths.json"]
             for row in json.loads((archive / "paths.json").read_text()):
-                if row["mode"] != "belief_graph":
+                if row["mode"] != expected_mode:
                     continue
                 actual = trial(goal, 847000, occurrence=row["choice"], stop=True)
                 for expected, observed in (("actions", "actions"), ("winners", "winners"),
@@ -192,7 +228,8 @@ def run(arm, seed, mode):
                     )
                 assert (actual["first_end"] is not None) == row["native_done"]
                 parity.append(dict(goal=goal, occurrence=row["choice"], decisions=len(actual["actions"])))
-        result = dict(parity=parity)
+        assert len(parity) == 4
+        result = dict(worker=variant, parity=parity)
     else:
         manager = Manager(seed)
         schedule = blind_commands(seed)
@@ -210,7 +247,7 @@ def run(arm, seed, mode):
                 print(f"{arm} seed {seed}: {len(rows)} resets; {sum(r['first_hit'] is not None for r in rows)} initial pickups", flush=True)
         result = dict(arm=arm, seed=seed, horizon=HORIZON, frameskip=cfg.env_frameskip,
                       checkpoint=manifest["source_checkpoint_sha256"], actor=module_hash(actor),
-                      level=table.digest(levels / (name + ".lua")), inputs=RELEASES,
+                      level=table.digest(levels / (name + ".lua")), inputs=worker_releases(variant),
                       attempts=manager.attempts.tolist(), hits=manager.hits.tolist(), rows=rows)
     assert module_hash(actor) == plan["expected_frozen"]["actor"]
     path = WORK / f"{mode}_{arm}_{seed}.json"
@@ -224,5 +261,6 @@ if __name__ == "__main__":
     parser.add_argument("arm", choices=ARMS)
     parser.add_argument("seed", type=int, choices=(1, 2, 3))
     parser.add_argument("mode", choices=("parity", "smoke", "result"))
+    parser.add_argument("--worker", choices=("endpoint", "whole-cell"), required=True)
     args = parser.parse_args()
-    run(args.arm, args.seed, args.mode)
+    run(args.arm, args.seed, args.mode, args.worker)

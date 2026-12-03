@@ -1,6 +1,6 @@
 # Physical reward transfer with the frozen visual controller
 
-Test whether a manager can learn to exploit the current visual, action-history-filtered controller on the same DMLab map. The C05 seed-99 checkpoint, frozen visual features, reward-free transition graph, belief update, command planner and DG-conditioned fallback come from the [physical-occurrence experiment](../occurrence_routes/theory.md#completed-native-physical-occurrence-panel). The execution policy uses visual observations and its previous action. Privileged training pose is used in the existing archive graph. Runtime pose is recorded for audit.
+Test whether a manager can learn to exploit a frozen visual controller on the same DMLab map. The primary panel uses the [exact-entry controller](../occurrence_routes/theory.md#confirm-the-unchanged-endpoint-controller-on-new-resets), which labels each archived transition with its physical endpoint and plans for earlier arrival before the rival field. The earlier whole-cell panel uses the original deadline planner. The C05 seed-99 checkpoint, frozen visual features, reward-free transition graph, belief update, command planner and DG-conditioned fallback come from the [physical-occurrence experiment](../occurrence_routes/theory.md#completed-native-physical-occurrence-panel). The execution policy uses visual observations and its previous action. Privileged training pose is used in the existing archive graph. Runtime pose is recorded for audit.
 
 The manager can select any of the 16 DG identities. Each identity selects occurrence 0 in the prespecified reward-free panel. That convention gives one command per DG without handing the manager a field selector or knowledge of the reward site. The manager issues one command at reset and holds it for the trial. It tries every identity once, then samples independent Beta posteriors from that identity's initial-episode pickup outcomes. During held-out evaluation it chooses the highest posterior mean. It receives no state, coordinate, goal-distance or landmark-hit feedback.
 
@@ -10,7 +10,22 @@ Three manager seeds (1–3) each have 128 training and 64 disjoint held-out rese
 
 The no-reward parity job checks exact action, DG winner, pose and fallback traces for both archived occurrences of DG4 and DG13 from reset 847000. The rewarded smoke tests then verify budget and matching starts. The aggregate enforces complete denominators, manager replay, blind scheduling, matched starts and trajectory identity when arms happened to issue the same request. It reports paired physical outcomes and variation across fitted seed pairs, training pickups and issued commands, plus canonical-region arrival, occupancy coverage and graph-fallback diagnostics. Existing field and graph evidence is in the [controller study](../occurrence_routes/theory.md).
 
-## Native jobs
+## Exact-entry panel
+
+This panel uses the same reset seeds, location-3 Lua level, manager, blind dispatch schedule, and action budgets as the whole-cell panel. Only the worker version changes between panels. Both arms within this panel share the same exact-entry worker. The manager learns a single DG choice for this reward site under the training reset distribution. The test measures reuse of the frozen worker when the reward is introduced on the familiar map.
+
+NEMO2 workspace directory `first_hit_control_20261127/downstream_endpoint_loc3_20261203_r1` contains the exact job arguments and manifests. The release manifest SHA-256 is `b391cc958852c68b74bbd50a48221945a411e690da6b7b1b5e47477365fa8611`. The panel manifest SHA-256 is `dc43d9fb764dc477077268e195bba933041292f5dd3a913f832bdeae833a40d2`.
+
+| Stage | Job IDs |
+|---|---|
+| Archived exact-entry trajectory parity | 8994955 |
+| Matched rewarded smoke | 8994956 |
+| Production | 8994957–8994962 |
+| Paired scoring | 8994963 |
+
+Production requires the parity and rewarded smoke gates to pass. Each arm has a four-hour scheduler limit based on the earlier whole-cell runtimes. The interaction budget is identical across arms and panels.
+
+## Earlier whole-cell panel
 
 The R1 replay (8992921) diverged on the second occurrence when reusing one DMLab object for the same reset seed. No R1 production runs were released. The archived evaluator recreates its DMLab object for each replay. R2 created a fresh object for each parity trial (8992934) and reproduced all four reference trajectories. R3 applies the same contract to every trial. Its parity job 8992938 reproduced the full 128 decisions of each reference trajectory.
 
