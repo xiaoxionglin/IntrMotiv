@@ -37,7 +37,7 @@ def score_pair(paths, points):
     return result
 
 
-def score(root):
+def score(root, seeds=SEEDS):
     def digest(path):
         return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -46,15 +46,15 @@ def score(root):
     source = root.parent / "membership_prospective_all_20261201_r1/release.sha256"
     binding = [digest(root / "execution.sha256"), digest(panel), digest(source)]
     report = []
-    paired = {mode: np.zeros(len(SEEDS)) for mode in ("sensory", "physical")}
-    eligible = np.zeros(len(SEEDS), int)
+    paired = {mode: np.zeros(len(seeds)) for mode in ("sensory", "physical")}
+    eligible = np.zeros(len(seeds), int)
     for entry in commands:
         g, targets = entry["goal"], entry["targets"]
         points = [t["position"] for t in targets]
         row = dict(goal=g, enrolled=len(targets) == 2, eligible_starts=0, initially_inside=0, outcomes={})
         if row["enrolled"]:
             assert np.linalg.norm(np.subtract(*points)) > 400
-            for i, seed in enumerate(SEEDS):
+            for i, seed in enumerate(seeds):
                 packet = root / "execution" / f"{g}_{seed}"
                 path = packet / "paths.json"
                 receipt = json.loads((packet / "receipt.json").read_text())
@@ -84,11 +84,12 @@ def score(root):
                 intended_minus_rival=float(difference.sum() / (2 * eligible.sum())),
                 seed_interval=np.quantile(samples, [.025, .975]).tolist(),
             )
-    return dict(by_goal=report, pooled=estimates)
+    return dict(reset_seeds=list(seeds), by_goal=report, pooled=estimates)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
+    parser.add_argument("--seed-count", type=int, choices=range(1, len(SEEDS) + 1), default=len(SEEDS))
     args = parser.parse_args()
-    print(json.dumps(score(args.root), indent=2))
+    print(json.dumps(score(args.root, SEEDS[:args.seed_count]), indent=2))

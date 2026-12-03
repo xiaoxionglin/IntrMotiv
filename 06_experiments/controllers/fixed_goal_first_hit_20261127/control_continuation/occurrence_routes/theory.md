@@ -73,3 +73,7 @@ All 16 recovery blocks completed with exact replay parity, yielding 64 sealed ta
 | Privileged position reference | 88.6% | 96.6% |
 
 Bypass plus raw logits improved physical endpoint retrieval under the same query split. Most of the available nearby examples remained unidentified using this frozen metric. These are endpoint retrieval measurements rather than physical arrival rates under control. Every DG qualified for two nonoverlapping physical neighborhoods, each independently observed in at least two exploration start blocks. The frozen [registered panel](registered_physical_panel.json) supplies both commands per identity. The [full score record](primary_grounding.json) gives per-identity denominators. Native control preflight 8987509 uses this panel.
+
+## All-identity execution qualification
+
+Jobs 8987649–8987664 cover every registered DG pair on the first four prespecified resets, 847000–847003. The matrix was printed and checked before submission. The 16 ordinary Slurm jobs are gated on successful completion of the five-path parity preflight and reuse its sealed DG0 packet. Each identity contributes four matched starts, including initially occupied regions in the accounting. This first wave tests all identities at limited start coverage. The complete 16-seed panel remains the independent-start target of the execution protocol. The scorer can audit this wave with `--seed-count 4` or the full panel with its default. Estimate per-DG behavior alongside pooled matched differences.
