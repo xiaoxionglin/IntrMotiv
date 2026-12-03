@@ -60,3 +60,16 @@ NEMO2 analysis 8987523 compared all representations on the same 1,474 queries wi
 The longer history contributed 16 additional matches over the short history at radius 200 and zero at radius 100. No tested event or action summary approached the physical support of this archive. This analysis uses fixed descriptors and nearest-reference retrieval. It cannot establish the ceiling of a learned temporal encoder. [Per-DG results](archived_events.json)
 
 Slurm accounting marked the original preflight `TIMEOUT` while the controller retained `COMPLETING` on n3102, leaving the replacement dependency unfulfilled. The [guarded release](release_timeout.sh) verified both states, the node health flag, and the replacement's node exclusion before removing the dependency from the already submitted job. Recovery 8987492 acquired the replay lock on n3103, compiled the map and published its first authenticated tapes. No duplicate job was submitted.
+
+## Primary grounding results and native command panel
+
+All 16 recovery blocks completed with exact replay parity, yielding 64 sealed tapes and 16,384 transitions. Analysis 8987508 scored 4,013 noninitial DG entries. Every query had at least one same-DG reference in a different start block.
+
+| Endpoint observation | Within 100 units | Within 200 units |
+|---|---:|---:|
+| Uniform same-DG reference, expected | 1.5% | 3.7% |
+| Frozen sensory bypass | 3.7% | 6.3% |
+| Frozen bypass and raw DG logits | 7.3% | 10.4% |
+| Privileged position reference | 88.6% | 96.6% |
+
+Bypass plus raw logits improved physical endpoint retrieval under the same query split. Most of the available nearby examples remained unidentified using this frozen metric. These are endpoint retrieval measurements rather than physical arrival rates under control. Every DG qualified for two nonoverlapping physical neighborhoods, each independently observed in at least two exploration start blocks. The frozen [registered panel](registered_physical_panel.json) supplies both commands per identity. The [full score record](primary_grounding.json) gives per-identity denominators. Native control preflight 8987509 uses this panel.
