@@ -9,3 +9,13 @@ This screen tests the added action of switching at fixed time. It does not train
 ## Provenance
 
 NEMO2 preflight 8987393 completed. Production jobs 8987395–8987410 run independently under the print-reviewed matrix in `downstream_switch_20261203_r1`. The scorer checks matching pre-switch actions against each new sustained diagonal and exact physical/image starts against the previous panel. It also checks that the new diagonals reproduce the archived pickup times on the shared cohort.
+
+## Results
+
+DG0 → DG8 won selection with 1/32 pickups. Every other tested pair and sustained diagonal scored 0/32. In confirmation, the selected switch and sustained DG0 both scored 0/48, and blind scored 1/48. Among the 29 matched starts that had yet to encounter DG8 and were still active at the handoff, the switch reached DG8 on 21/29 versus 6/29 under continued DG0. The physical reward remained out of reach on those runs.
+
+The strongest confirmation sequence was DG8 → DG14, with 3/48 pickups versus 0/48 under sustained DG8. All three of those starts were already solved by another sustained request. None of the 12 tested switches recovered any of the 37 starts outside the all-command sustained union. The result is specific to the four chosen identities and the fixed halfway switch. Every sustained diagonal reproduced its archived pickup times, and every switch matched its diagonal's initial action prefix.
+
+Switching is an effective intervention on the subsequent DG event here. These switches did not expand physical coverage at this site. The next mechanism to test is whether specifying a particular remembered occurrence of a DG event makes retrieved routes more consistent with the physical destination. The current ranking treats encounters with the same winner at different fields as interchangeable. A remembered sensory endpoint would provide a way to ask for a particular occurrence. To identify the contribution of the endpoint representation, compare routes retrieved from the same reward-free bank under identity-only, sensory-endpoint, and privileged physical-field labels on held-out starts. The current panel has no terminal pose traces or field labels and therefore cannot diagnose the failure as multifield aliasing.
+
+Extract the [switch trial records](switch_rows.tar.gz) and [sustained trial records](command_panel_rows.tar.gz) into separate directories. Run `python score_switch.py SWITCH_DIRECTORY SUSTAINED_DIRECTORY` to reproduce the [numeric summary](switch_results.json).
