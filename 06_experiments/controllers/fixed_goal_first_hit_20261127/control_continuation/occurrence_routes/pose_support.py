@@ -39,13 +39,13 @@ def reachable(graph, targets, blocked, horizon=128):
     return distance
 
 
-def zone(pos, centers, width):
-    """Conservatively classify whole cells with respect to the two target regions."""
+def zone(pos, centers, width, choice):
+    """Certify target cells and reject cells that could intersect the rival."""
     distance = np.linalg.norm(np.asarray(pos)[:, None] - np.asarray(centers)[None], axis=-1)
     margin = width / np.sqrt(2)
-    inner = distance <= 200 - margin
-    ambiguous = (distance <= 200 + margin).any(axis=1)
-    return np.where(inner.any(axis=1), inner.argmax(axis=1), np.where(ambiguous, 2, -1))
+    target = distance[:, choice] <= 200 - margin
+    rival = distance[:, 1 - choice] <= 200 + margin
+    return np.where(rival, 1 - choice, np.where(target, choice, -1))
 
 
 def count_fold(packets, panel, block, width):
@@ -66,12 +66,13 @@ def count_fold(packets, panel, block, width):
     result = []
     for item in panel:
         centers = [t["position"] for t in item["targets"]]
-        node_zone = dict(zip(nodes, zone(np.asarray(nodes)[:, :2] * width, centers, width)))
-        start_zone = np.array([node_zone[n] for n in origin])
-        reached_zone = np.array([node_zone[n] for n in successor])
-        recorded_first, _ = first_region(start_zone, reached_zone, terminal)
         eligible = np.linalg.norm(query_pose[:, None] - np.asarray(centers)[None], axis=-1).min(axis=1) > 200
+        xy = np.asarray(nodes)[:, :2] * width
         for choice in (0, 1):
+            node_zone = dict(zip(nodes, zone(xy, centers, width, choice)))
+            start_zone = np.array([node_zone[n] for n in origin])
+            reached_zone = np.array([node_zone[n] for n in successor])
+            recorded_first, _ = first_region(start_zone, reached_zone, terminal)
             direct = {origin[i] for i in np.flatnonzero((recorded_first == choice) & (start_zone == -1))}
             target = {n for n, z in node_zone.items() if z == choice}
             blocked = {n for n, z in node_zone.items() if z != -1 and z != choice}

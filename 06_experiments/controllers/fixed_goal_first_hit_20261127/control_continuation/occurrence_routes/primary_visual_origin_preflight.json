@@ -1,0 +1,93 @@
+{
+  "binding": [
+    "2a92ec61724f561a2a4f1911d05eb84774ee182a889ca4796800853326f4f4bc",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    0,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "baseline_exact": true,
+  "rows": [
+    {
+      "mode": "target_first",
+      "choice": 0,
+      "physical": {
+        "times": [
+          12,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "first_lookup": "fallback",
+      "actual": "target",
+      "lookup_before_entry": "target",
+      "counts": {
+        "fallback": 24,
+        "target": 57
+      },
+      "target_arrived": true
+    },
+    {
+      "mode": "target_first",
+      "choice": 1,
+      "physical": {
+        "times": [
+          21,
+          null
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "first_lookup": "fallback",
+      "actual": "rival",
+      "lookup_before_entry": "target",
+      "counts": {
+        "fallback": 32,
+        "target": 52
+      },
+      "target_arrived": false
+    },
+    {
+      "mode": "visual_origin",
+      "choice": 0,
+      "physical": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "first_lookup": "fallback",
+      "actual": "neither",
+      "lookup_before_entry": null,
+      "counts": {
+        "fallback": 44,
+        "target": 57
+      },
+      "target_arrived": false
+    },
+    {
+      "mode": "visual_origin",
+      "choice": 1,
+      "physical": {
+        "times": [
+          21,
+          47
+        ],
+        "first": 0,
+        "already_inside": false
+      },
+      "first_lookup": "fallback",
+      "actual": "rival",
+      "lookup_before_entry": "target",
+      "counts": {
+        "fallback": 26,
+        "target": 59
+      },
+      "target_arrived": true
+    }
+  ]
+}
