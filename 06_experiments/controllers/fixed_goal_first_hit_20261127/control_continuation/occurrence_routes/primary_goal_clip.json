@@ -1,0 +1,118 @@
+{
+  "job": 8989670,
+  "output_sha256": "7bdd585673663ef0da078088b5be882d10aeaf905318901e5162250e3e74e6a2",
+  "release_sha256": "7e701322186e76fcb98562e49fd9bb0339f3a155f57b3c4ff39d9e4157fb8ec4",
+  "queries": 3984,
+  "pooled": {
+    "single_view": {
+      "within_100": 826,
+      "within_200": 1026,
+      "changed_center": 0
+    },
+    "past": {
+      "within_100": 814,
+      "within_200": 1026,
+      "changed_center": 1092
+    },
+    "future": {
+      "within_100": 777,
+      "within_200": 1006,
+      "changed_center": 1115
+    },
+    "both": {
+      "within_100": 771,
+      "within_200": 1014,
+      "changed_center": 1723
+    }
+  },
+  "by_block": {
+    "44": {
+      "single_view": {
+        "within_100": 238,
+        "within_200": 273,
+        "changed_center": 0
+      },
+      "past": {
+        "within_100": 246,
+        "within_200": 288,
+        "changed_center": 283
+      },
+      "future": {
+        "within_100": 243,
+        "within_200": 290,
+        "changed_center": 273
+      },
+      "both": {
+        "within_100": 246,
+        "within_200": 299,
+        "changed_center": 421
+      }
+    },
+    "45": {
+      "single_view": {
+        "within_100": 202,
+        "within_200": 261,
+        "changed_center": 0
+      },
+      "past": {
+        "within_100": 194,
+        "within_200": 243,
+        "changed_center": 272
+      },
+      "future": {
+        "within_100": 171,
+        "within_200": 231,
+        "changed_center": 277
+      },
+      "both": {
+        "within_100": 171,
+        "within_200": 231,
+        "changed_center": 428
+      }
+    },
+    "46": {
+      "single_view": {
+        "within_100": 172,
+        "within_200": 222,
+        "changed_center": 0
+      },
+      "past": {
+        "within_100": 157,
+        "within_200": 213,
+        "changed_center": 288
+      },
+      "future": {
+        "within_100": 145,
+        "within_200": 195,
+        "changed_center": 292
+      },
+      "both": {
+        "within_100": 135,
+        "within_200": 193,
+        "changed_center": 446
+      }
+    },
+    "47": {
+      "single_view": {
+        "within_100": 214,
+        "within_200": 270,
+        "changed_center": 0
+      },
+      "past": {
+        "within_100": 217,
+        "within_200": 282,
+        "changed_center": 249
+      },
+      "future": {
+        "within_100": 218,
+        "within_200": 290,
+        "changed_center": 273
+      },
+      "both": {
+        "within_100": 219,
+        "within_200": 291,
+        "changed_center": 428
+      }
+    }
+  }
+}

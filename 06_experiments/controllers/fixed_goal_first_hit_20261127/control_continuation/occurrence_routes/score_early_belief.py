@@ -11,12 +11,17 @@ from score_route_order import digest, read_packet
 def run(root, goal, seed, variant="early"):
     baseline = score_original(root, goal, seed)
     references = read_packet(root / "pose_belief" / f"{goal}_{seed}", baseline["binding"])
-    original = references[-2:]
-    release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
+    if variant == "shared_turns":
+        original = references[:2]
+        release, output, candidate = "shared_turns_native_r1", "shared_turns", "shared_turns_graph"
+    else:
+        original = references[-2:]
+        release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
+        output, candidate = f"{variant}_belief", f"{variant}_belief_graph"
     binding = [digest(root / f"{release}.sha256"), *baseline["binding"][1:]]
-    paths = read_packet(root / f"{variant}_belief" / f"{goal}_{seed}", binding)
+    paths = read_packet(root / output / f"{goal}_{seed}", binding)
     assert [(p["mode"], p["choice"]) for p in paths] == [
-        (mode, choice) for mode in ("belief_graph", f"{variant}_belief_graph") for choice in (0, 1)
+        (mode, choice) for mode in (original[0]["mode"], candidate) for choice in (0, 1)
     ]
     assert original == paths[:2]
     points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
@@ -40,7 +45,7 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
-    parser.add_argument("--variant", choices=("early", "compatible"), default="early")
+    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns"), default="early")
     args = parser.parse_args()
     if (args.goal is None) != (args.seed is None):
         parser.error("Provide both a goal and seed, or neither to score the panel")

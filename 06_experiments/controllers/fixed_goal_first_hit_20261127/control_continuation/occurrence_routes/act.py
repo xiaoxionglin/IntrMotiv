@@ -17,12 +17,14 @@ from target import with_occurrence
 
 
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
-        pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False):
+        pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
+        shared_turns=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("compatible_belief_r1.sha256" if compatible_belief else
+    manifest = ("shared_turns_native_r1.sha256" if shared_turns else
+                "compatible_belief_r1.sha256" if compatible_belief else
                 "early_belief_r2.sha256" if early_belief else
                 "prototype_graph.sha256" if prototype_graph else "pose_belief.sha256" if pose_belief else
                 "branch_control.sha256" if branch_replica is not None else
@@ -50,6 +52,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     packets = [data for _, data in tapes(root)]
     library = OccurrenceBank(packets, MembershipRoutes)
     pose_model = None
+    turn_model = None
     models = {}
     branch_receipt = None
     localizer = None
@@ -72,6 +75,10 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_model = PoseModel(archived)
         localizer = PoseBelief(visual, pose_key)
         assert pose_model.index == localizer.index
+        if shared_turns:
+            from shared_turns import SharedTurns
+
+            turn_model = SharedTurns(archived)
         if prototype_graph:
             from score_visual_graph import select_views
             from visual_graph import VisualGraph, prototype_prefix
@@ -118,7 +125,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("compatible_belief" if compatible_belief else "early_belief" if early_belief else
+    output = ("shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
+              "early_belief" if early_belief else
               "prototype_graph" if prototype_graph else "pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
               else "route_order" if audit else "execution")
     destination = (root / "branch_control" / f"{branch_replica}_{goal}_{seed}"
@@ -154,7 +162,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if compatible_belief:
+            if shared_turns:
+                names = ("pose_graph", "shared_turns_graph")
+            elif compatible_belief:
                 names = ("belief_graph", "compatible_belief_graph")
             elif early_belief:
                 names = ("belief_graph", "early_belief_graph")
@@ -178,6 +188,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             values = None
             moments = None
             model = models.get(mode, pose_model if mode == "pose_graph" or position_free else None)
+            if mode == "shared_turns_graph":
+                model = turn_model
             flags = prototypes.regions(target_views) if prototype_mode else None
             if prototype_mode and flags is not None:
                 policy, values = prototypes.dynamics.solve_regions(flags, choice)
@@ -262,10 +274,12 @@ if __name__ == "__main__":
     variants = parser.add_mutually_exclusive_group()
     variants.add_argument("--early-belief", action="store_true")
     variants.add_argument("--compatible-belief", action="store_true")
+    variants.add_argument("--shared-turns", action="store_true")
     args = parser.parse_args()
-    belief = args.pose_belief or args.prototype_graph or args.early_belief or args.compatible_belief
+    belief = (args.pose_belief or args.prototype_graph or args.early_belief
+              or args.compatible_belief or args.shared_turns)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
         pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief,
-        compatible_belief=args.compatible_belief)
+        compatible_belief=args.compatible_belief, shared_turns=args.shared_turns)

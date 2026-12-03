@@ -1,0 +1,121 @@
+{
+  "job": 8988540,
+  "output_sha256": "a94ca15847f2fd9c633b5e0a1475cfae87cae708cfc8c4aefc583e068624ba2d",
+  "packets": 64,
+  "pooled": {
+    "belief_graph": {
+      "eligible": 124,
+      "intended_first": 45,
+      "eventual_target": 53,
+      "changed_paths": 0,
+      "changed_actions": 0,
+      "rival_first": 24,
+      "neither": 55
+    },
+    "early_belief_graph": {
+      "eligible": 124,
+      "intended_first": 44,
+      "eventual_target": 52,
+      "changed_paths": 32,
+      "changed_actions": 300,
+      "rival_first": 24,
+      "neither": 56
+    }
+  },
+  "by_seed": {
+    "847000": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 15,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "changed_actions": 0,
+        "rival_first": 8,
+        "neither": 9
+      },
+      "early_belief_graph": {
+        "eligible": 32,
+        "intended_first": 14,
+        "eventual_target": 15,
+        "changed_paths": 6,
+        "changed_actions": 75,
+        "rival_first": 8,
+        "neither": 10
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "changed_actions": 0,
+        "rival_first": 9,
+        "neither": 7
+      },
+      "early_belief_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "eventual_target": 16,
+        "changed_paths": 5,
+        "changed_actions": 27,
+        "rival_first": 9,
+        "neither": 7
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "eligible": 32,
+        "rival_first": 2,
+        "eventual_target": 11,
+        "changed_paths": 0,
+        "changed_actions": 0,
+        "neither": 20,
+        "intended_first": 10
+      },
+      "early_belief_graph": {
+        "eligible": 32,
+        "rival_first": 2,
+        "eventual_target": 11,
+        "changed_paths": 7,
+        "changed_actions": 48,
+        "neither": 20,
+        "intended_first": 10
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "eligible": 32,
+        "neither": 19,
+        "eventual_target": 10,
+        "changed_paths": 0,
+        "changed_actions": 0,
+        "intended_first": 8,
+        "rival_first": 5
+      },
+      "early_belief_graph": {
+        "eligible": 32,
+        "neither": 19,
+        "eventual_target": 10,
+        "changed_paths": 14,
+        "changed_actions": 150,
+        "intended_first": 8,
+        "rival_first": 5
+      }
+    }
+  },
+  "covered_occurrences": {
+    "belief_graph": 29,
+    "early_belief_graph": 29
+  },
+  "both_commands_intended_first": {
+    "belief_graph": 6,
+    "early_belief_graph": 6
+  },
+  "paired": {
+    "intended_first_gained": 0,
+    "intended_first_lost": 1,
+    "eventual_gained": 0,
+    "eventual_lost": 1
+  }
+}

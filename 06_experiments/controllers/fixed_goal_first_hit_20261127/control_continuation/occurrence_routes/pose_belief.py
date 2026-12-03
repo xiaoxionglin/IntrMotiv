@@ -7,8 +7,19 @@ def normalized_rows(x):
     return x / np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-12)
 
 
+def empirical_transitions(origins, successors, chosen, size):
+    matrices = []
+    for action in range(5):
+        take = chosen == action
+        count = np.bincount(origins[take], minlength=size)
+        mass = 1 / count[origins[take]]
+        matrices.append(csr_matrix((mass, (successors[take], origins[take])), shape=(size, size)))
+    return matrices
+
+
 class PoseBelief:
-    def __init__(self, packets, pose_keys, *, width=100, recovery=0.05, neighbors=32):
+    def __init__(self, packets, pose_keys, *, width=100, recovery=0.05, neighbors=32,
+                 reverse=False):
         self.recovery = recovery
         self.neighbors = neighbors
         self.index = {}
@@ -25,16 +36,10 @@ class PoseBelief:
         self.views = normalized_rows(np.concatenate(views).astype(np.float32))
         origins, successors, chosen = map(np.asarray, (origins, successors, chosen))
         size = len(self.index)
-        self.transitions = []
-        for action in range(5):
-            take = chosen == action
-            count = np.bincount(origins[take], minlength=size)
-            mass = 1 / count[origins[take]]
-            # Store a normalized column for each known origin. Unknown mass
-            # disappears here and is restored by global observation recovery.
-            self.transitions.append(csr_matrix(
-                (mass, (successors[take], origins[take])), shape=(size, size)
-            ))
+        # A known origin contributes a normalized column. Recovery restores unsupported mass.
+        self.transitions = empirical_transitions(origins, successors, chosen, size)
+        if reverse:
+            self.reverse_transitions = empirical_transitions(successors, origins, chosen, size)
 
     def visual_candidates(self, feature):
         feature = normalized_rows(np.atleast_2d(feature).astype(np.float32))
@@ -59,12 +64,13 @@ class PoseBelief:
             weights = emission * (retained + background)
         return weights / weights.sum()
 
-    def update_compatible(self, emission, previous=None, action=None):
+    def update_compatible(self, emission, previous=None, action=None, *, reverse=False):
         """Allocate incompatible transition mass to the current visual candidates."""
         visual = emission / emission.sum()
         if previous is None:
             return visual
-        prediction = self.transitions[action] @ previous
+        transitions = self.reverse_transitions if reverse else self.transitions
+        prediction = transitions[action] @ previous
         retained = min(1.0, (1 - self.recovery) * prediction[emission > 0].sum())
         if retained == 0:
             return visual
