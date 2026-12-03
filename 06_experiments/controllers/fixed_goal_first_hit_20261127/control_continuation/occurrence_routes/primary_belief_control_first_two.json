@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    847000,
+    847001
+  ],
+  "goals": 16,
+  "oracle_parity": true,
+  "by_mode": {
+    "pose_graph": {
+      "outcomes": {
+        "intended_first": 29,
+        "neither": 19,
+        "rival_first": 12,
+        "already_inside": 4
+      },
+      "eventual_target": 32
+    },
+    "visual_graph": {
+      "outcomes": {
+        "intended_first": 18,
+        "rival_first": 16,
+        "neither": 26,
+        "already_inside": 4
+      },
+      "eventual_target": 25
+    },
+    "belief_graph": {
+      "outcomes": {
+        "intended_first": 27,
+        "rival_first": 17,
+        "neither": 16,
+        "already_inside": 4
+      },
+      "eventual_target": 32
+    }
+  }
+}
