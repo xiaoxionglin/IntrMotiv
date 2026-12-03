@@ -163,7 +163,7 @@ def run_trial(env, cfg, info, actor, device, worker, command, seed, *, occurrenc
                 trajectory=positions, graph_fallback=graph_fallback)
 
 
-def run(arm, seed, mode, variant):
+def run(arm, seed, mode, variant, blind_range=None):
     import deepmind_lab
     from sample_factory.algo.utils.make_env import make_env_func_batched
     from sf_working_directories.IntrMotiv.evaluation import target_control_interventions as engine
@@ -235,6 +235,8 @@ def run(arm, seed, mode, variant):
         schedule = blind_commands(seed)
         rows = []
         indices = [0, 1, TRAIN] if mode == "smoke" else range(TRAIN + TEST)
+        if blind_range is not None:
+            indices = range(*blind_range)
         seeds = reset_seeds(seed)
         for i in indices:
             training = i < TRAIN
@@ -250,7 +252,8 @@ def run(arm, seed, mode, variant):
                       level=table.digest(levels / (name + ".lua")), inputs=worker_releases(variant),
                       attempts=manager.attempts.tolist(), hits=manager.hits.tolist(), rows=rows)
     assert module_hash(actor) == plan["expected_frozen"]["actor"]
-    path = WORK / f"{mode}_{arm}_{seed}.json"
+    suffix = "" if blind_range is None else f"_{blind_range[0]}_{blind_range[1]}"
+    path = WORK / f"{mode}_{arm}_{seed}{suffix}.json"
     tmp = path.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
     tmp.write_text(json.dumps(result))
     tmp.replace(path)
@@ -262,5 +265,10 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int, choices=(1, 2, 3))
     parser.add_argument("mode", choices=("parity", "smoke", "result"))
     parser.add_argument("--worker", choices=("endpoint", "whole-cell"), required=True)
+    parser.add_argument("--blind-range", type=int, nargs=2, metavar=("START", "STOP"))
     args = parser.parse_args()
-    run(args.arm, args.seed, args.mode, args.worker)
+    if args.blind_range is not None:
+        start, stop = args.blind_range
+        if args.arm != "blind" or args.mode != "result" or not 0 <= start < stop <= TRAIN + TEST:
+            parser.error("--blind-range requires a valid half-open range for a blind result")
+    run(args.arm, args.seed, args.mode, args.worker, args.blind_range)
