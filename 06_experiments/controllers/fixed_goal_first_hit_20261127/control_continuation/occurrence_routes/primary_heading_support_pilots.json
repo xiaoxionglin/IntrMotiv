@@ -1,0 +1,209 @@
+[
+  {
+    "binding": [
+      "4081a3712d34ddbd6326755a4e4704f844732175ecb845741ecb8cd76dddb436",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      0,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          51,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 51,
+        "graph_before_first": 51,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          25,
+          11
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 11,
+        "graph_before_first": 11,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 0,
+        "times": [
+          null,
+          32
+        ],
+        "changed_actions": 76,
+        "outcome": "rival_first",
+        "target_arrived": false,
+        "decisions_before_first": 32,
+        "graph_before_first": 32,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 1,
+        "times": [
+          null,
+          13
+        ],
+        "changed_actions": 77,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 13,
+        "graph_before_first": 13,
+        "entry_action": "graph"
+      }
+    ]
+  },
+  {
+    "binding": [
+      "4081a3712d34ddbd6326755a4e4704f844732175ecb845741ecb8cd76dddb436",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      4,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          21,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 21,
+        "graph_before_first": 21,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 0,
+        "times": [
+          79,
+          null
+        ],
+        "changed_actions": 94,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 79,
+        "graph_before_first": 79,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 1,
+        "times": [
+          17,
+          null
+        ],
+        "changed_actions": 107,
+        "outcome": "rival_first",
+        "target_arrived": false,
+        "decisions_before_first": 17,
+        "graph_before_first": 17,
+        "entry_action": "graph"
+      }
+    ]
+  },
+  {
+    "binding": [
+      "4081a3712d34ddbd6326755a4e4704f844732175ecb845741ecb8cd76dddb436",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      13,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          12,
+          35
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 12,
+        "graph_before_first": 12,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          69
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 69,
+        "graph_before_first": 69,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 0,
+        "times": [
+          16,
+          null
+        ],
+        "changed_actions": 103,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 16,
+        "graph_before_first": 16,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "heading_support_graph",
+        "choice": 1,
+        "times": [
+          32,
+          100
+        ],
+        "changed_actions": 109,
+        "outcome": "rival_first",
+        "target_arrived": true,
+        "decisions_before_first": 32,
+        "graph_before_first": 32,
+        "entry_action": "graph"
+      }
+    ]
+  }
+]

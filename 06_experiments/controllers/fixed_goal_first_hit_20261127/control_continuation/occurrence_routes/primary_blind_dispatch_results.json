@@ -1,0 +1,1205 @@
+{
+  "packets": 64,
+  "commands_per_reset": 32,
+  "pooled": {
+    "belief_graph": {
+      "trials": 124,
+      "own_arrival": 53,
+      "own_first": 45,
+      "blind_arrival": 1257,
+      "blind_first": 986,
+      "draws": 3968
+    },
+    "arrival_slack_graph": {
+      "trials": 124,
+      "own_arrival": 73,
+      "own_first": 59,
+      "blind_arrival": 1425,
+      "blind_first": 1114,
+      "draws": 3968
+    },
+    "arrival_events_graph": {
+      "trials": 124,
+      "own_arrival": 78,
+      "own_first": 71,
+      "blind_arrival": 1482,
+      "blind_first": 1185,
+      "draws": 3968
+    }
+  },
+  "relabeled": {
+    "belief_graph": {
+      "relabeled_arrival": 57,
+      "relabeled_first": 45,
+      "miss_with_witness": 68
+    },
+    "arrival_slack_graph": {
+      "relabeled_arrival": 55,
+      "relabeled_first": 46,
+      "miss_with_witness": 51
+    },
+    "arrival_events_graph": {
+      "relabeled_arrival": 61,
+      "relabeled_first": 52,
+      "miss_with_witness": 46
+    }
+  },
+  "by_seed": {
+    "847000": {
+      "belief_graph": {
+        "own_arrival": 16,
+        "own_first": 15,
+        "blind_arrival": 479,
+        "blind_first": 357,
+        "draws": 1024,
+        "relabeled_arrival": 18,
+        "relabeled_first": 15,
+        "miss_with_witness": 16
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 21,
+        "own_first": 14,
+        "blind_arrival": 451,
+        "blind_first": 351,
+        "draws": 1024,
+        "relabeled_arrival": 21,
+        "relabeled_first": 18,
+        "miss_with_witness": 11
+      },
+      "arrival_events_graph": {
+        "own_arrival": 20,
+        "own_first": 18,
+        "blind_arrival": 457,
+        "blind_first": 364,
+        "draws": 1024,
+        "relabeled_arrival": 15,
+        "relabeled_first": 11,
+        "miss_with_witness": 12
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "own_arrival": 16,
+        "own_first": 12,
+        "blind_arrival": 317,
+        "blind_first": 253,
+        "draws": 896,
+        "relabeled_arrival": 15,
+        "relabeled_first": 12,
+        "miss_with_witness": 9
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 19,
+        "own_first": 17,
+        "blind_arrival": 400,
+        "blind_first": 304,
+        "draws": 896,
+        "relabeled_arrival": 13,
+        "relabeled_first": 12,
+        "miss_with_witness": 9
+      },
+      "arrival_events_graph": {
+        "own_arrival": 19,
+        "own_first": 15,
+        "blind_arrival": 359,
+        "blind_first": 289,
+        "draws": 896,
+        "relabeled_arrival": 15,
+        "relabeled_first": 13,
+        "miss_with_witness": 9
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "own_arrival": 11,
+        "own_first": 10,
+        "blind_arrival": 237,
+        "blind_first": 195,
+        "draws": 1024,
+        "relabeled_arrival": 15,
+        "relabeled_first": 11,
+        "miss_with_witness": 21
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 12,
+        "own_first": 10,
+        "blind_arrival": 218,
+        "blind_first": 179,
+        "draws": 1024,
+        "relabeled_arrival": 9,
+        "relabeled_first": 7,
+        "miss_with_witness": 20
+      },
+      "arrival_events_graph": {
+        "own_arrival": 15,
+        "own_first": 14,
+        "blind_arrival": 258,
+        "blind_first": 220,
+        "draws": 1024,
+        "relabeled_arrival": 13,
+        "relabeled_first": 12,
+        "miss_with_witness": 17
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "own_arrival": 10,
+        "own_first": 8,
+        "blind_arrival": 224,
+        "blind_first": 181,
+        "draws": 1024,
+        "relabeled_arrival": 9,
+        "relabeled_first": 7,
+        "miss_with_witness": 22
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 21,
+        "own_first": 18,
+        "blind_arrival": 356,
+        "blind_first": 280,
+        "draws": 1024,
+        "relabeled_arrival": 12,
+        "relabeled_first": 9,
+        "miss_with_witness": 11
+      },
+      "arrival_events_graph": {
+        "own_arrival": 24,
+        "own_first": 24,
+        "blind_arrival": 408,
+        "blind_first": 312,
+        "draws": 1024,
+        "relabeled_arrival": 18,
+        "relabeled_first": 16,
+        "miss_with_witness": 8
+      }
+    }
+  },
+  "by_occurrence": {
+    "0:0": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 65,
+        "blind_first": 59,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 4,
+        "own_first": 1,
+        "blind_arrival": 58,
+        "blind_first": 52,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 0
+      },
+      "arrival_events_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 62,
+        "blind_first": 56,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      }
+    },
+    "0:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 38,
+        "blind_first": 18,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 0,
+        "blind_arrival": 49,
+        "blind_first": 27,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 46,
+        "blind_first": 30,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      }
+    },
+    "1:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 34,
+        "blind_first": 25,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 43,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 39,
+        "blind_first": 22,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 3
+      }
+    },
+    "1:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 50,
+        "blind_first": 50,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 4,
+        "own_first": 3,
+        "blind_arrival": 57,
+        "blind_first": 55,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 0
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 55,
+        "blind_first": 54,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      }
+    },
+    "2:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 53,
+        "blind_first": 41,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 46,
+        "blind_first": 35,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 55,
+        "blind_first": 40,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    },
+    "2:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 70,
+        "blind_first": 37,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 66,
+        "blind_first": 42,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 73,
+        "blind_first": 42,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    },
+    "3:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 43,
+        "blind_first": 41,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 61,
+        "blind_first": 53,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 59,
+        "blind_first": 57,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      }
+    },
+    "3:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 21,
+        "blind_first": 19,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 3,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 33,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 28,
+        "blind_first": 24,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 3,
+        "miss_with_witness": 2
+      }
+    },
+    "4:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 41,
+        "blind_first": 24,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 50,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 43,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      }
+    },
+    "4:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 58,
+        "blind_first": 52,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 57,
+        "blind_first": 54,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 64,
+        "blind_first": 60,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      }
+    },
+    "5:0": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 21,
+        "blind_first": 14,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 26,
+        "blind_first": 16,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 28,
+        "blind_first": 15,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      }
+    },
+    "5:1": {
+      "belief_graph": {
+        "own_arrival": 0,
+        "own_first": 0,
+        "blind_arrival": 16,
+        "blind_first": 12,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 4
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 29,
+        "blind_first": 19,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 26,
+        "blind_first": 18,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      }
+    },
+    "6:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 30,
+        "blind_first": 26,
+        "draws": 96,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 24,
+        "blind_first": 20,
+        "draws": 96,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 25,
+        "blind_first": 21,
+        "draws": 96,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      }
+    },
+    "6:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 29,
+        "blind_first": 22,
+        "draws": 96,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 28,
+        "blind_first": 24,
+        "draws": 96,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 36,
+        "blind_first": 32,
+        "draws": 96,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      }
+    },
+    "7:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 32,
+        "blind_first": 31,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 33,
+        "blind_first": 30,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 3
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 35,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      }
+    },
+    "7:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 24,
+        "blind_first": 15,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 39,
+        "blind_first": 32,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 33,
+        "blind_first": 29,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    },
+    "8:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 35,
+        "blind_first": 21,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 40,
+        "blind_first": 22,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 38,
+        "blind_first": 24,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      }
+    },
+    "8:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 50,
+        "blind_first": 46,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 64,
+        "blind_first": 60,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 69,
+        "blind_first": 63,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    },
+    "9:0": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 46,
+        "blind_first": 44,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 36,
+        "blind_first": 35,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 46,
+        "blind_first": 41,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      }
+    },
+    "9:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 45,
+        "blind_first": 24,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 3,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 47,
+        "blind_first": 33,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      },
+      "arrival_events_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 54,
+        "blind_first": 41,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      }
+    },
+    "10:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 25,
+        "blind_first": 4,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 0
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 38,
+        "blind_first": 9,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 42,
+        "blind_first": 9,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      }
+    },
+    "10:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 57,
+        "blind_first": 56,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 67,
+        "blind_first": 66,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 66,
+        "blind_first": 63,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    },
+    "11:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 48,
+        "blind_first": 43,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 49,
+        "blind_first": 42,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 57,
+        "blind_first": 53,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      }
+    },
+    "11:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 17,
+        "blind_first": 15,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 26,
+        "blind_first": 25,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 29,
+        "blind_first": 25,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      }
+    },
+    "12:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 24,
+        "blind_first": 17,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 1,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 34,
+        "blind_first": 20,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 29,
+        "blind_first": 23,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 3
+      }
+    },
+    "12:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 53,
+        "blind_first": 51,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 63,
+        "blind_first": 61,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 68,
+        "blind_first": 64,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 2
+      }
+    },
+    "13:0": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 42,
+        "blind_first": 34,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 56,
+        "blind_first": 49,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 52,
+        "blind_first": 42,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 1
+      }
+    },
+    "13:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 0,
+        "blind_arrival": 39,
+        "blind_first": 24,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 42,
+        "blind_first": 20,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 1,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 42,
+        "blind_first": 30,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      }
+    },
+    "14:0": {
+      "belief_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 69,
+        "blind_first": 66,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 63,
+        "blind_first": 60,
+        "draws": 128,
+        "relabeled_arrival": 3,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 4,
+        "own_first": 4,
+        "blind_arrival": 65,
+        "blind_first": 55,
+        "draws": 128,
+        "relabeled_arrival": 4,
+        "relabeled_first": 4,
+        "miss_with_witness": 0
+      }
+    },
+    "14:1": {
+      "belief_graph": {
+        "own_arrival": 2,
+        "own_first": 1,
+        "blind_arrival": 35,
+        "blind_first": 12,
+        "draws": 128,
+        "relabeled_arrival": 1,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 3,
+        "own_first": 2,
+        "blind_arrival": 48,
+        "blind_first": 18,
+        "draws": 128,
+        "relabeled_arrival": 2,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      },
+      "arrival_events_graph": {
+        "own_arrival": 3,
+        "own_first": 3,
+        "blind_arrival": 51,
+        "blind_first": 31,
+        "draws": 128,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 1
+      }
+    },
+    "15:0": {
+      "belief_graph": {
+        "own_arrival": 0,
+        "own_first": 0,
+        "blind_arrival": 16,
+        "blind_first": 15,
+        "draws": 96,
+        "relabeled_arrival": 3,
+        "relabeled_first": 3,
+        "miss_with_witness": 3
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 21,
+        "blind_first": 21,
+        "draws": 96,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 25,
+        "blind_first": 24,
+        "draws": 96,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      }
+    },
+    "15:1": {
+      "belief_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 31,
+        "blind_first": 28,
+        "draws": 96,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 2
+      },
+      "arrival_slack_graph": {
+        "own_arrival": 1,
+        "own_first": 1,
+        "blind_arrival": 32,
+        "blind_first": 27,
+        "draws": 96,
+        "relabeled_arrival": 0,
+        "relabeled_first": 0,
+        "miss_with_witness": 2
+      },
+      "arrival_events_graph": {
+        "own_arrival": 2,
+        "own_first": 2,
+        "blind_arrival": 42,
+        "blind_first": 39,
+        "draws": 96,
+        "relabeled_arrival": 2,
+        "relabeled_first": 2,
+        "miss_with_witness": 1
+      }
+    }
+  },
+  "output_sha256": "13dc9af53a5b94e8133565112a6e022042b8b4fc698541ebbafac90672ad68a8",
+  "job": 8994714
+}

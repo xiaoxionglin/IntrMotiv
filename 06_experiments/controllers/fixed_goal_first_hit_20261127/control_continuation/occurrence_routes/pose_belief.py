@@ -17,6 +17,17 @@ def empirical_transitions(origins, successors, chosen, size):
     return matrices
 
 
+def filter_step(emission, previous, transition, recovery):
+    if previous is None:
+        weights = emission
+    else:
+        prediction = transition @ previous
+        retained = (1 - recovery) * prediction
+        background = max(0., 1 - retained.sum()) / len(prediction)
+        weights = emission * (retained + background)
+    return weights / weights.sum()
+
+
 class PoseBelief:
     def __init__(self, packets, pose_keys, *, width=100, recovery=0.05, neighbors=32,
                  reverse=False, distinct=False):
@@ -77,14 +88,8 @@ class PoseBelief:
         return emission
 
     def update(self, emission, previous=None, action=None):
-        if previous is None:
-            weights = emission
-        else:
-            prediction = self.transitions[action] @ previous
-            retained = (1 - self.recovery) * prediction
-            background = max(0., 1 - retained.sum()) / len(prediction)
-            weights = emission * (retained + background)
-        return weights / weights.sum()
+        transition = self.transitions[action] if previous is not None else None
+        return filter_step(emission, previous, transition, self.recovery)
 
     def update_compatible(self, emission, previous=None, action=None, *, reverse=False):
         """Allocate incompatible transition mass to the current visual candidates."""

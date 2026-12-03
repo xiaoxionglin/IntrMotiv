@@ -5,7 +5,7 @@ goal=$1
 seed=$2
 variant=${3:-retry_risk}
 case "$variant" in
-    retry_risk|arrival_slack|arrival_events|event_localization) ;;
+    retry_risk|arrival_slack|arrival_events|event_localization|heading_support) ;;
     *) exit 2 ;;
 esac
 release=${variant}_native_r1

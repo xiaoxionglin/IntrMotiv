@@ -19,12 +19,13 @@ from target import with_occurrence
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
         shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None,
-        target_only=False, retry_risk=False, arrival_slack=False, arrival_events=False, event_localization=False):
+        target_only=False, retry_risk=False, arrival_slack=False, arrival_events=False, event_localization=False, heading_support=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("event_localization_native_r1.sha256" if event_localization else
+    manifest = ("heading_support_native_r1.sha256" if heading_support else
+                "event_localization_native_r1.sha256" if event_localization else
                 "arrival_events_native_r1.sha256" if arrival_events else
                 "arrival_slack_native_r1.sha256" if arrival_slack else
                 "retry_risk_native_r1.sha256" if retry_risk else
@@ -71,6 +72,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     target_views = None
     retry_model = None
     event_model = None
+    heading_model = None
     if pose_belief:
         from recover import projection_inputs
         from collect_branches import training_tapes
@@ -88,10 +90,14 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_model = PoseModel(archived)
         localizer = PoseBelief(visual, pose_key)
         assert pose_model.index == localizer.index
-        if arrival_events or event_localization:
+        if arrival_events or event_localization or heading_support:
             from arrival_events import ArrivalEvents
 
             event_model = ArrivalEvents(pose_model, archived)
+        if heading_support:
+            from heading_backoff import HeadingBackoff
+
+            heading_model = ArrivalEvents(pose_model, archived, heading_support=HeadingBackoff(archived))
         if event_localization:
             from event_localization import LocalizationTrace, known_index, pose_decision
         if retry_risk or arrival_slack:
@@ -162,7 +168,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("event_localization" if event_localization else
+    output = ("heading_support" if heading_support else
+              "event_localization" if event_localization else
               "arrival_events" if arrival_events else "arrival_slack" if arrival_slack else "retry_risk" if retry_risk else "target_only" if target_only else "spread_execution" if coverage_arms else
               "lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
               "shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
@@ -206,7 +213,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if event_localization:
+            if heading_support:
+                names = ("arrival_events_graph", "heading_support_graph")
+            elif event_localization:
                 names = ("arrival_events_graph", "arrival_events_pose_graph")
             elif arrival_events:
                 names = ("belief_graph", "arrival_slack_graph", "arrival_events_graph")
@@ -245,7 +254,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             filtered = mode in ("belief_graph", "early_belief_graph", "compatible_belief_graph",
                                 "visual_shared_turns_graph", "lookahead_graph", "target_only_graph", "retry_risk_graph",
                                 "arrival_slack_graph", "arrival_slack_retry_graph",
-                                "arrival_events_graph") or mode in coverage_arms
+                                "arrival_events_graph", "heading_support_graph") or mode in coverage_arms
             position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             previous_visual = None
@@ -263,7 +272,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             use_slack = mode in ("arrival_slack_graph", "arrival_slack_retry_graph")
             use_retry = mode in ("retry_risk_graph", "arrival_slack_retry_graph")
             trace = LocalizationTrace(pose_model) if event_localization and position_free else None
-            if mode == "arrival_events_graph" or pose_event:
+            if mode == "heading_support_graph":
+                event_graph, values = heading_model.solve(points, choice, arrival_slack=True)
+            elif mode == "arrival_events_graph" or pose_event:
                 event_graph, values = event_model.solve(points, choice, arrival_slack=True)
             elif prototype_mode and flags is not None:
                 policy, values = prototypes.dynamics.solve_regions(flags, choice)
@@ -325,7 +336,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                     else:
                         emission = current_localizer.likelihood(current_localizer.visual_candidates(visual)[0])
                         belief = update_belief(emission, belief if filtered else None, previous_action)
-                        if mode == "arrival_events_graph":
+                        if mode in ("arrival_events_graph", "heading_support_graph"):
                             decision = event_model.belief_action(belief, event_graph, values[remaining - 1])
                         elif mode == "lookahead_graph" and remaining >= 2:
                             q = observation_backup(belief, lookahead_transitions, lookahead_observation,
@@ -391,10 +402,11 @@ if __name__ == "__main__":
     variants.add_argument("--arrival-slack", action="store_true")
     variants.add_argument("--arrival-events", action="store_true")
     variants.add_argument("--event-localization", action="store_true")
+    variants.add_argument("--heading-support", action="store_true")
     args = parser.parse_args()
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
               or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead
-              or args.spread_replica is not None or args.target_only or args.retry_risk or args.arrival_slack or args.arrival_events or args.event_localization)
+              or args.spread_replica is not None or args.target_only or args.retry_risk or args.arrival_slack or args.arrival_events or args.event_localization or args.heading_support)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
@@ -402,4 +414,5 @@ if __name__ == "__main__":
         compatible_belief=args.compatible_belief, shared_turns=args.shared_turns,
         visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead, spread_replica=args.spread_replica,
         target_only=args.target_only, retry_risk=args.retry_risk, arrival_slack=args.arrival_slack,
-        arrival_events=args.arrival_events, event_localization=args.event_localization)
+        arrival_events=args.arrival_events, event_localization=args.event_localization,
+        heading_support=args.heading_support)

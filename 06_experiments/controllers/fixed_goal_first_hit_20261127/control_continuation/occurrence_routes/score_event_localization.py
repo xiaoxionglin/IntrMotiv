@@ -18,13 +18,14 @@ def trace_summary(trace):
                 fallback=sum(t["fallback"] for t in trace))
 
 
-def run(root, goal, seed):
+def run(root, goal, seed, variant="event_localization"):
     baseline = score_original(root, goal, seed)
-    binding = [digest(root / "event_localization_native_r1.sha256"), *baseline["binding"][1:]]
+    binding = [digest(root / f"{variant}_native_r1.sha256"), *baseline["binding"][1:]]
     reference_binding = [digest(root / "arrival_events_native_r1.sha256"), *baseline["binding"][1:]]
-    paths = read_packet(root / "event_localization" / f"{goal}_{seed}", binding)
+    paths = read_packet(root / variant / f"{goal}_{seed}", binding)
     original = read_packet(root / "arrival_events" / f"{goal}_{seed}", reference_binding)[-2:]
-    modes = ("arrival_events_graph", "arrival_events_pose_graph")
+    candidate = {"event_localization": "arrival_events_pose_graph", "heading_support": "heading_support_graph"}[variant]
+    modes = ("arrival_events_graph", candidate)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert [{k: v for k, v in p.items() if k != "localization"} for p in paths[:2]] == original
     points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]

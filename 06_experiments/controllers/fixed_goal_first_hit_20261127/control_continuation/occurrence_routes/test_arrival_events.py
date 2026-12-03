@@ -35,3 +35,23 @@ def test_rival_boundary_relabels_only_the_real_entry():
     start = model.index[(5, 0, 0)]
     assert control[3, start] == 0
     assert values[3, start] == .5
+
+
+def test_heading_support_adds_a_witnessed_endpoint_only_for_a_missing_action():
+    from heading_backoff import HeadingBackoff
+
+    observed = tape([400, 400], [1])
+    neighbor = tape([400, 160], [0])
+    neighbor["rotation"][:, 1] = 15
+    packets = [observed, neighbor]
+    model = PoseModel(packets)
+    origin = model.index[(4, 0, 0)]
+    points = [[0, 0], [1000, 0]]
+    plain_graph, plain = ArrivalEvents(model, packets).solve(points, 0, horizon=1)
+    augmented = ArrivalEvents(model, packets, heading_support=HeadingBackoff(packets))
+    graph, values = augmented.solve(points, 0, horizon=1)
+    assert plain[1, origin] == 0 and values[1, origin] == 1
+    assert plain_graph.counts[origin * 5 + 1] == graph.counts[origin * 5 + 1] == 1
+    # Without a physical hit the missing shifted destination cannot support a route.
+    other, _ = augmented.solve([[1500, 0], [1000, 0]], 0, horizon=1)
+    assert other.successors[other.rows == origin * 5].tolist() == [other.size - 1]
