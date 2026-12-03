@@ -1,0 +1,32 @@
+{
+  "release": "55040cb9ef45b369ea699dba4b2db60a079e493a0ab2ca2c05596a3302868056",
+  "cohort": "c08b7922b5796f5eb54b09e850c888a78b77b8c8433d10c888ff67564928a191",
+  "source": "3beb425015488ff33b96448a2513aaf7e8f2169214a74a7ebe7e1049d56feac2",
+  "rows": [
+    {
+      "goal": 4,
+      "seed": 847004,
+      "choice": 0,
+      "worker": "arrival_events_graph",
+      "trigger": 14,
+      "original_times": [
+        null,
+        null
+      ],
+      "physical": {
+        "times": [
+          null,
+          null
+        ],
+        "first": null,
+        "already_inside": false
+      },
+      "status": {
+        "absent": 93,
+        "supported": 19,
+        "no_route": 2
+      },
+      "closest": 232.8754990516553
+    }
+  ]
+}
