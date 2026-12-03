@@ -1,0 +1,22 @@
+{
+  "candidates": 950,
+  "nonzero_bridge_gain": 358,
+  "unique_base_edges": 7959,
+  "probes": 256,
+  "outcomes": [
+    {
+      "arm": "bridge",
+      "edges": 64,
+      "total_structural_gain": 263260,
+      "useful_edges": 0,
+      "summed_new_first_region_paths": 0
+    },
+    {
+      "arm": "uniform_remaining",
+      "edges": 64,
+      "total_structural_gain": 79771,
+      "useful_edges": 1,
+      "summed_new_first_region_paths": 5
+    }
+  ]
+}
