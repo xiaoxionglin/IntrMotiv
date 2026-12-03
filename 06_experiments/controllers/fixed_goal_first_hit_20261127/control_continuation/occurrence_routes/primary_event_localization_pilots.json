@@ -1,0 +1,401 @@
+{
+  "pooled": {
+    "arrival_events_graph": {
+      "arrivals": 5,
+      "first": 5
+    },
+    "arrival_events_pose_graph": {
+      "arrivals": 4,
+      "first": 3
+    },
+    "first16": {
+      "decisions": 87,
+      "unknown": 36,
+      "no_route": 2,
+      "supported": 49,
+      "exact_mass_sum": 11.501470462099334,
+      "spatial_mass_sum": 17.11220931334731,
+      "value_sum": 37.7128065692201,
+      "regret_sum": 19.166725604534477,
+      "suboptimal": 26,
+      "fallback": 0
+    },
+    "before_either": {
+      "decisions": 292,
+      "unknown": 103,
+      "no_route": 20,
+      "supported": 169,
+      "exact_mass_sum": 25.608612889273342,
+      "spatial_mass_sum": 40.272317318820534,
+      "value_sum": 75.96481483137818,
+      "regret_sum": 39.942623502409084,
+      "suboptimal": 93,
+      "fallback": 1
+    }
+  },
+  "packets": [
+    {
+      "binding": [
+        "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+        "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+        "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+        0,
+        847000,
+        "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+      ],
+      "baseline_parity": true,
+      "rows": [
+        {
+          "mode": "arrival_events_graph",
+          "choice": 0,
+          "times": [
+            51,
+            null
+          ],
+          "changed_actions": 0,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 51,
+          "graph_before_first": 51,
+          "entry_action": "graph",
+          "visited": {
+            "first16": {
+              "decisions": 16,
+              "unknown": 4,
+              "no_route": 0,
+              "supported": 12,
+              "exact_mass_sum": 5.30177460284661,
+              "spatial_mass_sum": 7.301506713395257,
+              "value_sum": 9.131782945736436,
+              "regret_sum": 4.472868217054264,
+              "suboptimal": 6,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 51,
+              "unknown": 13,
+              "no_route": 6,
+              "supported": 32,
+              "exact_mass_sum": 6.744056251114307,
+              "spatial_mass_sum": 12.62029475811432,
+              "value_sum": 22.378552971576227,
+              "regret_sum": 12.483204134366925,
+              "suboptimal": 19,
+              "fallback": 0
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_graph",
+          "choice": 1,
+          "times": [
+            25,
+            11
+          ],
+          "changed_actions": 0,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 11,
+          "graph_before_first": 11,
+          "entry_action": "graph",
+          "visited": {
+            "first16": {
+              "decisions": 11,
+              "unknown": 6,
+              "no_route": 0,
+              "supported": 5,
+              "exact_mass_sum": 0.0026582660458651735,
+              "spatial_mass_sum": 0.4410093962166952,
+              "value_sum": 4.213178294573644,
+              "regret_sum": 1.6453488372093024,
+              "suboptimal": 2,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 11,
+              "unknown": 6,
+              "no_route": 0,
+              "supported": 5,
+              "exact_mass_sum": 0.0026582660458651735,
+              "spatial_mass_sum": 0.4410093962166952,
+              "value_sum": 4.213178294573644,
+              "regret_sum": 1.6453488372093024,
+              "suboptimal": 2,
+              "fallback": 0
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 0,
+          "times": [
+            18,
+            null
+          ],
+          "changed_actions": 107,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 18,
+          "graph_before_first": 10,
+          "entry_action": "fallback"
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 1,
+          "times": [
+            20,
+            98
+          ],
+          "changed_actions": 105,
+          "outcome": "rival_first",
+          "target_arrived": true,
+          "decisions_before_first": 20,
+          "graph_before_first": 10,
+          "entry_action": "fallback"
+        }
+      ]
+    },
+    {
+      "binding": [
+        "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+        "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+        "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+        4,
+        847000,
+        "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+      ],
+      "baseline_parity": true,
+      "rows": [
+        {
+          "mode": "arrival_events_graph",
+          "choice": 0,
+          "times": [
+            21,
+            null
+          ],
+          "changed_actions": 0,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 21,
+          "graph_before_first": 21,
+          "entry_action": "graph",
+          "visited": {
+            "first16": {
+              "decisions": 16,
+              "unknown": 7,
+              "no_route": 0,
+              "supported": 9,
+              "exact_mass_sum": 0.4116904774747022,
+              "spatial_mass_sum": 1.0835545889141325,
+              "value_sum": 7.387596899224806,
+              "regret_sum": 1.534883720930233,
+              "suboptimal": 2,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 21,
+              "unknown": 10,
+              "no_route": 0,
+              "supported": 11,
+              "exact_mass_sum": 0.4116912549630762,
+              "spatial_mass_sum": 2.102579826997628,
+              "value_sum": 9.054263565891473,
+              "regret_sum": 1.534883720930233,
+              "suboptimal": 2,
+              "fallback": 0
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_graph",
+          "choice": 1,
+          "times": [
+            null,
+            null
+          ],
+          "changed_actions": 0,
+          "outcome": "neither",
+          "target_arrived": false,
+          "decisions_before_first": 128,
+          "graph_before_first": 127,
+          "entry_action": null,
+          "visited": {
+            "first16": {
+              "decisions": 16,
+              "unknown": 4,
+              "no_route": 0,
+              "supported": 12,
+              "exact_mass_sum": 5.30177460284661,
+              "spatial_mass_sum": 7.301506713395257,
+              "value_sum": 8.940783807062877,
+              "regret_sum": 4.388888888888889,
+              "suboptimal": 6,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 128,
+              "unknown": 39,
+              "no_route": 5,
+              "supported": 84,
+              "exact_mass_sum": 14.021857270623121,
+              "spatial_mass_sum": 18.03148853544636,
+              "value_sum": 20.260184211499183,
+              "regret_sum": 11.795306682222584,
+              "suboptimal": 46,
+              "fallback": 1
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 0,
+          "times": [
+            null,
+            null
+          ],
+          "changed_actions": 114,
+          "outcome": "neither",
+          "target_arrived": false,
+          "decisions_before_first": 128,
+          "graph_before_first": 115,
+          "entry_action": null
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 1,
+          "times": [
+            null,
+            15
+          ],
+          "changed_actions": 96,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 15,
+          "graph_before_first": 14,
+          "entry_action": "graph"
+        }
+      ]
+    },
+    {
+      "binding": [
+        "cfa5e77c1448050391c166831c1d2322997160b480385ca098367d6b9ef88fc4",
+        "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+        "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+        13,
+        847000,
+        "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+      ],
+      "baseline_parity": true,
+      "rows": [
+        {
+          "mode": "arrival_events_graph",
+          "choice": 0,
+          "times": [
+            12,
+            35
+          ],
+          "changed_actions": 0,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 12,
+          "graph_before_first": 12,
+          "entry_action": "graph",
+          "visited": {
+            "first16": {
+              "decisions": 12,
+              "unknown": 6,
+              "no_route": 1,
+              "supported": 5,
+              "exact_mass_sum": 0.10547632831239603,
+              "spatial_mass_sum": 0.10547632831239603,
+              "value_sum": 4.558139534883721,
+              "regret_sum": 3.6434108527131785,
+              "suboptimal": 4,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 12,
+              "unknown": 6,
+              "no_route": 1,
+              "supported": 5,
+              "exact_mass_sum": 0.10547632831239603,
+              "spatial_mass_sum": 0.10547632831239603,
+              "value_sum": 4.558139534883721,
+              "regret_sum": 3.6434108527131785,
+              "suboptimal": 4,
+              "fallback": 0
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_graph",
+          "choice": 1,
+          "times": [
+            null,
+            69
+          ],
+          "changed_actions": 0,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 69,
+          "graph_before_first": 69,
+          "entry_action": "graph",
+          "visited": {
+            "first16": {
+              "decisions": 16,
+              "unknown": 9,
+              "no_route": 1,
+              "supported": 6,
+              "exact_mass_sum": 0.37809618457315064,
+              "spatial_mass_sum": 0.87915557311357,
+              "value_sum": 3.48132508773861,
+              "regret_sum": 3.48132508773861,
+              "suboptimal": 6,
+              "fallback": 0
+            },
+            "before_either": {
+              "decisions": 69,
+              "unknown": 29,
+              "no_route": 8,
+              "supported": 32,
+              "exact_mass_sum": 4.322873518214578,
+              "spatial_mass_sum": 6.971468473733135,
+              "value_sum": 15.500496252953923,
+              "regret_sum": 8.840469274966859,
+              "suboptimal": 20,
+              "fallback": 0
+            }
+          }
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 0,
+          "times": [
+            13,
+            null
+          ],
+          "changed_actions": 105,
+          "outcome": "intended_first",
+          "target_arrived": true,
+          "decisions_before_first": 13,
+          "graph_before_first": 12,
+          "entry_action": "graph"
+        },
+        {
+          "mode": "arrival_events_pose_graph",
+          "choice": 1,
+          "times": [
+            48,
+            null
+          ],
+          "changed_actions": 106,
+          "outcome": "rival_first",
+          "target_arrived": false,
+          "decisions_before_first": 48,
+          "graph_before_first": 39,
+          "entry_action": "fallback"
+        }
+      ]
+    }
+  ]
+}

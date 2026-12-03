@@ -2,7 +2,8 @@
 import numpy as np
 
 
-def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None, route_observer=None, route_feature=None, pose_action=None, sense_action=None):
+def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None, route_observer=None, route_feature=None, pose_action=None, sense_action=None,
+          decision_observer=None):
     """Run one frozen command from an unscreened reset and retain decision-time poses."""
     obs, state = api["fresh"](seed)
     if common_start is not None:
@@ -30,6 +31,9 @@ def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_s
         else:
             yaw = float(np.asarray(rotation).reshape(-1)[1])
             action = pose_action(position[-1], yaw, horizon - step, default)
+        if decision_observer is not None:
+            yaw = float(np.asarray(rotation).reshape(-1)[1])
+            decision_observer(position[-1], yaw, horizon - step, action)
         actions.append(action)
         obs, done = api["advance"](action)
         if done:

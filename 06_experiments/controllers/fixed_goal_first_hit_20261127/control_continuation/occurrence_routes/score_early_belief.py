@@ -9,6 +9,9 @@ from score_route_order import digest, read_packet
 
 
 def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
+    if variant == "event_localization":
+        from score_event_localization import run as score_localization
+        return score_localization(root, goal, seed)
     baseline = score_original(root, goal, seed)
     references = read_packet(root / "pose_belief" / f"{goal}_{seed}", baseline["binding"])
     if variant == "shared_turns":
@@ -84,7 +87,8 @@ if __name__ == "__main__":
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
     parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns",
-                                             "lookahead", "target_only", "retry_risk", "arrival_slack", "arrival_events"),
+                                             "lookahead", "target_only", "retry_risk", "arrival_slack", "arrival_events",
+                                             "event_localization"),
                         default="early")
     parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()
