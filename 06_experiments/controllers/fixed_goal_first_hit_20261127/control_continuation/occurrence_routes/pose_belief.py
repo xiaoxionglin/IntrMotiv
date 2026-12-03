@@ -41,13 +41,24 @@ class PoseBelief:
         if reverse:
             self.reverse_transitions = empirical_transitions(successors, origins, chosen, size)
 
-    def visual_candidates(self, feature):
+    def visual_neighbors(self, feature, *, excluded=None):
         feature = normalized_rows(np.atleast_2d(feature).astype(np.float32))
         similarity = feature @ self.views.T
-        k = min(self.neighbors, len(self.views))
+        available = len(self.views)
+        if excluded is not None:
+            similarity[:, excluded] = -np.inf
+            available -= int(np.count_nonzero(excluded))
+        k = min(self.neighbors, available)
+        if k == 0:
+            raise ValueError("Visual retrieval requires at least one reference")
         sample = np.argpartition(-similarity, k - 1, axis=1)[:, :k]
         order = np.argsort(-np.take_along_axis(similarity, sample, axis=1), axis=1)
-        return self.view_nodes[np.take_along_axis(sample, order, axis=1)]
+        neighbors = np.take_along_axis(sample, order, axis=1)
+        return neighbors, np.take_along_axis(similarity, neighbors, axis=1)
+
+    def visual_candidates(self, feature):
+        neighbors, _ = self.visual_neighbors(feature)
+        return self.view_nodes[neighbors]
 
     def likelihood(self, nodes):
         emission = np.zeros(len(self.index))
