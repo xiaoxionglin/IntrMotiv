@@ -1,0 +1,450 @@
+{
+  "output_sha256": "ed202bf30a87cd6ef0e93de97b0d311f1d2f84078e25e9cc576a92717613216a",
+  "packets": 64,
+  "pooled": {
+    "belief_graph": {
+      "eligible": 124,
+      "intended_first": 45,
+      "rival_first": 24,
+      "neither": 55,
+      "eventual_target": 53,
+      "changed_paths": 0,
+      "graph_target_entries": 44
+    },
+    "visual_shared_turns_graph": {
+      "eligible": 124,
+      "intended_first": 44,
+      "rival_first": 29,
+      "neither": 51,
+      "eventual_target": 52,
+      "changed_paths": 124,
+      "graph_target_entries": 43
+    }
+  },
+  "release_packet_counts": {
+    "fe582d236a11a8e2f7824db634f655cfa876f5f56f9c0c7c5caa60656e103ce3": 63,
+    "2bbad88b624bc922c9e563daa60ebbf2f74e8246c95d749d1010979c51df39a3": 1
+  },
+  "by_seed": {
+    "847000": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 15,
+        "rival_first": 8,
+        "neither": 9,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 15
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 32,
+        "intended_first": 11,
+        "rival_first": 7,
+        "neither": 14,
+        "eventual_target": 12,
+        "changed_paths": 32,
+        "graph_target_entries": 11
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "rival_first": 9,
+        "neither": 7,
+        "eventual_target": 16,
+        "changed_paths": 0,
+        "graph_target_entries": 11
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 28,
+        "intended_first": 12,
+        "rival_first": 11,
+        "neither": 5,
+        "eventual_target": 14,
+        "changed_paths": 28,
+        "graph_target_entries": 11
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 10,
+        "rival_first": 2,
+        "neither": 20,
+        "eventual_target": 11,
+        "changed_paths": 0,
+        "graph_target_entries": 10
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 32,
+        "intended_first": 10,
+        "rival_first": 5,
+        "neither": 17,
+        "eventual_target": 13,
+        "changed_paths": 32,
+        "graph_target_entries": 10
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "eligible": 32,
+        "intended_first": 8,
+        "rival_first": 5,
+        "neither": 19,
+        "eventual_target": 10,
+        "changed_paths": 0,
+        "graph_target_entries": 8
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 32,
+        "intended_first": 11,
+        "rival_first": 6,
+        "neither": 15,
+        "eventual_target": 13,
+        "changed_paths": 32,
+        "graph_target_entries": 11
+      }
+    }
+  },
+  "by_goal": {
+    "0": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "1": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 3,
+        "neither": 1,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      }
+    },
+    "2": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "3": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 2,
+        "neither": 4,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "4": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "5": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 1,
+        "neither": 6,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 5,
+        "eventual_target": 1,
+        "changed_paths": 8,
+        "graph_target_entries": 0
+      }
+    },
+    "6": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 2
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 2,
+        "changed_paths": 6,
+        "graph_target_entries": 1
+      }
+    },
+    "7": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 1,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 8,
+        "graph_target_entries": 1
+      }
+    },
+    "8": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 1,
+        "neither": 4,
+        "eventual_target": 3,
+        "changed_paths": 0,
+        "graph_target_entries": 3
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 0,
+        "neither": 5,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "9": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 4
+      }
+    },
+    "10": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 2,
+        "rival_first": 3,
+        "neither": 3,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 2
+      }
+    },
+    "11": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 2,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 6,
+        "rival_first": 0,
+        "neither": 2,
+        "eventual_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 6
+      }
+    },
+    "12": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 4,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "13": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 1,
+        "rival_first": 2,
+        "neither": 5,
+        "eventual_target": 2,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 2,
+        "neither": 3,
+        "eventual_target": 3,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "14": {
+      "belief_graph": {
+        "eligible": 8,
+        "intended_first": 4,
+        "rival_first": 1,
+        "neither": 3,
+        "eventual_target": 5,
+        "changed_paths": 0,
+        "graph_target_entries": 4
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 8,
+        "intended_first": 3,
+        "rival_first": 3,
+        "neither": 2,
+        "eventual_target": 6,
+        "changed_paths": 8,
+        "graph_target_entries": 3
+      }
+    },
+    "15": {
+      "belief_graph": {
+        "eligible": 6,
+        "intended_first": 1,
+        "rival_first": 0,
+        "neither": 5,
+        "eventual_target": 1,
+        "changed_paths": 0,
+        "graph_target_entries": 1
+      },
+      "visual_shared_turns_graph": {
+        "eligible": 6,
+        "intended_first": 4,
+        "rival_first": 0,
+        "neither": 2,
+        "eventual_target": 4,
+        "changed_paths": 6,
+        "graph_target_entries": 4
+      }
+    }
+  },
+  "coverage": {
+    "belief_graph": {
+      "occurrences": 29,
+      "paired_success": 6
+    },
+    "visual_shared_turns_graph": {
+      "occurrences": 26,
+      "paired_success": 6
+    }
+  },
+  "paired": {
+    "belief_graph": {
+      "intended_first_gained": 16,
+      "intended_first_lost": 17,
+      "eventual_target_gained": 19,
+      "eventual_target_lost": 20
+    }
+  }
+}
