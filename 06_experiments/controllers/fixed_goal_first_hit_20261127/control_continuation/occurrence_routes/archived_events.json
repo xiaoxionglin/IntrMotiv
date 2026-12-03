@@ -1,0 +1,343 @@
+{
+  "manifest_sha256": "98da1a1edee3b178e98663a4c4a887511c913041aff151158eb0cf4feba4a95e",
+  "history_window": 64,
+  "event_slots": 6,
+  "by_goal": [
+    {
+      "goal": 0,
+      "queries": 801,
+      "supported": 801,
+      "within_100": {
+        "position": 771,
+        "current": 22,
+        "short_history": 36,
+        "ordered_events": 35,
+        "events_and_motor": 29,
+        "identity": 24.583626982117956
+      },
+      "within_200": {
+        "position": 798,
+        "current": 36,
+        "short_history": 57,
+        "ordered_events": 51,
+        "events_and_motor": 56,
+        "identity": 43.734021238929465
+      }
+    },
+    {
+      "goal": 1,
+      "queries": 21,
+      "supported": 21,
+      "within_100": {
+        "position": 7,
+        "current": 0,
+        "short_history": 2,
+        "ordered_events": 1,
+        "events_and_motor": 0,
+        "identity": 0.5686274509803921
+      },
+      "within_200": {
+        "position": 13,
+        "current": 1,
+        "short_history": 2,
+        "ordered_events": 1,
+        "events_and_motor": 0,
+        "identity": 1.1173202614379085
+      }
+    },
+    {
+      "goal": 2,
+      "queries": 18,
+      "supported": 18,
+      "within_100": {
+        "position": 4,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.2468137254901961
+      },
+      "within_200": {
+        "position": 6,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.37598039215686274
+      }
+    },
+    {
+      "goal": 3,
+      "queries": 13,
+      "supported": 13,
+      "within_100": {
+        "position": 3,
+        "current": 0,
+        "short_history": 1,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.41666666666666663
+      },
+      "within_200": {
+        "position": 5,
+        "current": 0,
+        "short_history": 1,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.8333333333333333
+      }
+    },
+    {
+      "goal": 4,
+      "queries": 54,
+      "supported": 54,
+      "within_100": {
+        "position": 46,
+        "current": 4,
+        "short_history": 1,
+        "ordered_events": 3,
+        "events_and_motor": 4,
+        "identity": 2.19626232931489
+      },
+      "within_200": {
+        "position": 50,
+        "current": 4,
+        "short_history": 4,
+        "ordered_events": 3,
+        "events_and_motor": 6,
+        "identity": 3.5897803519085425
+      }
+    },
+    {
+      "goal": 5,
+      "queries": 8,
+      "supported": 8,
+      "within_100": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      },
+      "within_200": {
+        "position": 3,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 1,
+        "events_and_motor": 0,
+        "identity": 0.5714285714285714
+      }
+    },
+    {
+      "goal": 6,
+      "queries": 7,
+      "supported": 7,
+      "within_100": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      },
+      "within_200": {
+        "position": 2,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.3666666666666667
+      }
+    },
+    {
+      "goal": 7,
+      "queries": 30,
+      "supported": 30,
+      "within_100": {
+        "position": 11,
+        "current": 2,
+        "short_history": 0,
+        "ordered_events": 1,
+        "events_and_motor": 0,
+        "identity": 0.46845711759504866
+      },
+      "within_200": {
+        "position": 18,
+        "current": 3,
+        "short_history": 0,
+        "ordered_events": 1,
+        "events_and_motor": 0,
+        "identity": 1.2565340406719718
+      }
+    },
+    {
+      "goal": 8,
+      "queries": 3,
+      "supported": 3,
+      "within_100": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      },
+      "within_200": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      }
+    },
+    {
+      "goal": 9,
+      "queries": 94,
+      "supported": 94,
+      "within_100": {
+        "position": 63,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 3,
+        "events_and_motor": 1,
+        "identity": 1.9177908279849807
+      },
+      "within_200": {
+        "position": 80,
+        "current": 5,
+        "short_history": 3,
+        "ordered_events": 7,
+        "events_and_motor": 6,
+        "identity": 4.301816626560043
+      }
+    },
+    {
+      "goal": 10,
+      "queries": 7,
+      "supported": 7,
+      "within_100": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      },
+      "within_200": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      }
+    },
+    {
+      "goal": 11,
+      "queries": 329,
+      "supported": 329,
+      "within_100": {
+        "position": 301,
+        "current": 15,
+        "short_history": 15,
+        "ordered_events": 12,
+        "events_and_motor": 16,
+        "identity": 9.007338613841766
+      },
+      "within_200": {
+        "position": 325,
+        "current": 28,
+        "short_history": 25,
+        "ordered_events": 26,
+        "events_and_motor": 34,
+        "identity": 16.48185330484388
+      }
+    },
+    {
+      "goal": 12,
+      "queries": 6,
+      "supported": 6,
+      "within_100": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      },
+      "within_200": {
+        "position": 0,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 0,
+        "identity": 0.0
+      }
+    },
+    {
+      "goal": 13,
+      "queries": 18,
+      "supported": 18,
+      "within_100": {
+        "position": 4,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 2,
+        "identity": 0.25416666666666665
+      },
+      "within_200": {
+        "position": 10,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 3,
+        "identity": 0.7699229691876751
+      }
+    },
+    {
+      "goal": 14,
+      "queries": 15,
+      "supported": 15,
+      "within_100": {
+        "position": 7,
+        "current": 0,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 1,
+        "identity": 0.6236263736263736
+      },
+      "within_200": {
+        "position": 10,
+        "current": 1,
+        "short_history": 0,
+        "ordered_events": 0,
+        "events_and_motor": 2,
+        "identity": 1.064102564102564
+      }
+    },
+    {
+      "goal": 15,
+      "queries": 50,
+      "supported": 50,
+      "within_100": {
+        "position": 23,
+        "current": 0,
+        "short_history": 1,
+        "ordered_events": 0,
+        "events_and_motor": 3,
+        "identity": 0.6609185647179567
+      },
+      "within_200": {
+        "position": 37,
+        "current": 1,
+        "short_history": 3,
+        "ordered_events": 1,
+        "events_and_motor": 4,
+        "identity": 1.9822547936843564
+      }
+    }
+  ]
+}

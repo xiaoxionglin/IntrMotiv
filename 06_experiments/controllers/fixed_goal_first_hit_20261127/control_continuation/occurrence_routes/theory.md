@@ -43,3 +43,18 @@ NEMO2 analysis 8987517 used the same 32 authenticated uniform tapes and held out
 | Privileged position reference | 84.8% | 92.3% |
 
 Adding this short history raised the 200-unit count from 99 to 123. A nearby example was available for 1,717 of the same queries. These are descriptive estimates from one frozen donor and its uniform behavior data. This test leaves raw visual features and learned temporal embeddings untested. [Per-DG history results](archived_history.json)
+
+## Archive-only test of ordered events over 64 decisions
+
+NEMO2 analysis 8987523 compared all representations on the same 1,474 queries with a complete 64-decision history and a same-DG reference in another seed. The new descriptor uses up to six earlier DG entries in reverse order, their relative ages, and optionally the action frequencies in eight consecutive windows. All input is measured before the query's next action. Both tapes from the query seed stay out of reference fitting.
+
+| Endpoint observation | Within 100 units | Within 200 units |
+|---|---:|---:|
+| Uniform same-DG reference, expected | 2.8% | 5.2% |
+| Current rectified DG | 2.9% | 5.4% |
+| Short DG and action history | 3.8% | 6.4% |
+| Current DG and ordered prior events | 3.7% | 6.2% |
+| Current DG, ordered prior events and action windows | 3.8% | 7.5% |
+| Privileged position reference | 84.1% | 92.1% |
+
+The longer history contributed 16 additional matches over the short history at radius 200 and zero at radius 100. No tested event or action summary approached the physical support of this archive. This analysis uses fixed descriptors and nearest-reference retrieval. It cannot establish the ceiling of a learned temporal encoder. [Per-DG results](archived_events.json)
