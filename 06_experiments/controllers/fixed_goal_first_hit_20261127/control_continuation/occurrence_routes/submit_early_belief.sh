@@ -1,14 +1,21 @@
 #!/bin/bash
 set -euo pipefail
-sha256sum --quiet -c early_belief_r2.sha256
-sha256sum --quiet -c early_belief_panel.sha256
+variant=${2:-early}
+case "$variant" in
+    early) release=early_belief_r2 ;;
+    compatible) release=compatible_belief_r1 ;;
+    *) exit 2 ;;
+esac
+prefix=${variant}_belief
+sha256sum --quiet -c "$release.sha256"
+sha256sum --quiet -c "${prefix}_panel.sha256"
 cpu=(-p cpu -C milan --exclude=n3102,n3507 -o slurm/%j.out -e slurm/%j.err)
-worker=early_belief_panel/early_belief_panel.sh
-jobs=early_belief_jobs.tsv
+worker=${prefix}_panel/early_belief_panel.sh
+jobs=${prefix}_jobs.tsv
 submit=false
 if [[ "${1:-}" == --submit ]]; then
     submit=true
-    exec 9>early_belief_registration.lock
+    exec 9>"${prefix}_registration.lock"
     flock -n 9
     touch "$jobs"
 fi
@@ -32,7 +39,7 @@ register() {
     printf '%s\n' "$id"
 }
 
-pilot=$(cat early_belief_r2.job)
+pilot=$(cat "$release.job")
 pilot_dependency=(--dependency="afterok:$pilot" --kill-on-invalid-dep=yes)
 if $submit; then
     case "$(sacct -X -n -P -j "$pilot" -o State)" in
@@ -42,20 +49,20 @@ if $submit; then
     esac
 fi
 gate=$(register gate "${pilot_dependency[@]}" "${cpu[@]}" -c 1 --mem=2G -t 00:04:00 \
-                -J early_belief_gate "$worker" gate 13 847000)
+                -J "${prefix}_gate" "$worker" "$variant" gate 13 847000)
 gate_dependency=(--dependency="afterok:$gate" --kill-on-invalid-dep=yes)
-if $submit && [[ -s early_belief_gate.json ]]; then
+if $submit && [[ -s "${prefix}_gate.json" ]]; then
     gate_dependency=()
 fi
 
 ids=()
 for goal in {0..15}; do
     ids+=("$(register "$goal" "${gate_dependency[@]}" "${cpu[@]}" -c 2 --mem=12G -t 00:45:00 \
-                      -J "early_belief_$goal" "$worker" run "$goal")")
+                      -J "${prefix}_$goal" "$worker" "$variant" run "$goal")")
 done
 deps=$(IFS=:; printf '%s' "${ids[*]}")
 register aggregate --dependency="afterok:$deps" --kill-on-invalid-dep=yes "${cpu[@]}" \
-         -c 1 --mem=2G -t 00:05:00 -J early_belief_aggregate "$worker" aggregate
+         -c 1 --mem=2G -t 00:05:00 -J "${prefix}_aggregate" "$worker" "$variant" aggregate
 if $submit; then
     cat "$jobs"
 fi
