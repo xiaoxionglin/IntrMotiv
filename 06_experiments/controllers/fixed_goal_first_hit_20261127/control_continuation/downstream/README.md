@@ -1,5 +1,7 @@
 # Does a learned DG request improve physical pickup on the exploration map?
 
+The [visual belief controller transfer replication](belief_transfer_protocol.md) tests the newer worker with learning over the same 16 DG identities, matched to reward-independent dispatch of the same worker.
+
 **Matched command follow-up.** The command selected by testing all 16 DGs reached the physical reward on 0/48 fresh resets. Across all commands, at least one reached the reward on 11/48 confirmation starts. [Intervention, matched DG encounters, and physical pickup results](command_panel.md)
 
 **Single-switch follow-up.** Switching to DG8 at decision 64 increased later DG8 encounters from 6/29 to 21/29 on eligible starts. None of the 12 tested switches recovered a reward pickup from a start where every sustained request had failed. [Paired switching results](switch_protocol.md)

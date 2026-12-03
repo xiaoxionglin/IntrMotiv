@@ -1,0 +1,24 @@
+# Physical reward transfer with the frozen visual controller
+
+Test whether a manager can learn to exploit the current visual, action-history-filtered controller on the same DMLab map. The C05 seed-99 checkpoint, frozen visual features, reward-free transition graph, belief update, command planner and DG-conditioned fallback come from the [physical-occurrence experiment](../occurrence_routes/theory.md#completed-native-physical-occurrence-panel). The execution policy uses visual observations and its previous action. Privileged training pose is used in the existing archive graph. Runtime pose is recorded for audit.
+
+The manager can select any of the 16 DG identities. Each identity selects occurrence 0 in the prespecified reward-free panel. That convention gives one command per DG without handing the manager a field selector or knowledge of the reward site. The manager issues one command at reset and holds it for the trial. It tries every identity once, then samples independent Beta posteriors from that identity's initial-episode pickup outcomes. During held-out evaluation it chooses the highest posterior mean. It receives no state, coordinate, goal-distance or landmark-hit feedback.
+
+The blind arm uses the exact same frozen worker with a reward-independent internal schedule. Before either phase, each block of 16 commands is a seeded random permutation of the 16 identities. The blind worker therefore retains the visual graph, planning, and action capabilities of the tested controller, but downstream reward never influences its dispatch. The contrast estimates the benefit of learning what to request over uniform dispatch. It does not compare the architecture to end-to-end reward-trained RL.
+
+Three manager seeds (1–3) each have 128 training and 64 disjoint held-out resets, paired by seed, pose, orientation and camera bytes. Each reset spends 128 primitive decisions with action repeat eight. Per arm this is 49,152 training decisions and 24,576 held-out decisions, or 384 training and 192 held-out resets. Both arms continue until the decision budget is spent after early termination, with normal recurrent and belief reset on autoreset. They score only the initial episode. The raw +10 terminal pickup is the endpoint at location 3. The rewarded Lua source differs from the original base map only in the pickup quantity. Region entry, DG activation and later autoreset pickups are diagnostics or excluded.
+
+The no-reward parity job checks exact action, DG winner, pose and fallback traces for both archived occurrences of DG4 and DG13 from reset 847000. The rewarded smoke tests then verify budget and matching starts. The aggregate enforces complete denominators, manager replay, blind scheduling, matched starts and trajectory identity when arms happened to issue the same request. It reports paired physical outcomes and variation across fitted seed pairs, training pickups and issued commands, plus canonical-region arrival, occupancy coverage and graph-fallback diagnostics. Existing field and graph evidence is in the [controller study](../occurrence_routes/theory.md).
+
+## Native jobs
+
+The R1 replay (8992921) diverged on the second occurrence when reusing one DMLab object for the same reset seed. No R1 production runs were released. The archived evaluator recreates its DMLab object for each replay. R2 created a fresh object for each parity trial (8992934) and reproduced all four reference trajectories. R3 applies the same contract to every trial. Its parity job 8992938 reproduced the full 128 decisions of each reference trajectory.
+
+R3 uses NEMO2 workspace directory `first_hit_control_20261127/downstream_belief_loc3_20261203_r3`. The workspace records the immutable source digests in `release.sha256`, analysis digests in `panel.sha256`, and exact scheduler arguments in `transfer_jobs.tsv`. The release manifest SHA-256 is `c0032a8cbc12dfce0c44bc2363982841ca23c782b88d02c0ce5ec6a209c6e8bf`.
+
+| Stage | Job IDs |
+|---|---|
+| Archived-worker parity | 8992938 |
+| Matched rewarded smoke | 8992941 |
+| Production | 8992942–8992947 |
+| Paired scoring | 8992948 |
