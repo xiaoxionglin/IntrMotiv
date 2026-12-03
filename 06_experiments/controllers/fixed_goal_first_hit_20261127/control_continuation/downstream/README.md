@@ -1,5 +1,7 @@
 # Does a learned DG request improve physical pickup on the exploration map?
 
+**Matched command follow-up.** The command selected by testing all 16 DGs reached the physical reward on 0/48 fresh resets. Across all commands, at least one reached the reward on 11/48 confirmation starts. [Intervention, matched DG encounters, and physical pickup results](command_panel.md)
+
 The frozen membership controller and its goal-blind counterpart each reached the native location-3 reward on 3 of 96 held-out resets (3.1%). Two resets succeeded under both, one only under the requested-DG policy, one only under the blind policy, and 92 under neither. The paired difference was zero percentage points. With only two discordant trials, the experiment has little precision for comparing these policies (two-sided exact paired test, p = 1).
 
 | Independent manager seed | Training pickups, requested / blind (64 each) | DG selected by requested-DG manager | Held-out pickups, requested / blind (32 each) |

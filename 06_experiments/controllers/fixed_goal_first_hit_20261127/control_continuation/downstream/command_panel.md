@@ -13,3 +13,13 @@ Giving the manager one extra decision can change that ceiling. If the first requ
 ## Provenance
 
 NEMO2 preflight 8987348 completed. Native jobs 8987350–8987366 use the print-reviewed 17-shard matrix in workspace directory `downstream_command_panel_20261203_r1`. Its sealed worker is the same `experiment.py` recorded here. The preregistered protocol is the section above “What the result can diagnose.”
+
+## Native results
+
+DG12 won the selection cohort with 4/48 native pickups versus 2/48 for the blind controller. On confirmation, DG12 collected the reward on 0/48 starts versus 1/48 for blind. Yet it reached the DG12 winner on 47/48 confirmation starts versus 41/48 for blind. This directly separates steering to the learned activation from steering to the physical pickup in this case.
+
+Across all 16 requests, at least one request reached the reward on 16/48 selection starts and 11/48 confirmation starts. Even a selector with hindsight would miss 37 of the 48 confirmation starts with one sustained request. DG6 had the largest confirmation count at 4/48 and reached the DG6 winner before each of those four pickups. It recorded 2/48 pickups on selection. That confirmation ranking is exploratory.
+
+All confirmation starts initially activated DG4. A manager that sees only the initial winner has the same input at every reset. A richer start observation could exploit some of the gap between a single command and the union, with a ceiling of 11/48 on this panel. Better coverage likely requires a change to the command interface or worker behavior at this horizon. A clean intervention would permit one second DG decision with the same overall deadline and measure how often it solves starts outside the sustained-request union. This screen does not determine whether multifield coding, inadequate route support, or the choice of a 128-decision deadline is primarily responsible for that ceiling.
+
+The scorer verified common reset seeds, pose, orientation and camera hash across all 17 trajectories per reset. The production records contain DG first observations before terminal pickup and initial poses. They do not retain full pose traces, so this screen cannot attribute individual failures to specific physical fields or test occupancy shift over a trajectory. Extract the [native rows](command_panel_rows.tar.gz) into an empty directory and run `python score_panel.py DIRECTORY` to reproduce the [numeric summary](command_panel_results.json).
