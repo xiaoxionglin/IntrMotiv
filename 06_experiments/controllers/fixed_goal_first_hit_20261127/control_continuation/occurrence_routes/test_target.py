@@ -1,0 +1,23 @@
+"""The same route worker can address a later occurrence of a repeated DG."""
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
+
+import numpy as np
+
+from target import sensory_matches, with_occurrence
+
+
+def test_repeated_dg_can_be_requested_at_a_different_successor():
+    source = Path(__file__).resolve().parents[1] / "route_memory/policy.py"
+    spec = spec_from_file_location("route_policy", source)
+    policy = module_from_spec(spec)
+    spec.loader.exec_module(policy)
+    successor = np.array([0, 1, 0, 1, 0])
+    terminal = np.array([False, False, False, True, True])
+    feature = np.array([[0.], [1.], [4.], [3.], [4.]])
+    times = policy.future_hits(successor, terminal, 2)
+    assert times[:, 0].tolist() == [1, 2, 1, 0, 1]
+    matches = sensory_matches(feature, np.array([4.]), 0.1)
+    target = with_occurrence(times, successor, terminal, 0, matches, policy.future_hits)
+    assert target[:, 0].tolist() == [3, 2, 1, 0, 1]
+    assert np.array_equal(target[:, 1], times[:, 1])
