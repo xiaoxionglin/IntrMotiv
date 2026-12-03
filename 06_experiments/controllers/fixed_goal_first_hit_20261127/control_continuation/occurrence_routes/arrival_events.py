@@ -25,9 +25,9 @@ class ArrivalEvents:
                 origins, actions, successors, xy, next_xy = map(np.asarray, zip(*rows, strict=True))
                 self.synthetic = origins * pose_model.actions + actions, successors, xy, next_xy
 
-    def graph(self, points):
-        origins = labels(self.origin, points)
-        successors = labels(self.successor, points)
+    def graph(self, points, *, radii=200):
+        origins = labels(self.origin, points, radii)
+        successors = labels(self.successor, points, radii)
         use = origins < 0
         size = self.model.size
         rows = self.model.rows[use]
@@ -35,8 +35,8 @@ class ArrivalEvents:
         flags = np.r_[np.full(size, -1), 0, 1]
         if self.synthetic is not None:
             synthetic_rows, dest, xy, next_xy = self.synthetic
-            outside = labels(xy, points) < 0
-            crossed = labels(next_xy[outside], points)
+            outside = labels(xy, points, radii) < 0
+            crossed = labels(next_xy[outside], points, radii)
             unresolved = size + 2
             reachable = np.where(dest[outside] < 0, unresolved, dest[outside])
             rows = np.r_[rows, synthetic_rows[outside]]
@@ -46,8 +46,10 @@ class ArrivalEvents:
                                 len(flags), self.model.actions)
         return graph, flags
 
-    def solve(self, points, choice, horizon=128, *, arrival_slack=False):
-        graph, flags = self.graph(points)
+    def solve(self, points, choice, horizon=128, *, arrival_slack=False, target_radius=200):
+        radii = [200, 200]
+        radii[choice] = target_radius
+        graph, flags = self.graph(points, radii=radii)
         _, values = graph.solve_regions(flags, choice, horizon, arrival_slack=arrival_slack)
         return graph, values
 

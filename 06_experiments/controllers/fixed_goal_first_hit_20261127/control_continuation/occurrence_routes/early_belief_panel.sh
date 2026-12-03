@@ -12,6 +12,13 @@ case "$variant" in
     target_only) release=target_only_native_r1; prefix=target_only; option=--target-only ;;
     arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack; option=--arrival-slack ;;
     arrival_events) release=arrival_events_native_r1; prefix=arrival_events; option=--arrival-events ;;
+    tight_endpoint) release=tight_endpoint_native_r1; prefix=tight_endpoint; option=--tight-endpoint ;;
+    endpoint_prospective)
+        release=endpoint_prospective_native_r1
+        prefix=endpoint_prospective
+        option=--endpoint-prospective
+        scorer=score_endpoint_prospective.py
+        ;;
     spread_execution)
         release=spread_execution_r1
         prefix=spread_execution
@@ -38,7 +45,7 @@ case "$1" in
         study=$(dirname "$PWD")
         export PYTHONPATH=$PWD PYTHONUSERBASE=$study/native_runtime_scipy_20261130_r1/userbase
         export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
-        if [[ "$variant" != spread_execution ]]; then
+        if [[ "$variant" != spread_execution && "$variant" != endpoint_prospective ]]; then
             score_options+=(--variant "$variant")
         fi
         /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python "${prefix}_panel/$scorer" \
@@ -48,11 +55,17 @@ case "$1" in
     run)
         goal=$2
         test -s "${prefix}_gate.json"
-        for seed in 847000 847001 847002 847003; do
+        seeds=(847000 847001 847002 847003)
+        if [[ "$variant" == endpoint_prospective ]]; then
+            readarray -t seeds < <(PYTHONPATH="$PWD/$release" /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python \
+                -c 'from endpoint_prospective import CONFIRMATION_SEEDS; print(*CONFIRMATION_SEEDS, sep=chr(10))')
+            [[ "${#seeds[@]}" -eq 8 ]]
+        fi
+        for seed in "${seeds[@]}"; do
             if [[ "$goal:$seed" == 13:847000 ]]; then
                 continue
             fi
-            if [[ ( "$variant" == arrival_slack || "$variant" == arrival_events ) && "$seed" == 847000 &&
+            if [[ ( "$variant" == arrival_slack || "$variant" == arrival_events || "$variant" == tight_endpoint ) && "$seed" == 847000 &&
                   ( "$goal" == 0 || "$goal" == 4 ) ]]; then
                 continue
             fi

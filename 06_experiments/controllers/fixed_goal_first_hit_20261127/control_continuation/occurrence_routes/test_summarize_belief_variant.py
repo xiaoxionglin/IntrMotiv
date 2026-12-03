@@ -42,3 +42,15 @@ def test_exclude_pilot_only_after_verifying_full_panel():
     assert summary["pooled"]["candidate"]["eligible"] == 122
     assert by_occurrence["0:0"]["candidate"]["own_only"] == 3
     assert by_occurrence["1:1"]["candidate"]["own_only"] == 4
+
+
+def test_precision_summary_uses_the_same_eligible_command_set():
+    from summarize_belief_variant import tally
+
+    visited = dict(choice=0, times=[16, None], outcome="intended_first", target_arrived=True,
+                   changed_actions=1, entry_action="graph", precision={"within100": 0, "within200": 1})
+    initial = dict(visited, times=[0, None], outcome="already_inside",
+                   precision={"within100": 1, "within200": 1})
+    result = tally([visited, initial])
+    assert result["eligible"] == 1
+    assert result["precision"] == {"within100": 0, "within200": 1}

@@ -9,6 +9,8 @@ case "$variant" in
     target_only) release=target_only_native_r1; prefix=target_only ;;
     arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack ;;
     arrival_events) release=arrival_events_native_r1; prefix=arrival_events ;;
+    tight_endpoint) release=tight_endpoint_native_r1; prefix=tight_endpoint ;;
+    endpoint_prospective) release=endpoint_prospective_native_r1; prefix=endpoint_prospective ;;
     spread_execution) release=spread_execution_r1; prefix=spread_execution ;;
     *) exit 2 ;;
 esac

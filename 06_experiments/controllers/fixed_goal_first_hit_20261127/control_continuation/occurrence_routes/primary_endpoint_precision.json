@@ -1,0 +1,313 @@
+{
+  "packets": 64,
+  "by_reset": {
+    "847000": {
+      "belief_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 16,
+          "within100": 7,
+          "within50": 4,
+          "dwell2": 15,
+          "dwell5": 14
+        },
+        "swapped": {
+          "within200": 13,
+          "within100": 6,
+          "within50": 4,
+          "dwell2": 13,
+          "dwell5": 10
+        },
+        "blind_counts": {
+          "within200": 479,
+          "within100": 233,
+          "within50": 121,
+          "dwell2": 470,
+          "dwell5": 415
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_slack_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 21,
+          "within100": 14,
+          "within50": 12,
+          "dwell2": 20,
+          "dwell5": 18
+        },
+        "swapped": {
+          "within200": 12,
+          "within100": 6,
+          "within50": 3,
+          "dwell2": 12,
+          "dwell5": 9
+        },
+        "blind_counts": {
+          "within200": 451,
+          "within100": 269,
+          "within50": 164,
+          "dwell2": 441,
+          "dwell5": 395
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_events_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 20,
+          "within100": 15,
+          "within50": 10,
+          "dwell2": 19,
+          "dwell5": 16
+        },
+        "swapped": {
+          "within200": 7,
+          "within100": 3,
+          "within50": 2,
+          "dwell2": 7,
+          "dwell5": 5
+        },
+        "blind_counts": {
+          "within200": 457,
+          "within100": 269,
+          "within50": 152,
+          "dwell2": 449,
+          "dwell5": 407
+        },
+        "blind_dispatches": 32
+      }
+    },
+    "847001": {
+      "belief_graph": {
+        "eligible": 28,
+        "own": {
+          "within200": 16,
+          "within100": 4,
+          "within50": 1,
+          "dwell2": 15,
+          "dwell5": 7
+        },
+        "swapped": {
+          "within200": 9,
+          "within100": 9,
+          "within50": 6,
+          "dwell2": 9,
+          "dwell5": 9
+        },
+        "blind_counts": {
+          "within200": 317,
+          "within100": 142,
+          "within50": 80,
+          "dwell2": 311,
+          "dwell5": 252
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_slack_graph": {
+        "eligible": 28,
+        "own": {
+          "within200": 19,
+          "within100": 12,
+          "within50": 9,
+          "dwell2": 19,
+          "dwell5": 16
+        },
+        "swapped": {
+          "within200": 8,
+          "within100": 3,
+          "within50": 1,
+          "dwell2": 8,
+          "dwell5": 6
+        },
+        "blind_counts": {
+          "within200": 400,
+          "within100": 211,
+          "within50": 136,
+          "dwell2": 397,
+          "dwell5": 340
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_events_graph": {
+        "eligible": 28,
+        "own": {
+          "within200": 19,
+          "within100": 9,
+          "within50": 4,
+          "dwell2": 19,
+          "dwell5": 17
+        },
+        "swapped": {
+          "within200": 9,
+          "within100": 8,
+          "within50": 6,
+          "dwell2": 9,
+          "dwell5": 8
+        },
+        "blind_counts": {
+          "within200": 359,
+          "within100": 188,
+          "within50": 115,
+          "dwell2": 354,
+          "dwell5": 307
+        },
+        "blind_dispatches": 32
+      }
+    },
+    "847002": {
+      "belief_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 11,
+          "within100": 8,
+          "within50": 3,
+          "dwell2": 11,
+          "dwell5": 9
+        },
+        "swapped": {
+          "within200": 4,
+          "within100": 1,
+          "within50": 1,
+          "dwell2": 4,
+          "dwell5": 3
+        },
+        "blind_counts": {
+          "within200": 237,
+          "within100": 123,
+          "within50": 61,
+          "dwell2": 232,
+          "dwell5": 193
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_slack_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 12,
+          "within100": 5,
+          "within50": 5,
+          "dwell2": 12,
+          "dwell5": 9
+        },
+        "swapped": {
+          "within200": 5,
+          "within100": 4,
+          "within50": 3,
+          "dwell2": 5,
+          "dwell5": 4
+        },
+        "blind_counts": {
+          "within200": 218,
+          "within100": 103,
+          "within50": 63,
+          "dwell2": 209,
+          "dwell5": 171
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_events_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 15,
+          "within100": 6,
+          "within50": 1,
+          "dwell2": 15,
+          "dwell5": 12
+        },
+        "swapped": {
+          "within200": 2,
+          "within100": 1,
+          "within50": 0,
+          "dwell2": 2,
+          "dwell5": 2
+        },
+        "blind_counts": {
+          "within200": 258,
+          "within100": 122,
+          "within50": 66,
+          "dwell2": 251,
+          "dwell5": 210
+        },
+        "blind_dispatches": 32
+      }
+    },
+    "847003": {
+      "belief_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 10,
+          "within100": 6,
+          "within50": 4,
+          "dwell2": 9,
+          "dwell5": 7
+        },
+        "swapped": {
+          "within200": 6,
+          "within100": 4,
+          "within50": 3,
+          "dwell2": 6,
+          "dwell5": 6
+        },
+        "blind_counts": {
+          "within200": 224,
+          "within100": 110,
+          "within50": 53,
+          "dwell2": 216,
+          "dwell5": 183
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_slack_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 21,
+          "within100": 14,
+          "within50": 7,
+          "dwell2": 20,
+          "dwell5": 17
+        },
+        "swapped": {
+          "within200": 11,
+          "within100": 7,
+          "within50": 5,
+          "dwell2": 10,
+          "dwell5": 8
+        },
+        "blind_counts": {
+          "within200": 356,
+          "within100": 185,
+          "within50": 115,
+          "dwell2": 344,
+          "dwell5": 304
+        },
+        "blind_dispatches": 32
+      },
+      "arrival_events_graph": {
+        "eligible": 32,
+        "own": {
+          "within200": 24,
+          "within100": 14,
+          "within50": 7,
+          "dwell2": 24,
+          "dwell5": 22
+        },
+        "swapped": {
+          "within200": 9,
+          "within100": 4,
+          "within50": 2,
+          "dwell2": 9,
+          "dwell5": 8
+        },
+        "blind_counts": {
+          "within200": 408,
+          "within100": 226,
+          "within50": 128,
+          "dwell2": 401,
+          "dwell5": 361
+        },
+        "blind_dispatches": 32
+      }
+    }
+  }
+}

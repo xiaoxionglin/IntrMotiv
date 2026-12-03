@@ -2,6 +2,8 @@
 from collections import Counter
 import json
 
+import numpy as np
+
 from score_belief_control import run as score_original
 from score_branch_control import summarize_command
 from score_route_order import digest, read_packet
@@ -24,7 +26,8 @@ def run(root, goal, seed, variant="event_localization"):
     reference_binding = [digest(root / "arrival_events_native_r1.sha256"), *baseline["binding"][1:]]
     paths = read_packet(root / variant / f"{goal}_{seed}", binding)
     original = read_packet(root / "arrival_events" / f"{goal}_{seed}", reference_binding)[-2:]
-    candidate = {"event_localization": "arrival_events_pose_graph", "heading_support": "heading_support_graph"}[variant]
+    candidate = {"event_localization": "arrival_events_pose_graph", "heading_support": "heading_support_graph",
+                 "tight_endpoint": "tight_endpoint_graph"}[variant]
     modes = ("arrival_events_graph", candidate)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert [{k: v for k, v in p.items() if k != "localization"} for p in paths[:2]] == original
@@ -42,5 +45,9 @@ def run(root, goal, seed, variant="event_localization"):
             stop = min(visits, default=len(samples))
             row["visited"] = dict(first16=trace_summary(samples[:min(16, stop)]),
                                   before_either=trace_summary(samples[:stop]))
+        if variant == "tight_endpoint":
+            from score_endpoint_precision import outcome
+
+            row["precision"] = outcome(np.asarray(path["position"]), np.asarray(points[path["choice"]]))
         result.append(row)
     return dict(binding=binding, baseline_parity=True, rows=result)

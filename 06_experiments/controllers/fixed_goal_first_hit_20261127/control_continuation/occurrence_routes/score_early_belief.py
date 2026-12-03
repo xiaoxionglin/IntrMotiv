@@ -9,7 +9,7 @@ from score_route_order import digest, read_packet
 
 
 def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
-    if variant in ("event_localization", "heading_support"):
+    if variant in ("event_localization", "heading_support", "tight_endpoint"):
         from score_event_localization import run as score_event_variant
         return score_event_variant(root, goal, seed, variant)
     baseline = score_original(root, goal, seed)
@@ -88,7 +88,7 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int, nargs="?")
     parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns",
                                              "lookahead", "target_only", "retry_risk", "arrival_slack", "arrival_events",
-                                             "event_localization", "heading_support"),
+                                             "event_localization", "heading_support", "tight_endpoint"),
                         default="early")
     parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()

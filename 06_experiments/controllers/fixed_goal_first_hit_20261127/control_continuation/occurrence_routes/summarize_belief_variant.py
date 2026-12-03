@@ -11,13 +11,19 @@ def tally(paths):
     first = [path for path in eligible if path["outcome"] == "intended_first"]
     outcomes = Counter(path["outcome"] for path in eligible)
     target_eligible = [path for path in paths if path["times"][path["choice"]] != 0]
-    return dict(eligible=len(eligible), intended_first=outcomes["intended_first"],
+    result = dict(eligible=len(eligible), intended_first=outcomes["intended_first"],
                 rival_first=outcomes["rival_first"], neither=outcomes["neither"],
                 eventual_target=sum(path["target_arrived"] for path in eligible),
                 target_eligible=len(target_eligible),
                 eventual_from_outside_target=sum(path["target_arrived"] for path in target_eligible),
                 changed_paths=sum(path["changed_actions"] > 0 for path in eligible),
                 graph_target_entries=sum(path["entry_action"] == "graph" for path in first))
+    if eligible and "precision" in eligible[0]:
+        precision = Counter()
+        for path in eligible:
+            precision.update(path["precision"])
+        result["precision"] = dict(precision)
+    return result
 
 
 def command_contrast(pairs):
