@@ -42,5 +42,10 @@ Job 8992941 passed all three paired rewarded smoke resets, with 384 decisions pe
 
 The original manager seed-2 run (8992944) required about 52 seconds per reset on its allocated CPU node. Its projected runtime exceeded the 150-minute limit. Slurm denied an in-place limit increase. The replacement 8993458 uses the same signed worker, seeds, and decision budget with a 210-minute limit. It depends on the original job ending and the scoring job now waits for the replacement.
 
-
 The original blind seed-1 job 8992943 aborted in native DMLab with a buffer-overflow error at 2:21:09. The other five arm files completed. The blind schedule is fixed before rollout and each native trial recreates its environment and reinitializes the worker state. Jobs 8995040–8995043 repeat the affected 192 trials in four independent ranges of 48, using the same seeds, commands, checkpoint, and budget. Assembly job 8995044 verifies complete coverage, exact command and reset schedules, and shared worker metadata before publishing the replacement arm. Scoring job 8992948 now depends on that assembly. The recovery manifest SHA-256 is `3dfb7baecb38608e4208d3c9182c89d58d3254d259e7b530e3ee102d5b4f0a32`.
+
+### Whole-cell transfer result
+
+Scorer 8992948 authenticated all 384 training and 192 held-out resets per arm. The manager collected the raw reward on 8/192 held-out resets (4.17%) and blind dispatch on 6/192 (3.13%). The paired difference was 1.04 percentage points, with six manager-only and four blind-only pickups. The 95% paired bootstrap interval conditional on these three fitted managers was −2.08 to +4.17 percentage points. The held-out split gives no clear pickup benefit for this frozen worker and manager. [Paired pickup and trajectory summaries](whole_cell_transfer_results.json)
+
+The three managers saw 3, 7 and 4 training pickups and selected DG10, DG13 and DG13, respectively. Their held-out pickups were 3, 0 and 5, compared with 1, 2 and 3 for the matched blind arms. The manager entered its commanded 200-unit DG region on 54/192 trials and blind dispatch on 66/192. Measured occupancy and landmark entry describe where the workers traveled. Actual reward pickup remains the transfer endpoint.

@@ -781,6 +781,8 @@ The toy verifies that the action override occurs exactly once and that a mismatc
 
 Job 8995310 runs reset 847010 before job 8995314 runs reset 847011. The release manifest SHA-256 is `36b9df0c0da6e1df35c6d9b7d98a60a0047a8c0b430fee95a3ec81492f2bafc7`.
 
+Both native jobs verified the shared histories. On reset 847010, giving the original worker the augmented action at decision four removed its occurrence-1 arrival. On reset 847011, the original worker still arrived after taking the augmented action at decision three, but crossed the rival first at decision 46 before reaching the request at 57. Returning the original action to the augmented worker recovered neither arrival. In each tested context the first change could alter command selectivity, and a one-action correction was insufficient for recovery. [Both closed-loop swaps](primary_memory_splice.json)
+
 ## Preserve both memories at action selection
 
 The original and augmented workers can assign different action rankings to the same history. Keep both causal filters and exact-entry planners, then select an action with the smallest worst-case regret across their expected action values. Each worker's regret for an action is the difference between its highest value and the value of that action. The objective uses the same arrival utility in both models and is invariant to action-independent offsets in either value vector. Break ties in favor of the original worker and use the shared fallback when both models have zero value for every action. The toy verifies a compromise action that neither worker ranks first. This rule controls one-step model disagreement using the workers' own continuations. A worst-case guarantee for a complete trajectory would require evaluating a shared continuation policy.

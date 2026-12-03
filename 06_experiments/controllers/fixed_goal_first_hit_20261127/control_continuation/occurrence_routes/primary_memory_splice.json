@@ -1,0 +1,90 @@
+[
+  {
+    "release": "36b9df0c0da6e1df35c6d9b7d98a60a0047a8c0b430fee95a3ec81492f2bafc7",
+    "source": "495217fe90e61e5907fbed84f2dfd1ca5be169787f8cf76835ac9659d3174348",
+    "seed": 847010,
+    "goal": 2,
+    "choice": 1,
+    "decision": 4,
+    "rows": [
+      {
+        "controller": "arrival_events_graph",
+        "donor": "uniform_memory_graph",
+        "original_times": [
+          null,
+          100
+        ],
+        "changed_actions_after_fork": 95,
+        "physical": {
+          "times": [
+            null,
+            null
+          ],
+          "first": null,
+          "already_inside": false
+        }
+      },
+      {
+        "controller": "uniform_memory_graph",
+        "donor": "arrival_events_graph",
+        "original_times": [
+          null,
+          null
+        ],
+        "changed_actions_after_fork": 84,
+        "physical": {
+          "times": [
+            null,
+            null
+          ],
+          "first": null,
+          "already_inside": false
+        }
+      }
+    ]
+  },
+  {
+    "release": "36b9df0c0da6e1df35c6d9b7d98a60a0047a8c0b430fee95a3ec81492f2bafc7",
+    "source": "afb6b71e07d84a85ffbba995e86633f2536fa587ab85a387d5f22ff706e415e5",
+    "seed": 847011,
+    "goal": 2,
+    "choice": 1,
+    "decision": 3,
+    "rows": [
+      {
+        "controller": "arrival_events_graph",
+        "donor": "uniform_memory_graph",
+        "original_times": [
+          128,
+          106
+        ],
+        "changed_actions_after_fork": 90,
+        "physical": {
+          "times": [
+            46,
+            57
+          ],
+          "first": 0,
+          "already_inside": false
+        }
+      },
+      {
+        "controller": "uniform_memory_graph",
+        "donor": "arrival_events_graph",
+        "original_times": [
+          null,
+          null
+        ],
+        "changed_actions_after_fork": 92,
+        "physical": {
+          "times": [
+            null,
+            null
+          ],
+          "first": null,
+          "already_inside": false
+        }
+      }
+    ]
+  }
+]

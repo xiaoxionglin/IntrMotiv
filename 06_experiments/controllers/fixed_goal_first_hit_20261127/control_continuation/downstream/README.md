@@ -1,6 +1,6 @@
 # Does a learned DG request improve physical pickup on the exploration map?
 
-The [frozen visual controller transfer panels](belief_transfer_protocol.md) compare a manager trained on actual reward pickups with reward-independent dispatch of the same worker. The primary panel uses the exact-entry planner and the earlier panel uses the whole-cell planner.
+The [frozen visual controller transfer panels](belief_transfer_protocol.md) compare a manager trained on actual reward pickups with reward-independent dispatch of the same worker. The primary panel uses the exact-entry planner and the earlier panel uses the whole-cell planner. The [completed whole-cell panel](belief_transfer_protocol.md#whole-cell-transfer-result) had 8/192 held-out pickups with the learned manager and 6/192 with blind dispatch.
 
 **Matched command follow-up.** The command selected by testing all 16 DGs reached the physical reward on 0/48 fresh resets. Across all commands, at least one reached the reward on 11/48 confirmation starts. [Intervention, matched DG encounters, and physical pickup results](command_panel.md)
 
