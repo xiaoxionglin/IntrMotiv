@@ -14,6 +14,9 @@ def run(root, goal, seed, variant="early"):
     if variant == "shared_turns":
         original = references[:2]
         release, output, candidate = "shared_turns_native_r1", "shared_turns", "shared_turns_graph"
+    elif variant == "visual_shared_turns":
+        original = references[-2:]
+        release, output, candidate = "visual_shared_turns_r1", "visual_shared_turns", "visual_shared_turns_graph"
     else:
         original = references[-2:]
         release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
@@ -45,7 +48,8 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
-    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns"), default="early")
+    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns"),
+                        default="early")
     args = parser.parse_args()
     if (args.goal is None) != (args.seed is None):
         parser.error("Provide both a goal and seed, or neither to score the panel")

@@ -2,11 +2,11 @@
 set -euo pipefail
 variant=${2:-early}
 case "$variant" in
-    early) release=early_belief_r2 ;;
-    compatible) release=compatible_belief_r1 ;;
+    early) release=early_belief_r2; prefix=early_belief ;;
+    compatible) release=compatible_belief_r1; prefix=compatible_belief ;;
+    shared_turns) release=shared_turns_native_r1; prefix=shared_turns ;;
     *) exit 2 ;;
 esac
-prefix=${variant}_belief
 sha256sum --quiet -c "$release.sha256"
 sha256sum --quiet -c "${prefix}_panel.sha256"
 cpu=(-p cpu -C milan --exclude=n3102,n3507 -o slurm/%j.out -e slurm/%j.err)

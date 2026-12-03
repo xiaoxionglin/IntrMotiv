@@ -4,11 +4,11 @@ set -euo pipefail
 variant=$1
 shift
 case "$variant" in
-    early) release=early_belief_r2 ;;
-    compatible) release=compatible_belief_r1 ;;
+    early) release=early_belief_r2; prefix=early_belief; option=--early-belief ;;
+    compatible) release=compatible_belief_r1; prefix=compatible_belief; option=--compatible-belief ;;
+    shared_turns) release=shared_turns_native_r1; prefix=shared_turns; option=--shared-turns ;;
     *) exit 2 ;;
 esac
-prefix=${variant}_belief
 sha256sum --quiet -c "$release.sha256"
 sha256sum --quiet -c "${prefix}_panel.sha256"
 case "$1" in
@@ -29,7 +29,7 @@ case "$1" in
             if [[ "$goal:$seed" == 13:847000 ]]; then
                 continue
             fi
-            bash "$release/pose_belief.sh" "--$variant-belief" "$goal" "$seed"
+            bash "$release/pose_belief.sh" "$option" "$goal" "$seed"
         done
         ;;
     *) exit 2 ;;

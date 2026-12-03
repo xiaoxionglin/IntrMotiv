@@ -1,0 +1,69 @@
+{
+  "binding": [
+    "3d890ed261123b7d893896ea49818ade9b3090de093c4e054fb07abb9b20ac39",
+    "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+    "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+    13,
+    847000,
+    "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+  ],
+  "baseline_parity": true,
+  "rows": [
+    {
+      "mode": "pose_graph",
+      "choice": 0,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 120,
+      "entry_action": null
+    },
+    {
+      "mode": "pose_graph",
+      "choice": 1,
+      "times": [
+        null,
+        null
+      ],
+      "changed_actions": 0,
+      "outcome": "neither",
+      "target_arrived": false,
+      "decisions_before_first": 128,
+      "graph_before_first": 108,
+      "entry_action": null
+    },
+    {
+      "mode": "shared_turns_graph",
+      "choice": 0,
+      "times": [
+        65,
+        null
+      ],
+      "changed_actions": 73,
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 65,
+      "graph_before_first": 59,
+      "entry_action": "graph"
+    },
+    {
+      "mode": "shared_turns_graph",
+      "choice": 1,
+      "times": [
+        null,
+        92
+      ],
+      "changed_actions": 72,
+      "outcome": "intended_first",
+      "target_arrived": true,
+      "decisions_before_first": 92,
+      "graph_before_first": 78,
+      "entry_action": "graph"
+    }
+  ]
+}

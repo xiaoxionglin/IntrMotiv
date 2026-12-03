@@ -1,0 +1,247 @@
+{
+  "strength": 0.6659869865689956,
+  "calibration": [
+    {
+      "block": 44,
+      "tape": 0,
+      "queries": 96,
+      "observed": 66,
+      "mass": 67.90340193010037,
+      "old_brier_sum": 30,
+      "new_brier_sum": 18.982284514906556
+    },
+    {
+      "block": 44,
+      "tape": 1,
+      "queries": 44,
+      "observed": 28,
+      "mass": 28.728109188282605,
+      "old_brier_sum": 16,
+      "new_brier_sum": 9.648499151227306
+    },
+    {
+      "block": 44,
+      "tape": 2,
+      "queries": 145,
+      "observed": 127,
+      "mass": 113.4392462025246,
+      "old_brier_sum": 18,
+      "new_brier_sum": 15.143021660907827
+    },
+    {
+      "block": 44,
+      "tape": 3,
+      "queries": 53,
+      "observed": 30,
+      "mass": 36.345207251449544,
+      "old_brier_sum": 23,
+      "new_brier_sum": 12.84887930718443
+    },
+    {
+      "block": 45,
+      "tape": 0,
+      "queries": 113,
+      "observed": 77,
+      "mass": 76.71116996605585,
+      "old_brier_sum": 36,
+      "new_brier_sum": 21.327464561533414
+    },
+    {
+      "block": 45,
+      "tape": 1,
+      "queries": 40,
+      "observed": 22,
+      "mass": 26.675285711418795,
+      "old_brier_sum": 18,
+      "new_brier_sum": 9.169935048201037
+    },
+    {
+      "block": 45,
+      "tape": 2,
+      "queries": 92,
+      "observed": 53,
+      "mass": 62.356232984977034,
+      "old_brier_sum": 39,
+      "new_brier_sum": 20.765004049323316
+    },
+    {
+      "block": 45,
+      "tape": 3,
+      "queries": 53,
+      "observed": 30,
+      "mass": 37.432333191023616,
+      "old_brier_sum": 23,
+      "new_brier_sum": 11.818568998835804
+    },
+    {
+      "block": 46,
+      "tape": 0,
+      "queries": 88,
+      "observed": 70,
+      "mass": 58.77234426823502,
+      "old_brier_sum": 18,
+      "new_brier_sum": 14.304648437452373
+    },
+    {
+      "block": 46,
+      "tape": 1,
+      "queries": 73,
+      "observed": 43,
+      "mass": 47.83704783145055,
+      "old_brier_sum": 30,
+      "new_brier_sum": 17.166594726269434
+    },
+    {
+      "block": 46,
+      "tape": 2,
+      "queries": 133,
+      "observed": 97,
+      "mass": 100.97406936069461,
+      "old_brier_sum": 36,
+      "new_brier_sum": 23.124234617148538
+    },
+    {
+      "block": 46,
+      "tape": 3,
+      "queries": 91,
+      "observed": 63,
+      "mass": 63.98954803913774,
+      "old_brier_sum": 28,
+      "new_brier_sum": 18.078246018497065
+    },
+    {
+      "block": 47,
+      "tape": 0,
+      "queries": 130,
+      "observed": 93,
+      "mass": 97.50727428460516,
+      "old_brier_sum": 37,
+      "new_brier_sum": 23.60288918428149
+    },
+    {
+      "block": 47,
+      "tape": 1,
+      "queries": 58,
+      "observed": 34,
+      "mass": 37.799372438236155,
+      "old_brier_sum": 24,
+      "new_brier_sum": 13.760413780116311
+    },
+    {
+      "block": 47,
+      "tape": 2,
+      "queries": 66,
+      "observed": 34,
+      "mass": 44.920286365229,
+      "old_brier_sum": 32,
+      "new_brier_sum": 17.45073955588557
+    },
+    {
+      "block": 47,
+      "tape": 3,
+      "queries": 32,
+      "observed": 15,
+      "mass": 20.69363552943596,
+      "old_brier_sum": 17,
+      "new_brier_sum": 8.18644216736328
+    }
+  ],
+  "rows": [
+    {
+      "block": 44,
+      "tape": 0,
+      "eligible": 5147,
+      "changed": 2351,
+      "baseline_matches": 909,
+      "candidate_matches": 926,
+      "baseline_supported": 555,
+      "candidate_supported": 557,
+      "baseline_progress": -73.367453649097,
+      "candidate_progress": -97.86745410526451
+    },
+    {
+      "block": 44,
+      "tape": 2,
+      "eligible": 5593,
+      "changed": 3350,
+      "baseline_matches": 1114,
+      "candidate_matches": 1096,
+      "baseline_supported": 1008,
+      "candidate_supported": 915,
+      "baseline_progress": -36.499996685382634,
+      "candidate_progress": -41.4999965736217
+    },
+    {
+      "block": 45,
+      "tape": 0,
+      "eligible": 5769,
+      "changed": 3072,
+      "baseline_matches": 1296,
+      "candidate_matches": 1271,
+      "baseline_supported": 808,
+      "candidate_supported": 777,
+      "baseline_progress": -39.66666897711784,
+      "candidate_progress": -46.3333300529866
+    },
+    {
+      "block": 45,
+      "tape": 2,
+      "eligible": 5116,
+      "changed": 1779,
+      "baseline_matches": 1323,
+      "candidate_matches": 1212,
+      "baseline_supported": 717,
+      "candidate_supported": 539,
+      "baseline_progress": -269.9999884622135,
+      "candidate_progress": -321.74712870503987
+    },
+    {
+      "block": 46,
+      "tape": 0,
+      "eligible": 5993,
+      "changed": 2546,
+      "baseline_matches": 1229,
+      "candidate_matches": 1354,
+      "baseline_supported": 914,
+      "candidate_supported": 958,
+      "baseline_progress": -141.74998382558084,
+      "candidate_progress": -165.74998388407647
+    },
+    {
+      "block": 46,
+      "tape": 2,
+      "eligible": 6344,
+      "changed": 3643,
+      "baseline_matches": 1214,
+      "candidate_matches": 1223,
+      "baseline_supported": 918,
+      "candidate_supported": 745,
+      "baseline_progress": -22.000016302210582,
+      "candidate_progress": -67.0000180456268
+    },
+    {
+      "block": 47,
+      "tape": 0,
+      "eligible": 6673,
+      "changed": 3967,
+      "baseline_matches": 1044,
+      "candidate_matches": 1079,
+      "baseline_supported": 693,
+      "candidate_supported": 615,
+      "baseline_progress": -3.6966042729372344,
+      "candidate_progress": -23.69660446903623
+    },
+    {
+      "block": 47,
+      "tape": 2,
+      "eligible": 4123,
+      "changed": 954,
+      "baseline_matches": 934,
+      "candidate_matches": 866,
+      "baseline_supported": 467,
+      "candidate_supported": 388,
+      "baseline_progress": -177.24996925680546,
+      "candidate_progress": -147.24997026479738
+    }
+  ]
+}
