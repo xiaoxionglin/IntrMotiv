@@ -1,0 +1,50 @@
+"""Finite-horizon first-arrival control from empirical reward-free transitions."""
+import numpy as np
+
+from pose_support import pose_key, zone
+
+
+class PoseModel:
+    """An oracle-localized diagnostic with the same primitive action interface."""
+
+    def __init__(self, packets, width=100, actions=5):
+        self.width = width
+        self.actions = actions
+        index = {}
+        origins, successors, chosen = [], [], []
+        for tape in packets:
+            keys = pose_key(tape["position"], tape["rotation"][:, 1], width)
+            ids = [index.setdefault(key, len(index)) for key in keys]
+            origins.extend(ids[:-1])
+            successors.extend(ids[1:])
+            chosen.extend(tape["actions"])
+        self.index = index
+        self.position = np.asarray(list(index))[:, :2] * width
+        self.successors = np.asarray(successors)
+        self.rows = np.asarray(origins) * actions + np.asarray(chosen)
+        self.counts = np.bincount(self.rows, minlength=len(index) * actions)
+
+    def solve(self, points, choice, horizon=128):
+        flags = zone(self.position, points, self.width, choice)
+        value = (flags == choice).astype(np.float64)
+        decision = np.full((horizon + 1, len(self.index)), -1, dtype=np.int16)
+        probabilities = np.zeros_like(decision, dtype=np.float64)
+        probabilities[0] = value
+        for remaining in range(1, horizon + 1):
+            summed = np.bincount(self.rows, weights=value[self.successors], minlength=len(self.counts))
+            estimates = (summed / np.maximum(self.counts, 1)).reshape(-1, self.actions)
+            best = estimates.argmax(axis=1)
+            value = estimates[np.arange(len(self.index)), best]
+            active = (flags == -1) & (value > 0)
+            decision[remaining, active] = best[active]
+            value[flags == choice] = 1
+            value[flags == 1 - choice] = 0
+            probabilities[remaining] = value
+        return decision, probabilities
+
+    def lookup(self, xy, yaw, remaining, policy):
+        key = pose_key(np.asarray(xy)[None], np.asarray([yaw]), self.width)[0]
+        index = self.index.get(key)
+        if index is None:
+            return -1
+        return int(policy[remaining, index])

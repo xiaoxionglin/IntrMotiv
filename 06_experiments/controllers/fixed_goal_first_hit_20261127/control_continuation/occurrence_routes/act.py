@@ -16,12 +16,12 @@ from score import tapes
 from target import with_occurrence
 
 
-def run(root, goal, seed, *, audit=False, visual_origin=False):
+def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("visual_origin.sha256" if visual_origin else
+    manifest = ("pose_graph.sha256" if pose_graph else "visual_origin.sha256" if visual_origin else
                 "route_order.sha256" if audit else "execution.sha256")
     subprocess.run(["sha256sum", "--quiet", "-c", manifest], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
@@ -44,6 +44,11 @@ def run(root, goal, seed, *, audit=False, visual_origin=False):
         raise ValueError("Physical command neighborhoods overlap")
     packets = [data for _, data in tapes(root)]
     library = OccurrenceBank(packets, MembershipRoutes)
+    pose_model = None
+    if pose_graph:
+        from pose_control import PoseModel
+
+        pose_model = PoseModel(packets)
     visual_routes = None
     if visual_origin:
         from recover import projection_inputs
@@ -65,7 +70,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False):
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = "visual_origin" if visual_origin else "route_order" if audit else "execution"
+    output = ("pose_graph" if pose_graph else "visual_origin" if visual_origin
+              else "route_order" if audit else "execution")
     destination = root / output / f"{goal}_{seed}"
     destination.parent.mkdir(exist_ok=True)
     binding = [table.digest(root / manifest), table.digest(root / "physical_panel.json"),
@@ -93,10 +99,21 @@ def run(root, goal, seed, *, audit=False, visual_origin=False):
                  ]
         if visual_origin:
             modes = [(mode, choice) for mode in ("target_first", "visual_origin") for choice in (0, 1)]
+        if pose_graph:
+            modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         original_routes = library.routes
         for mode, choice in modes:
             library.routes = visual_routes if mode == "visual_origin" else original_routes
             path_plans = []
+            pose_fallback = []
+            policy = None
+            if mode == "pose_graph":
+                policy, _ = pose_model.solve(points, choice)
+
+            def graph_action(xy, yaw, remaining, fallback_action):
+                decision = pose_model.lookup(xy, yaw, remaining, policy)
+                pose_fallback.append(decision < 0)
+                return fallback_action if decision < 0 else decision
             last_retrieval = 0
 
             def observe_plan(routes, step):
@@ -105,7 +122,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False):
                     last_retrieval = routes.retrievals
                     path_plans.append(dict(step=step, predicted=selected_suffix(routes, choice, regions, times)))
 
-            if mode != "identity":
+            if mode not in ("identity", "pose_graph"):
                 library.routes.times = with_occurrence(
                     library.identity_times, library.winner, library.terminal, goal,
                     library.label(targets, choice, "physical" if mode in ("target_first", "visual_origin") else mode), future_hits,
@@ -119,9 +136,12 @@ def run(root, goal, seed, *, audit=False, visual_origin=False):
 
                 path = drive(api, library, state_codes, goal, fallback, seed, common_start=verify_start,
                              route_observer=observe_plan if audit else None,
-                             route_feature=current_visual if buffer is not None else None)
+                             route_feature=current_visual if buffer is not None else None,
+                             pose_action=graph_action if policy is not None else None)
             if audit:
                 path["retrievals"] = path_plans
+            if policy is not None:
+                path["pose_fallback"] = pose_fallback
             paths.append(dict(mode=mode, choice=choice, physical=arrival(path, points), **path))
         engine.gate_state(api, adapter, evaluator, plan)
         with engine.packet(destination) as tmp:
@@ -139,6 +159,7 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int)
     parser.add_argument("--audit-order", action="store_true")
     parser.add_argument("--visual-origin", action="store_true")
+    parser.add_argument("--pose-graph", action="store_true")
     args = parser.parse_args()
-    run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin,
-        visual_origin=args.visual_origin)
+    run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or args.pose_graph,
+        visual_origin=args.visual_origin, pose_graph=args.pose_graph)

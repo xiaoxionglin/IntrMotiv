@@ -2,7 +2,7 @@
 import numpy as np
 
 
-def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None, route_observer=None, route_feature=None):
+def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_start=None, route_observer=None, route_feature=None, pose_action=None):
     """Run one frozen command from an unscreened reset and retain decision-time poses."""
     obs, state = api["fresh"](seed)
     if common_start is not None:
@@ -14,16 +14,20 @@ def drive(api, bank, state_codes, goal, fallback, seed, horizon=128, *, common_s
         _, core, state = api["encode"](obs, state, goal)
         x = core.detach().cpu().numpy()
         winner, detail = (int(v[0]) for v in state_codes(x, 16, 71))
-        pose, _ = api["pose"](obs)
+        pose, rotation = api["pose"](obs)
         position.append(np.asarray(pose).reshape(-1)[:2].tolist())
         winners.append(winner)
         if step == horizon:
             break
-        feature = (bank.origin.apply(x[0, 1136:1149]) if route_feature is None else route_feature())
-        action = bank.routes.choose(feature, detail,
-                                    winner, goal, horizon - step, int(fallback[detail, goal]))
-        if route_observer is not None:
-            route_observer(bank.routes, step)
+        default = int(fallback[detail, goal])
+        if pose_action is None:
+            feature = (bank.origin.apply(x[0, 1136:1149]) if route_feature is None else route_feature())
+            action = bank.routes.choose(feature, detail, winner, goal, horizon - step, default)
+            if route_observer is not None:
+                route_observer(bank.routes, step)
+        else:
+            yaw = float(np.asarray(rotation).reshape(-1)[1])
+            action = pose_action(position[-1], yaw, horizon - step, default)
         actions.append(action)
         obs, done = api["advance"](action)
         if done:
