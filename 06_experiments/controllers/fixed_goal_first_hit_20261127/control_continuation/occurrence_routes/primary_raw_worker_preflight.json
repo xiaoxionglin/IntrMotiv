@@ -1,0 +1,77 @@
+{
+  "release": "9f32943fd2b7cbca75484aa66d0035ca39facd14b270a6ad935a6a3683813e81",
+  "rows": [
+    {
+      "seed": 847004,
+      "goal": 2,
+      "choice": 0,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "rows": {
+        "arrival_events_graph": [
+          null,
+          0
+        ],
+        "replay_memory_graph": [
+          null,
+          0
+        ],
+        "uniform_memory_graph": [
+          16,
+          0
+        ]
+      },
+      "static_worker": "uniform_memory_graph",
+      "dynamic": {
+        "times": [
+          65,
+          0
+        ],
+        "first": 1,
+        "already_inside": true
+      },
+      "workers": {
+        "uniform_memory_graph": 28,
+        "arrival_events_graph": 41,
+        "replay_memory_graph": 59
+      },
+      "switches": 59,
+      "first_changed_decision": 4
+    },
+    {
+      "seed": 847004,
+      "goal": 2,
+      "choice": 1,
+      "source": "3a9a62a93ae1873874a0e54872d0788f3102546c224574ba21e2e0db1e92f533",
+      "rows": {
+        "arrival_events_graph": [
+          21,
+          0
+        ],
+        "replay_memory_graph": [
+          18,
+          0
+        ],
+        "uniform_memory_graph": [
+          50,
+          0
+        ]
+      },
+      "static_worker": "arrival_events_graph",
+      "dynamic": {
+        "times": [
+          63,
+          0
+        ],
+        "first": 1,
+        "already_inside": true
+      },
+      "workers": {
+        "arrival_events_graph": 25,
+        "replay_memory_graph": 77,
+        "uniform_memory_graph": 26
+      },
+      "switches": 39,
+      "first_changed_decision": 6
+    }
+  ]
+}
