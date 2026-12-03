@@ -1,0 +1,76 @@
+{
+  "release_sha256": "53f896f0defd6969945531d8a96f335507f45defbf6bf820809702b613657db6",
+  "baseline": {
+    "archive": {
+      "queries": 4096,
+      "goal_first": 1063,
+      "goal_support": 3390,
+      "pose_first": 837,
+      "pose_support": 2490,
+      "observed_successor": 882,
+      "eligible_commands": 121600,
+      "supported_paths": 73344
+    },
+    "native": {
+      "first16": {
+        "total": 1984,
+        "observed": 1342
+      },
+      "before_region": {
+        "total": 11090,
+        "observed": 8443
+      }
+    }
+  },
+  "replicas": {
+    "0": {
+      "changed_actions": 425,
+      "arms": {
+        "uniform": {
+          "archive": {
+            "queries": 4096,
+            "goal_first": 1083,
+            "goal_support": 3427,
+            "pose_first": 860,
+            "pose_support": 2541,
+            "observed_successor": 951,
+            "eligible_commands": 121600,
+            "supported_paths": 75180
+          },
+          "native": {
+            "first16": {
+              "total": 1984,
+              "observed": 1349
+            },
+            "before_region": {
+              "total": 11090,
+              "observed": 8586
+            }
+          }
+        },
+        "focused": {
+          "archive": {
+            "queries": 4096,
+            "goal_first": 1076,
+            "goal_support": 3398,
+            "pose_first": 855,
+            "pose_support": 2503,
+            "observed_successor": 898,
+            "eligible_commands": 121600,
+            "supported_paths": 74215
+          },
+          "native": {
+            "first16": {
+              "total": 1984,
+              "observed": 1343
+            },
+            "before_region": {
+              "total": 11090,
+              "observed": 8541
+            }
+          }
+        }
+      }
+    }
+  }
+}
