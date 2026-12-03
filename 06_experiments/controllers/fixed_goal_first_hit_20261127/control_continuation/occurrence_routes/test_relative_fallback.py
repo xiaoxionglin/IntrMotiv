@@ -1,6 +1,6 @@
 import numpy as np
 
-from relative_fallback import RelativeFallback
+from relative_fallback import RelativeFallback, visual_fallback
 
 
 def test_identical_landmark_label_can_require_opposite_actions():
@@ -27,3 +27,13 @@ def test_fit_pools_matching_body_frame_translation():
     motor = RelativeFallback.from_tapes([tape], 2)
     assert np.allclose(motor.displacement, [[1, 0], [0, 0]])
     assert np.allclose(motor.yaw_change, [0, 90])
+
+
+def test_visual_fallback_checks_local_graph_and_distance():
+    motor = RelativeFallback([[50, 0], [0, 0], [0, 0]], [0, 90, -90])
+    goal = np.array([240, 0])
+    q = np.zeros(3)
+    assert visual_fallback(motor, (0, 0, 0), q, goal, 2) == 0
+    assert visual_fallback(motor, (0, 0, 12), q, goal, 3) == 1
+    assert visual_fallback(motor, (0, 0, 0), np.ones(3), goal, 2) == -1
+    assert visual_fallback(motor, (-1, 0, 0), q, goal, 2) == -1

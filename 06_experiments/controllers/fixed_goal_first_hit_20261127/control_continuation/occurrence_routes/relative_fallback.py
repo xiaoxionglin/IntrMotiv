@@ -8,6 +8,14 @@ def rotate(xy, yaw):
     return np.stack((cosine * x - sine * y, sine * x + cosine * y), axis=-1)
 
 
+def visual_fallback(motor, pose_key, graph_values, target, remaining):
+    """Apply the local fallback where the most likely visual pose lacks a route."""
+    location = 100 * np.asarray(pose_key[:2])
+    if graph_values.max() > 0 or np.linalg.norm(location - target) > 300:
+        return -1
+    return motor.action(location, 15 * pose_key[2], target, remaining)
+
+
 class RelativeFallback:
     def __init__(self, displacement, yaw_change):
         self.displacement = np.asarray(displacement, dtype=float)

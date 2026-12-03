@@ -9,8 +9,9 @@ from score_local_pose_rescue import release_name
 from score_route_order import digest
 
 
-def run(root, *, union=False, transport=False, refine=False, relative=False):
-    name = release_name(union, transport, refine, relative)
+def run(root, *, union=False, transport=False, refine=False, relative=False, visual=None):
+    name = release_name(union, transport, refine, relative, visual)
+    relative = relative or visual == "relative"
     folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
@@ -19,7 +20,8 @@ def run(root, *, union=False, transport=False, refine=False, relative=False):
              if min(w["minimum"] for w in row["own"]) <= 300}
     tracked = {}
     for goal, seed in sorted({(g, s) for g, s, _ in cases}):
-        record = json.loads((folder / f"report_{goal}_{seed}.json").read_text())
+        prefix = "baseline" if visual == "baseline" else "report"
+        record = json.loads((folder / f"{prefix}_{goal}_{seed}.json").read_text())
         assert record["release"] == release and record["cohort"] == digest(cohort)
         assert record["source"] == digest(root / "endpoint_memory" / f"{goal}_{seed}/paths.json")
         for row in record["rows"]:
@@ -40,8 +42,8 @@ def run(root, *, union=False, transport=False, refine=False, relative=False):
             pooled.update(relative_actions=row["relative_actions"])
     report = dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
     if union or transport or refine or relative:
-        baseline_name = release_name(transport or refine or relative, False)
-        baseline_path = root / baseline_name / "summary.json"
+        baseline_name = release_name(transport or refine or relative, False, visual=visual)
+        baseline_path = root / baseline_name / ("baseline.json" if visual else "summary.json")
         baseline = json.loads(baseline_path.read_text())
         assert baseline["cohort"] == digest(cohort)
         assert baseline["release"] == digest(root / f"{baseline_name}.sha256")
@@ -51,6 +53,9 @@ def run(root, *, union=False, transport=False, refine=False, relative=False):
             new = tracked[old["goal"], old["seed"], choice]
             assert (new["trigger"], new["worker"], new["original_times"]) == (
                 old["trigger"], old["worker"], old["original_times"])
+            if visual and not new["relative_actions"]:
+                assert new["actions_sha256"] == old["actions_sha256"]
+                assert new["physical"] == old["physical"]
             old_hit = old["physical"]["times"][choice] is not None
             new_hit = new["physical"]["times"][choice] is not None
             comparisons.update(gained=int(new_hit and not old_hit), lost=int(old_hit and not new_hit))
@@ -67,6 +72,7 @@ if __name__ == "__main__":
     variant.add_argument("--transport", action="store_true")
     variant.add_argument("--refine", action="store_true")
     variant.add_argument("--relative", action="store_true")
+    variant.add_argument("--visual", choices=("baseline", "relative"))
     args = parser.parse_args()
     print(json.dumps(run(args.archive.resolve(), union=args.union, transport=args.transport,
-                         refine=args.refine, relative=args.relative), indent=2))
+                         refine=args.refine, relative=args.relative, visual=args.visual), indent=2))
