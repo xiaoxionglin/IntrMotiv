@@ -34,6 +34,12 @@ if [[ "${1:-}" == --tight-endpoint ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python tight_endpoint_native_r1/act.py "$@" --tight-endpoint
 fi
+if [[ "${1:-}" == --endpoint-memory-split ]]; then
+    shift
+    sha256sum --quiet -c endpoint_memory_split_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python endpoint_memory_split_native_r1/act.py "$@" --endpoint-memory-split
+fi
 if [[ "${1:-}" == --endpoint-memory ]]; then
     shift
     sha256sum --quiet -c endpoint_memory_native_r1.sha256

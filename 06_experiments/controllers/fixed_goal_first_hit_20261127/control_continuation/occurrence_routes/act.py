@@ -20,7 +20,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
         shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None,
         target_only=False, retry_risk=False, arrival_slack=False, arrival_events=False, event_localization=False, heading_support=False,
-        endpoint_prospective=False, tight_endpoint=False, endpoint_memory=False):
+        endpoint_prospective=False, tight_endpoint=False, endpoint_memory=False, endpoint_memory_split=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     if endpoint_prospective:
@@ -30,7 +30,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             raise ValueError("Reset is outside the frozen confirmation cohort")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("endpoint_memory_native_r1.sha256" if endpoint_memory else
+    manifest = ("endpoint_memory_split_native_r1.sha256" if endpoint_memory_split else
+                "endpoint_memory_native_r1.sha256" if endpoint_memory else
                 "tight_endpoint_native_r1.sha256" if tight_endpoint else
                 "endpoint_prospective_native_r1.sha256" if endpoint_prospective else
                 "heading_support_native_r1.sha256" if heading_support else
@@ -82,6 +83,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     retry_model = None
     event_model = None
     event_arms = {}
+    belief_projection = {}
     memory_binding = []
     heading_model = None
     if pose_belief:
@@ -113,12 +115,24 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             qualification = json.loads((collection / "endpoint_replay.json").read_text())
             assert qualification["decisions_per_arm"] == 4096 and qualification["fresh_commands"] == 242
             for arm, additions in load_supplements(collection).items():
+                if endpoint_memory_split and arm != "uniform":
+                    continue
                 name = f"{arm}_memory_graph"
                 planning_graph = PoseModel(archived + additions)
                 inference = PoseBelief(visual + additions, pose_key)
                 assert planning_graph.index == inference.index
                 coverage_arms[name] = (planning_graph, inference)
                 event_arms[name] = ArrivalEvents(planning_graph, archived + additions)
+            if endpoint_memory_split:
+                from align_belief import align_belief
+
+                augmented, augmented_localizer = coverage_arms["uniform_memory_graph"]
+                coverage_arms["uniform_planner_only"] = (augmented, localizer)
+                coverage_arms["uniform_localizer_only"] = (pose_model, augmented_localizer)
+                event_arms["uniform_planner_only"] = event_arms["uniform_memory_graph"]
+                event_arms["uniform_localizer_only"] = event_model
+                belief_projection["uniform_planner_only"] = align_belief(localizer.index, augmented.index)
+                belief_projection["uniform_localizer_only"] = align_belief(augmented_localizer.index, pose_model.index)
         if heading_support:
             from heading_backoff import HeadingBackoff
 
@@ -193,7 +207,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("endpoint_memory" if endpoint_memory else
+    output = ("endpoint_memory_split" if endpoint_memory_split else
+              "endpoint_memory" if endpoint_memory else
               "tight_endpoint" if tight_endpoint else
               "endpoint_prospective" if endpoint_prospective else
               "heading_support" if heading_support else
@@ -308,6 +323,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             use_slack = mode in ("arrival_slack_graph", "arrival_slack_retry_graph")
             use_retry = mode in ("retry_risk_graph", "arrival_slack_retry_graph")
             trace = LocalizationTrace(pose_model) if event_localization and position_free else None
+            project_belief = belief_projection.get(mode)
             if mode in event_arms:
                 event_graph, values = event_arms[mode].solve(points, choice, arrival_slack=True)
             elif mode == "tight_endpoint_graph":
@@ -377,7 +393,8 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                         emission = current_localizer.likelihood(current_localizer.visual_candidates(visual)[0])
                         belief = update_belief(emission, belief if filtered else None, previous_action)
                         if mode in event_arms:
-                            decision = event_arms[mode].belief_action(belief, event_graph, values[remaining - 1])
+                            planning_belief = belief if project_belief is None else project_belief(belief)
+                            decision = event_arms[mode].belief_action(planning_belief, event_graph, values[remaining - 1])
                         elif mode in ("arrival_events_graph", "heading_support_graph", "tight_endpoint_graph"):
                             decision = event_model.belief_action(belief, event_graph, values[remaining - 1])
                         elif mode == "lookahead_graph" and remaining >= 2:
@@ -450,10 +467,12 @@ if __name__ == "__main__":
     variants.add_argument("--endpoint-prospective", action="store_true")
     variants.add_argument("--tight-endpoint", action="store_true")
     variants.add_argument("--endpoint-memory", action="store_true")
+    variants.add_argument("--endpoint-memory-split", action="store_true")
     args = parser.parse_args()
+    endpoint_memory = args.endpoint_memory or args.endpoint_memory_split
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
               or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead
-              or args.spread_replica is not None or args.target_only or args.retry_risk or args.arrival_slack or args.arrival_events or args.event_localization or args.heading_support or args.endpoint_prospective or args.tight_endpoint or args.endpoint_memory)
+              or args.spread_replica is not None or args.target_only or args.retry_risk or args.arrival_slack or args.arrival_events or args.event_localization or args.heading_support or args.endpoint_prospective or args.tight_endpoint or endpoint_memory)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
@@ -463,4 +482,5 @@ if __name__ == "__main__":
         target_only=args.target_only, retry_risk=args.retry_risk, arrival_slack=args.arrival_slack,
         arrival_events=args.arrival_events, event_localization=args.event_localization,
         heading_support=args.heading_support, endpoint_prospective=args.endpoint_prospective,
-        tight_endpoint=args.tight_endpoint, endpoint_memory=args.endpoint_memory)
+        tight_endpoint=args.tight_endpoint, endpoint_memory=endpoint_memory,
+        endpoint_memory_split=args.endpoint_memory_split)
