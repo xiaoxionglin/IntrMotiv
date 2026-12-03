@@ -1,0 +1,438 @@
+{
+  "output_sha256": "333f3d31ccdb765483efce8f2c0ba610a58bba8300ece0b0bdb7ae19b4818f88",
+  "release_sha256": "5094af842c27a4a1ad60ee41d340a0966c0b9eaf98a9f24e900bfee164ac93b6",
+  "job": 8988167,
+  "rows": 512,
+  "pooled": {
+    "frozen/top_visual": {
+      "queries": 73344,
+      "optimal": 43270,
+      "zero_value": 29934,
+      "fallback": 4087,
+      "total_regret": 29876.316788832642
+    },
+    "frozen/visual_belief": {
+      "queries": 73344,
+      "optimal": 47041,
+      "zero_value": 26126,
+      "fallback": 0,
+      "total_regret": 26084.843515654222
+    },
+    "frozen/filtered_belief": {
+      "queries": 73344,
+      "optimal": 43483,
+      "zero_value": 29662,
+      "fallback": 0,
+      "total_regret": 29626.930990515775
+    },
+    "random_projection/top_visual": {
+      "queries": 73344,
+      "optimal": 43228,
+      "zero_value": 30022,
+      "fallback": 3997,
+      "total_regret": 29943.871278271803
+    },
+    "random_projection/visual_belief": {
+      "queries": 73344,
+      "optimal": 46579,
+      "zero_value": 26618,
+      "fallback": 0,
+      "total_regret": 26559.59912043458
+    },
+    "random_projection/filtered_belief": {
+      "queries": 73344,
+      "optimal": 42985,
+      "zero_value": 30158,
+      "fallback": 0,
+      "total_regret": 30126.3603929901
+    },
+    "reconstruction/top_visual": {
+      "queries": 73344,
+      "optimal": 42148,
+      "zero_value": 31058,
+      "fallback": 3939,
+      "total_regret": 30996.936641074044
+    },
+    "reconstruction/visual_belief": {
+      "queries": 73344,
+      "optimal": 45550,
+      "zero_value": 27611,
+      "fallback": 0,
+      "total_regret": 27565.569520125464
+    },
+    "reconstruction/filtered_belief": {
+      "queries": 73344,
+      "optimal": 42265,
+      "zero_value": 30877,
+      "fallback": 0,
+      "total_regret": 30846.757537534748
+    },
+    "inverse/top_visual": {
+      "queries": 73344,
+      "optimal": 41690,
+      "zero_value": 31469,
+      "fallback": 4238,
+      "total_regret": 31426.109430734272
+    },
+    "inverse/visual_belief": {
+      "queries": 73344,
+      "optimal": 45438,
+      "zero_value": 27647,
+      "fallback": 0,
+      "total_regret": 27635.450352981436
+    },
+    "inverse/filtered_belief": {
+      "queries": 73344,
+      "optimal": 42200,
+      "zero_value": 30910,
+      "fallback": 0,
+      "total_regret": 30889.027238523002
+    }
+  },
+  "by_block": {
+    "44": {
+      "frozen/top_visual": {
+        "queries": 17431,
+        "optimal": 10829,
+        "zero_value": 6575,
+        "fallback": 1041,
+        "total_regret": 6568.423806350948
+      },
+      "frozen/visual_belief": {
+        "queries": 17431,
+        "optimal": 11635,
+        "zero_value": 5728,
+        "fallback": 0,
+        "total_regret": 5735.930470424075
+      },
+      "frozen/filtered_belief": {
+        "queries": 17431,
+        "optimal": 10727,
+        "zero_value": 6656,
+        "fallback": 0,
+        "total_regret": 6652.225300409056
+      },
+      "random_projection/top_visual": {
+        "queries": 17431,
+        "optimal": 10954,
+        "zero_value": 6455,
+        "fallback": 1062,
+        "total_regret": 6446.529983588374
+      },
+      "random_projection/visual_belief": {
+        "queries": 17431,
+        "optimal": 11645,
+        "zero_value": 5730,
+        "fallback": 0,
+        "total_regret": 5728.20613421742
+      },
+      "random_projection/filtered_belief": {
+        "queries": 17431,
+        "optimal": 10767,
+        "zero_value": 6623,
+        "fallback": 0,
+        "total_regret": 6617.76885718494
+      },
+      "reconstruction/top_visual": {
+        "queries": 17431,
+        "optimal": 10629,
+        "zero_value": 6777,
+        "fallback": 1074,
+        "total_regret": 6767.141331619509
+      },
+      "reconstruction/visual_belief": {
+        "queries": 17431,
+        "optimal": 11121,
+        "zero_value": 6255,
+        "fallback": 0,
+        "total_regret": 6252.535134924665
+      },
+      "reconstruction/filtered_belief": {
+        "queries": 17431,
+        "optimal": 10576,
+        "zero_value": 6803,
+        "fallback": 0,
+        "total_regret": 6803.031394226525
+      },
+      "inverse/top_visual": {
+        "queries": 17431,
+        "optimal": 10473,
+        "zero_value": 6922,
+        "fallback": 1032,
+        "total_regret": 6916.804020778392
+      },
+      "inverse/visual_belief": {
+        "queries": 17431,
+        "optimal": 11174,
+        "zero_value": 6190,
+        "fallback": 0,
+        "total_regret": 6192.026930239046
+      },
+      "inverse/filtered_belief": {
+        "queries": 17431,
+        "optimal": 10542,
+        "zero_value": 6827,
+        "fallback": 0,
+        "total_regret": 6834.456304937991
+      }
+    },
+    "45": {
+      "frozen/top_visual": {
+        "queries": 17612,
+        "optimal": 9248,
+        "zero_value": 8315,
+        "fallback": 1111,
+        "total_regret": 8314.819708025507
+      },
+      "frozen/visual_belief": {
+        "queries": 17612,
+        "optimal": 10995,
+        "zero_value": 6564,
+        "fallback": 0,
+        "total_regret": 6561.995833495815
+      },
+      "frozen/filtered_belief": {
+        "queries": 17612,
+        "optimal": 9905,
+        "zero_value": 7623,
+        "fallback": 0,
+        "total_regret": 7638.7650507467415
+      },
+      "random_projection/top_visual": {
+        "queries": 17612,
+        "optimal": 9447,
+        "zero_value": 8150,
+        "fallback": 1077,
+        "total_regret": 8133.194923244397
+      },
+      "random_projection/visual_belief": {
+        "queries": 17612,
+        "optimal": 10759,
+        "zero_value": 6828,
+        "fallback": 0,
+        "total_regret": 6809.852056187074
+      },
+      "random_projection/filtered_belief": {
+        "queries": 17612,
+        "optimal": 9412,
+        "zero_value": 8112,
+        "fallback": 0,
+        "total_regret": 8128.97969908904
+      },
+      "reconstruction/top_visual": {
+        "queries": 17612,
+        "optimal": 9175,
+        "zero_value": 8387,
+        "fallback": 1041,
+        "total_regret": 8385.93781497441
+      },
+      "reconstruction/visual_belief": {
+        "queries": 17612,
+        "optimal": 10604,
+        "zero_value": 6949,
+        "fallback": 0,
+        "total_regret": 6947.689118148057
+      },
+      "reconstruction/filtered_belief": {
+        "queries": 17612,
+        "optimal": 9565,
+        "zero_value": 7960,
+        "fallback": 0,
+        "total_regret": 7978.123273785045
+      },
+      "inverse/top_visual": {
+        "queries": 17612,
+        "optimal": 9267,
+        "zero_value": 8262,
+        "fallback": 1203,
+        "total_regret": 8276.719353763283
+      },
+      "inverse/visual_belief": {
+        "queries": 17612,
+        "optimal": 10732,
+        "zero_value": 6762,
+        "fallback": 0,
+        "total_regret": 6792.716305270388
+      },
+      "inverse/filtered_belief": {
+        "queries": 17612,
+        "optimal": 9654,
+        "zero_value": 7867,
+        "fallback": 0,
+        "total_regret": 7881.162166119904
+      }
+    },
+    "46": {
+      "frozen/top_visual": {
+        "queries": 20500,
+        "optimal": 12860,
+        "zero_value": 7603,
+        "fallback": 1015,
+        "total_regret": 7588.908716030411
+      },
+      "frozen/visual_belief": {
+        "queries": 20500,
+        "optimal": 13231,
+        "zero_value": 7238,
+        "fallback": 0,
+        "total_regret": 7229.11253335848
+      },
+      "frozen/filtered_belief": {
+        "queries": 20500,
+        "optimal": 12611,
+        "zero_value": 7858,
+        "fallback": 0,
+        "total_regret": 7850.342838485744
+      },
+      "random_projection/top_visual": {
+        "queries": 20500,
+        "optimal": 12721,
+        "zero_value": 7749,
+        "fallback": 954,
+        "total_regret": 7733.804979973386
+      },
+      "random_projection/visual_belief": {
+        "queries": 20500,
+        "optimal": 12940,
+        "zero_value": 7533,
+        "fallback": 0,
+        "total_regret": 7524.317514643487
+      },
+      "random_projection/filtered_belief": {
+        "queries": 20500,
+        "optimal": 12551,
+        "zero_value": 7918,
+        "fallback": 0,
+        "total_regret": 7910.467861835751
+      },
+      "reconstruction/top_visual": {
+        "queries": 20500,
+        "optimal": 12696,
+        "zero_value": 7770,
+        "fallback": 932,
+        "total_regret": 7753.930406386691
+      },
+      "reconstruction/visual_belief": {
+        "queries": 20500,
+        "optimal": 13037,
+        "zero_value": 7429,
+        "fallback": 0,
+        "total_regret": 7421.213424301534
+      },
+      "reconstruction/filtered_belief": {
+        "queries": 20500,
+        "optimal": 12540,
+        "zero_value": 7932,
+        "fallback": 0,
+        "total_regret": 7922.380973374409
+      },
+      "inverse/top_visual": {
+        "queries": 20500,
+        "optimal": 12327,
+        "zero_value": 8139,
+        "fallback": 1079,
+        "total_regret": 8125.165115666358
+      },
+      "inverse/visual_belief": {
+        "queries": 20500,
+        "optimal": 12930,
+        "zero_value": 7534,
+        "fallback": 0,
+        "total_regret": 7524.620398011096
+      },
+      "inverse/filtered_belief": {
+        "queries": 20500,
+        "optimal": 12377,
+        "zero_value": 8088,
+        "fallback": 0,
+        "total_regret": 8076.938090942392
+      }
+    },
+    "47": {
+      "frozen/top_visual": {
+        "queries": 17801,
+        "optimal": 10333,
+        "zero_value": 7441,
+        "fallback": 920,
+        "total_regret": 7404.164558425799
+      },
+      "frozen/visual_belief": {
+        "queries": 17801,
+        "optimal": 11180,
+        "zero_value": 6596,
+        "fallback": 0,
+        "total_regret": 6557.804678375872
+      },
+      "frozen/filtered_belief": {
+        "queries": 17801,
+        "optimal": 10240,
+        "zero_value": 7525,
+        "fallback": 0,
+        "total_regret": 7485.597800874249
+      },
+      "random_projection/top_visual": {
+        "queries": 17801,
+        "optimal": 10106,
+        "zero_value": 7668,
+        "fallback": 904,
+        "total_regret": 7630.341391465657
+      },
+      "random_projection/visual_belief": {
+        "queries": 17801,
+        "optimal": 11235,
+        "zero_value": 6527,
+        "fallback": 0,
+        "total_regret": 6497.2234153866
+      },
+      "random_projection/filtered_belief": {
+        "queries": 17801,
+        "optimal": 10255,
+        "zero_value": 7505,
+        "fallback": 0,
+        "total_regret": 7469.143974880366
+      },
+      "reconstruction/top_visual": {
+        "queries": 17801,
+        "optimal": 9648,
+        "zero_value": 8124,
+        "fallback": 892,
+        "total_regret": 8089.927088093426
+      },
+      "reconstruction/visual_belief": {
+        "queries": 17801,
+        "optimal": 10788,
+        "zero_value": 6978,
+        "fallback": 0,
+        "total_regret": 6944.131842751224
+      },
+      "reconstruction/filtered_belief": {
+        "queries": 17801,
+        "optimal": 9584,
+        "zero_value": 8182,
+        "fallback": 0,
+        "total_regret": 8143.221896148764
+      },
+      "inverse/top_visual": {
+        "queries": 17801,
+        "optimal": 9623,
+        "zero_value": 8146,
+        "fallback": 924,
+        "total_regret": 8107.420940526233
+      },
+      "inverse/visual_belief": {
+        "queries": 17801,
+        "optimal": 10602,
+        "zero_value": 7161,
+        "fallback": 0,
+        "total_regret": 7126.0867194608845
+      },
+      "inverse/filtered_belief": {
+        "queries": 17801,
+        "optimal": 9627,
+        "zero_value": 8128,
+        "fallback": 0,
+        "total_regret": 8096.470676522744
+      }
+    }
+  }
+}
