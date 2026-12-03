@@ -1,0 +1,293 @@
+[
+  {
+    "binding": [
+      "b295cb2fcd0a01b67c3846e7ab9d0cd9e48d0b99cae0f4e5ca835715265d35a9",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      0,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "belief_graph",
+        "choice": 0,
+        "times": [
+          57,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 57,
+        "graph_before_first": 57,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "belief_graph",
+        "choice": 1,
+        "times": [
+          11,
+          35
+        ],
+        "changed_actions": 0,
+        "outcome": "rival_first",
+        "target_arrived": true,
+        "decisions_before_first": 11,
+        "graph_before_first": 11,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 0,
+        "times": [
+          51,
+          20
+        ],
+        "changed_actions": 98,
+        "outcome": "rival_first",
+        "target_arrived": true,
+        "decisions_before_first": 20,
+        "graph_before_first": 20,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 1,
+        "times": [
+          68,
+          128
+        ],
+        "changed_actions": 109,
+        "outcome": "rival_first",
+        "target_arrived": true,
+        "decisions_before_first": 68,
+        "graph_before_first": 68,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          51,
+          null
+        ],
+        "changed_actions": 94,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 51,
+        "graph_before_first": 51,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          25,
+          11
+        ],
+        "changed_actions": 104,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 11,
+        "graph_before_first": 11,
+        "entry_action": "graph"
+      }
+    ]
+  },
+  {
+    "binding": [
+      "b295cb2fcd0a01b67c3846e7ab9d0cd9e48d0b99cae0f4e5ca835715265d35a9",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      4,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "belief_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 115,
+        "entry_action": null
+      },
+      {
+        "mode": "belief_graph",
+        "choice": 1,
+        "times": [
+          null,
+          19
+        ],
+        "changed_actions": 0,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 19,
+        "graph_before_first": 19,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 0,
+        "times": [
+          116,
+          null
+        ],
+        "changed_actions": 81,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 116,
+        "graph_before_first": 116,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 1,
+        "times": [
+          null,
+          18
+        ],
+        "changed_actions": 114,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 18,
+        "graph_before_first": 18,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          21,
+          null
+        ],
+        "changed_actions": 104,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 21,
+        "graph_before_first": 21,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 106,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null
+      }
+    ]
+  },
+  {
+    "binding": [
+      "b295cb2fcd0a01b67c3846e7ab9d0cd9e48d0b99cae0f4e5ca835715265d35a9",
+      "78350563c44686857ccf2584f9f26af9dfb4fa3180e9cecd5455f812c6c2e115",
+      "1642c16bae9f5a5fb6038ef6e7471e4d7902fa79ef648117f1dc7e6546d44d11",
+      13,
+      847000,
+      "f57076dcd6706cac7be06e1f9b24d22fb3d74706d915fbde634a90f48a50bfd2"
+    ],
+    "baseline_parity": true,
+    "rows": [
+      {
+        "mode": "belief_graph",
+        "choice": 0,
+        "times": [
+          null,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "neither",
+        "target_arrived": false,
+        "decisions_before_first": 128,
+        "graph_before_first": 127,
+        "entry_action": null
+      },
+      {
+        "mode": "belief_graph",
+        "choice": 1,
+        "times": [
+          26,
+          null
+        ],
+        "changed_actions": 0,
+        "outcome": "rival_first",
+        "target_arrived": false,
+        "decisions_before_first": 26,
+        "graph_before_first": 26,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 0,
+        "times": [
+          27,
+          null
+        ],
+        "changed_actions": 109,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 27,
+        "graph_before_first": 27,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_slack_graph",
+        "choice": 1,
+        "times": [
+          16,
+          75
+        ],
+        "changed_actions": 102,
+        "outcome": "rival_first",
+        "target_arrived": true,
+        "decisions_before_first": 16,
+        "graph_before_first": 16,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 0,
+        "times": [
+          12,
+          35
+        ],
+        "changed_actions": 111,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 12,
+        "graph_before_first": 12,
+        "entry_action": "graph"
+      },
+      {
+        "mode": "arrival_events_graph",
+        "choice": 1,
+        "times": [
+          null,
+          69
+        ],
+        "changed_actions": 108,
+        "outcome": "intended_first",
+        "target_arrived": true,
+        "decisions_before_first": 69,
+        "graph_before_first": 69,
+        "entry_action": "graph"
+      }
+    ]
+  }
+]

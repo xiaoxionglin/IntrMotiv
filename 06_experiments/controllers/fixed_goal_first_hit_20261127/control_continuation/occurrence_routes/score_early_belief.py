@@ -20,6 +20,9 @@ def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
     elif variant == "lookahead":
         original = references[-2:]
         release, output, candidate = "lookahead_native_r1", "lookahead", "lookahead_graph"
+    elif variant == "arrival_events":
+        original = references[-2:]
+        release, output, candidate = "arrival_events_native_r1", "arrival_events", "arrival_events_graph"
     elif variant == "arrival_slack":
         original = references[-2:]
         release, output, candidate = "arrival_slack_native_r1", "arrival_slack", "arrival_slack_graph"
@@ -47,8 +50,14 @@ def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
         modes += ("visual_shared_turns_graph",)
     elif variant == "arrival_slack":
         modes += ("arrival_slack_retry_graph",)
+    elif variant == "arrival_events":
+        modes = (original[0]["mode"], "arrival_slack_graph", candidate)
     assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert original == paths[:2]
+    if variant == "arrival_events":
+        earlier_binding = [digest(root / "arrival_slack_native_r1.sha256"), *baseline["binding"][1:]]
+        earlier = read_packet(root / "arrival_slack" / f"{goal}_{seed}", earlier_binding)
+        assert earlier[:4] == paths[:4]
     if reuse_pilot:
         paths = paths[:2] + paths[-2:]
     points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
@@ -75,7 +84,7 @@ if __name__ == "__main__":
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
     parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns",
-                                             "lookahead", "target_only", "retry_risk", "arrival_slack"),
+                                             "lookahead", "target_only", "retry_risk", "arrival_slack", "arrival_events"),
                         default="early")
     parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()

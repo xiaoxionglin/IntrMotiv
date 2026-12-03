@@ -1,0 +1,126 @@
+{
+  "job": 8993654,
+  "output_sha256": "abc9ab86919e62e47e1f6e727414399e9a0cbf00116e7890952f9058f300f238",
+  "pooled": {
+    "known_origin": 77236,
+    "shared_row": 39356,
+    "old_plan": 73344,
+    "new_plan": 75357,
+    "new_on_old_terminal": 1102,
+    "different_choices": 2853,
+    "old": {
+      "observed": 58,
+      "rival": 58,
+      "predicted_target": 3.7333333333333334,
+      "predicted_rival": 588.8476190476191,
+      "target_brier_sum": 56.91333333333333,
+      "rival_brier_sum": 489.3040778533636
+    },
+    "new": {
+      "observed": 58,
+      "rival": 58,
+      "predicted_target": 57.06666666666667,
+      "predicted_rival": 57.06666666666667,
+      "target_brier_sum": 55.58000000000001,
+      "rival_brier_sum": 55.58000000000001
+    }
+  },
+  "by_block": {
+    "44": {
+      "known_origin": 18624,
+      "shared_row": 9756,
+      "old_plan": 17431,
+      "new_plan": 18125,
+      "new_on_old_terminal": 367,
+      "different_choices": 825,
+      "old": {
+        "observed": 21,
+        "rival": 21,
+        "predicted_target": 2.9,
+        "predicted_rival": 187.59761904761902,
+        "target_brier_sum": 20.218888888888888,
+        "rival_brier_sum": 150.36620748299322
+      },
+      "new": {
+        "observed": 21,
+        "rival": 21,
+        "predicted_target": 23.9,
+        "predicted_rival": 23.9,
+        "target_brier_sum": 15.94111111111111,
+        "rival_brier_sum": 15.94111111111111
+      }
+    },
+    "45": {
+      "known_origin": 18624,
+      "shared_row": 9026,
+      "old_plan": 17612,
+      "new_plan": 18128,
+      "new_on_old_terminal": 277,
+      "different_choices": 716,
+      "old": {
+        "observed": 14,
+        "rival": 14,
+        "predicted_target": 0.3333333333333333,
+        "predicted_rival": 143.93333333333337,
+        "target_brier_sum": 13.444444444444445,
+        "rival_brier_sum": 120.99037037037036
+      },
+      "new": {
+        "observed": 14,
+        "rival": 14,
+        "predicted_target": 12.833333333333334,
+        "predicted_rival": 12.833333333333334,
+        "target_brier_sum": 13.36111111111111,
+        "rival_brier_sum": 13.36111111111111
+      }
+    },
+    "46": {
+      "known_origin": 20972,
+      "shared_row": 11982,
+      "old_plan": 20500,
+      "new_plan": 20771,
+      "new_on_old_terminal": 130,
+      "different_choices": 752,
+      "old": {
+        "observed": 5,
+        "rival": 5,
+        "predicted_target": 0.0,
+        "predicted_rival": 80.75,
+        "target_brier_sum": 5.0,
+        "rival_brier_sum": 69.82638888888889
+      },
+      "new": {
+        "observed": 5,
+        "rival": 5,
+        "predicted_target": 3.6666666666666665,
+        "predicted_rival": 3.6666666666666665,
+        "target_brier_sum": 3.7222222222222223,
+        "rival_brier_sum": 3.7222222222222223
+      }
+    },
+    "47": {
+      "known_origin": 19016,
+      "shared_row": 8592,
+      "old_plan": 17801,
+      "new_plan": 18333,
+      "new_on_old_terminal": 328,
+      "different_choices": 560,
+      "old": {
+        "observed": 18,
+        "rival": 18,
+        "predicted_target": 0.5,
+        "predicted_rival": 176.56666666666663,
+        "target_brier_sum": 18.25,
+        "rival_brier_sum": 148.12111111111113
+      },
+      "new": {
+        "observed": 18,
+        "rival": 18,
+        "predicted_target": 16.666666666666668,
+        "predicted_rival": 16.666666666666668,
+        "target_brier_sum": 22.555555555555557,
+        "rival_brier_sum": 22.555555555555557
+      }
+    }
+  }
+}

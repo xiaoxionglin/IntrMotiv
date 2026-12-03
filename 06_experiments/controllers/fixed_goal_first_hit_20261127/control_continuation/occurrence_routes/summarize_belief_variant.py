@@ -54,7 +54,7 @@ def command_contrast(pairs):
     return {name: counts[name] for name in names}
 
 
-def summarize(raw, candidate=None):
+def summarize(raw, candidate=None, *, exclude=(), per_occurrence=False):
     packets = json.loads(raw)["packets"]
     expected = {(g, s) for g in range(16) for s in range(847000, 847004)}
     assert len(packets) == len(expected) and all(packet["baseline_parity"] for packet in packets)
@@ -70,6 +70,13 @@ def summarize(raw, candidate=None):
             data.setdefault((goal, seed, row["choice"]), {})[row["mode"]] = row
     assert all(len({r["outcome"] == "already_inside" for r in pair.values()}) == 1
                for pair in data.values())
+    excluded = set(exclude)
+    if not excluded <= expected or excluded == expected:
+        raise ValueError("Exclusions must leave a nonempty registered cohort")
+    if excluded:
+        expected -= excluded
+        packets = [packet for packet in packets if tuple(packet["binding"][3:5]) in expected]
+        data = {key: pair for key, pair in data.items() if key[:2] in expected}
 
     def counts(keys):
         return {mode: tally([data[key][mode] for key in keys]) for mode in modes}
@@ -101,14 +108,47 @@ def summarize(raw, candidate=None):
         return {mode: command_contrast([[data[g, s, c][mode] for c in (0, 1)] for g, s in keys])
                 for mode in modes}
 
-    switch = dict(pooled=contrast(sorted(expected)),
-                  by_seed={s: contrast([(g, s) for g in range(16)]) for s in range(847000, 847004)},
-                  by_goal={g: contrast([(g, s) for s in range(847000, 847004)]) for g in range(16)})
-    return dict(output_sha256=hashlib.sha256(raw).hexdigest(), packets=len(packets), pooled=counts(data),
+    enrolled = sorted(expected)
+    switch = dict(pooled=contrast(enrolled),
+                  by_seed={s: contrast([pair for pair in enrolled if pair[1] == s]) for s in range(847000, 847004)},
+                  by_goal={g: contrast([pair for pair in enrolled if pair[0] == g]) for g in range(16)})
+    if per_occurrence:
+        switch["by_occurrence"] = by_occurrence(data, modes, enrolled)
+    result = dict(output_sha256=hashlib.sha256(raw).hexdigest(), packets=len(packets), pooled=counts(data),
                 release_packet_counts=dict(Counter(p["binding"][0] for p in packets)),
                 by_seed={s: counts([key for key in data if key[1] == s]) for s in range(847000, 847004)},
                 by_goal={g: counts([key for key in data if key[0] == g]) for g in range(16)},
                 coverage=coverage, paired=paired, command_switch=switch)
+    if excluded:
+        result["excluded_packets"] = sorted(excluded)
+    return result
+
+
+def by_occurrence(data, modes, enrolled):
+    results = {}
+    for goal in range(16):
+        for region in (0, 1):
+            trials = [((goal, seed, region), (goal, seed, 1 - region))
+                      for g, seed in enrolled if g == goal]
+            by_mode = {}
+            for mode in modes:
+                outcomes = Counter(eligible=0, own_arrival=0, swapped_arrival=0,
+                                   own_first=0, own_only=0, swapped_only=0)
+                for own, swap in trials:
+                    selected, alternate = data[own][mode], data[swap][mode]
+                    if selected["outcome"] == "already_inside":
+                        continue
+                    a = selected["times"][region] is not None
+                    b = alternate["times"][region] is not None
+                    outcomes["eligible"] += 1
+                    outcomes["own_arrival"] += a
+                    outcomes["swapped_arrival"] += b
+                    outcomes["own_first"] += selected["outcome"] == "intended_first"
+                    outcomes["own_only"] += a and not b
+                    outcomes["swapped_only"] += b and not a
+                by_mode[mode] = dict(outcomes)
+            results[f"{goal}:{region}"] = by_mode
+    return results
 
 
 if __name__ == "__main__":
@@ -116,8 +156,13 @@ if __name__ == "__main__":
     parser.add_argument("aggregate", type=Path)
     parser.add_argument("--candidate")
     parser.add_argument("--contrast-only", action="store_true")
+    parser.add_argument("--per-occurrence", action="store_true")
+    parser.add_argument("--exclude-packet", nargs=2, type=int, action="append", default=[],
+                        metavar=("DG", "SEED"))
     args = parser.parse_args()
-    summary = summarize(args.aggregate.read_bytes(), args.candidate)
+    summary = summarize(args.aggregate.read_bytes(), args.candidate,
+                        exclude=map(tuple, args.exclude_packet), per_occurrence=args.per_occurrence)
     if args.contrast_only:
-        summary = {k: summary[k] for k in ("output_sha256", "packets", "command_switch")}
+        summary = {k: summary[k] for k in ("output_sha256", "packets", "excluded_packets", "command_switch")
+                   if k in summary}
     print(json.dumps(summary, indent=2))

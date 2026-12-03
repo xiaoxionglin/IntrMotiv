@@ -19,3 +19,26 @@ def test_exclusive_command_effect_requires_a_matched_start_for_both_regions():
     assert result["matched_starts"] == 1
     assert result["arrival_gain"] == 2
     assert result["both_exclusive_to_own_command"] == 1
+
+
+def test_exclude_pilot_only_after_verifying_full_panel():
+    import json
+
+    import pytest
+
+    from summarize_belief_variant import summarize
+
+    rows = [dict(mode=mode, choice=choice, times=[4, None] if choice == 0 else [None, 4],
+                 outcome="intended_first", target_arrived=True, changed_actions=0, entry_action="graph")
+            for mode in ("original", "candidate") for choice in (0, 1)]
+    packets = [dict(baseline_parity=True, binding=["release", "", "", goal, seed], rows=rows)
+               for goal in range(16) for seed in range(847000, 847004)]
+    summary = summarize(json.dumps({"packets": packets}).encode(),
+                        exclude=[(0, 847000), (4, 847000), (13, 847000)], per_occurrence=True)
+    with pytest.raises(AssertionError):
+        summarize(json.dumps({"packets": packets[1:]}).encode(), exclude=[(0, 847000)])
+    by_occurrence = summary["command_switch"]["by_occurrence"]
+    assert summary["packets"] == 61
+    assert summary["pooled"]["candidate"]["eligible"] == 122
+    assert by_occurrence["0:0"]["candidate"]["own_only"] == 3
+    assert by_occurrence["1:1"]["candidate"]["own_only"] == 4

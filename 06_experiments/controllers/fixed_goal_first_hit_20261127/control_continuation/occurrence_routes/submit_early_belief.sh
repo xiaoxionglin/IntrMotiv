@@ -8,6 +8,7 @@ case "$variant" in
     visual_shared_turns) release=visual_shared_turns_r1; prefix=visual_shared_turns ;;
     target_only) release=target_only_native_r1; prefix=target_only ;;
     arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack ;;
+    arrival_events) release=arrival_events_native_r1; prefix=arrival_events ;;
     spread_execution) release=spread_execution_r1; prefix=spread_execution ;;
     *) exit 2 ;;
 esac
@@ -73,6 +74,11 @@ for goal in {0..15}; do
                       -J "${prefix}_$goal" "$worker" "$variant" run "$goal")")
 done
 deps=$(IFS=:; printf '%s' "${ids[*]}")
+if [[ "$variant" == arrival_events ]]; then
+    slack_aggregate=$(awk '$1 == "aggregate" {print $2}' arrival_slack_jobs.tsv)
+    [[ "$slack_aggregate" =~ ^[0-9]+$ ]]
+    deps="$deps:$slack_aggregate"
+fi
 register aggregate --dependency="afterok:$deps" --kill-on-invalid-dep=yes "${cpu[@]}" \
          -c 1 --mem=2G -t 00:05:00 -J "${prefix}_aggregate" "$worker" "$variant" aggregate
 if $submit; then

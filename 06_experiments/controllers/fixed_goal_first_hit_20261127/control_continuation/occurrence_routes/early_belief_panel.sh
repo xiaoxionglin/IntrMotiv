@@ -11,6 +11,7 @@ case "$variant" in
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns; option=--shared-turns ;;
     target_only) release=target_only_native_r1; prefix=target_only; option=--target-only ;;
     arrival_slack) release=arrival_slack_native_r1; prefix=arrival_slack; option=--arrival-slack ;;
+    arrival_events) release=arrival_events_native_r1; prefix=arrival_events; option=--arrival-events ;;
     spread_execution)
         release=spread_execution_r1
         prefix=spread_execution
@@ -51,7 +52,8 @@ case "$1" in
             if [[ "$goal:$seed" == 13:847000 ]]; then
                 continue
             fi
-            if [[ "$variant" == arrival_slack && "$seed" == 847000 && ( "$goal" == 0 || "$goal" == 4 ) ]]; then
+            if [[ ( "$variant" == arrival_slack || "$variant" == arrival_events ) && "$seed" == 847000 &&
+                  ( "$goal" == 0 || "$goal" == 4 ) ]]; then
                 continue
             fi
             args=("$option")
