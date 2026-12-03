@@ -52,6 +52,8 @@ def load_endpoint_memory(root, goal, arms=(None, "uniform")):
         from mixed_endpoint_memory import mix_supplements
 
         supplements.update(mix_supplements(supplements))
+    if "union" in arms:
+        supplements["union"] = supplements["replay"] + supplements["uniform"]
     additions = [supplements[arm] if arm is not None else [] for arm in arms]
     models = [PoseModel(archived + part) for part in additions]
     localizers = [PoseBelief(visual + part, pose_key) for part in additions]

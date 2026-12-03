@@ -27,8 +27,9 @@ def approach_step(positions, target, radius=300):
     return int(samples[0]) if len(samples) else None
 
 
-def run(root, goal, seed):
-    release = root / "local_pose_rescue_native_r1.sha256"
+def run(root, goal, seed, *, union=False):
+    name = "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
+    release = root / f"{name}.sha256"
     subprocess.run(["sha256sum", "--quiet", "-c", release.name], cwd=root, check=True)
     spec = importlib.util.spec_from_file_location(
         "local_pose_source", root.parent / "action_model_native_20261130_r1/worker.py")
@@ -43,7 +44,8 @@ def run(root, goal, seed):
     eligible = [r for r in misses["failures"] if r["goal"] == goal and r["seed"] == seed
                 and min(p["minimum"] for p in r["own"]) <= 300]
     assert eligible
-    points, models, _, plans, fallback = load_endpoint_memory(root, goal, (None, "replay", "uniform"))
+    arms = ("union",) if union else (None, "replay", "uniform")
+    points, models, _, plans, fallback = load_endpoint_memory(root, goal, arms)
     sealed = score_pair(root, goal, seed)
     source = root / "endpoint_memory" / f"{goal}_{seed}"
     paths = read_packet(source, sealed["binding"])
@@ -61,8 +63,9 @@ def run(root, goal, seed):
             archived = possibilities[i]
             assert len(archived["actions"]) == 128 and not archived["native_done"]
             assert archived["physical"]["times"][choice] is None
-            graph, continuation = plans[i][choice]
-            model = models[i]
+            model_index = 0 if union else i
+            graph, continuation = plans[model_index][choice]
+            model = models[model_index]
             winners, details = [], []
             status = Counter()
 
@@ -110,10 +113,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("goal", type=int, choices=range(16))
     parser.add_argument("seed", type=int, choices=range(847004, 847012))
+    parser.add_argument("--union", action="store_true")
     args = parser.parse_args()
     root = Path.cwd()
-    result = run(root, args.goal, args.seed)
-    target = root / "local_pose_rescue_native_r1" / f"report_{args.goal}_{args.seed}.json"
+    result = run(root, args.goal, args.seed, union=args.union)
+    name = "local_pose_union_native_r1" if args.union else "local_pose_rescue_native_r1"
+    target = root / name / f"report_{args.goal}_{args.seed}.json"
     temporary = target.with_suffix(f".{os.environ['SLURM_JOB_ID']}.tmp")
     temporary.write_text(json.dumps(result, indent=2))
     temporary.replace(target)

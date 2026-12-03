@@ -8,8 +8,9 @@ from pathlib import Path
 from score_route_order import digest
 
 
-def run(root):
-    folder = root / "local_pose_rescue_native_r1"
+def run(root, *, union=False):
+    name = "local_pose_union_native_r1" if union else "local_pose_rescue_native_r1"
+    folder = root / name
     cohort = root / "endpoint_memory_native_r1/miss_score.json"
     release = digest(folder.with_suffix(".sha256"))
     sealed = json.loads(cohort.read_text())
@@ -33,11 +34,29 @@ def run(root):
         pooled.update(trials=1, with_budget=int(row["trigger"] < 128),
                       arrived=int(truth["times"][choice] is not None), first=int(truth["first"] == choice))
         pooled.update(row["status"])
-    return dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
+    report = dict(release=release, cohort=digest(cohort), pooled=pooled, rows=list(tracked.values()))
+    if union:
+        baseline_path = root / "local_pose_rescue_native_r1/summary.json"
+        baseline = json.loads(baseline_path.read_text())
+        assert baseline["cohort"] == digest(cohort)
+        assert baseline["release"] == digest(root / "local_pose_rescue_native_r1.sha256")
+        comparisons = Counter()
+        for old in baseline["rows"]:
+            choice = old["choice"]
+            new = tracked[old["goal"], old["seed"], choice]
+            assert (new["trigger"], new["worker"], new["original_times"]) == (
+                old["trigger"], old["worker"], old["original_times"])
+            old_hit = old["physical"]["times"][choice] is not None
+            new_hit = new["physical"]["times"][choice] is not None
+            comparisons.update(gained=int(new_hit and not old_hit), lost=int(old_hit and not new_hit))
+        assert comparisons["gained"] - comparisons["lost"] == pooled["arrived"] - baseline["pooled"]["arrived"]
+        report.update(baseline=digest(baseline_path), paired=comparisons)
+    return report
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
+    parser.add_argument("--union", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(run(args.archive.resolve()), indent=2))
+    print(json.dumps(run(args.archive.resolve(), union=args.union), indent=2))
