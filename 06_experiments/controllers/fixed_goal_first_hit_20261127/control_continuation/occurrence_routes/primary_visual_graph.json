@@ -1,0 +1,800 @@
+[
+  {
+    "size": 128,
+    "queries": 4096,
+    "similar": 486,
+    "close": 93,
+    "known_action": 4075,
+    "observed_successor": 3684,
+    "commands": [
+      {
+        "goal": 0,
+        "choice": 0,
+        "merged": false,
+        "assigned": 3,
+        "local": 1,
+        "supported": 3838
+      },
+      {
+        "goal": 0,
+        "choice": 1,
+        "merged": false,
+        "assigned": 125,
+        "local": 1,
+        "supported": 3871
+      },
+      {
+        "goal": 1,
+        "choice": 0,
+        "merged": false,
+        "assigned": 49,
+        "local": 0,
+        "supported": 3832
+      },
+      {
+        "goal": 1,
+        "choice": 1,
+        "merged": false,
+        "assigned": 161,
+        "local": 3,
+        "supported": 3849
+      },
+      {
+        "goal": 2,
+        "choice": 0,
+        "merged": false,
+        "assigned": 102,
+        "local": 8,
+        "supported": 3850
+      },
+      {
+        "goal": 2,
+        "choice": 1,
+        "merged": false,
+        "assigned": 99,
+        "local": 3,
+        "supported": 3753
+      },
+      {
+        "goal": 3,
+        "choice": 0,
+        "merged": false,
+        "assigned": 245,
+        "local": 43,
+        "supported": 3498
+      },
+      {
+        "goal": 3,
+        "choice": 1,
+        "merged": false,
+        "assigned": 161,
+        "local": 3,
+        "supported": 3601
+      },
+      {
+        "goal": 4,
+        "choice": 0,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 2950
+      },
+      {
+        "goal": 4,
+        "choice": 1,
+        "merged": false,
+        "assigned": 1009,
+        "local": 28,
+        "supported": 2997
+      },
+      {
+        "goal": 5,
+        "choice": 0,
+        "merged": false,
+        "assigned": 150,
+        "local": 24,
+        "supported": 3789
+      },
+      {
+        "goal": 5,
+        "choice": 1,
+        "merged": false,
+        "assigned": 53,
+        "local": 2,
+        "supported": 3795
+      },
+      {
+        "goal": 6,
+        "choice": 0,
+        "merged": false,
+        "assigned": 102,
+        "local": 12,
+        "supported": 3763
+      },
+      {
+        "goal": 6,
+        "choice": 1,
+        "merged": false,
+        "assigned": 150,
+        "local": 9,
+        "supported": 3711
+      },
+      {
+        "goal": 7,
+        "choice": 0,
+        "merged": false,
+        "assigned": 21,
+        "local": 0,
+        "supported": 3786
+      },
+      {
+        "goal": 7,
+        "choice": 1,
+        "merged": false,
+        "assigned": 256,
+        "local": 33,
+        "supported": 3765
+      },
+      {
+        "goal": 8,
+        "choice": 0,
+        "merged": true,
+        "assigned": 245,
+        "local": 22,
+        "supported": 0
+      },
+      {
+        "goal": 8,
+        "choice": 1,
+        "merged": true,
+        "assigned": 245,
+        "local": 35,
+        "supported": 0
+      },
+      {
+        "goal": 9,
+        "choice": 0,
+        "merged": false,
+        "assigned": 17,
+        "local": 2,
+        "supported": 3948
+      },
+      {
+        "goal": 9,
+        "choice": 1,
+        "merged": false,
+        "assigned": 32,
+        "local": 4,
+        "supported": 3719
+      },
+      {
+        "goal": 10,
+        "choice": 0,
+        "merged": false,
+        "assigned": 256,
+        "local": 6,
+        "supported": 3703
+      },
+      {
+        "goal": 10,
+        "choice": 1,
+        "merged": false,
+        "assigned": 102,
+        "local": 2,
+        "supported": 3691
+      },
+      {
+        "goal": 11,
+        "choice": 0,
+        "merged": false,
+        "assigned": 86,
+        "local": 9,
+        "supported": 3606
+      },
+      {
+        "goal": 11,
+        "choice": 1,
+        "merged": false,
+        "assigned": 13,
+        "local": 0,
+        "supported": 3890
+      },
+      {
+        "goal": 12,
+        "choice": 0,
+        "merged": false,
+        "assigned": 49,
+        "local": 3,
+        "supported": 3720
+      },
+      {
+        "goal": 12,
+        "choice": 1,
+        "merged": false,
+        "assigned": 245,
+        "local": 32,
+        "supported": 3717
+      },
+      {
+        "goal": 13,
+        "choice": 0,
+        "merged": true,
+        "assigned": 256,
+        "local": 30,
+        "supported": 0
+      },
+      {
+        "goal": 13,
+        "choice": 1,
+        "merged": true,
+        "assigned": 256,
+        "local": 39,
+        "supported": 0
+      },
+      {
+        "goal": 14,
+        "choice": 0,
+        "merged": false,
+        "assigned": 8,
+        "local": 0,
+        "supported": 3801
+      },
+      {
+        "goal": 14,
+        "choice": 1,
+        "merged": false,
+        "assigned": 150,
+        "local": 15,
+        "supported": 3576
+      },
+      {
+        "goal": 15,
+        "choice": 0,
+        "merged": false,
+        "assigned": 24,
+        "local": 4,
+        "supported": 3487
+      },
+      {
+        "goal": 15,
+        "choice": 1,
+        "merged": false,
+        "assigned": 256,
+        "local": 7,
+        "supported": 3517
+      }
+    ]
+  },
+  {
+    "size": 512,
+    "queries": 4096,
+    "similar": 2630,
+    "close": 180,
+    "known_action": 3991,
+    "observed_successor": 2587,
+    "commands": [
+      {
+        "goal": 0,
+        "choice": 0,
+        "merged": false,
+        "assigned": 2,
+        "local": 1,
+        "supported": 3828
+      },
+      {
+        "goal": 0,
+        "choice": 1,
+        "merged": false,
+        "assigned": 137,
+        "local": 2,
+        "supported": 3861
+      },
+      {
+        "goal": 1,
+        "choice": 0,
+        "merged": false,
+        "assigned": 37,
+        "local": 0,
+        "supported": 3930
+      },
+      {
+        "goal": 1,
+        "choice": 1,
+        "merged": false,
+        "assigned": 67,
+        "local": 4,
+        "supported": 3955
+      },
+      {
+        "goal": 2,
+        "choice": 0,
+        "merged": false,
+        "assigned": 18,
+        "local": 3,
+        "supported": 4024
+      },
+      {
+        "goal": 2,
+        "choice": 1,
+        "merged": false,
+        "assigned": 4,
+        "local": 0,
+        "supported": 3923
+      },
+      {
+        "goal": 3,
+        "choice": 0,
+        "merged": false,
+        "assigned": 53,
+        "local": 7,
+        "supported": 3760
+      },
+      {
+        "goal": 3,
+        "choice": 1,
+        "merged": false,
+        "assigned": 45,
+        "local": 0,
+        "supported": 3901
+      },
+      {
+        "goal": 4,
+        "choice": 0,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 3903
+      },
+      {
+        "goal": 4,
+        "choice": 1,
+        "merged": false,
+        "assigned": 42,
+        "local": 3,
+        "supported": 3939
+      },
+      {
+        "goal": 5,
+        "choice": 0,
+        "merged": false,
+        "assigned": 10,
+        "local": 3,
+        "supported": 3909
+      },
+      {
+        "goal": 5,
+        "choice": 1,
+        "merged": false,
+        "assigned": 50,
+        "local": 10,
+        "supported": 3945
+      },
+      {
+        "goal": 6,
+        "choice": 0,
+        "merged": false,
+        "assigned": 143,
+        "local": 25,
+        "supported": 3837
+      },
+      {
+        "goal": 6,
+        "choice": 1,
+        "merged": false,
+        "assigned": 37,
+        "local": 7,
+        "supported": 3783
+      },
+      {
+        "goal": 7,
+        "choice": 0,
+        "merged": false,
+        "assigned": 3,
+        "local": 0,
+        "supported": 3991
+      },
+      {
+        "goal": 7,
+        "choice": 1,
+        "merged": false,
+        "assigned": 64,
+        "local": 8,
+        "supported": 3950
+      },
+      {
+        "goal": 8,
+        "choice": 0,
+        "merged": false,
+        "assigned": 64,
+        "local": 5,
+        "supported": 3918
+      },
+      {
+        "goal": 8,
+        "choice": 1,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 3911
+      },
+      {
+        "goal": 9,
+        "choice": 0,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3974
+      },
+      {
+        "goal": 9,
+        "choice": 1,
+        "merged": false,
+        "assigned": 21,
+        "local": 3,
+        "supported": 3746
+      },
+      {
+        "goal": 10,
+        "choice": 0,
+        "merged": false,
+        "assigned": 34,
+        "local": 0,
+        "supported": 3961
+      },
+      {
+        "goal": 10,
+        "choice": 1,
+        "merged": false,
+        "assigned": 58,
+        "local": 0,
+        "supported": 3952
+      },
+      {
+        "goal": 11,
+        "choice": 0,
+        "merged": false,
+        "assigned": 3,
+        "local": 0,
+        "supported": 3692
+      },
+      {
+        "goal": 11,
+        "choice": 1,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3985
+      },
+      {
+        "goal": 12,
+        "choice": 0,
+        "merged": false,
+        "assigned": 4,
+        "local": 0,
+        "supported": 3945
+      },
+      {
+        "goal": 12,
+        "choice": 1,
+        "merged": false,
+        "assigned": 53,
+        "local": 12,
+        "supported": 3932
+      },
+      {
+        "goal": 13,
+        "choice": 0,
+        "merged": true,
+        "assigned": 67,
+        "local": 10,
+        "supported": 0
+      },
+      {
+        "goal": 13,
+        "choice": 1,
+        "merged": true,
+        "assigned": 67,
+        "local": 10,
+        "supported": 0
+      },
+      {
+        "goal": 14,
+        "choice": 0,
+        "merged": false,
+        "assigned": 9,
+        "local": 0,
+        "supported": 3944
+      },
+      {
+        "goal": 14,
+        "choice": 1,
+        "merged": false,
+        "assigned": 4,
+        "local": 1,
+        "supported": 3705
+      },
+      {
+        "goal": 15,
+        "choice": 0,
+        "merged": false,
+        "assigned": 7,
+        "local": 2,
+        "supported": 3757
+      },
+      {
+        "goal": 15,
+        "choice": 1,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3781
+      }
+    ]
+  },
+  {
+    "size": 1024,
+    "queries": 4096,
+    "similar": 3887,
+    "close": 292,
+    "known_action": 3740,
+    "observed_successor": 1826,
+    "commands": [
+      {
+        "goal": 0,
+        "choice": 0,
+        "merged": false,
+        "assigned": 1,
+        "local": 1,
+        "supported": 3950
+      },
+      {
+        "goal": 0,
+        "choice": 1,
+        "merged": false,
+        "assigned": 12,
+        "local": 0,
+        "supported": 3985
+      },
+      {
+        "goal": 1,
+        "choice": 0,
+        "merged": false,
+        "assigned": 4,
+        "local": 1,
+        "supported": 3979
+      },
+      {
+        "goal": 1,
+        "choice": 1,
+        "merged": false,
+        "assigned": 56,
+        "local": 3,
+        "supported": 3998
+      },
+      {
+        "goal": 2,
+        "choice": 0,
+        "merged": false,
+        "assigned": 8,
+        "local": 1,
+        "supported": 4035
+      },
+      {
+        "goal": 2,
+        "choice": 1,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3937
+      },
+      {
+        "goal": 3,
+        "choice": 0,
+        "merged": false,
+        "assigned": 11,
+        "local": 1,
+        "supported": 3836
+      },
+      {
+        "goal": 3,
+        "choice": 1,
+        "merged": false,
+        "assigned": 2,
+        "local": 0,
+        "supported": 3986
+      },
+      {
+        "goal": 4,
+        "choice": 0,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 3929
+      },
+      {
+        "goal": 4,
+        "choice": 1,
+        "merged": false,
+        "assigned": 15,
+        "local": 1,
+        "supported": 3964
+      },
+      {
+        "goal": 5,
+        "choice": 0,
+        "merged": false,
+        "assigned": 46,
+        "local": 1,
+        "supported": 3895
+      },
+      {
+        "goal": 5,
+        "choice": 1,
+        "merged": false,
+        "assigned": 23,
+        "local": 10,
+        "supported": 3934
+      },
+      {
+        "goal": 6,
+        "choice": 0,
+        "merged": false,
+        "assigned": 40,
+        "local": 8,
+        "supported": 3952
+      },
+      {
+        "goal": 6,
+        "choice": 1,
+        "merged": false,
+        "assigned": 7,
+        "local": 4,
+        "supported": 3909
+      },
+      {
+        "goal": 7,
+        "choice": 0,
+        "merged": false,
+        "assigned": 17,
+        "local": 1,
+        "supported": 4037
+      },
+      {
+        "goal": 7,
+        "choice": 1,
+        "merged": false,
+        "assigned": 5,
+        "local": 4,
+        "supported": 3993
+      },
+      {
+        "goal": 8,
+        "choice": 0,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 3962
+      },
+      {
+        "goal": 8,
+        "choice": 1,
+        "merged": false,
+        "assigned": 17,
+        "local": 0,
+        "supported": 3956
+      },
+      {
+        "goal": 9,
+        "choice": 0,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3994
+      },
+      {
+        "goal": 9,
+        "choice": 1,
+        "merged": false,
+        "assigned": 1,
+        "local": 0,
+        "supported": 3763
+      },
+      {
+        "goal": 10,
+        "choice": 0,
+        "merged": false,
+        "assigned": 12,
+        "local": 0,
+        "supported": 4018
+      },
+      {
+        "goal": 10,
+        "choice": 1,
+        "merged": false,
+        "assigned": 24,
+        "local": 0,
+        "supported": 4007
+      },
+      {
+        "goal": 11,
+        "choice": 0,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3695
+      },
+      {
+        "goal": 11,
+        "choice": 1,
+        "merged": false,
+        "assigned": 0,
+        "local": 0,
+        "supported": 3988
+      },
+      {
+        "goal": 12,
+        "choice": 0,
+        "merged": false,
+        "assigned": 2,
+        "local": 0,
+        "supported": 3946
+      },
+      {
+        "goal": 12,
+        "choice": 1,
+        "merged": false,
+        "assigned": 56,
+        "local": 4,
+        "supported": 3923
+      },
+      {
+        "goal": 13,
+        "choice": 0,
+        "merged": false,
+        "assigned": 20,
+        "local": 5,
+        "supported": 3862
+      },
+      {
+        "goal": 13,
+        "choice": 1,
+        "merged": false,
+        "assigned": 19,
+        "local": 4,
+        "supported": 3942
+      },
+      {
+        "goal": 14,
+        "choice": 0,
+        "merged": false,
+        "assigned": 2,
+        "local": 0,
+        "supported": 3953
+      },
+      {
+        "goal": 14,
+        "choice": 1,
+        "merged": false,
+        "assigned": 2,
+        "local": 0,
+        "supported": 3713
+      },
+      {
+        "goal": 15,
+        "choice": 0,
+        "merged": false,
+        "assigned": 8,
+        "local": 0,
+        "supported": 3750
+      },
+      {
+        "goal": 15,
+        "choice": 1,
+        "merged": false,
+        "assigned": 4,
+        "local": 0,
+        "supported": 3779
+      }
+    ]
+  }
+]
