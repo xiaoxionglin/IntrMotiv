@@ -13,8 +13,7 @@ def entry_indices(winner):
     return np.flatnonzero((winner[1:] < 16) & (winner[1:] != winner[:-1])) + 1
 
 
-def load(root):
-    arrays = []
+def tapes(root):
     release = hashlib.sha256((root / "release.sha256").read_bytes()).hexdigest()
     for block in range(32, 48):
         for tape in range(4):
@@ -24,11 +23,17 @@ def load(root):
             assert receipt["binding"][0] == release and receipt["binding"][2:] == [block, tape]
             assert receipt["files"] == {"tape.npz": hashlib.sha256(archive.read_bytes()).hexdigest()}
             with np.load(archive) as data:
-                assert data["position"].shape == (257, 3)
-                i = entry_indices(data["winner"])
-                arrays.append(dict(block=np.full(len(i), block), winner=data["winner"][i],
-                                   pose=data["position"][i, :2], sensor=data["sensor"][i],
-                                   logits=data["logits"][i]))
+                assert data["position"].shape == (257, 3) and len(data["actions"]) == 256
+                yield block, dict(data)
+
+
+def load(root):
+    arrays = []
+    for block, data in tapes(root):
+        i = entry_indices(data["winner"])
+        arrays.append(dict(block=np.full(len(i), block), winner=data["winner"][i],
+                           pose=data["position"][i, :2], sensor=data["sensor"][i],
+                           logits=data["logits"][i]))
     return {key: np.concatenate([a[key] for a in arrays]) for key in arrays[0]}
 
 
