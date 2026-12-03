@@ -1,0 +1,224 @@
+{
+  "binding": [
+    "9ccb30ed9fa515d63f340b6f1a3d737a22a83c3637e8959566bfba8925d702b9",
+    "b525bd391ce2a4c7eb597f0a99db46a730094c37ea213c4e7b7f2693caeaf3e4",
+    "c97498df13885086e0a832830cf53721028afa92306f5ebfcb452a97b35013d6",
+    "b370d8b117ab4918753014884a82938a816f8cdd1126d977e13919fe4de76470",
+    "45682acbac6157194f4a5cdbc192981ec1cc20a26d6d91862aeda36daae1b4ba",
+    "407a9179ebbfb125e595eeb538c0258482437438ea609bec903c85dc4651ed56",
+    "0947254fe0068d7f3a4a416fcf6edd14a14acd1e84195d1fe8914b95b425ed83",
+    "562a42795396e619a0fadfc21e3063cc52c655734283f524ed5116ca86321f93"
+  ],
+  "by_block": {
+    "44": {
+      "original_oracle": {
+        "original": {
+          "queries": 18125,
+          "optimal": 7538,
+          "zero_value": 7081,
+          "total_regret": 5424.337663535884
+        },
+        "augmented": {
+          "queries": 18125,
+          "optimal": 7847,
+          "zero_value": 6858,
+          "total_regret": 5260.13421775844
+        },
+        "minimax_regret": {
+          "queries": 18125,
+          "optimal": 7186,
+          "zero_value": 7105,
+          "total_regret": 5448.501319887812
+        }
+      },
+      "augmented_oracle": {
+        "original": {
+          "queries": 18201,
+          "optimal": 7638,
+          "zero_value": 6009,
+          "total_regret": 4728.905146416897
+        },
+        "augmented": {
+          "queries": 18201,
+          "optimal": 8150,
+          "zero_value": 5790,
+          "total_regret": 4552.851750637796
+        },
+        "minimax_regret": {
+          "queries": 18201,
+          "optimal": 7401,
+          "zero_value": 6045,
+          "total_regret": 4762.169169854699
+        }
+      }
+    },
+    "45": {
+      "original_oracle": {
+        "original": {
+          "queries": 18128,
+          "optimal": 6108,
+          "zero_value": 7954,
+          "total_regret": 5990.460785599339
+        },
+        "augmented": {
+          "queries": 18128,
+          "optimal": 5826,
+          "zero_value": 8247,
+          "total_regret": 6187.013383619176
+        },
+        "minimax_regret": {
+          "queries": 18128,
+          "optimal": 5580,
+          "zero_value": 8199,
+          "total_regret": 6155.901184953408
+        }
+      },
+      "augmented_oracle": {
+        "original": {
+          "queries": 18349,
+          "optimal": 5860,
+          "zero_value": 7391,
+          "total_regret": 5701.325069902957
+        },
+        "augmented": {
+          "queries": 18349,
+          "optimal": 5992,
+          "zero_value": 7287,
+          "total_regret": 5616.912833452795
+        },
+        "minimax_regret": {
+          "queries": 18349,
+          "optimal": 5463,
+          "zero_value": 7382,
+          "total_regret": 5685.458293991441
+        }
+      }
+    },
+    "46": {
+      "original_oracle": {
+        "original": {
+          "queries": 20771,
+          "optimal": 7745,
+          "zero_value": 7651,
+          "total_regret": 5617.726164041238
+        },
+        "augmented": {
+          "queries": 20771,
+          "optimal": 8583,
+          "zero_value": 7148,
+          "total_regret": 5279.58989002837
+        },
+        "minimax_regret": {
+          "queries": 20771,
+          "optimal": 7269,
+          "zero_value": 7431,
+          "total_regret": 5462.778860516509
+        }
+      },
+      "augmented_oracle": {
+        "original": {
+          "queries": 20811,
+          "optimal": 7421,
+          "zero_value": 5907,
+          "total_regret": 4543.4953781048835
+        },
+        "augmented": {
+          "queries": 20811,
+          "optimal": 9305,
+          "zero_value": 5127,
+          "total_regret": 3956.39808310645
+        },
+        "minimax_regret": {
+          "queries": 20811,
+          "optimal": 7077,
+          "zero_value": 5670,
+          "total_regret": 4360.575234643967
+        }
+      }
+    },
+    "47": {
+      "original_oracle": {
+        "original": {
+          "queries": 18333,
+          "optimal": 6714,
+          "zero_value": 7863,
+          "total_regret": 5787.520978128161
+        },
+        "augmented": {
+          "queries": 18333,
+          "optimal": 7166,
+          "zero_value": 7479,
+          "total_regret": 5527.003755944012
+        },
+        "minimax_regret": {
+          "queries": 18333,
+          "optimal": 6431,
+          "zero_value": 7915,
+          "total_regret": 5827.4893515423755
+        }
+      },
+      "augmented_oracle": {
+        "original": {
+          "queries": 18590,
+          "optimal": 6343,
+          "zero_value": 6732,
+          "total_regret": 5227.751719369859
+        },
+        "augmented": {
+          "queries": 18590,
+          "optimal": 7622,
+          "zero_value": 6141,
+          "total_regret": 4783.789355862108
+        },
+        "minimax_regret": {
+          "queries": 18590,
+          "optimal": 6201,
+          "zero_value": 6745,
+          "total_regret": 5232.994625139598
+        }
+      }
+    }
+  },
+  "pooled": {
+    "original_oracle": {
+      "original": {
+        "queries": 75357,
+        "optimal": 28105,
+        "zero_value": 30549,
+        "total_regret": 22820.045591304617
+      },
+      "augmented": {
+        "queries": 75357,
+        "optimal": 29422,
+        "zero_value": 29732,
+        "total_regret": 22253.741247349994
+      },
+      "minimax_regret": {
+        "queries": 75357,
+        "optimal": 26466,
+        "zero_value": 30650,
+        "total_regret": 22894.670716900106
+      }
+    },
+    "augmented_oracle": {
+      "original": {
+        "queries": 75951,
+        "optimal": 27262,
+        "zero_value": 26039,
+        "total_regret": 20201.477313794596
+      },
+      "augmented": {
+        "queries": 75951,
+        "optimal": 31069,
+        "zero_value": 24345,
+        "total_regret": 18909.952023059148
+      },
+      "minimax_regret": {
+        "queries": 75951,
+        "optimal": 26142,
+        "zero_value": 25842,
+        "total_regret": 20041.197323629705
+      }
+    }
+  }
+}

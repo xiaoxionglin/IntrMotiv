@@ -34,6 +34,12 @@ if [[ "${1:-}" == --tight-endpoint ]]; then
     export PYTHONPATH=$PYTHONPATH:$PWD
     exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python tight_endpoint_native_r1/act.py "$@" --tight-endpoint
 fi
+if [[ "${1:-}" == --memory-divergence ]]; then
+    shift
+    sha256sum --quiet -c memory_divergence_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python memory_divergence_native_r1/score_memory_divergence.py "$@"
+fi
 if [[ "${1:-}" == --endpoint-memory-split ]]; then
     shift
     sha256sum --quiet -c endpoint_memory_split_native_r1.sha256
