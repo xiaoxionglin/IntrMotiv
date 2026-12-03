@@ -17,15 +17,19 @@ def run(root, goal, seed, variant="early"):
     elif variant == "visual_shared_turns":
         original = references[-2:]
         release, output, candidate = "visual_shared_turns_r1", "visual_shared_turns", "visual_shared_turns_graph"
+    elif variant == "lookahead":
+        original = references[-2:]
+        release, output, candidate = "lookahead_native_r1", "lookahead", "lookahead_graph"
     else:
         original = references[-2:]
         release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
         output, candidate = f"{variant}_belief", f"{variant}_belief_graph"
     binding = [digest(root / f"{release}.sha256"), *baseline["binding"][1:]]
     paths = read_packet(root / output / f"{goal}_{seed}", binding)
-    assert [(p["mode"], p["choice"]) for p in paths] == [
-        (mode, choice) for mode in (original[0]["mode"], candidate) for choice in (0, 1)
-    ]
+    modes = (original[0]["mode"], candidate)
+    if variant == "lookahead":
+        modes += ("visual_shared_turns_graph",)
+    assert [(p["mode"], p["choice"]) for p in paths] == [(mode, choice) for mode in modes for choice in (0, 1)]
     assert original == paths[:2]
     points = [t["position"] for t in json.loads((root / "physical_panel.json").read_text())[goal]["targets"]]
     assert all(p["position"][0] == paths[0]["position"][0] for p in paths)
@@ -48,7 +52,7 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
-    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns"),
+    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns", "lookahead"),
                         default="early")
     args = parser.parse_args()
     if (args.goal is None) != (args.seed is None):

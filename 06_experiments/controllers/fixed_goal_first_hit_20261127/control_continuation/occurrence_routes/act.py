@@ -18,12 +18,13 @@ from target import with_occurrence
 
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
-        shared_turns=False, visual_shared_turns=False):
+        shared_turns=False, visual_shared_turns=False, lookahead=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("visual_shared_turns_r1.sha256" if visual_shared_turns else
+    manifest = ("lookahead_native_r1.sha256" if lookahead else
+                "visual_shared_turns_r1.sha256" if visual_shared_turns else
                 "shared_turns_native_r1.sha256" if shared_turns else
                 "compatible_belief_r1.sha256" if compatible_belief else
                 "early_belief_r2.sha256" if early_belief else
@@ -57,6 +58,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
     models = {}
     branch_receipt = None
     localizer = None
+    lookahead_observation = lookahead_transitions = None
     prototypes = None
     target_views = None
     if pose_belief:
@@ -76,10 +78,15 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         pose_model = PoseModel(archived)
         localizer = PoseBelief(visual, pose_key)
         assert pose_model.index == localizer.index
-        if shared_turns or visual_shared_turns:
+        if shared_turns or visual_shared_turns or lookahead:
             from shared_turns import SharedTurns
 
             turn_model = SharedTurns(archived)
+        if lookahead:
+            from belief_lookahead import observation_backup, observation_kernel
+
+            lookahead_observation = observation_kernel(localizer)
+            lookahead_transitions = turn_model.extend_filter(localizer)
         if prototype_graph:
             from score_visual_graph import select_views
             from visual_graph import VisualGraph, prototype_prefix
@@ -126,7 +133,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("visual_shared_turns" if visual_shared_turns else
+    output = ("lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
               "shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
               "early_belief" if early_belief else
               "prototype_graph" if prototype_graph else "pose_belief" if pose_belief else "pose_graph" if pose_graph else "visual_origin" if visual_origin
@@ -164,7 +171,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if visual_shared_turns:
+            if lookahead:
+                names = ("belief_graph", "lookahead_graph", "visual_shared_turns_graph")
+            elif visual_shared_turns:
                 names = ("belief_graph", "visual_shared_turns_graph")
             elif shared_turns:
                 names = ("pose_graph", "shared_turns_graph")
@@ -187,13 +196,13 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             policy = None
             prototype_mode = mode == "prototype_graph"
             filtered = mode in ("belief_graph", "early_belief_graph", "compatible_belief_graph",
-                                "visual_shared_turns_graph")
+                                "visual_shared_turns_graph", "lookahead_graph")
             position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             values = None
             moments = None
             model = models.get(mode, pose_model if mode == "pose_graph" or position_free else None)
-            if mode in ("shared_turns_graph", "visual_shared_turns_graph"):
+            if mode in ("shared_turns_graph", "visual_shared_turns_graph", "lookahead_graph"):
                 model = turn_model
             flags = prototypes.regions(target_views) if prototype_mode else None
             if prototype_mode and flags is not None:
@@ -202,6 +211,11 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                 policy, values = model.solve(points, choice)
                 if mode == "early_belief_graph":
                     _, moments = model.arrival_moments(policy, values, prefer_early=True)
+                if mode == "lookahead_graph":
+                    from pose_support import zone as pose_zones
+
+                    flags = pose_zones(model.position, points, model.width, choice)
+                    continuation_q = [model.action_values(value) for value in values[:-1]]
 
             def graph_action(xy, yaw, remaining, fallback_action):
                 decision = model.lookup(xy, yaw, remaining, policy)
@@ -239,10 +253,15 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                     else:
                         emission = localizer.likelihood(localizer.visual_candidates(visual)[0])
                         belief = update_belief(emission, belief if filtered else None, previous_action)
-                        decision = model.belief_action(
-                            belief, values[remaining - 1], points, choice,
-                            arrival_moment=None if moments is None else moments[remaining - 1],
-                        )
+                        if mode == "lookahead_graph" and remaining >= 2:
+                            q = observation_backup(belief, lookahead_transitions, lookahead_observation,
+                                                   flags, choice, continuation_q[remaining - 2])[0]
+                            decision = int(q.argmax()) if q.max() > 0 else -1
+                        else:
+                            decision = model.belief_action(
+                                belief, values[remaining - 1], points, choice,
+                                arrival_moment=None if moments is None else moments[remaining - 1],
+                            )
                     pose_fallback.append(decision < 0)
                     return fallback_action if decision < 0 else decision
 
@@ -281,12 +300,13 @@ if __name__ == "__main__":
     variants.add_argument("--compatible-belief", action="store_true")
     variants.add_argument("--shared-turns", action="store_true")
     variants.add_argument("--visual-shared-turns", action="store_true")
+    variants.add_argument("--lookahead", action="store_true")
     args = parser.parse_args()
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
-              or args.compatible_belief or args.shared_turns or args.visual_shared_turns)
+              or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
         pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief,
         compatible_belief=args.compatible_belief, shared_turns=args.shared_turns,
-        visual_shared_turns=args.visual_shared_turns)
+        visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead)
