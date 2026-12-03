@@ -74,13 +74,20 @@ class PoseModel(TransitionGraph):
         self.position = np.asarray(list(index))[:, :2] * width
         super().__init__(origins, successors, chosen, len(index), actions)
 
-    def solve(self, points, choice, horizon=128):
+    def goal_regions(self, points, choice, *, avoid_rival=True):
         flags = zone(self.position, points, self.width, choice)
+        if not avoid_rival:
+            flags[flags == 1 - choice] = -1
+        return flags
+
+    def solve(self, points, choice, horizon=128, *, avoid_rival=True):
+        flags = self.goal_regions(points, choice, avoid_rival=avoid_rival)
         return self.solve_regions(flags, choice, horizon)
 
-    def belief_action(self, belief, continuation, points, choice, *, arrival_moment=None):
+    def belief_action(self, belief, continuation, points, choice, *, arrival_moment=None,
+                      avoid_rival=True):
         """Maximize expected first-arrival value across visual hypotheses."""
-        active = zone(self.position, points, self.width, choice) == -1
+        active = self.goal_regions(points, choice, avoid_rival=avoid_rival) == -1
         weights = belief * active
         estimate = weights @ self.action_values(continuation)
         if arrival_moment is None:

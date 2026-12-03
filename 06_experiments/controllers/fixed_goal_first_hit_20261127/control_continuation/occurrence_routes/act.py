@@ -18,12 +18,14 @@ from target import with_occurrence
 
 def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False, branch_replica=None,
         pose_belief=False, prototype_graph=False, early_belief=False, compatible_belief=False,
-        shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None):
+        shared_turns=False, visual_shared_turns=False, lookahead=False, spread_replica=None,
+        target_only=False):
     if not 847000 <= seed < 847016:
         raise ValueError("Unregistered reset seed")
     member_release = root.parent / "membership_prospective_all_20261201_r1"
     subprocess.run(["sha256sum", "--quiet", "-c", "release.sha256"], cwd=member_release, check=True)
-    manifest = ("spread_execution_r1.sha256" if spread_replica is not None else
+    manifest = ("target_only_native_r1.sha256" if target_only else
+                "spread_execution_r1.sha256" if spread_replica is not None else
                 "lookahead_native_r1.sha256" if lookahead else
                 "visual_shared_turns_r1.sha256" if visual_shared_turns else
                 "shared_turns_native_r1.sha256" if shared_turns else
@@ -144,7 +146,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         regions, times = first_region(zone(starts, points), zone(library.next_position, points), library.terminal)
     with np.load(member_release / "corrected.npz") as fit:
         fallback = fit["planned_action"]
-    output = ("spread_execution" if coverage_arms else
+    output = ("target_only" if target_only else "spread_execution" if coverage_arms else
               "lookahead" if lookahead else "visual_shared_turns" if visual_shared_turns else
               "shared_turns" if shared_turns else "compatible_belief" if compatible_belief else
               "early_belief" if early_belief else
@@ -187,7 +189,9 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
         if pose_graph:
             modes = [(mode, choice) for mode in ("target_first", "pose_graph") for choice in (0, 1)]
         if pose_belief:
-            if coverage_arms:
+            if target_only:
+                names = ("belief_graph", "target_only_graph")
+            elif coverage_arms:
                 names = ("belief_graph", *coverage_arms)
             elif lookahead:
                 names = ("belief_graph", "lookahead_graph", "visual_shared_turns_graph")
@@ -214,7 +218,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             policy = None
             prototype_mode = mode == "prototype_graph"
             filtered = mode in ("belief_graph", "early_belief_graph", "compatible_belief_graph",
-                                "visual_shared_turns_graph", "lookahead_graph") or mode in coverage_arms
+                                "visual_shared_turns_graph", "lookahead_graph", "target_only_graph") or mode in coverage_arms
             position_free = filtered or mode == "visual_graph" or prototype_mode
             belief = None
             values = None
@@ -225,10 +229,11 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
             if mode in ("shared_turns_graph", "visual_shared_turns_graph", "lookahead_graph"):
                 model = turn_model
             flags = prototypes.regions(target_views) if prototype_mode else None
+            avoid_rival = mode != "target_only_graph"
             if prototype_mode and flags is not None:
                 policy, values = prototypes.dynamics.solve_regions(flags, choice)
             elif model is not None and not prototype_mode:
-                policy, values = model.solve(points, choice)
+                policy, values = model.solve(points, choice, avoid_rival=avoid_rival)
                 if mode == "early_belief_graph":
                     _, moments = model.arrival_moments(policy, values, prefer_early=True)
                 if mode == "lookahead_graph":
@@ -281,6 +286,7 @@ def run(root, goal, seed, *, audit=False, visual_origin=False, pose_graph=False,
                             decision = model.belief_action(
                                 belief, values[remaining - 1], points, choice,
                                 arrival_moment=None if moments is None else moments[remaining - 1],
+                                avoid_rival=avoid_rival,
                             )
                     pose_fallback.append(decision < 0)
                     return fallback_action if decision < 0 else decision
@@ -322,13 +328,15 @@ if __name__ == "__main__":
     variants.add_argument("--visual-shared-turns", action="store_true")
     variants.add_argument("--lookahead", action="store_true")
     variants.add_argument("--spread-replica", type=int, choices=range(4))
+    variants.add_argument("--target-only", action="store_true")
     args = parser.parse_args()
     belief = (args.pose_belief or args.prototype_graph or args.early_belief
               or args.compatible_belief or args.shared_turns or args.visual_shared_turns or args.lookahead
-              or args.spread_replica is not None)
+              or args.spread_replica is not None or args.target_only)
     graph = args.pose_graph or args.branch_replica is not None or belief
     run(Path.cwd(), args.goal, args.seed, audit=args.audit_order or args.visual_origin or graph,
         visual_origin=args.visual_origin, pose_graph=graph, branch_replica=args.branch_replica,
         pose_belief=belief, prototype_graph=args.prototype_graph, early_belief=args.early_belief,
         compatible_belief=args.compatible_belief, shared_turns=args.shared_turns,
-        visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead, spread_replica=args.spread_replica)
+        visual_shared_turns=args.visual_shared_turns, lookahead=args.lookahead, spread_replica=args.spread_replica,
+        target_only=args.target_only)

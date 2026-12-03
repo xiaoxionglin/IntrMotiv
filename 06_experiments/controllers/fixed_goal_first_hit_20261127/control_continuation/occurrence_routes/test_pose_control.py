@@ -35,3 +35,15 @@ def test_earliest_policy_retains_a_slower_more_reliable_action():
     policy, probability = graph.solve_regions(np.array([-1, -1, 0, 1]), choice=0, horizon=2)
     early, moment = graph.arrival_moments(policy, probability, prefer_early=True)
     assert (early[2, 0], probability[2, 0], moment[2, 0]) == (1, 1, 2)
+
+
+def test_target_only_planning_can_cross_the_rival():
+    tape = dict(position=np.array([[400, 0], [800, 0], [1200, 0]]),
+                rotation=np.zeros((3, 3)), actions=[0, 1])
+    model = PoseModel([tape])
+    points = [[1200, 0], [800, 0]]
+    ordered, probability = model.solve(points, 0, horizon=2)
+    target_only, arrival = model.solve(points, 0, horizon=2, avoid_rival=False)
+    assert (ordered[2, 0], probability[2, 0]) == (-1, 0)
+    assert (target_only[2, 0], arrival[2, 0]) == (0, 1)
+    assert model.belief_action(np.array([0., 1., 0.]), arrival[0], points, 0, avoid_rival=False) == 1

@@ -31,8 +31,16 @@ def run(root, replica, goal, seed):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
-    parser.add_argument("replica", type=int, choices=range(4))
-    parser.add_argument("goal", type=int, choices=range(16))
-    parser.add_argument("seed", type=int)
+    parser.add_argument("replica", type=int, nargs="?", choices=range(4))
+    parser.add_argument("goal", type=int, nargs="?", choices=range(16))
+    parser.add_argument("seed", type=int, nargs="?")
     args = parser.parse_args()
-    print(json.dumps(run(args.archive, args.replica, args.goal, args.seed), indent=2))
+    selection = (args.replica, args.goal, args.seed)
+    if all(value is None for value in selection):
+        result = dict(packets=[run(args.archive, replica, goal, 847000 + replica)
+                               for replica in range(4) for goal in range(16)])
+    elif any(value is None for value in selection):
+        parser.error("Provide replica, goal and seed together")
+    else:
+        result = run(args.archive, *selection)
+    print(json.dumps(result, indent=2))

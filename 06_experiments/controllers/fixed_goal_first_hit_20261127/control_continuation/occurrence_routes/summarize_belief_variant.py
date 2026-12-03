@@ -10,14 +10,17 @@ def tally(paths):
     eligible = [path for path in paths if path["outcome"] != "already_inside"]
     first = [path for path in eligible if path["outcome"] == "intended_first"]
     outcomes = Counter(path["outcome"] for path in eligible)
+    target_eligible = [path for path in paths if path["times"][path["choice"]] != 0]
     return dict(eligible=len(eligible), intended_first=outcomes["intended_first"],
                 rival_first=outcomes["rival_first"], neither=outcomes["neither"],
                 eventual_target=sum(path["target_arrived"] for path in eligible),
+                target_eligible=len(target_eligible),
+                eventual_from_outside_target=sum(path["target_arrived"] for path in target_eligible),
                 changed_paths=sum(path["changed_actions"] > 0 for path in eligible),
                 graph_target_entries=sum(path["entry_action"] == "graph" for path in first))
 
 
-def summarize(raw):
+def summarize(raw, candidate=None):
     packets = json.loads(raw)["packets"]
     expected = {(g, s) for g in range(16) for s in range(847000, 847004)}
     assert len(packets) == len(expected) and all(packet["baseline_parity"] for packet in packets)
@@ -38,8 +41,10 @@ def summarize(raw):
         return {mode: tally([data[key][mode] for key in keys]) for mode in modes}
 
     paired = {}
-    candidate = modes[1]
-    for reference in (modes[0], *modes[2:]):
+    candidate = candidate or modes[1]
+    if candidate not in modes[1:]:
+        raise ValueError(f"Unknown candidate: {candidate}")
+    for reference in (mode for mode in modes if mode != candidate):
         events = Counter()
         for pair in data.values():
             trial, control = pair[candidate], pair[reference]
@@ -68,5 +73,6 @@ def summarize(raw):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("aggregate", type=Path)
+    parser.add_argument("--candidate")
     args = parser.parse_args()
-    print(json.dumps(summarize(args.aggregate.read_bytes()), indent=2))
+    print(json.dumps(summarize(args.aggregate.read_bytes(), args.candidate), indent=2))

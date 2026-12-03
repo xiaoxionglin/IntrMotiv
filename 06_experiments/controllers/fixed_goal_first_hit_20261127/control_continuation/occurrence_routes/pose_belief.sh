@@ -16,6 +16,12 @@ export DMLAB_CACHE_DIR=$PWD/dmlab_cache WANDB_DIR=$PWD/wandb WANDB_DATA_DIR=$PWD
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$DMLAB_CACHE_DIR" "$WANDB_DIR" "$WANDB_DATA_DIR" "$WANDB_CACHE_DIR"
 sha256sum --quiet -c pose_belief.sha256
+if [[ "${1:-}" == --target-only ]]; then
+    shift
+    sha256sum --quiet -c target_only_native_r1.sha256
+    export PYTHONPATH=$PYTHONPATH:$PWD
+    exec /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python target_only_native_r1/act.py "$@" --target-only
+fi
 if [[ "${1:-}" == --spread-replica ]]; then
     shift
     replica=$1

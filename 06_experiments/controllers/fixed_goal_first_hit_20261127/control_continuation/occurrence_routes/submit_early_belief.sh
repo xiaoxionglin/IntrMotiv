@@ -6,6 +6,8 @@ case "$variant" in
     compatible) release=compatible_belief_r1; prefix=compatible_belief ;;
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns ;;
     visual_shared_turns) release=visual_shared_turns_r1; prefix=visual_shared_turns ;;
+    target_only) release=target_only_native_r1; prefix=target_only ;;
+    spread_execution) release=spread_execution_r1; prefix=spread_execution ;;
     *) exit 2 ;;
 esac
 sha256sum --quiet -c "$release.sha256"
@@ -53,8 +55,12 @@ if $submit; then
         *) printf 'Pilot is unavailable or failed\n' >&2; exit 1 ;;
     esac
 fi
+gate_args=(13 847000)
+if [[ "$variant" == spread_execution ]]; then
+    gate_args=(0 "${gate_args[@]}")
+fi
 gate=$(register gate "${pilot_dependency[@]}" "${cpu[@]}" -c 1 --mem=2G -t 00:04:00 \
-                -J "${prefix}_gate" "$worker" "$variant" gate 13 847000)
+                -J "${prefix}_gate" "$worker" "$variant" gate "${gate_args[@]}")
 gate_dependency=(--dependency="afterok:$gate" --kill-on-invalid-dep=yes)
 if $submit && [[ -s "${prefix}_gate.json" ]]; then
     gate_dependency=()

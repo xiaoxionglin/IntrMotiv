@@ -1,0 +1,103 @@
+{
+  "release_sha256": "fc5d87a46b9c51a54f8895bb27c5a27a6ba2724ada15c18ee22c6739448e62cb",
+  "baseline": {
+    "queries": 4096,
+    "goal_first": 1063,
+    "goal_support": 3390,
+    "pose_first": 837,
+    "pose_support": 2490,
+    "observed_successor": 882,
+    "eligible_commands": 121600,
+    "supported_paths": 73344
+  },
+  "replicas": {
+    "0": {
+      "concentrated": {
+        "queries": 4096,
+        "goal_first": 1076,
+        "goal_support": 3385,
+        "pose_first": 854,
+        "pose_support": 2528,
+        "observed_successor": 972,
+        "eligible_commands": 121600,
+        "supported_paths": 74620
+      },
+      "spread": {
+        "queries": 4096,
+        "goal_first": 1069,
+        "goal_support": 3396,
+        "pose_first": 838,
+        "pose_support": 2540,
+        "observed_successor": 961,
+        "eligible_commands": 121600,
+        "supported_paths": 75476
+      }
+    },
+    "1": {
+      "concentrated": {
+        "queries": 4096,
+        "goal_first": 1113,
+        "goal_support": 3424,
+        "pose_first": 881,
+        "pose_support": 2572,
+        "observed_successor": 946,
+        "eligible_commands": 121600,
+        "supported_paths": 77114
+      },
+      "spread": {
+        "queries": 4096,
+        "goal_first": 1102,
+        "goal_support": 3425,
+        "pose_first": 868,
+        "pose_support": 2544,
+        "observed_successor": 937,
+        "eligible_commands": 121600,
+        "supported_paths": 76786
+      }
+    },
+    "2": {
+      "concentrated": {
+        "queries": 4096,
+        "goal_first": 1109,
+        "goal_support": 3409,
+        "pose_first": 882,
+        "pose_support": 2558,
+        "observed_successor": 942,
+        "eligible_commands": 121600,
+        "supported_paths": 76703
+      },
+      "spread": {
+        "queries": 4096,
+        "goal_first": 1117,
+        "goal_support": 3392,
+        "pose_first": 892,
+        "pose_support": 2561,
+        "observed_successor": 947,
+        "eligible_commands": 121600,
+        "supported_paths": 76031
+      }
+    },
+    "3": {
+      "concentrated": {
+        "queries": 4096,
+        "goal_first": 1055,
+        "goal_support": 3413,
+        "pose_first": 832,
+        "pose_support": 2536,
+        "observed_successor": 939,
+        "eligible_commands": 121600,
+        "supported_paths": 75153
+      },
+      "spread": {
+        "queries": 4096,
+        "goal_first": 1087,
+        "goal_support": 3396,
+        "pose_first": 864,
+        "pose_support": 2510,
+        "observed_successor": 909,
+        "eligible_commands": 121600,
+        "supported_paths": 75282
+      }
+    }
+  }
+}

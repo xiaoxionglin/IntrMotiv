@@ -4,10 +4,18 @@ set -euo pipefail
 variant=$1
 shift
 score_options=()
+scorer=score_early_belief.py
 case "$variant" in
     early) release=early_belief_r2; prefix=early_belief; option=--early-belief ;;
     compatible) release=compatible_belief_r1; prefix=compatible_belief; option=--compatible-belief ;;
     shared_turns) release=shared_turns_native_r1; prefix=shared_turns; option=--shared-turns ;;
+    target_only) release=target_only_native_r1; prefix=target_only; option=--target-only ;;
+    spread_execution)
+        release=spread_execution_r1
+        prefix=spread_execution
+        option=--spread-replica
+        scorer=score_spread_execution.py
+        ;;
     visual_shared_turns)
         release=visual_shared_turns_r1
         prefix=visual_shared_turns
@@ -28,8 +36,11 @@ case "$1" in
         study=$(dirname "$PWD")
         export PYTHONPATH=$PWD PYTHONUSERBASE=$study/native_runtime_scipy_20261130_r1/userbase
         export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
-        /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python "${prefix}_panel/score_early_belief.py" \
-            "$PWD" "$@" --variant "$variant" "${score_options[@]}" > "${prefix}_$task.$SLURM_JOB_ID.tmp"
+        if [[ "$variant" != spread_execution ]]; then
+            score_options+=(--variant "$variant")
+        fi
+        /home/fr/fr_xl1014/.conda/envs/SFgit/bin/python "${prefix}_panel/$scorer" \
+            "$PWD" "$@" "${score_options[@]}" > "${prefix}_$task.$SLURM_JOB_ID.tmp"
         mv "${prefix}_$task.$SLURM_JOB_ID.tmp" "${prefix}_$task.json"
         ;;
     run)
@@ -39,7 +50,11 @@ case "$1" in
             if [[ "$goal:$seed" == 13:847000 ]]; then
                 continue
             fi
-            bash "$release/pose_belief.sh" "$option" "$goal" "$seed"
+            args=("$option")
+            if [[ "$variant" == spread_execution ]]; then
+                args+=("$((seed - 847000))")
+            fi
+            bash "$release/pose_belief.sh" "${args[@]}" "$goal" "$seed"
         done
         ;;
     *) exit 2 ;;

@@ -20,6 +20,9 @@ def run(root, goal, seed, variant="early", *, pilot_from_lookahead=False):
     elif variant == "lookahead":
         original = references[-2:]
         release, output, candidate = "lookahead_native_r1", "lookahead", "lookahead_graph"
+    elif variant == "target_only":
+        original = references[-2:]
+        release, output, candidate = "target_only_native_r1", "target_only", "target_only_graph"
     else:
         original = references[-2:]
         release = "early_belief_r2" if variant == "early" else "compatible_belief_r1"
@@ -62,7 +65,8 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("goal", type=int, nargs="?", choices=range(16))
     parser.add_argument("seed", type=int, nargs="?")
-    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns", "lookahead"),
+    parser.add_argument("--variant", choices=("early", "compatible", "shared_turns", "visual_shared_turns",
+                                             "lookahead", "target_only"),
                         default="early")
     parser.add_argument("--pilot-from-lookahead", action="store_true")
     args = parser.parse_args()
