@@ -260,3 +260,15 @@ The [visual belief model](pose_belief.py) gives candidate pose bins observation 
 Held-out tape job 8987986 compared both routes on 4,096 observations from blocks 44–47. There was an exact reference bin for 2,589 observations and it was among the visual candidates for 1,351. The framewise top pose was exact for 443 observations and within 100 world units and 20 degrees on 837. Action-conditioned filtering fell to 333 exact and 647 near matches, with declines in all four held-out blocks. The empirical dynamics are sparse and can pull the belief toward an incorrect pose. [Held-out visual localization](primary_pose_belief.json)
 
 Native preflight 8987992 compares privileged pose, framewise visual belief, and action-filtered visual belief, holding the first-arrival graph and the archive-only training data constant. The visual arms average each action's expected first-arrival value across the full belief. Live pose is read for evaluation only in those arms. Because different pose errors can imply the same useful action, executed first arrival is the test of whether the belief is sufficient to control.
+
+## Action-level value of a visual belief
+
+Analysis 8987998 considered 73,344 held-out origin–command pairs for which the exact archived pose bin had positive modeled continuation value. It excluded origins inside either region and compared every visual policy's selected action against the same graph's action values at the true pose. Unsupported visual decisions use the same fixed fallback. This measures model-based action regret, with 1.0 corresponding to the full modeled first-arrival probability range. It is not a native physical success measure.
+
+| Visual action rule | Chose a maximal-value action | Chose zero modeled value | Mean modeled regret |
+|---|---:|---:|---:|
+| Use only the top visual pose | 43,270 | 29,934 | 0.407 |
+| Average over the framewise visual belief | 47,041 | 26,126 | 0.356 |
+| Average over the action-filtered belief | 43,483 | 29,662 | 0.404 |
+
+Averaging across visual hypotheses can preserve action value even when pose identification is ambiguous. Filtering with current action dynamics removes most of that gain. The [preflight scorer](score_belief_control.py) checks exact parity of the privileged graph trajectories against the archive-only arm already executed at the same reset and scores both visual arms without using pose for action selection. [Held-out action audit](primary_belief_actions.json)
