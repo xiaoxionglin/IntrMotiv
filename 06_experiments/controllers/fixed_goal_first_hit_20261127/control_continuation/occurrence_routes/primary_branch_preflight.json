@@ -1,0 +1,51 @@
+{
+  "binding": [
+    "b48ef447165554c883c108dba0bda96390c49834f165ea5e96b3216944df57f5",
+    "64f0e3872efe11033ba019cd8ffb28ab366e17eae9200c6a2e27d6747088f2d1"
+  ],
+  "base_probe": {
+    "queries": 4096,
+    "known": 1307,
+    "known_successor": 882,
+    "modal_successor": 773.0000000000001,
+    "repeated_action": 127,
+    "repeated_known_successor": 121,
+    "observed_mass": 749.2435786435784
+  },
+  "replicas": [
+    {
+      "replica": 0,
+      "arm": "uniform",
+      "decisions": 512,
+      "distinct": 419,
+      "novel": 293,
+      "new_with_five": 7,
+      "probe": {
+        "queries": 4096,
+        "known": 1362,
+        "known_successor": 914,
+        "modal_successor": 800.0000000000001,
+        "repeated_action": 130,
+        "repeated_known_successor": 124,
+        "observed_mass": 775.8685786435783
+      }
+    },
+    {
+      "replica": 0,
+      "arm": "targeted",
+      "decisions": 512,
+      "distinct": 395,
+      "novel": 327,
+      "new_with_five": 10,
+      "probe": {
+        "queries": 4096,
+        "known": 1382,
+        "known_successor": 927,
+        "modal_successor": 813.0000000000001,
+        "repeated_action": 138,
+        "repeated_known_successor": 131,
+        "observed_mass": 787.5947691197689
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "binding": [
+    "b48ef447165554c883c108dba0bda96390c49834f165ea5e96b3216944df57f5",
+    "64f0e3872efe11033ba019cd8ffb28ab366e17eae9200c6a2e27d6747088f2d1"
+  ],
+  "base_probe": {
+    "queries": 4096,
+    "known": 1307,
+    "known_successor": 882,
+    "modal_successor": 773.0000000000001,
+    "repeated_action": 127,
+    "repeated_known_successor": 121,
+    "observed_mass": 749.2435786435784
+  },
+  "replicas": [
+    {
+      "replica": 0,
+      "arm": "uniform",
+      "decisions": 512,
+      "distinct": 419,
+      "novel": 293,
+      "new_with_five": 7,
+      "probe": {
+        "queries": 4096,
+        "known": 1362,
+        "known_successor": 914,
+        "modal_successor": 800.0000000000001,
+        "repeated_action": 130,
+        "repeated_known_successor": 124,
+        "observed_mass": 775.8685786435783
+      }
+    },
+    {
+      "replica": 0,
+      "arm": "targeted",
+      "decisions": 512,
+      "distinct": 395,
+      "novel": 327,
+      "new_with_five": 10,
+      "probe": {
+        "queries": 4096,
+        "known": 1382,
+        "known_successor": 927,
+        "modal_successor": 813.0000000000001,
+        "repeated_action": 138,
+        "repeated_known_successor": 131,
+        "observed_mass": 787.5947691197689
+      }
+    },
+    {
+      "replica": 1,
+      "arm": "uniform",
+      "decisions": 512,
+      "distinct": 390,
+      "novel": 233,
+      "new_with_five": 14,
+      "probe": {
+        "queries": 4096,
+        "known": 1390,
+        "known_successor": 942,
+        "modal_successor": 818.1666666666667,
+        "repeated_action": 132,
+        "repeated_known_successor": 126,
+        "observed_mass": 793.6769119769115
+      }
+    },
+    {
+      "replica": 1,
+      "arm": "targeted",
+      "decisions": 512,
+      "distinct": 358,
+      "novel": 263,
+      "new_with_five": 12,
+      "probe": {
+        "queries": 4096,
+        "known": 1435,
+        "known_successor": 970,
+        "modal_successor": 840.166666666667,
+        "repeated_action": 167,
+        "repeated_known_successor": 161,
+        "observed_mass": 812.5519119769118
+      }
+    },
+    {
+      "replica": 2,
+      "arm": "uniform",
+      "decisions": 512,
+      "distinct": 276,
+      "novel": 152,
+      "new_with_five": 41,
+      "probe": {
+        "queries": 4096,
+        "known": 1379,
+        "known_successor": 935,
+        "modal_successor": 820.6666666666669,
+        "repeated_action": 139,
+        "repeated_known_successor": 133,
+        "observed_mass": 791.4066738816736
+      }
+    },
+    {
+      "replica": 2,
+      "arm": "targeted",
+      "decisions": 512,
+      "distinct": 294,
+      "novel": 209,
+      "new_with_five": 38,
+      "probe": {
+        "queries": 4096,
+        "known": 1379,
+        "known_successor": 941,
+        "modal_successor": 831.0000000000001,
+        "repeated_action": 140,
+        "repeated_known_successor": 134,
+        "observed_mass": 803.5602453102449
+      }
+    },
+    {
+      "replica": 3,
+      "arm": "uniform",
+      "decisions": 512,
+      "distinct": 397,
+      "novel": 307,
+      "new_with_five": 13,
+      "probe": {
+        "queries": 4096,
+        "known": 1343,
+        "known_successor": 906,
+        "modal_successor": 795.5000000000001,
+        "repeated_action": 127,
+        "repeated_known_successor": 121,
+        "observed_mass": 771.4935786435782
+      }
+    },
+    {
+      "replica": 3,
+      "arm": "targeted",
+      "decisions": 512,
+      "distinct": 336,
+      "novel": 266,
+      "new_with_five": 13,
+      "probe": {
+        "queries": 4096,
+        "known": 1383,
+        "known_successor": 946,
+        "modal_successor": 831.0000000000001,
+        "repeated_action": 132,
+        "repeated_known_successor": 126,
+        "observed_mass": 802.7269119769117
+      }
+    }
+  ]
+}
