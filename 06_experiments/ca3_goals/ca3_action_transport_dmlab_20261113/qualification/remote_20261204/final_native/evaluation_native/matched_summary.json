@@ -1,0 +1,131 @@
+{
+  "protocol": "landmark-matched-commands-v1",
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_TAG_R2_S99_/00_ACTQM_TAG_R2_S99/checkpoint_p0/milestones/checkpoint_000000064_1048576.pth",
+  "decisions": 776,
+  "supported_sources": 16,
+  "source_panel_coverage": 0.125,
+  "mean_initial_action_total_variation": 0.0006507318466901779,
+  "sources_evaluated": 2,
+  "starts_evaluated": 4,
+  "max_sources": 2,
+  "targets_per_source": 2,
+  "repeats_requested": 2,
+  "missing": [],
+  "exact_start_verified": true,
+  "policy_frozen": true,
+  "graph_frozen": true,
+  "paired_arrival_lift": 0.0,
+  "paired_detector_hit_lift": 0.0,
+  "paired_physical_entry_lift": 0.0,
+  "paired_physical_comparisons": 8,
+  "paired_comparisons": 8,
+  "trial_status": "paired_trials_available",
+  "ambiguous_discovery_observations": 0,
+  "ambiguous_trial_observations": 9,
+  "censored_rows": 0,
+  "rows": 16,
+  "focus_sources": null,
+  "focus_target": null,
+  "physical_horizon": 64,
+  "discovery_multiplier": 10,
+  "physical_target_regions": {
+    "0": [
+      100.0,
+      200.0,
+      1500.0,
+      1600.0
+    ],
+    "1": [
+      500.0,
+      600.0,
+      500.0,
+      600.0
+    ],
+    "2": [
+      200.0,
+      300.0,
+      800.0,
+      900.0
+    ],
+    "3": [
+      900.0,
+      1000.0,
+      100.0,
+      200.0
+    ],
+    "4": [
+      300.0,
+      400.0,
+      500.0,
+      600.0
+    ],
+    "5": [
+      500.0,
+      600.0,
+      700.0,
+      800.0
+    ],
+    "6": [
+      100.0,
+      200.0,
+      1700.0,
+      1800.0
+    ],
+    "7": [
+      100.0,
+      200.0,
+      100.0,
+      200.0
+    ],
+    "8": [
+      1700.0,
+      1800.0,
+      800.0,
+      900.0
+    ],
+    "9": [
+      300.0,
+      400.0,
+      1900.0,
+      2000.0
+    ],
+    "10": [
+      300.0,
+      400.0,
+      700.0,
+      800.0
+    ],
+    "11": [
+      100.0,
+      200.0,
+      1900.0,
+      2000.0
+    ],
+    "12": [
+      1900.0,
+      2000.0,
+      100.0,
+      200.0
+    ],
+    "13": [
+      1900.0,
+      2000.0,
+      700.0,
+      800.0
+    ],
+    "14": [
+      1700.0,
+      1800.0,
+      800.0,
+      900.0
+    ],
+    "15": [
+      1100.0,
+      1200.0,
+      700.0,
+      800.0
+    ]
+  },
+  "physical_target_scope": "independent calibrated regions; detector hits remain separate",
+  "command_panel_source": "common_calibrated_targets"
+}

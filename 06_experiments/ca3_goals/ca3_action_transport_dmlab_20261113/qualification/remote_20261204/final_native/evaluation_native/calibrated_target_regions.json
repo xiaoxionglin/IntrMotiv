@@ -1,0 +1,236 @@
+{
+  "protocol": "calibration-occupancy-normalized-peak-cell-v1",
+  "regions": {
+    "0": [
+      100.0,
+      200.0,
+      1500.0,
+      1600.0
+    ],
+    "1": [
+      500.0,
+      600.0,
+      500.0,
+      600.0
+    ],
+    "2": [
+      200.0,
+      300.0,
+      800.0,
+      900.0
+    ],
+    "3": [
+      900.0,
+      1000.0,
+      100.0,
+      200.0
+    ],
+    "4": [
+      300.0,
+      400.0,
+      500.0,
+      600.0
+    ],
+    "5": [
+      500.0,
+      600.0,
+      700.0,
+      800.0
+    ],
+    "6": [
+      100.0,
+      200.0,
+      1700.0,
+      1800.0
+    ],
+    "7": [
+      100.0,
+      200.0,
+      100.0,
+      200.0
+    ],
+    "8": [
+      1700.0,
+      1800.0,
+      800.0,
+      900.0
+    ],
+    "9": [
+      300.0,
+      400.0,
+      1900.0,
+      2000.0
+    ],
+    "10": [
+      300.0,
+      400.0,
+      700.0,
+      800.0
+    ],
+    "11": [
+      100.0,
+      200.0,
+      1900.0,
+      2000.0
+    ],
+    "12": [
+      1900.0,
+      2000.0,
+      100.0,
+      200.0
+    ],
+    "13": [
+      1900.0,
+      2000.0,
+      700.0,
+      800.0
+    ],
+    "14": [
+      1700.0,
+      1800.0,
+      800.0,
+      900.0
+    ],
+    "15": [
+      1100.0,
+      1200.0,
+      700.0,
+      800.0
+    ]
+  },
+  "units": [
+    {
+      "unit": 0,
+      "status": "available",
+      "peak_rate": 1.0923723207937706,
+      "peak_visits": 37,
+      "active_cells": 6
+    },
+    {
+      "unit": 1,
+      "status": "available",
+      "peak_rate": 0.3269947875629772,
+      "peak_visits": 11,
+      "active_cells": 3
+    },
+    {
+      "unit": 2,
+      "status": "available",
+      "peak_rate": 0.5364686342386099,
+      "peak_visits": 13,
+      "active_cells": 25
+    },
+    {
+      "unit": 3,
+      "status": "available",
+      "peak_rate": 1.0501335950998159,
+      "peak_visits": 26,
+      "active_cells": 26
+    },
+    {
+      "unit": 4,
+      "status": "available",
+      "peak_rate": 0.20939943790435792,
+      "peak_visits": 10,
+      "active_cells": 5
+    },
+    {
+      "unit": 5,
+      "status": "available",
+      "peak_rate": 0.9391010284423829,
+      "peak_visits": 25,
+      "active_cells": 16
+    },
+    {
+      "unit": 6,
+      "status": "available",
+      "peak_rate": 1.0917494080283425,
+      "peak_visits": 22,
+      "active_cells": 37
+    },
+    {
+      "unit": 7,
+      "status": "available",
+      "peak_rate": 0.7491763962639703,
+      "peak_visits": 18,
+      "active_cells": 5
+    },
+    {
+      "unit": 8,
+      "status": "available",
+      "peak_rate": 0.6195650498072306,
+      "peak_visits": 18,
+      "active_cells": 6
+    },
+    {
+      "unit": 9,
+      "status": "available",
+      "peak_rate": 0.8800796717405319,
+      "peak_visits": 16,
+      "active_cells": 23
+    },
+    {
+      "unit": 10,
+      "status": "available",
+      "peak_rate": 0.8100068251291911,
+      "peak_visits": 60,
+      "active_cells": 9
+    },
+    {
+      "unit": 11,
+      "status": "available",
+      "peak_rate": 0.45772530940862804,
+      "peak_visits": 104,
+      "active_cells": 9
+    },
+    {
+      "unit": 12,
+      "status": "available",
+      "peak_rate": 0.7957255419562844,
+      "peak_visits": 17,
+      "active_cells": 14
+    },
+    {
+      "unit": 13,
+      "status": "available",
+      "peak_rate": 0.7322825651902419,
+      "peak_visits": 13,
+      "active_cells": 27
+    },
+    {
+      "unit": 14,
+      "status": "available",
+      "peak_rate": 0.5950557390848795,
+      "peak_visits": 18,
+      "active_cells": 24
+    },
+    {
+      "unit": 15,
+      "status": "available",
+      "peak_rate": 0.554770032564799,
+      "peak_visits": 12,
+      "active_cells": 13
+    }
+  ],
+  "calibration_observations": 1800,
+  "cell_size": 100.0,
+  "minimum_visits": 10,
+  "supported_cells": 50,
+  "scope": "physical destinations from independent calibration; overlapping and missing peaks retained",
+  "calibration_panel_sha256": "c2deeb4d3b2f88127df616fd1b013f1e09ba741b18a9ff9a326c3d1c12a6646d",
+  "calibration_panel": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/field_smoke/common_panel.npz",
+  "calibration_episodes": [
+    0,
+    1
+  ],
+  "source_checkpoint_sha256": "1fbef070d6b19caa383ff7291b57d029319d2133f80af3129650287134bccb58",
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.17.1",
+  "study_workflow_version": "1.17.0",
+  "study_id": "ca3_action_transport_qualification_mesa_20261204",
+  "study_spec": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_evaluation_20261204/hpc_runs/studies/ca3_action_transport_qualification_mesa_20261204.study.json",
+  "study_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
+  "batch_name": "intrmotiv_ca3_action_transport_qualification_mesa_20261204",
+  "training_mode": "sample_factory",
+  "expected_runs": 8
+}

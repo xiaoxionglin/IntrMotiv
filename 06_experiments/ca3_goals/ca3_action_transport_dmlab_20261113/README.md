@@ -1,7 +1,7 @@
 # Action-conditioned CA3: 80-run DMLab execution record
 
-**Status, 4 December 2026: all eight short training qualifications completed; final audits/evaluation underway;
-0 production Slurm receipts. No DMLab result is established.**
+**Status, 4 December 2026: all eight short training, tensor, reload and native evaluation gates passed;
+final immutable launch audit underway. 0 production Slurm receipts. No production efficacy result is established.**
 
 This is the execution/result owner for the
 [authorized handoff](../../../05_plans/ca3_action_transport_dmlab_handoff_20261113.md).
@@ -13,9 +13,10 @@ study, audit, common-panel diagnostics and this record.
 
 The [StudySpec](../../../hpc_runs/studies/ca3_action_transport_80_20261113.study.json)
 is the sole production matrix: eight conditions, each with ten matched
-worker/environment/optimizer seeds, for exactly **80 production cells**.
-The current candidate budget is 75M frames per cell, subject to remote compute
-qualification before the immutable submission fingerprint is fixed.
+learning seeds, for exactly **80 production cells**.
+The qualified budget is 75M frames per cell on 32 CPU cores with 64 GiB and a
+48-hour limit. The released StudySpec fingerprint is
+`337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571`.
 
 | Condition | Memory | Predictive head | Role |
 | --- | --- | --- | --- |
@@ -47,13 +48,15 @@ transport maps. The maps transform tag coordinates, never DG rows or ages.
 Full age-indexed storage implements overlap and expiry.
 
 Production is conditional on **one common learned DG checkpoint**, frozen
-together with its BatchNorm statistics. The ten seeds replicate worker,
-environment and auxiliary fitting; they do not replicate DG pretraining.
+together with its BatchNorm statistics. The ten seeds replicate worker and auxiliary initialization/optimization;
+they do not replicate DG pretraining. Sample Factory initializes environment
+streams by `env_id` 0–63, shared across conditions and learning seeds.
+These are paired fits with common reset-stream seeds, not independent layouts.
 The source candidate is the retained C15 TEMPORAL seed-99 100,007,936-frame
 checkpoint listed in
 [the canonical retained-checkpoint manifest](../../results/cosyne_2027_checkpoint_fields/available_terminal_manifest.tsv).
-Its exact path is in the StudySpec. Remote hash, configuration, unchanged
-projection/BN and nonzero sensory activity must be verified before release.
+Its exact path is in the StudySpec. Remote hash/configuration, unchanged projection/BN and nonzero sensory activity
+passed the release gates.
 The workers are freshly trained under the same original goal-command
 interface; this is **not a pretrained-worker transfer test**.
 
@@ -78,6 +81,14 @@ Invalid gaps and episode termination break the causal chain. Truncated replay
 does not credit actions before the stored boundary. PPO consumes detached
 memory features and trains the worker rather than the action maps.
 
+Action identity/timing is asserted exactly on every valid learner pair. The
+reported difference between replayed tags and stored actor states can be
+nonzero after learning because asynchronous actors used earlier transport
+parameters and the detached replay boundary retains its numerical history.
+Frozen-parameter replay parity passed the native mechanics gate. Training
+replay-error telemetry is monitored separately and is not described as an
+exact current-parameter reconstruction of the entire pre-boundary history.
+
 Each auxiliary predicts post-threshold DG plus the changing worker bypass.
 The declared active-coordinate Smooth L1 coefficient is 1 and zero-coordinate
 coefficient is 0.1; bypass Smooth L1 coefficient is 1. Recursive prediction
@@ -96,9 +107,9 @@ observed in an executed matched-start intervention.
 | Actual runtime parser for all eight arms | Passed for all 80-cell production conditions and all eight short qualification cells; inherited recruitment-only goal-adapter reset disabled |
 | Local native DMLab smoke | 80 real decisions and one actual learner auxiliary update pass with cached ImageNet trunk and an explicitly once-calibrated random-DG fixture; this does not qualify the declared learned DG source |
 | Source checkpoint and native sensory activity | Hash/config verified; learned-source native gate 9011145 passed |
-| Compute-node short qualification and exact reload | First eight were audited/cancelled at zero frames; all eight Mesa-corrected jobs completed 0:0. All eight terminal audits/reloads and 16 spatial snapshots pass; native evaluation pending |
-| Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; corrected qualifications used about 20–22 GiB, finishing 1.05M frames in 10m46s–17m20s |
-| Production launcher print-only audit | Pending remote qualification |
+| Compute-node short qualification and exact reload | First eight were audited/cancelled at zero frames; all eight Mesa-corrected jobs completed 0:0. All eight terminal audits/reloads, 16 spatial snapshots and the native sensory/control gate passed |
+| Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; corrected qualifications used 19.1–21.2 GiB, finishing 1.05M frames in 10m46s–17m20s |
+| Production launcher print-only audit | Final frozen release review underway |
 | Production submission | **0/80 receipts; none claimed submitted** |
 
 The restored project worktree is `/tmp/intrmotiv-ca3-action-80-20261204`, branch
@@ -132,8 +143,9 @@ parallel state 1,607, and tag state 5,796. Parallel memory adds 355 worker
 features; tag memory adds 64. Per-action rank-1/rank-2 maps have 40/80 trainable
 parameters; shared rank 1 has 13. Linear prediction heads have 33,495 scalar,
 43,790 parallel and 35,351 tag parameters. Thus these are matched scientific
-settings, not equal state/parameter/compute budgets. Compute-node throughput
-and peak memory remain to be measured.
+settings, not equal state/parameter/compute budgets. Short compute-node runs finished in 10m46s–17m20s at 19.1–21.2 GiB peak RSS.
+These startup-heavy timings are qualification observations, not a controlled
+architecture throughput comparison.
 
 The user confirmed manual OTP login on 4 December, and automated access
 succeeded. The first remote source/checkpoint, storage and queue/history audit
@@ -253,7 +265,7 @@ remain separate gates. The superseded 1.15.3 print-only audit remains archived.
 
 
 All eight replacement training jobs completed with exit 0:0. Their elapsed
-range was 10m46s–17m20s and peak reported memory was about 20–22 GiB.
+range was 10m46s–17m20s and peak reported memory was 19.1–21.2 GiB.
 No production row has been submitted. The initial post-training audit
 (`9011814`) incorrectly required source worker-command compatibility for a
 DG-only transfer. Revised audit `9012049` then exposed the graph's intentional
@@ -273,10 +285,21 @@ Gate `9012139` completed with exit 0:0 in 1m33s: all eight
 and all 16 declared online spatial snapshots passed. These are audit corrections,
 not changes to the eight completed training runs.
 
-Native field qualification `9012091` records one 10k-decision common factual
-panel through the canonical ordinary-job backend. Dependent evaluator gate
-`9012107` checks all eight terminal sensory models and one prespecified rank-2
-matched-command smoke. It does not authorize or count as production training.
+Native field qualification `9012091` completed with exit 0:0 in 20m54s,
+recording one 10k-decision common factual panel through the canonical ordinary-job backend. Dependent evaluator gate
+`9012107` completed with exit 0:0 in 17m50s after 24 focused tests, all eight
+terminal sensory models and the prespecified rank-2 matched-command smoke.
+Its [certificate](qualification/remote_20261204/final_native/evaluation_native/certificate.json)
+verifies identical encoded sensory features, frozen models/graphs, pose exclusion
+and four exact starts. Eight executed branches generated 16 cross-scored rows
+with no censoring. This short mechanics smoke had zero detector/physical entry
+lift; it is not evidence for useful control or a production efficacy result. Independent calibration
+found supported physical cells for all 16 DG targets, with 15 distinct cells;
+coincident destinations are retained. It does not authorize
+or count as production training. The separate 32-decision cache gate `9012268` passed in 49s with unchanged
+action repeat 8. The loader already registers cache-free environment factories;
+the patch makes the legacy-map configuration explicitly agree with that
+behavior. No earlier seed-cache consumption is inferred from this check.
 The shared command panel uses independently calibrated DG targets, fixed
 prefix seeds/action words and a fixed horizon across arms; it does not select
 a different command set from each arm's learned graph. Physical region entry
@@ -284,8 +307,21 @@ and DG detector hits have separate denominators and paired contrasts.
 
 ## Analysis completion ledger
 
-All components remain open until real training/checkpoint artifacts exist.
+All production components remain open; the separate qualification artifacts
+certify execution mechanics.
 Online statistics alone are interim.
+
+Full-source matched-command execution must use bounded fresh-engine process
+shards and an audited merge, as required by the recorded native lifecycle
+failures. Reuse a single outcome-independent common prefix panel across all
+models to avoid repeating source discovery, preserve identical starts and
+keep each model within its declared decision cap. This is evaluation work,
+not an additional production training matrix. The existing source-sharding
+patch and native receipts in `infra.md` are the authoritative starting point.
+Recent main commits `10cd0e57` and `fefc7eb7` certify another consumer of the
+same native replay backend; they do not supply a persisted common prefix panel.
+Their stop-time warning is respected here by scoring every command over the
+same fixed physical horizon instead of ending at its own goal.
 
 | Component | Required analysis and current missing input |
 | --- | --- |

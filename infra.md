@@ -1371,6 +1371,17 @@ use this log for the infrastructure needed to resolve them.
 
 ### DMLab cache default and workspace path audit
 
+- **4 December evaluator isolation:** The canonical loader explicitly disabled the
+  cache configuration for geometry maps but retained the saved true flag for
+  legacy openfield evaluation. Its registered factory already receives no
+  caches; there is no evidence this path consumed training reset seeds.
+  Runtime `9325eb3c` makes the configuration agree with that actual isolation
+  before environment construction. Two loader tests cover both
+  paths and retain the saved action repeat and environment. Fifteen focused
+  evaluation tests pass; bounded native cache gate `9012268` passed 32 decisions
+  with cache flags false and action repeat 8 in 49s. The explicit setting guards
+  future loader changes; training behavior is unchanged.
+
 - **Evidence:** The IntrMotiv `dmlab_params.py` parser enables the level cache
   by default but derives `dmlab_level_cache_path` from the process working
   directory. On NEMO2 the source checkout is under the home filesystem, while
@@ -2253,9 +2264,10 @@ For each finding, record:
   the disk shader cache according to the [Mesa documentation](https://docs.mesa3d.org/envvars.html).
   Model and learning arguments are unchanged. A distinct eight-cell replacement
   qualification completed all eight rows with exit 0:0 (1.05M frames each,
-  10m46s–17m20s, about 20–22 GiB peak RSS). Recovery still requires the
-  terminal tensor audit and exact reload. The 80 production cells remain
-  unsubmitted. See the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
+  10m46s–17m20s, 19.1–21.2 GiB peak RSS). All eight terminal tensor audits
+  and exact reloads passed in 9012139; native sensory/executed-branch gate
+  9012107 and cache/config gate 9012268 passed. Recovery is qualified; the
+  immutable 80-cell release audit is underway. See the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
 
 - **Recurring evidence, 10 October 2026:** Corrected-core encoder-wave job
   8322468 raised `Learner update invariant violated: fewer than two valid

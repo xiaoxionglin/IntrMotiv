@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "decisions": 32,
+  "reset_seeds": [
+    1437479079
+  ],
+  "environment": "openfield_map2_fixed_loc3_fixedlength_noreward",
+  "frameskip": 8,
+  "use_level_cache": false,
+  "env_uses_level_cache": false,
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_BASE_S99_/00_ACTQM_BASE_S99/checkpoint_p0/milestones/checkpoint_000000064_1048576.pth",
+  "runtime_commit": "9325eb3c2dfe489bafd1df9e132576ef73904855",
+  "scope": "native legacy evaluator cache isolation only; no training"
+}

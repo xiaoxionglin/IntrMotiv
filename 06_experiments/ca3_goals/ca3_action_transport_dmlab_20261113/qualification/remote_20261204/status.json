@@ -3,7 +3,7 @@
   "production_submitted": 0,
   "otp_confirmed_by_user": true,
   "remote_access_verified": true,
-  "runtime_release_commit": "9921350eaf21524240885688c08c6548b838f1f4",
+  "runtime_release_commit": "998bdcee482f4f2d899a95a02f6ae7c0dc93869c",
   "runtime_release_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113",
   "native_qualification_attempts": [
     {
@@ -34,12 +34,11 @@
   "project_worktree": "/tmp/intrmotiv-ca3-action-80-20261204",
   "runtime_worktree": "/tmp/intrmotiv-ca3-action-runtime",
   "production_remaining_gates": [
-    "native common-panel and executed-branch evaluator qualification",
     "final resources/path/duplicate audit",
     "final immutable 80-row print-only audit"
   ],
   "study_fingerprints": {
-    "ca3_action_transport_80_20261113": "85564bb2dc67364cfcc53be7db74f699967e0687caae074d63c07e7a9d5cb64f",
+    "ca3_action_transport_80_20261113": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
     "ca3_action_transport_qualification_20261113": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245"
   },
   "qualification_training_receipts": [
@@ -54,11 +53,11 @@
   ],
   "qualification_study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
   "post_training_gate_job_id": "9011352",
-  "production_candidate_sha256": "265e2e283db40bd19543f9bc0667d1439bf45f93c8acf2b7f68e25ff3fc219ef",
+  "production_candidate_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
   "local_workflow_version": "1.17.1",
   "qualified_training_workflow_version": "1.16.0",
-  "latest_runtime_branch_commit": "9921350eaf21524240885688c08c6548b838f1f4",
-  "qualification_status": "8 short runs, all formal tensor audits, exact learner reloads and spatial collection passed; native evaluation still running",
+  "latest_runtime_branch_commit": "998bdcee482f4f2d899a95a02f6ae7c0dc93869c",
+  "qualification_status": "All training, tensor, exact reload, spatial and native evaluation gates passed; final release print-only audit pending",
   "cancelled_dependent_audit": "9011352",
   "replacement_qualification_study": "ca3_action_transport_qualification_mesa_20261204",
   "replacement_qualification_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
@@ -96,5 +95,16 @@
   "tensor_audit_passed": 8,
   "reload_passed": 8,
   "spatial_collection_passed": true,
-  "post_training_gate_state": "COMPLETED"
+  "post_training_gate_state": "COMPLETED",
+  "field_smoke_state": "COMPLETED",
+  "field_smoke_elapsed": "00:20:54",
+  "native_evaluation_state": "COMPLETED",
+  "native_evaluation_tests_passed": 24,
+  "cache_isolation_job": "9012268",
+  "cache_isolation_passed": true,
+  "cache_isolation_elapsed": "00:00:49",
+  "native_evaluation_elapsed": "00:17:50",
+  "native_evaluation_passed": true,
+  "native_matched_starts": 4,
+  "production_release_bundle_sha256": "55ae187e72703a982343e7e1722cd75065baf6ff97311910b2ae2c00a8696303"
 }

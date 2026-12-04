@@ -914,7 +914,7 @@ accessible-mask shape and continues to accept v1 corridor artifacts unchanged.
 
 The Python submitter and command-intervention entry point honor
 `INTRMOTIV_WORKSPACE_ROOT`, matching the existing worker shell guard. The
-submitter exports the resolved root explicitly. Corridor evaluation disables
+submitter exports the resolved root explicitly. All frozen policy evaluation, including legacy openfield maps, disables
 training-cache reset-seed selection before constructing its environment; matched
 episode probes do likewise. This prevents cache history from changing reset
 seeds or evaluation from consuming training reset seeds.
