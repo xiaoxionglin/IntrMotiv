@@ -418,6 +418,15 @@ threshold. Action words absent from the panel's calibration episodes do not
 prove absence from the earlier online training history; a genuinely held-out
 composition claim needs the corresponding training-support audit/refit.
 
+Terminal audit `9012787` is queued with success dependencies on the exact 80
+training receipts. It will verify frozen tensors and learning updates, collect
+all 400 declared spatial snapshots, and render 112 field, 40 trajectory and
+80 control manifest rows. Online curves use the canonical latest shared logged
+step and a 5M-frame window; the exact shared endpoint is recorded. An initial
+pending audit (`9012785`) was withdrawn at zero execution to correct its
+assumption that periodic summaries necessarily end at exactly 75M frames.
+No training job or training budget changed.
+
 ## Reproduction and continuation
 
 Use `/home/xiaoxiong/miniforge3/envs/SF_git/bin/python` locally. From the project

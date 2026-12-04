@@ -222,5 +222,16 @@
   "terminal_analysis_release_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_terminal_analysis_20261204",
   "terminal_analysis_release_commit": "574d555dc29ec97bf87cd3061acedca3e9652946",
   "terminal_analysis_remote_tests_passed": 95,
-  "terminal_analysis_local_tests_passed": 95
+  "terminal_analysis_local_tests_passed": 95,
+  "terminal_analysis_native_gate": "9012776",
+  "terminal_analysis_native_gate_state": "RUNNING",
+  "withdrawn_unstarted_analysis_job": {
+    "job": "9012785",
+    "elapsed": "00:00:00",
+    "state": "CANCELLED",
+    "reason": "Use latest-common logged window instead of assuming periodic final logging reaches the exact checkpoint horizon"
+  },
+  "production_terminal_audit_job": "9012787",
+  "production_terminal_audit_state": "SUBMITTED_WITH_AFTEROK_DEPENDENCY",
+  "production_terminal_audit_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/terminal_audit_v2_20261204"
 }
