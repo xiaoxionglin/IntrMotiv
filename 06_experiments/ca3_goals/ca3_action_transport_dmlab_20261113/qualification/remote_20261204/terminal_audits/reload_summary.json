@@ -1,0 +1,301 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "run_name": "ACTQM_BASE_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_BASE_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_BASE_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "ea7664e324955bbd3fabded10a94883a43423d87575c333ba65ed20db9a31676",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.642508475109935,
+          "learner_init": 0.26944792503491044,
+          "total": 32.9800037490204
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_SCALAR_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_SCALAR_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_SCALAR_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "9140ec089991d82f2221f5202a40d7be667057bd71e37c149627d11df714373e",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.39239945914596,
+          "learner_init": 0.2613628839608282,
+          "total": 32.7263379979413
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_PAR_LINEAR_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_PAR_LINEAR_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_PAR_LINEAR_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "872a18a0f13816baecd17af2f91a9c134e7948d3da2e7ee9a41c50cbc5887e1f",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.778367282124236,
+          "learner_init": 0.27421699720434844,
+          "total": 33.129166387952864
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_PAR_MLP_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_PAR_MLP_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_PAR_MLP_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "be00265d1d251ee9d736fd7c7360b9e82f24a8c30926148221c53ee58ecb5bc6",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.00321170408279,
+          "learner_init": 0.2714951541274786,
+          "total": 32.34649820998311
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_TAG_R1_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_TAG_R1_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_TAG_R1_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "d9117301f83df426ed72927d48128b644b2d4a32ff712d536233e4b90e7d5966",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 30.326695709954947,
+          "learner_init": 0.26812809705734253,
+          "total": 30.655971569940448
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_TAG_R2_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_TAG_R2_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_TAG_R2_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "823e6c14ca49ddb06b8ef26a48cf14305101d60d4e71b791c5e704087683288d",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.97501310007647,
+          "learner_init": 0.26750599406659603,
+          "total": 33.30489870393649
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_TAG_R2_MLP_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_TAG_R2_MLP_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_TAG_R2_MLP_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "7e83e06bcdc12cf6682cf211747b0f7f7657f1ec76b0feae4ece0a0bf214da49",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 32.51861618203111,
+          "learner_init": 0.26007224689237773,
+          "total": 32.845121920108795
+        }
+      }
+    },
+    {
+      "run_name": "ACTQM_SHARED_R1_S99",
+      "returncode": 0,
+      "certificate": {
+        "protocol": "learner-checkpoint-restore-v2",
+        "run": "00_ACTQM_SHARED_R1_S99",
+        "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/reload/ACTQM_SHARED_R1_S99/checkpoint_000000068_1114112.pth",
+        "checkpoint_sha256": "a129363d2ae11575036122cc106716f054d8a40749bd66a5f096c07a2bc1dd2b",
+        "frames": 1114112,
+        "train_step": 68,
+        "controller": "ppo",
+        "exact_restore": true,
+        "restoration_verified": true,
+        "restore_contract": "learner_init_scheduled_lr_v1",
+        "model_and_buffers_exact": true,
+        "optimizer_exact": true,
+        "optimizer_state_exact": true,
+        "optimizer_runtime_contract_exact": true,
+        "optimizer_lr_reset_verified": true,
+        "optimizer_lr_reset_applied": false,
+        "optimizer_lr_before_init": [
+          0.0002
+        ],
+        "optimizer_lr_after_init": [
+          0.0002
+        ],
+        "optimizer_scheduled_lr": 0.0002,
+        "counters_exact": true,
+        "device": "cpu",
+        "job_id": "9012139",
+        "timing_seconds": {
+          "environment_setup": 31.72044842899777,
+          "learner_init": 0.2604127340018749,
+          "total": 32.0517648588866
+        }
+      }
+    }
+  ]
+}

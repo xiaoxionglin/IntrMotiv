@@ -1,0 +1,672 @@
+[
+  {
+    "run_name": "ACTQM_BASE_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [],
+    "predictor_unchanged": [],
+    "transport_changed": [],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_SCALAR_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.weight",
+      "core.action_memory_prediction.network.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_PAR_LINEAR_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.weight",
+      "core.action_memory_prediction.network.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_PAR_MLP_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.0.weight",
+      "core.action_memory_prediction.network.0.bias",
+      "core.action_memory_prediction.network.2.weight",
+      "core.action_memory_prediction.network.2.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_TAG_R1_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.weight",
+      "core.action_memory_prediction.network.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [
+      "core.action_memory.transport.factor_a",
+      "core.action_memory.transport.factor_b"
+    ],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_TAG_R2_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.weight",
+      "core.action_memory_prediction.network.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [
+      "core.action_memory.transport.factor_a",
+      "core.action_memory.transport.factor_b"
+    ],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_TAG_R2_MLP_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.0.weight",
+      "core.action_memory_prediction.network.0.bias",
+      "core.action_memory_prediction.network.2.weight",
+      "core.action_memory_prediction.network.2.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [
+      "core.action_memory.transport.factor_a",
+      "core.action_memory.transport.factor_b"
+    ],
+    "transport_unchanged": []
+  },
+  {
+    "run_name": "ACTQM_SHARED_R1_S99",
+    "frames": 1114112,
+    "source_encoder_changes": {
+      "encoder.DG_projection.recruitment_activation_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 389196.0,
+        "source_min": 282523.0,
+        "source_max": 389196.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_committed": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_count": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.recruitment_row_counts": {
+        "shape": [
+          16
+        ],
+        "max_abs": 1.0,
+        "source_min": 1.0,
+        "source_max": 1.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.statistics_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      },
+      "encoder.DG_projection.weight_generation": {
+        "shape": [],
+        "max_abs": 16.0,
+        "source_min": 16.0,
+        "source_max": 16.0,
+        "initial_min": 0.0,
+        "initial_max": 0.0
+      }
+    },
+    "source_dg_changes": [],
+    "frozen_encoder_changes": [],
+    "worker_changes": [
+      "action_parameterization.distribution_linear.bias",
+      "action_parameterization.distribution_linear.weight",
+      "decoder.output_layer.0.bias",
+      "decoder.output_layer.0.weight",
+      "decoder.state_layer.0.bias",
+      "decoder.state_layer.0.weight",
+      "decoder.target_modulation"
+    ],
+    "critic_changes": [
+      "critic_linear.bias",
+      "critic_linear.weight"
+    ],
+    "predictor_changed": [
+      "core.action_memory_prediction.network.weight",
+      "core.action_memory_prediction.network.bias"
+    ],
+    "predictor_unchanged": [],
+    "transport_changed": [
+      "core.action_memory.transport.factor_a",
+      "core.action_memory.transport.factor_b",
+      "core.action_memory.transport.action_embedding"
+    ],
+    "transport_unchanged": []
+  }
+]

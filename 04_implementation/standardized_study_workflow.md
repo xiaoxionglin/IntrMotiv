@@ -2,7 +2,7 @@
 
 ## Status
 
-Current implementation: **1.17.0** (fixed-DG action-memory qualification, plus writable-path, transfer and checkpoint audits; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
+Current implementation: **1.17.1** (fixed-DG action-memory qualification, plus writable-path, transfer and checkpoint audits; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
 **`intrmotiv/study/v1`**. Canonical code: `hpc_runs/intrmotiv_study/`.
 Reference study: `hpc_runs/studies/graph_stabilized_recruitment.study.json`
 

@@ -1,14 +1,14 @@
 {
   "schema": "intrmotiv/study/v1",
-  "workflow_version": "1.17.0",
+  "workflow_version": "1.17.1",
   "study_id": "ca3_action_transport_80_20261113",
-  "description": "Eight CA3/action-memory conditions with ten matched fit/environment seeds, fixed pretrained DG and BatchNorm, original target-ID worker interface, one-step sensory prediction and closed-loop IntrMotiv control. Source and remote qualification pending; not submitted.",
+  "description": "Eight CA3/action-memory conditions with ten matched fit/environment seeds, fixed pretrained DG and BatchNorm, original target-ID worker interface, one-step sensory prediction and closed-loop IntrMotiv control. Eight short training and tensor qualifications passed; reload/evaluation release gates pending; not submitted.",
   "expected_runs": 80,
   "metadata": {
     "scientific_source_commit": "9b208571114e138355d01738e9ec6541a0ec9c3f",
     "production_cells": 80,
     "release_ready": false,
-    "source_checkpoint_verification": "remote_hash_and_preprocessing_verified_20261204_native_activity_pending",
+    "source_checkpoint_verification": "source hashes and native learned-source gate 9011145 passed; all 8 short runs and formal tensor audits passed; exact reload and native evaluation pending",
     "source_dg_replication": "one fixed learned C15 seed99 DG shared across all ten training seeds",
     "worker_initialization": "fresh matched workers; not a pretrained-worker transfer claim",
     "arm8_rationale": "shared rank1 commuting order control; command PI changes passive-graph admission",
@@ -18,7 +18,15 @@
     "runtime_release_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113",
     "source_checkpoint_sha256": "f47335baed6ecc7deb322c2b371f44fdcfc3c6e3a4caf1501eeddd86cc5ea9f8",
     "source_config_sha256": "920ce4e6093eeeaeca8684dd9bcb80b8a805cb4c15dff10e39b2917fc05c07f4",
-    "runtime_implementation_commit": "78478e17f3f7b1562471aaf7768ed864aee352c4"
+    "runtime_implementation_commit": "9921350eaf21524240885688c08c6548b838f1f4",
+    "primary_prediction_contrast": "TAG_R2 minus PAR_LINEAR at terminal age: DG active-coordinate MSE at one step; recursive horizon 8 is secondary",
+    "control_contrast_scope": "common calibrated target IDs, fixed prefix seeds/action words and 256-decision horizon; physical entries and detector hits separate",
+    "replication_unit": "ten matched training seeds; evaluation timesteps and command branches are not independent training replicates",
+    "initial_bookkeeping": "DG-only initializer resets six recruitment/version counters; fixed sensory tensors equal source and complete encoder remains frozen",
+    "qualified_training_commit": "cfeb91c4afe7ca0e0a3b0ddaa4193067f414c69e",
+    "qualification_resource_measurements": "8 CPU32/64G runs completed at 1114112 frames, 10m46s-17m20s, about 20-22 GiB RSS; candidate CPU32/64G/48h budget",
+    "same_policy_scope": "own-policy telemetry and common factual-panel prediction are analyzed separately",
+    "composition_scope": "panel-calibration holdout is not prior-online-training holdout; separately accounted fixed-data refits are needed for strict unseen-composition claims"
   },
   "training": {
     "mode": "sample_factory",
@@ -607,8 +615,7 @@
       "freeze_graph": true,
       "exclusive_source_only": true,
       "alternative_targets": 3,
-      "attempts_per_ordered_pair": 8,
-      "decision_cap": 100000,
+      "decision_cap": 250000,
       "record_orientation_bins": true,
       "source_context_matched_shuffle": false,
       "counterfactual_action_sensitivity": true,
@@ -617,14 +624,11 @@
       "targets_per_source": 3,
       "repeats": 8,
       "discovery_multiplier": 10,
-      "target_selection": "all_eligible",
-      "horizons": [
-        64,
-        128,
-        256,
-        900
-      ],
-      "fixed_evaluation_horizon": 900
+      "target_selection": "cyclic_independently_calibrated_targets",
+      "common_target_panel": true,
+      "physical_horizon": 256,
+      "prefix_cap": 128,
+      "physical_calibration": "common factual panel training episodes only; 100-unit occupancy-normalized peak cells with >=10 visits; retain coincident and missing peaks"
     },
     "online_spatial_target_frames": [
       5000000,
@@ -635,7 +639,7 @@
     ],
     "prediction": {
       "status": "common-panel diagnostic implemented; native qualification and executed counterfactual diagnostics pending",
-      "same_policy_panel": "identical factual observation/action episodes across all conditions; split complete episodes and heldout action words",
+      "same_policy_panel": "report own-policy predictions separately from the identical common factual panel; split calibration/test by complete episode identity",
       "horizons": [
         1,
         2,
@@ -665,7 +669,8 @@
         "changing_worker_bypass"
       ],
       "privileged_pose": "evaluation stratification only",
-      "counterfactual": "execute alternative commands from verified identical starts; predictions alone are not labels"
+      "counterfactual": "execute alternative commands from verified identical starts; predictions alone are not labels",
+      "action_word_scope": "held out from calibration panel; absence from online production training is not established"
     }
   }
 }

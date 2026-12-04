@@ -1,0 +1,15 @@
+{
+  "previous_job": "9012101",
+  "diagnostic_job": "9012120",
+  "reason": "six recruitment/version counters reset by DG-only initialization; sensory tensors exact and all encoder tensors frozen in all 8 runs",
+  "correction_commit": "9921350eaf21524240885688c08c6548b838f1f4",
+  "training_changed": false,
+  "production_runs_submitted": 0,
+  "outputs_preserved": [
+    "training_tensor_audit.json",
+    "training_tensor_audit_v2.json",
+    "training_tensor_audit_v3.json",
+    "checkpoint_contract_diagnostic.json"
+  ],
+  "new_output": "training_tensor_audit_v4.json"
+}

@@ -1,6 +1,6 @@
 # Action-conditioned CA3: 80-run DMLab execution record
 
-**Status, 4 December 2026: NEMO2 access restored and remote qualification underway;
+**Status, 4 December 2026: all eight short training qualifications completed; final audits/evaluation underway;
 0 production Slurm receipts. No DMLab result is established.**
 
 This is the execution/result owner for the
@@ -96,8 +96,8 @@ observed in an executed matched-start intervention.
 | Actual runtime parser for all eight arms | Passed for all 80-cell production conditions and all eight short qualification cells; inherited recruitment-only goal-adapter reset disabled |
 | Local native DMLab smoke | 80 real decisions and one actual learner auxiliary update pass with cached ImageNet trunk and an explicitly once-calibrated random-DG fixture; this does not qualify the declared learned DG source |
 | Source checkpoint and native sensory activity | Hash/config verified; learned-source native gate 9011145 passed |
-| Compute-node short qualification and exact reload | First eight stalled at zero frames on Mesa shader-cache locks and were audited/cancelled; corrected replacement pending |
-| Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; training resource measurements pending |
+| Compute-node short qualification and exact reload | First eight were audited/cancelled at zero frames; all eight Mesa-corrected jobs completed 0:0. All eight terminal audits/reloads and 16 spatial snapshots pass; native evaluation pending |
+| Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; corrected qualifications used about 20–22 GiB, finishing 1.05M frames in 10m46s–17m20s |
 | Production launcher print-only audit | Pending remote qualification |
 | Production submission | **0/80 receipts; none claimed submitted** |
 
@@ -250,6 +250,37 @@ requires frozen encoder/BN equality, fresh optimizer state, learned worker and
 critic, learned declared map/head parameters, finite auxiliary telemetry and
 actual action/active-event support. Exact reload and physical-control analysis
 remain separate gates. The superseded 1.15.3 print-only audit remains archived.
+
+
+All eight replacement training jobs completed with exit 0:0. Their elapsed
+range was 10m46s–17m20s and peak reported memory was about 20–22 GiB.
+No production row has been submitted. The initial post-training audit
+(`9011814`) incorrectly required source worker-command compatibility for a
+DG-only transfer. Revised audit `9012049` then exposed the graph's intentional
+positive-infinity unavailable-state buffers. Both failed reports are retained.
+Workflow 1.17.1 exempts only the goal-decoder check for DG-only initialization
+with fresh workers and accepts the three explicit graph sentinels only while
+their entries are unavailable. All sensory/source/tensor checks remain strict;
+NaN, negative infinity and nonfinite learned parameters still fail. The
+third audit (`9012101`) identified reset source recruitment/version counters.
+Compute diagnostic `9012120` confirmed that all source sensory tensors were
+exact, all eight complete encoders stayed frozen, and all declared learned
+modules changed. The audit now records those six zero-initialized counters
+separately and retains strict equality for every other source encoder tensor.
+Gate `9012139` completed with exit 0:0 in 1m33s: all eight
+[formal tensor audits](qualification/remote_20261204/terminal_audits/training_tensor_audit_v4.json),
+[eight exact learner reloads](qualification/remote_20261204/terminal_audits/reload_summary.json)
+and all 16 declared online spatial snapshots passed. These are audit corrections,
+not changes to the eight completed training runs.
+
+Native field qualification `9012091` records one 10k-decision common factual
+panel through the canonical ordinary-job backend. Dependent evaluator gate
+`9012107` checks all eight terminal sensory models and one prespecified rank-2
+matched-command smoke. It does not authorize or count as production training.
+The shared command panel uses independently calibrated DG targets, fixed
+prefix seeds/action words and a fixed horizon across arms; it does not select
+a different command set from each arm's learned graph. Physical region entry
+and DG detector hits have separate denominators and paired contrasts.
 
 ## Analysis completion ledger
 

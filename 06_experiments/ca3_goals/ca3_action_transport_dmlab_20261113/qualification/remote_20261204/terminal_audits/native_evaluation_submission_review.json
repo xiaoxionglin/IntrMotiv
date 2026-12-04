@@ -1,0 +1,14 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=cpu",
+    "--dependency=afterok:9012091",
+    "--output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/slurm/native_evaluation_gate-%j.out",
+    "--error=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/slurm/native_evaluation_gate-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/native_evaluation_gate.sh"
+  ],
+  "driver_sha256": "97f2524e5981a7862a37e8b7951e630cc07274752355c4c9379fede68b03ba14",
+  "runtime_commit": "c38a1658751737f8126e0a94205837e89f61f609",
+  "scope": "native evaluation mechanics; no production training cells"
+}

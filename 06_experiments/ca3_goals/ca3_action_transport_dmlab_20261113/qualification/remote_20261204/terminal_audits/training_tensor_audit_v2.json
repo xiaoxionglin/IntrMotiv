@@ -1,0 +1,63 @@
+{
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.17.1",
+  "study_workflow_version": "1.17.0",
+  "study_id": "ca3_action_transport_qualification_mesa_20261204",
+  "study_spec": "hpc_runs/studies/ca3_action_transport_qualification_mesa_20261204.study.json",
+  "study_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
+  "batch_name": "intrmotiv_ca3_action_transport_qualification_mesa_20261204",
+  "training_mode": "sample_factory",
+  "expected_runs": 8,
+  "protocol": "fixed-dg-action-memory-qualification-v1",
+  "passed": false,
+  "runs": [
+    {
+      "run_name": "ACTQM_BASE_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_BASE_S99_/00_ACTQM_BASE_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_SCALAR_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_SCALAR_S99_/00_ACTQM_SCALAR_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_PAR_LINEAR_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_PAR_LINEAR_S99_/00_ACTQM_PAR_LINEAR_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_PAR_MLP_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_PAR_MLP_S99_/00_ACTQM_PAR_MLP_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_TAG_R1_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_TAG_R1_S99_/00_ACTQM_TAG_R1_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_TAG_R2_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_TAG_R2_S99_/00_ACTQM_TAG_R2_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_TAG_R2_MLP_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_TAG_R2_MLP_S99_/00_ACTQM_TAG_R2_MLP_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    },
+    {
+      "run_name": "ACTQM_SHARED_R1_S99",
+      "run_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_qualification_mesa_20261204/ACTQM_SHARED_R1_S99_/00_ACTQM_SHARED_R1_S99",
+      "passed": false,
+      "error": "nonfinite initial state"
+    }
+  ]
+}

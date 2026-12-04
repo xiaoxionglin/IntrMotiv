@@ -168,6 +168,13 @@ with `--target-regions FILE` or the manifest runner's
 `INTRMOTIV_TARGET_REGIONS` variable. Report actual region entry, starts already
 inside a region, missing targets, detector hits and episode censoring separately.
 
+For cross-architecture command comparisons, set intervention metadata
+`common_target_panel=true` with a positive `physical_horizon`, and provide at
+least three independently calibrated targets. The evaluator selects a common
+cyclic target set and fixed random prefix seeds/action words instead of
+model-specific graph pairs. Reports retain prefix hashes and the command-panel
+source. This option changes evaluation only; training graph admission is intact.
+
 Training and ordinary field/control evaluation templates disable Mesa's disk
 shader cache to avoid the observed shared database lock on the distributed
 filesystem. This changes caching only; the fixed visual trunk and rendering
