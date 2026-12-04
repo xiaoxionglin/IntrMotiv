@@ -18,8 +18,13 @@
     },
     {
       "job_id": "9011145",
-      "state": "RUNNING",
-      "runtime_commit": "1a32768c5104fd6f5be06cf55625275771307cf9"
+      "state": "COMPLETED",
+      "runtime_commit": "1a32768c5104fd6f5be06cf55625275771307cf9",
+      "exit_code": "0:0",
+      "tests_passed": 639,
+      "tests_skipped": 15,
+      "elapsed": "00:07:15",
+      "native_rollout_passed": true
     }
   ],
   "source_checkpoint_sha256": "f47335baed6ecc7deb322c2b371f44fdcfc3c6e3a4caf1501eeddd86cc5ea9f8",
@@ -29,7 +34,6 @@
   "project_worktree": "/tmp/intrmotiv-ca3-action-80-20261204",
   "runtime_worktree": "/tmp/intrmotiv-ca3-action-runtime",
   "production_remaining_gates": [
-    "native learned-source gradients",
     "8 shortened qualifications",
     "frozen encoder and learned tensor audit",
     "exact checkpoint reload",
@@ -40,5 +44,21 @@
   "study_fingerprints": {
     "ca3_action_transport_80_20261113": "85564bb2dc67364cfcc53be7db74f699967e0687caae074d63c07e7a9d5cb64f",
     "ca3_action_transport_qualification_20261113": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245"
-  }
+  },
+  "qualification_training_receipts": [
+    "9011288",
+    "9011289",
+    "9011291",
+    "9011292",
+    "9011293",
+    "9011294",
+    "9011295",
+    "9011296"
+  ],
+  "qualification_study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
+  "post_training_gate_job_id": "9011352",
+  "production_candidate_sha256": "385ae5167a37e2a00a0e8da2091fa5cefa76d5712aeb4e52838f0ac141df2738",
+  "local_workflow_version": "1.17.0",
+  "qualified_training_workflow_version": "1.16.0",
+  "latest_runtime_branch_commit": "397a3ab08fb42974d83a39ad07beae88e56fcfc9"
 }

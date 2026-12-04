@@ -1,0 +1,74 @@
+{
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.16.0",
+  "study_workflow_version": "1.16.0",
+  "study_id": "ca3_action_transport_qualification_20261113",
+  "study_spec": "hpc_runs/studies/ca3_action_transport_qualification_20261113.study.json",
+  "study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
+  "batch_name": "intrmotiv_ca3_action_transport_qualification_20261113",
+  "training_mode": "sample_factory",
+  "expected_runs": 8,
+  "analysis_schema": "intrmotiv/action-native-preflight/v1",
+  "run_name": "ACTQ_TAG_R2_S99",
+  "decisions": 80,
+  "native_previous_action_alignment": true,
+  "native_reset_seeds": [
+    739930753
+  ],
+  "source_provenance": {
+    "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c15_encoder_s3_20261010/COS27_C15_TEMPORAL_S99_/00_COS27_C15_TEMPORAL_S99/checkpoint_p0/milestones/checkpoint_000006104_100007936.pth",
+    "checkpoint_sha256": "f47335baed6ecc7deb322c2b371f44fdcfc3c6e3a4caf1501eeddd86cc5ea9f8",
+    "config": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c15_encoder_s3_20261010/COS27_C15_TEMPORAL_S99_/00_COS27_C15_TEMPORAL_S99/config.json",
+    "config_sha256": "920ce4e6093eeeaeca8684dd9bcb80b8a805cb4c15dff10e39b2917fc05c07f4",
+    "matched_fields": {
+      "encoder_conv_architecture": "layer2_resnet18",
+      "Hippo_n_feature": 16,
+      "DG_name": "batchnorm_relu",
+      "DG_BN_intercept": 2.43,
+      "with_number_instruction": true,
+      "number_instruction_coef": 9.0,
+      "depth_sensor": true
+    }
+  },
+  "dg_source": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/cosyne27_c15_encoder_s3_20261010/COS27_C15_TEMPORAL_S99_/00_COS27_C15_TEMPORAL_S99/checkpoint_p0/milestones/checkpoint_000006104_100007936.pth",
+  "declared_source_checkpoint_loaded": true,
+  "encoder_weight_and_buffer_equality_after_update": true,
+  "frozen_bn_batch_invariance_max_error": 0.0,
+  "dg_active_fraction": 0.02083333395421505,
+  "loss": 5.23407506942749,
+  "transport_gradient_norms": {
+    "transport.factor_a": 0.4529283046722412,
+    "transport.factor_b": 1.8720918893814087
+  },
+  "transport_parameters_changed": {
+    "transport.factor_a": true,
+    "transport.factor_b": true
+  },
+  "predictor_gradient_norms": {
+    "network.weight": 41.255889892578125,
+    "network.bias": 0.6880174875259399
+  },
+  "predictor_parameters_changed": {
+    "network.weight": true,
+    "network.bias": true
+  },
+  "prediction_stats": {
+    "ca3_action_memory_loss": 5.23407506942749,
+    "ca3_action_memory_dg_loss": 3.9052443504333496,
+    "ca3_action_memory_active_loss": 3.8686959743499756,
+    "ca3_action_memory_zero_loss": 0.36548277735710144,
+    "ca3_action_memory_bypass_loss": 1.3288308382034302,
+    "ca3_action_memory_valid_targets": 80.0,
+    "ca3_action_memory_active_fraction": 0.02109375037252903,
+    "ca3_action_memory_zero_baseline": 3.637251377105713,
+    "ca3_action_memory_persistence_baseline": 3.6450889110565186,
+    "ca3_action_memory_frequency_baseline": 3.007838726043701,
+    "ca3_action_memory_state_shuffle_delta": -0.0017819404602050781,
+    "ca3_action_memory_action_shuffle_delta": -0.017938852310180664,
+    "ca3_action_memory_action_shuffle_changed_fraction": 1.0,
+    "ca3_action_memory_action_support_min": 16.0,
+    "ca3_action_memory_replay_max_error": 0.0
+  },
+  "source_script_sha256": "c9c7e30cfb9dfc16f3bf7e928a74448ab5027645022aeb8b6ca12b63255f2e2f",
+  "qualification_scope": "native observations and one actual learner auxiliary update; no production run or control result"
+}

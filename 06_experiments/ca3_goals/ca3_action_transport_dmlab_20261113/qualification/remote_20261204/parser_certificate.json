@@ -1,0 +1,468 @@
+[
+  {
+    "schema": "intrmotiv/study/v1",
+    "workflow_version": "1.16.0",
+    "study_workflow_version": "1.16.0",
+    "study_id": "ca3_action_transport_80_20261113",
+    "study_spec": "hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+    "study_sha256": "85564bb2dc67364cfcc53be7db74f699967e0687caae074d63c07e7a9d5cb64f",
+    "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+    "training_mode": "sample_factory",
+    "expected_runs": 80,
+    "runs": [
+      {
+        "run_name": "ACT80_BASE_S8",
+        "seed": 8,
+        "config_sha256": "50d8a3e39ddd751fdbd8f63082dc2a5716da3a40aa14db746faa495c8e835bc5"
+      },
+      {
+        "run_name": "ACT80_BASE_S17",
+        "seed": 17,
+        "config_sha256": "8b69f1a3757d57b4308293dd8ca9c431d30fa8d92a0ffcfbb1786ebedefbbc5a"
+      },
+      {
+        "run_name": "ACT80_BASE_S23",
+        "seed": 23,
+        "config_sha256": "adea7aa9bd8829e11f13154236b8a2cd1734448325c52756e5a4db871519c5d9"
+      },
+      {
+        "run_name": "ACT80_BASE_S41",
+        "seed": 41,
+        "config_sha256": "37a42e678472bf2bdf7fe165530987d7cec81d10a1474fd323f9a07701fb9f87"
+      },
+      {
+        "run_name": "ACT80_BASE_S42",
+        "seed": 42,
+        "config_sha256": "48074192dad3f67a74ff132bd5df099c7be77d2866ff3292ed9e27f42c1b7700"
+      },
+      {
+        "run_name": "ACT80_BASE_S99",
+        "seed": 99,
+        "config_sha256": "44704668553846529df1f127a92931d42ea86090aa229c42ef713295c7f6a335"
+      },
+      {
+        "run_name": "ACT80_BASE_S123",
+        "seed": 123,
+        "config_sha256": "5839de4b0a016afd16d9f6da97889b0d22520a54cb14ba88c7e18a6dc94987f1"
+      },
+      {
+        "run_name": "ACT80_BASE_S1234",
+        "seed": 1234,
+        "config_sha256": "e4fdfdf8d07da75956c525d817ee4529db7724c97ff6c762e501fe0e0139aa4c"
+      },
+      {
+        "run_name": "ACT80_BASE_S2026",
+        "seed": 2026,
+        "config_sha256": "8728c72fb8c5b096712d88bc11654d2630dd598ab6e2e6459c79c278c2c73b67"
+      },
+      {
+        "run_name": "ACT80_BASE_S9999",
+        "seed": 9999,
+        "config_sha256": "56f0753da558ad155602084e0f06a7fddd9bba002e591df7e5716fe39356a3c2"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S8",
+        "seed": 8,
+        "config_sha256": "c0b93d9ccd5bdea5830d2d70c5d44f8b91e995e5408662ac60e8e01a37bb6674"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S17",
+        "seed": 17,
+        "config_sha256": "4281c2e2bc73955d07ee588511e329581ef5fe69f904a9a2d8d5e7f88a06922e"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S23",
+        "seed": 23,
+        "config_sha256": "9b071ac99f333a6b0e1093c3d0fa2f2417c4a9ad9e00e1924efa65aabb48ff15"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S41",
+        "seed": 41,
+        "config_sha256": "323bbdbdfc8ca8772e293925d5c50f27ccdd789139546f13bc37060ddb1338cb"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S42",
+        "seed": 42,
+        "config_sha256": "6612835f32ed547c03e00da5ff0e37ab2537adc63e518520922311ce59313ed7"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S99",
+        "seed": 99,
+        "config_sha256": "15d927ca5a253921b4c25c92a289688b79e36b690b9b13b6eb294663a2be89a1"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S123",
+        "seed": 123,
+        "config_sha256": "7e73ab705d91a5120423b9468328eca7437bdf055984627ee4b23d213a813319"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S1234",
+        "seed": 1234,
+        "config_sha256": "fb002c4b1d2f4e5fa94a1a16882c264e6e5ed9841b32aa0aa866571136ddf264"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S2026",
+        "seed": 2026,
+        "config_sha256": "3390222b49c78534f2262790736ebb5708b1b512f82716058ae77883d7a22be7"
+      },
+      {
+        "run_name": "ACT80_SCALAR_S9999",
+        "seed": 9999,
+        "config_sha256": "6a176531e09c0fd50444dfc50139eed6a6b6242907f8795d02d53c6ed9fe30f3"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S8",
+        "seed": 8,
+        "config_sha256": "d6f39722eef42aba4d18576cb7d3d92c709ec2a8ada6040b432a14070f2f9347"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S17",
+        "seed": 17,
+        "config_sha256": "0c519101abce5b71602e8538bb92b38ba1ca3fcd51ae67f9c9f9046eaa9c40be"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S23",
+        "seed": 23,
+        "config_sha256": "de9fabf782ac178c27cb306ac9bf124f312c246958213c3ae93b3a4cb6f9cc67"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S41",
+        "seed": 41,
+        "config_sha256": "c8be98d136d83ec1c9ea22724888fc1ce02b1581bb17d34e42e26c6e40efc31a"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S42",
+        "seed": 42,
+        "config_sha256": "f130d7b76519cebec4149c9568a039d7c99962d6d6b0a62c11ee9cff24c3d8b1"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S99",
+        "seed": 99,
+        "config_sha256": "8d1af9aaa943bb7129861edb356f1855f4be66f663848769cde5994430b80d33"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S123",
+        "seed": 123,
+        "config_sha256": "f5321e3aab6fcd8ef236b3ee62805e8b5169bbae0275b46e58bf7caaa3dc85f3"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S1234",
+        "seed": 1234,
+        "config_sha256": "7a0943bf2333307370d1f2b7fd770ae1ecd015ae515540bc02c47ded6b69cdaf"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S2026",
+        "seed": 2026,
+        "config_sha256": "d091718434f53bc578b1ce8d85a9c2866bdeadd13fd73422945b5a76ddb2b642"
+      },
+      {
+        "run_name": "ACT80_PAR_LINEAR_S9999",
+        "seed": 9999,
+        "config_sha256": "38bfc2ca672ef88de6335b6339366a9d01485b9ec31e3eca939581cad6eaaf76"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S8",
+        "seed": 8,
+        "config_sha256": "00c5faaf030cd02f8b6709b10c7751bf701b844e48adb38f21b8043ae1b9c87a"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S17",
+        "seed": 17,
+        "config_sha256": "6ab2985fef50bf6f3adc646daa4d2031524a4529b974e36d290d40a61a573d66"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S23",
+        "seed": 23,
+        "config_sha256": "826c1ae6affdbc8edc6783214f51c48ff5ec61a9a66369547dfe28ae466203d6"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S41",
+        "seed": 41,
+        "config_sha256": "db889ac85564ba67c22197b8aeff60a0298602d8ce7c4fe0458fa31520e9ce83"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S42",
+        "seed": 42,
+        "config_sha256": "547146222cf0a54c27fe76bd092c20d26aee7c67430ea469d4434e0927c6aa47"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S99",
+        "seed": 99,
+        "config_sha256": "1191daad9abc33e3932e1699f5987e181b39dc017850838325dd1cb117556482"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S123",
+        "seed": 123,
+        "config_sha256": "c3b3bcba277f4a676587077ee050eae359ce857c9bd5c0fa31ecbd6bfaefe27b"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S1234",
+        "seed": 1234,
+        "config_sha256": "815e8da3c50a7024126317dba758e251ee3dd4848da45011a5cad771152d73b9"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S2026",
+        "seed": 2026,
+        "config_sha256": "6bbdd06169e4c0a556bea7e13606f50a6db00b1da6a5888f38abc57548998245"
+      },
+      {
+        "run_name": "ACT80_PAR_MLP_S9999",
+        "seed": 9999,
+        "config_sha256": "1e481b9c94a43f3582c9f39d57087e78082f7521c4e240e92698bdbebe7e3615"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S8",
+        "seed": 8,
+        "config_sha256": "47bcc6500e5b630456fe9943bbf5ea17691898d0286f243ffcc5e30e1ec5d048"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S17",
+        "seed": 17,
+        "config_sha256": "3f17ba4ce0c994d8b7c028f89a3331d2b6996cdf4e247ddbb2537192faa56ab7"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S23",
+        "seed": 23,
+        "config_sha256": "21032bf8d9fee3748f631f681a06284ad40f7ced8b7ccbc67cb782de6a40f194"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S41",
+        "seed": 41,
+        "config_sha256": "3b1ea544b4ba88f318fba963ee5706ab0b438d49f8799c78dabd702096c9a5a1"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S42",
+        "seed": 42,
+        "config_sha256": "e398698a41e7f6ccc250e535769d562ab564fd9f5e9b1fd53e32e8255f454a49"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S99",
+        "seed": 99,
+        "config_sha256": "10bf6d6961368f7d05ea83fb36071743561d77bd33eb3cec995a0c21ccc1bcb2"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S123",
+        "seed": 123,
+        "config_sha256": "dc274e0cf5feddb23d3eb2b705536500fc9d1beb6a3a9b1f2e183f61afc765c4"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S1234",
+        "seed": 1234,
+        "config_sha256": "fab0610ecbbbea4813f55d6e88900d1d39b6b443569929069c80b3e5dbdd3379"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S2026",
+        "seed": 2026,
+        "config_sha256": "9fe0fb3a9462fab9de50fb17830ef835456bdd9b4984cd71892825ced21ec776"
+      },
+      {
+        "run_name": "ACT80_TAG_R1_S9999",
+        "seed": 9999,
+        "config_sha256": "52d387d77aa948b0868f385edf3018b06a5eaed5cfe41d088c6f250ae84c6c91"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S8",
+        "seed": 8,
+        "config_sha256": "386a9a20037386b0e37c0a991967c203617a0b16c2bd894ec1226856f59015bb"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S17",
+        "seed": 17,
+        "config_sha256": "99347034481e2248c5b016c583780dccf6c5148b88146a3c2f2c8d78abeda427"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S23",
+        "seed": 23,
+        "config_sha256": "522665eb9cf17352a4c9adae42033940fd5ccb389309cae27a68f0f4a07f2cd5"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S41",
+        "seed": 41,
+        "config_sha256": "832c15e969b89eef38beda28b229b97fc026ecffcc505ee298a665d5983bd658"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S42",
+        "seed": 42,
+        "config_sha256": "980b3f5d1a25380817712c17b999df0f06100db65b4faadf14301e57dfd738b0"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S99",
+        "seed": 99,
+        "config_sha256": "655ea204d378e364038bc516da945d311bf77821cea5259908b8814c9b688d00"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S123",
+        "seed": 123,
+        "config_sha256": "aa34ed58576e8d0f267fd79b173e7f09faea245d901462360e55f38db6601563"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S1234",
+        "seed": 1234,
+        "config_sha256": "c3f6ad3775247c600313ec7ea9671f8aae2058a7e375876e5a56e17a37037db0"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S2026",
+        "seed": 2026,
+        "config_sha256": "60a450d352165e9e3977a9945387ea4c7a7d01d4acf35fdcdfe58c0943d0953b"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_S9999",
+        "seed": 9999,
+        "config_sha256": "0cbc45d54aadca15f3e1ed24c4e0fea681e7dabef77cc5d391f902e3bf51cac8"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S8",
+        "seed": 8,
+        "config_sha256": "1f83ebe86b12080e4f73feda24714c11360f457115369fd061401c0d60f177a3"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S17",
+        "seed": 17,
+        "config_sha256": "ccc26be5df30a5ecd356b1c5029743ce458226519c559a83e044c8a264fd10c3"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S23",
+        "seed": 23,
+        "config_sha256": "ffb227419ec11893b392290164b579d51dbc21f629d676a9691a0f68f17b9f15"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S41",
+        "seed": 41,
+        "config_sha256": "ed7ee96ed6d926ccbbb01ee1345172ccaa2a3c29d5142f5269e25487a9ac4dc5"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S42",
+        "seed": 42,
+        "config_sha256": "5d60037f5bc673d121eb0e45afb2b4f201be4758ab251185666d85d91785f72d"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S99",
+        "seed": 99,
+        "config_sha256": "4a283af3538b50830eea1815318e480267df1d72980509634eae45606f6b867a"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S123",
+        "seed": 123,
+        "config_sha256": "5899cec60609ff75daffd2d352ca8030fcf77a25bda9650389447729ef97ba7c"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S1234",
+        "seed": 1234,
+        "config_sha256": "a7578352ebecc4cab3945e2c299a271a6aac82be1d3c7197f3cf44b35745c979"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S2026",
+        "seed": 2026,
+        "config_sha256": "b48413046cbfbd16a77929749ec55c74509dc6dcd5226af16c306b84550c23fe"
+      },
+      {
+        "run_name": "ACT80_TAG_R2_MLP_S9999",
+        "seed": 9999,
+        "config_sha256": "44f8cf6bbf5bfb0c76627859c24fc011186aa8cf03fbdca0841ae2ae4989a9c1"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S8",
+        "seed": 8,
+        "config_sha256": "9ba4adcb788c6569d4602f46b216bbbab0cbb7a83131932dbfb83412dc9a892b"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S17",
+        "seed": 17,
+        "config_sha256": "31da9be992e032799876bb39909cb9de860d034cc8c68e8069abcab5cc76a031"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S23",
+        "seed": 23,
+        "config_sha256": "4f78c8abbee62f06e74f1f99c8e7396338d780859b0577c9649b2730fa4aaef3"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S41",
+        "seed": 41,
+        "config_sha256": "dbb4788ee79510ab0fdecdc6881ce1a83a00f2643354204147679f2b4992061d"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S42",
+        "seed": 42,
+        "config_sha256": "ab6b5ed07f8818f71f466d4a197a5cf3515ed6b63204a90c47892e487a909a1f"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S99",
+        "seed": 99,
+        "config_sha256": "aa47d96ffe652cd555360b7ca666003053415b30887fd15b99f73b3b379fa1d0"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S123",
+        "seed": 123,
+        "config_sha256": "7f4bd0e1fbc93f1182898e1b05da192d3ba54a1fa42fb3a25e83e74cff4022a3"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S1234",
+        "seed": 1234,
+        "config_sha256": "55a2598205442ec22e0c57af5f00454881ded457df297318d7cfa97dba974d4d"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S2026",
+        "seed": 2026,
+        "config_sha256": "4940f661a994e7b78cdbe389db26f9ca9d2cb0e709e0f56f72b34930f8fcb4b3"
+      },
+      {
+        "run_name": "ACT80_SHARED_R1_S9999",
+        "seed": 9999,
+        "config_sha256": "996224961a066dc1c5b019faed2343efc524ef8bf561222db3f5bf43793ffced"
+      }
+    ]
+  },
+  {
+    "schema": "intrmotiv/study/v1",
+    "workflow_version": "1.16.0",
+    "study_workflow_version": "1.16.0",
+    "study_id": "ca3_action_transport_qualification_20261113",
+    "study_spec": "hpc_runs/studies/ca3_action_transport_qualification_20261113.study.json",
+    "study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
+    "batch_name": "intrmotiv_ca3_action_transport_qualification_20261113",
+    "training_mode": "sample_factory",
+    "expected_runs": 8,
+    "runs": [
+      {
+        "run_name": "ACTQ_BASE_S99",
+        "seed": 99,
+        "config_sha256": "942945f5835bf37f3bf28c2841fac2f4cd749bdddef6e2af0de945bfb64ca28e"
+      },
+      {
+        "run_name": "ACTQ_SCALAR_S99",
+        "seed": 99,
+        "config_sha256": "c48f0a683efff1c1e968dda1cecd5d4f43230aadb456cf17cb079b861fdece2f"
+      },
+      {
+        "run_name": "ACTQ_PAR_LINEAR_S99",
+        "seed": 99,
+        "config_sha256": "9d68b84cc48369bba2e629b69649f4bc6026382a5e3b88f9d9856278dc9c1429"
+      },
+      {
+        "run_name": "ACTQ_PAR_MLP_S99",
+        "seed": 99,
+        "config_sha256": "70ecb3c89e6ccf3b48f144a2ab0ebabaf6b4f544afa83e8e2774e398153af0a8"
+      },
+      {
+        "run_name": "ACTQ_TAG_R1_S99",
+        "seed": 99,
+        "config_sha256": "a5ff0c1eff4c5170fed6416621a1894363254202e699558b1312075afc15fa3c"
+      },
+      {
+        "run_name": "ACTQ_TAG_R2_S99",
+        "seed": 99,
+        "config_sha256": "8d3830f186b9a4332aacfd15485447495d5b63b9fa76a66bfe98aeb755e775af"
+      },
+      {
+        "run_name": "ACTQ_TAG_R2_MLP_S99",
+        "seed": 99,
+        "config_sha256": "1831589d1f3ac4fca417fab7b5cbc039f2299c688c8cfd2f26a43c976c32a818"
+      },
+      {
+        "run_name": "ACTQ_SHARED_R1_S99",
+        "seed": 99,
+        "config_sha256": "8918b916a1563e19459910b7542397ebc863b2d113bdb8f0b26037dc22146a8f"
+      }
+    ]
+  }
+]

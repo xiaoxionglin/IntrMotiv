@@ -1,0 +1,208 @@
+{
+  "torch_version": "2.9.1",
+  "full_vs_partitioned_feature_max_abs": 5.960464477539063e-08,
+  "metric_differences": {
+    "legacy_batch": {
+      "gradient_norm": [
+        0.09824252873659134,
+        0.09824255108833313
+      ],
+      "gradient_row_pair_cosine_mean": [
+        0.07754486054182053,
+        0.07754494994878769
+      ],
+      "gradient_mean_row_to_feature_mean_cosine": [
+        0.011556833051145077,
+        0.011556604877114296
+      ],
+      "gradient_abs_row_to_feature_mean_cosine": [
+        0.3803347647190094,
+        0.38033509254455566
+      ],
+      "gradient_common_direction_norm": [
+        0.023839585483074188,
+        0.023839592933654785
+      ]
+    },
+    "running_current": {
+      "gradient_row_pair_cosine_mean": [
+        0.0722218006849289,
+        0.0722217932343483
+      ],
+      "gradient_mean_row_to_feature_mean_cosine": [
+        -0.5366939902305603,
+        -0.5366939306259155
+      ],
+      "forward_max_abs_difference_from_legacy": [
+        1.3825602531433105,
+        1.382560133934021
+      ],
+      "gradient_cosine_with_legacy": [
+        0.5159249901771545,
+        0.5159251689910889
+      ]
+    },
+    "running_poststep_atomic": {
+      "gradient_norm": [
+        0.8696494698524475,
+        0.8696495294570923
+      ],
+      "gradient_row_pair_cosine_mean": [
+        0.07222174853086472,
+        0.07222172617912292
+      ],
+      "gradient_mean_row_to_feature_mean_cosine": [
+        -0.5366939902305603,
+        -0.5366939306259155
+      ],
+      "gradient_cosine_with_legacy": [
+        0.3638192117214203,
+        0.3638196289539337
+      ]
+    },
+    "input_centered_atomic": {
+      "gradient_norm": [
+        0.5622634291648865,
+        0.5622634887695312
+      ],
+      "gradient_common_direction_norm": [
+        0.08395879715681076,
+        0.08395880460739136
+      ],
+      "forward_max_abs_difference_from_legacy": [
+        6.705522537231445e-07,
+        6.556510925292969e-07
+      ],
+      "gradient_cosine_with_legacy": [
+        0.5451622605323792,
+        0.5451624989509583
+      ]
+    }
+  },
+  "full_batch_report": {
+    "feature_count": 5,
+    "feature_dimension": 8,
+    "feature_mean_norm": 1.4439332485198975,
+    "feature_centered_rms": 1.3347795009613037,
+    "reference_credit_event_count": 11,
+    "intercept": -0.2,
+    "learning_rate": 0.0002,
+    "modes": {
+      "legacy_batch": {
+        "loss": -0.181146040558815,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.09824252873659134,
+        "gradient_row_pair_cosine_mean": 0.07754486054182053,
+        "gradient_mean_row_to_feature_mean_cosine": 0.011556833051145077,
+        "gradient_abs_row_to_feature_mean_cosine": 0.3803347647190094,
+        "gradient_common_direction_norm": 0.023839585483074188,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 0.0,
+        "gradient_cosine_with_legacy": 1.0000001192092896
+      },
+      "running_current": {
+        "loss": -0.12000703066587448,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 0.8999999761581421,
+        "gradient_norm": 0.332421213388443,
+        "gradient_row_pair_cosine_mean": 0.0722218006849289,
+        "gradient_mean_row_to_feature_mean_cosine": -0.5366939902305603,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+        "gradient_common_direction_norm": 0.07437800616025925,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 1.3825602531433105,
+        "gradient_cosine_with_legacy": 0.5159249901771545
+      },
+      "running_poststep_atomic": {
+        "loss": -0.181146040558815,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.8696494698524475,
+        "gradient_row_pair_cosine_mean": 0.07222174853086472,
+        "gradient_mean_row_to_feature_mean_cosine": -0.5366939902305603,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+        "gradient_common_direction_norm": 0.26709920167922974,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 0.0,
+        "gradient_cosine_with_legacy": 0.3638192117214203
+      },
+      "input_centered_atomic": {
+        "loss": -0.1811460554599762,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.5622634291648865,
+        "gradient_row_pair_cosine_mean": 0.018584227189421654,
+        "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+        "gradient_common_direction_norm": 0.08395879715681076,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 6.705522537231445e-07,
+        "gradient_cosine_with_legacy": 0.5451622605323792
+      }
+    }
+  },
+  "partitioned_report": {
+    "feature_count": 5,
+    "feature_dimension": 8,
+    "feature_mean_norm": 1.4439332485198975,
+    "feature_centered_rms": 1.3347795009613037,
+    "reference_credit_event_count": 11,
+    "intercept": -0.2,
+    "learning_rate": 0.0002,
+    "modes": {
+      "legacy_batch": {
+        "loss": -0.181146040558815,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.09824255108833313,
+        "gradient_row_pair_cosine_mean": 0.07754494994878769,
+        "gradient_mean_row_to_feature_mean_cosine": 0.011556604877114296,
+        "gradient_abs_row_to_feature_mean_cosine": 0.38033509254455566,
+        "gradient_common_direction_norm": 0.023839592933654785,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 0.0,
+        "gradient_cosine_with_legacy": 1.0000001192092896
+      },
+      "running_current": {
+        "loss": -0.12000703066587448,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 0.8999999761581421,
+        "gradient_norm": 0.332421213388443,
+        "gradient_row_pair_cosine_mean": 0.0722217932343483,
+        "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+        "gradient_common_direction_norm": 0.07437800616025925,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 1.382560133934021,
+        "gradient_cosine_with_legacy": 0.5159251689910889
+      },
+      "running_poststep_atomic": {
+        "loss": -0.181146040558815,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.8696495294570923,
+        "gradient_row_pair_cosine_mean": 0.07222172617912292,
+        "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+        "gradient_common_direction_norm": 0.26709920167922974,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 0.0,
+        "gradient_cosine_with_legacy": 0.3638196289539337
+      },
+      "input_centered_atomic": {
+        "loss": -0.1811460554599762,
+        "active_fraction": 0.550000011920929,
+        "active_mask_agreement_with_legacy": 1.0,
+        "gradient_norm": 0.5622634887695312,
+        "gradient_row_pair_cosine_mean": 0.018584227189421654,
+        "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+        "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+        "gradient_common_direction_norm": 0.08395880460739136,
+        "one_step_active_mask_change_fraction": 0.0,
+        "forward_max_abs_difference_from_legacy": 6.556510925292969e-07,
+        "gradient_cosine_with_legacy": 0.5451624989509583
+      }
+    }
+  }
+}

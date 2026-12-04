@@ -2,7 +2,7 @@
 
 ## Status
 
-Current implementation: **1.16.0** (fixed-DG action-memory qualification, plus writable-path, transfer and checkpoint audits; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
+Current implementation: **1.17.0** (fixed-DG action-memory qualification, plus writable-path, transfer and checkpoint audits; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
 **`intrmotiv/study/v1`**. Canonical code: `hpc_runs/intrmotiv_study/`.
 Reference study: `hpc_runs/studies/graph_stabilized_recruitment.study.json`
 
@@ -86,6 +86,21 @@ normally contribute:
 1. one reviewed `*.study.json` file;
 2. optionally, a thin Sample Factory experiment module;
 3. only genuinely novel scientific diagnostics or plots.
+
+## Metrics that apply to selected conditions
+
+Use optional `analysis.metric_where` for metrics that have no scientific
+definition in some arms. Each metric maps to an exact selector over the run
+identity, factors or metadata. For example, auxiliary losses select
+`{"memory_auxiliary_enabled": true}` when the memory factor declares that
+boolean. Validation rejects unknown metrics/fields and empty selections.
+
+`collect-online --latest-common --export-histories` requires all applicable
+histories. Inapplicable cells receive `metric__applicable=false`, NaN values
+and zero observation counts. They contribute no finite auxiliary contrast.
+Missing applicable data still fail the strict collection gate. These rules
+avoid treating an absent loss as a zero-valued result or requiring an auxiliary
+metric from the original baseline.
 
 ## Codex-efficiency rule
 

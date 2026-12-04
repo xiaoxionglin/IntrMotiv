@@ -95,9 +95,9 @@ observed in an executed matched-start intervention.
 | Runtime mechanism/core/learner | [Full suite log](qualification/runtime_tests.log): 576 passed, 15 skipped |
 | Actual runtime parser for all eight arms | Passed for all 80-cell production conditions and all eight short qualification cells; inherited recruitment-only goal-adapter reset disabled |
 | Local native DMLab smoke | 80 real decisions and one actual learner auxiliary update pass with cached ImageNet trunk and an explicitly once-calibrated random-DG fixture; this does not qualify the declared learned DG source |
-| Source checkpoint and native sensory activity | Pending NEMO2 access |
-| Compute-node short qualification and exact reload | Pending source release, runtime tests and Slurm preflight |
-| Resource/storage/queue audit | Pending NEMO2 access; all declared write roots use `fr_xl1014-corridor-geometry` |
+| Source checkpoint and native sensory activity | Hash/config verified; learned-source native gate 9011145 passed |
+| Compute-node short qualification and exact reload | Eight short runs submitted; tensor/reload gates pending |
+| Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; training resource measurements pending |
 | Production launcher print-only audit | Pending remote qualification |
 | Production submission | **0/80 receipts; none claimed submitted** |
 
@@ -189,7 +189,30 @@ assertions. A compute-node diagnostic records the actual numerical difference.
 The failed log is preserved. No production learning code was changed by this
 fixture correction.
 
-Revised native gate `9011145` is pending completion.
+Revised native gate `9011145` completed with exit 0:0 in 7m15s. Its suite
+passed 639 tests with 15 skips. The [native certificate](qualification/remote_20261204/native_auxiliary.json)
+loads the declared learned source, checks 80 factual transitions with all five
+actions, and verifies nonzero updated transport/head parameters, exact frozen
+encoder/BN and zero replay error. DG activity was 0.02083. This is a mechanics
+qualification, not a trained prediction or control result.
+
+The eight 1,048,576-frame training qualifications were then submitted once as
+`9011288`, `9011289`, and `9011291`–`9011296`. The
+[submitted audit](qualification/remote_20261204/submitted_audit.json) binds all
+eight receipts to qualification fingerprint
+`e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245`
+and runtime commit `1a32768c5104fd6f5be06cf55625275771307cf9`.
+They remain separate from the 80 production cells. A dependent audit job, `9011352`,
+will check frozen/learned tensors, eight exact learner reloads and all declared
+online spatial snapshots, then render the telemetry manifest.
+
+Workflow 1.17.0 adds explicit metric applicability for production: the original
+baseline has no auxiliary statistics. Local real-event tests keep that absence
+explicit while still rejecting missing metrics in supervised arms. This
+analysis-only update leaves training modules unchanged. The running
+qualification release remains frozen at 1.16.0; the
+[1.17 candidate](qualification/remote_20261204/production_candidate_1_17.json)
+will receive a fresh remote print-only review before production.
 
 The prelaunch review also found that the draft did not enable initial
 checkpoints. Both unsubmitted studies now request them. Workflow 1.16.0 adds
