@@ -129,5 +129,7 @@ seven horizons, uses a resolved scalable DejaVu Sans font, and preserves editabl
 [SVG](figures/recursive_prediction.svg) and [PDF](figures/recursive_prediction.pdf)
 originals. The [figure manifest](figures/figure_manifest.json) records source
 hashes, font, versions and encodings. Exported PNG previews were visually checked
-for legibility, overlap and clipping; marker and line-style differences retain
-the main distinction in grayscale.
+for legibility, overlap and clipping, including a grayscale preview. Minimum
+text remains 12.33 pt when the 1,217-pixel figure is displayed at 1,000 pixels
+on a 220-PPI screen; the renderer checks this explicitly. Marker and line-style
+differences retain the main distinction in grayscale.

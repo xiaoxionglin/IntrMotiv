@@ -6,6 +6,7 @@ Run this file with the project SF_git Python environment from any directory.
 from pathlib import Path
 import hashlib
 import json
+import struct
 
 import matplotlib
 matplotlib.use('Agg')
@@ -27,7 +28,10 @@ STYLES = {
 
 def save(fig, name):
     for extension in ('png', 'svg', 'pdf'):
-        fig.savefig(OUT / f'{name}.{extension}', dpi=150, bbox_inches='tight')
+        path = OUT / f'{name}.{extension}'
+        fig.savefig(path, dpi=150, bbox_inches='tight')
+        if extension == 'svg':
+            path.write_text('\n'.join(line.rstrip() for line in path.read_text().splitlines())+'\n')
     plt.close(fig)
 
 
@@ -49,10 +53,10 @@ def main():
     assert len(seeds) == 10 and set(records.memory) == set(STYLES)
     font = font_manager.findfont('DejaVu Sans', fallback_to_default=False)
     assert Path(font).suffix.lower() in {'.ttf', '.otf'}
-    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 18,
-                         'axes.titlesize': 20, 'axes.labelsize': 18,
-                         'xtick.labelsize': 18, 'ytick.labelsize': 18,
-                         'legend.fontsize': 16, 'svg.fonttype': 'none',
+    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 22,
+                         'axes.titlesize': 24, 'axes.labelsize': 22,
+                         'xtick.labelsize': 22, 'ytick.labelsize': 22,
+                         'legend.fontsize': 22, 'svg.fonttype': 'none',
                          'axes.spines.top': False, 'axes.spines.right': False})
     OUT.mkdir(exist_ok=True)
     curves = records[records.stratum == 'all']
@@ -107,11 +111,19 @@ def main():
     save(fig, 'unseen_composition_contrast')
     sources = [DATA / name for name in ('records.csv', 'paired_contrasts.csv',
                'contrast_summary.csv', 'analysis_manifest.json')] + [Path(__file__)]
+    display = {}
+    for path in OUT.glob('*.png'):
+        width, height = struct.unpack('>II', path.read_bytes()[16:24])
+        minimum_points = 22 * 150 * 1000 / (width * 220)
+        assert minimum_points >= 12, 'Text must remain at least 12 pt at the intended report display size'
+        display[path.name] = dict(width=width, height=height,
+                                  minimum_displayed_points=minimum_points)
     (OUT / 'figure_manifest.json').write_text(json.dumps({
         'study_sha256': manifest['study_sha256'], 'protocol_sha256': manifest['protocol_sha256'],
         'source_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                           for p in sources},
         'font': font, 'matplotlib': matplotlib.__version__, 'seeds': seeds,
+        'display_check': {'intended_width_pixels': 1000, 'screen_ppi': 220, 'images': display},
         'replication_unit': manifest['replication_unit'],
         'curves': 'All test windows; thin lines individual fits, thick lines arithmetic seed means; logarithmic axes.',
         'contrast': '263 unseen eight-action windows; 10 paired seed differences; existing pointwise paired-bootstrap 95% CI, 10000 resamples.',

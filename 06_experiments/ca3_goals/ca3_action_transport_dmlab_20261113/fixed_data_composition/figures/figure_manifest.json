@@ -6,7 +6,7 @@
     "analysis/paired_contrasts.csv": "cbd9d917dcfc6a03af99545fbcc5a2a6a07e9f9ff4bbc92e197c37382a20f8e1",
     "analysis/contrast_summary.csv": "4e2281fd7d67f06953150159743c4d9785e78968c3b9893a15d5db8ce17d9bd1",
     "analysis/analysis_manifest.json": "ac6469206dea9d0e08449c728987861be6e8c41d97935b521b93eaa8755e4221",
-    "render_figures.py": "3b65b33dc57ede11db0fb77204ad5dee4568ef11796455e1460419c81a98b8ea"
+    "render_figures.py": "81a9971548304c257eda490e4cda3a4e212bfb3030e8371cabd8b28332dff159"
   },
   "font": "/home/xiaoxiong/miniforge3/envs/SF_git/lib/python3.10/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
   "matplotlib": "3.10.8",
@@ -22,6 +22,22 @@
     2026,
     9999
   ],
+  "display_check": {
+    "intended_width_pixels": 1000,
+    "screen_ppi": 220,
+    "images": {
+      "unseen_composition_contrast.png": {
+        "width": 1217,
+        "height": 1067,
+        "minimum_displayed_points": 12.325390304026294
+      },
+      "recursive_prediction.png": {
+        "width": 1217,
+        "height": 1067,
+        "minimum_displayed_points": 12.325390304026294
+      }
+    }
+  },
   "replication_unit": "optimizer seeds conditional on one fixed sensory dataset and DG",
   "curves": "All test windows; thin lines individual fits, thick lines arithmetic seed means; logarithmic axes.",
   "contrast": "263 unseen eight-action windows; 10 paired seed differences; existing pointwise paired-bootstrap 95% CI, 10000 resamples.",
