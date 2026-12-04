@@ -1,0 +1,53 @@
+{
+  "runtime_commit": "b15ee962a0ad0cd45c8f3a8e7101845503ec4022",
+  "prior_job": "9012559",
+  "prior_failure": "Guard rejected legacy graph-derived qualification protocol before native collection",
+  "analysis_protocol_override": {
+    "schema": "intrmotiv/analysis-qualification-override/v1",
+    "qualification_only": true,
+    "donor_study_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
+    "production_study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+    "intervention": {
+      "protocol": "target-control-intervention-v1",
+      "target_frames": [
+        1048576
+      ],
+      "freeze_policy": true,
+      "freeze_graph": true,
+      "exclusive_source_only": true,
+      "alternative_targets": 3,
+      "decision_cap": 25000,
+      "record_orientation_bins": true,
+      "source_context_matched_shuffle": false,
+      "counterfactual_action_sensitivity": true,
+      "evaluation": "landmark-matched-commands-v1",
+      "max_sources": 3,
+      "targets_per_source": 2,
+      "repeats": 2,
+      "discovery_multiplier": 10,
+      "target_selection": "cyclic_independently_calibrated_targets",
+      "common_target_panel": true,
+      "physical_horizon": 64,
+      "prefix_cap": 128,
+      "physical_calibration": "common factual panel training episodes only; 100-unit occupancy-normalized peak cells with >=10 visits; retain coincident and missing peaks"
+    },
+    "discovery_seeds": 8,
+    "scope": "Native common-prefix and cross-process merge mechanics; no training or efficacy comparison"
+  },
+  "analysis_protocol_sha256": "d674c71f76cdeb83bb24c9448c99adddc326820390f21d7ac82f30a598ab8b0a",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/prefix_process_gate_v2_20261204/slurm-%j.out",
+    "--error",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/prefix_process_gate_v2_20261204/slurm-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_prefix_native_gate_v2.sbatch"
+  ],
+  "files": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_prefix_native_gate_v2.py": "c31abc333c498cb03b643ae2c4e0ed87c6e496a63529884fbdb471a14205c2fd",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_prefix_native_gate_v2.sbatch": "5c822546118316c57a6821b3b929074d4a675f1b6893a8d500b84eb5d0a1d196",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/prefix_process_gate_v2_20261204/manifest/study_manifest.json": "b2721565e62ddf3b68963c8acdaf01c719cbce0ad0bcc22f56d716c20514c284",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/prefix_process_gate_v2_20261204/manifest/intervention_manifest.tsv": "23c5cdfaa1175eea35a0b9cada6d0f5ec3192bcf96e959c5fd1aefe3a1d07e7b"
+  }
+}

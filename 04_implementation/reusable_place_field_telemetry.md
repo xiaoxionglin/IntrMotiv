@@ -946,6 +946,24 @@ Print source IDs in each ordinary command; audit disjoint shards and merge
 source coverage, missingness, failures, and censoring before interpreting the
 full panel. The qualification's single-run effect is not a batch estimate.
 
+The action-transport evaluation extension now stores a common factual prefix
+panel and delegates bounded children to the same matched-command backend.
+`matched_process_evaluation.py` uses at most sixteen fresh reconstructions per
+discovery child and four starts per execution child, plus the loader's initial
+environment. One ordinary manifest job owns these child processes; no Slurm
+array is introduced. Set `INTRMOTIV_TARGET_REGIONS` and either
+`INTRMOTIV_PREFIX_DISCOVERY_SEEDS` or `INTRMOTIV_COMMON_PREFIX_PANEL`; the
+submitter exposes these inputs in its print-only command. Source witnesses are
+selected without command outcomes, and the same panel is replayed by every
+model. Physical observations and pose are compared across models; each model
+reconstructs its own recurrent state. The optional previous-action channel is
+checked against the retained word because baseline environments omit it.
+The parent requires every declared cross-scored trial before merging and
+reports censoring bounds with a fixed physical-entry denominator. Existing
+outputs are not silently reused after child failures. Local focused tests pass;
+native deployment and qualification are tracked in the
+[action-transport execution record](../06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
+
 In that same study, twelve twenty-episode uniform-random JSON outputs were
 byte-identical because geometry, action set, reset seeds, and action seeds
 matched. A future manifest-aware baseline-reuse contract could avoid

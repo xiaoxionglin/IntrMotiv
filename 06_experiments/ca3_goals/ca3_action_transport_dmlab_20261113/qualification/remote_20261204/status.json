@@ -51,7 +51,7 @@
   "qualification_study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
   "post_training_gate_job_id": "9011352",
   "production_candidate_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
-  "local_workflow_version": "1.17.1",
+  "local_workflow_version": "1.18.0",
   "qualified_training_workflow_version": "1.16.0",
   "latest_runtime_branch_commit": "998bdcee482f4f2d899a95a02f6ae7c0dc93869c",
   "qualification_status": "All release gates passed",
@@ -189,5 +189,30 @@
     "9012471"
   ],
   "production_release_record": "../../production_release/submitted_audit.json",
-  "production_source_frozen": true
+  "production_source_frozen": true,
+  "analysis_runtime_branch_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
+  "analysis_runtime_deployed_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
+  "analysis_prefix_native_gate": "9012584",
+  "analysis_prefix_native_gate_state": "COMPLETED",
+  "analysis_prefix_prior_gate": {
+    "job": "9012559",
+    "state": "FAILED",
+    "reason": "Legacy qualification manifest lacks the required common-panel protocol; stopped before native collection"
+  },
+  "production_last_observed": {
+    "utc": "2026-12-04T19:47:39+00:00",
+    "running": 80,
+    "pending": 0,
+    "positive_saved_checkpoints": 80,
+    "minimum_checkpoint_frames": 1507328,
+    "maximum_checkpoint_frames": 6881280,
+    "reported_errors": 0,
+    "stalled_checkpoint_progress": 0
+  },
+  "analysis_prefix_native_gate_passed": true,
+  "analysis_focused_tests": {
+    "local": 100,
+    "local_subtests": 8,
+    "remote": 100
+  }
 }

@@ -1,0 +1,73 @@
+{
+  "analysis_rows": 16,
+  "batch_name": "intrmotiv_ca3_action_transport_qualification_mesa_20261204",
+  "expected_runs": 8,
+  "intervention": {
+    "protocol": "target-control-intervention-v1",
+    "target_frames": [
+      1048576
+    ],
+    "freeze_policy": true,
+    "freeze_graph": true,
+    "exclusive_source_only": true,
+    "alternative_targets": 3,
+    "decision_cap": 25000,
+    "record_orientation_bins": true,
+    "source_context_matched_shuffle": false,
+    "counterfactual_action_sensitivity": true,
+    "evaluation": "landmark-matched-commands-v1",
+    "max_sources": 3,
+    "targets_per_source": 2,
+    "repeats": 2,
+    "discovery_multiplier": 10,
+    "target_selection": "cyclic_independently_calibrated_targets",
+    "common_target_panel": true,
+    "physical_horizon": 64,
+    "prefix_cap": 128,
+    "physical_calibration": "common factual panel training episodes only; 100-unit occupancy-normalized peak cells with >=10 visits; retain coincident and missing peaks"
+  },
+  "intervention_rows": 8,
+  "run_discovery_mode": "training",
+  "schema": "intrmotiv/study/v1",
+  "study_id": "ca3_action_transport_qualification_mesa_20261204",
+  "study_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
+  "study_spec": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_evaluation_20261204/hpc_runs/studies/ca3_action_transport_qualification_mesa_20261204.study.json",
+  "study_workflow_version": "1.17.0",
+  "telemetry_protocol": "dg-place-fields-v1",
+  "training_mode": "sample_factory",
+  "trajectory_rows": 16,
+  "workflow_version": "1.17.1",
+  "analysis_qualification_override": {
+    "schema": "intrmotiv/analysis-qualification-override/v1",
+    "qualification_only": true,
+    "donor_study_sha256": "2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe",
+    "production_study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+    "intervention": {
+      "protocol": "target-control-intervention-v1",
+      "target_frames": [
+        1048576
+      ],
+      "freeze_policy": true,
+      "freeze_graph": true,
+      "exclusive_source_only": true,
+      "alternative_targets": 3,
+      "decision_cap": 25000,
+      "record_orientation_bins": true,
+      "source_context_matched_shuffle": false,
+      "counterfactual_action_sensitivity": true,
+      "evaluation": "landmark-matched-commands-v1",
+      "max_sources": 3,
+      "targets_per_source": 2,
+      "repeats": 2,
+      "discovery_multiplier": 10,
+      "target_selection": "cyclic_independently_calibrated_targets",
+      "common_target_panel": true,
+      "physical_horizon": 64,
+      "prefix_cap": 128,
+      "physical_calibration": "common factual panel training episodes only; 100-unit occupancy-normalized peak cells with >=10 visits; retain coincident and missing peaks"
+    },
+    "discovery_seeds": 8,
+    "scope": "Native common-prefix and cross-process merge mechanics; no training or efficacy comparison"
+  },
+  "analysis_protocol_sha256": "d674c71f76cdeb83bb24c9448c99adddc326820390f21d7ac82f30a598ab8b0a"
+}

@@ -342,12 +342,39 @@ Recent main commits `10cd0e57` and `fefc7eb7` certify another consumer of the
 same native replay backend; they do not supply a persisted common prefix panel.
 Their stop-time warning is respected here by scoring every command over the
 same fixed physical horizon instead of ending at its own goal.
+The implemented evaluation extension (`b15ee962`) passes 37 focused local
+tests. Native gate `9012584` completed successfully in 19m32s: five child
+processes, six nonempty source prefixes, exact BASE/TAG_R2 replay and complete
+cross-score denominators. It collects first exclusive
+source witnesses within prespecified random-action prefixes, then selects the
+earliest seed witnesses per source without consulting command outcomes.
+Execution reuses the same physical starts for every model, reconstructs each
+model's own recurrent state, and merges only complete declared trial shards.
+Physical-entry identification bounds retain terminal unknowns in a fixed
+denominator. Production training source and the submitted StudySpec are frozen.
+The first process-backend gate (`9012559`) stopped before native collection
+because its donor qualification manifest still declared graph-derived targets.
+It passed all 37 focused tests. Corrected gate `9012584` uses an explicitly
+reviewed analysis-only override: three sources, two repeats/targets, eight
+discovery seeds and a 64-decision horizon. The original qualification and
+production StudySpecs remain unchanged. The gate requires multiple native
+child processes, nonempty prefixes and both BASE and TAG_R2 checkpoints.
+The geometric-context sidecar (`0edae3a1`) separately passes 14 local tests;
+its native integration gate is next. Its wall labels are geometric proximity, and
+its loop labels are quantized pose revisits, without claiming native collision
+flags or exact route aliasing.
+
+Workflow 1.18.0 adds complete-denominator prediction aggregation. The adapter
+requires all 80 reports and the canonical terminal manifest, retains undefined
+forecasts and intentional no-predictor arms, and resamples paired learning
+seeds for uncertainty. The combined local workflow/evaluator suite passes
+100 tests plus eight subtests. Training remains pinned to workflow 1.17.1.
 
 | Component | Required analysis and current missing input |
 | --- | --- |
-| Sensory prediction | Common factual panel; DG active/zero/event and bypass errors, horizons 1/2/4/8/16/32/64, state-only fitted baseline, zero/persistence/train-frequency controls, action support. No production panel or model yet. |
+| Sensory prediction | Common factual panel; DG active/zero/event and bypass errors, horizons 1/2/4/8/16/32/64, state-only fitted baseline, zero/persistence/train-frequency controls, action support. Production checkpoints are progressing; terminal model evaluation is pending. |
 | Counterfactual prediction | Exact-start executed alternative commands with frozen models; recursive sensory predictions along each executed action sequence, shared-start certificate and failed/censored trials. Not supplied by a predicted branch alone. |
-| Place fields | Manifest-driven 10k-decision evaluations, seed 99 at five ages and all ten terminal seeds; thresholded/pre-threshold maps, silence, active-only cosine, information and peak diversity. No checkpoints yet. |
+| Place fields | Manifest-driven 10k-decision evaluations, seed 99 at five ages and all ten terminal seeds; thresholded/pre-threshold maps, silence, active-only cosine, information and peak diversity. Declared terminal checkpoints are pending. |
 | Trajectories | Occupancy and segmented paths, reset boundaries, matched checkpoint and terminal summaries. Common-panel and own-policy trajectories stay distinct. |
 | Graphs | Complete directed attempted/unattempted edge support, reliability/connectivity and prospective outcomes. Graph confidence is separate from physical success. |
 | Goal control | Frozen matched-start alternative target commands using the existing backend, physical arrivals versus detector hits, action change, time, failures/censoring and source/goal exposure. |

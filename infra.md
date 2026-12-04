@@ -1679,6 +1679,17 @@ use this log for the infrastructure needed to resolve them.
   paired target comparisons, no missing starts or censoring, and no native
   crash. The remaining 159 ordinary jobs await a final print-only audit and
   submission; a complete audited merge remains pending.
+  For the action-transport study, evaluation-only runtime `b15ee962` adds
+  persisted common source prefixes and bounded native child processes inside
+  each ordinary manifest job. Thirty-seven focused local tests pass, including
+  exact cross-model observations, each model's own recurrent replay, missing
+  and duplicate shard rejection, and fixed-denominator censoring bounds.
+  Native qualification `9012584` passed in 19m32s: five child processes, six
+  nonempty prefixes, identical physical starts, exact model-specific recurrent
+  replay and complete cross-score denominators. The first attempt `9012559`
+  correctly rejected a legacy graph-derived protocol before collection; the
+  corrected manifest explicitly records its analysis-only override. The 80 submitted production training jobs
+  remain pinned to `998bdcee`; the evaluation extension does not alter them.
   Evidence is tracked in the
   [corridor record](06_experiments/environments_transfer/corridor_geometry_20260919.md).
 - **Acceptance:** Nine maps connected and nested, common spawns, exact replay,

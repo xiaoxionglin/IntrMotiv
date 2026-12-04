@@ -474,6 +474,22 @@ Standard outputs are:
 `analyze-csv` applies the same validation and statistics to an existing
 standardized `per_run.csv`. It requires exactly one row for every declared run.
 
+For prediction metrics with possible nonfinite forecasts, the shared Python
+APIs `summarize_records` and `linear_contrasts` support
+`require_complete=True` from workflow 1.18.0. They retain expected and missing
+replicate counts and leave aggregate moments undefined when any declared
+replicate is unavailable. Callers must still materialize the complete cohort;
+this option cannot infer records absent from its input. Existing callers keep
+their default finite-subset behavior.
+
+The action-transport adapter `hpc_runs/ca3_action_transport_analysis.py` verifies
+all declared reports and the canonical terminal checkpoint manifest before
+using this mode. Common-data comparisons require identical panel and encoded
+sensory hashes. Active-event and coordinate errors use their actual support,
+and uncertainty resamples learning seeds. Own-policy results remain a separate
+data regime. Deploy and qualify analysis changes in a separate source release;
+never change a submitted training StudySpec to adopt a newer analysis version.
+
 ### Reusable scalar histories (1.10.1)
 
 Add `--export-histories --loader-backend process` when learning curves or multiple
