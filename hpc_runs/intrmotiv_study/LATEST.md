@@ -8,6 +8,7 @@
 - NEMO2 verified 1.15.0 source: `/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_cue_expanded_20261104/hpc_runs/intrmotiv_study/` (runtime `be7fcbab`; 147 training/workflow tests and four launcher tests pass locally and on NEMO2)
 - NEMO2 verified 1.15.2 audit source: `/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_cue_audit_v1152_20261104/hpc_runs/intrmotiv_study/` (runtime `d5fe0218`; 113 focused tests plus six negative subtests pass locally and on NEMO2; the training release above remains unchanged)
 - NEMO2 active checkout: `/home/fr/fr_xl1014/SF_git_XXL/SF_hipposlam/` (still workflow 1.10.1 while jobs use it)
+- NEMO2 action-CA3 analysis release: `/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_evaluation_20261204/` (workflow 1.18.0, runtime `7a00f7d5`, 28 focused final-analysis tests pass remotely; the 80 training jobs remain frozen at `998bdcee`, workflow 1.17.1).
 - Canonical guide: `04_implementation/standardized_study_workflow.md`
 - Reference study: `hpc_runs/studies/graph_stabilized_recruitment.study.json`
 

@@ -190,8 +190,8 @@
   ],
   "production_release_record": "../../production_release/submitted_audit.json",
   "production_source_frozen": true,
-  "analysis_runtime_branch_commit": "630a7afafc8a6504d6b7b6351163ba5e7ea869ad",
-  "analysis_runtime_deployed_commit": "630a7afafc8a6504d6b7b6351163ba5e7ea869ad",
+  "analysis_runtime_branch_commit": "7a00f7d57272a5e01a7714defa01fb36960ec522",
+  "analysis_runtime_deployed_commit": "7a00f7d57272a5e01a7714defa01fb36960ec522",
   "analysis_prefix_native_gate": "9012584",
   "analysis_prefix_native_gate_state": "COMPLETED",
   "analysis_prefix_prior_gate": {
@@ -289,5 +289,7 @@
     "state": "COMPLETED",
     "elapsed": "00:00:24",
     "visual_review_passed": true
-  }
+  },
+  "final_analysis_remote_tests_passed": 28,
+  "terminal_evaluation_submission": "Prepared, not submitted; require 9012787 completion and print-only review"
 }
