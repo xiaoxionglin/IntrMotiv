@@ -96,7 +96,7 @@ observed in an executed matched-start intervention.
 | Actual runtime parser for all eight arms | Passed for all 80-cell production conditions and all eight short qualification cells; inherited recruitment-only goal-adapter reset disabled |
 | Local native DMLab smoke | 80 real decisions and one actual learner auxiliary update pass with cached ImageNet trunk and an explicitly once-calibrated random-DG fixture; this does not qualify the declared learned DG source |
 | Source checkpoint and native sensory activity | Hash/config verified; learned-source native gate 9011145 passed |
-| Compute-node short qualification and exact reload | Eight short runs submitted; tensor/reload gates pending |
+| Compute-node short qualification and exact reload | First eight stalled at zero frames on Mesa shader-cache locks and were audited/cancelled; corrected replacement pending |
 | Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; training resource measurements pending |
 | Production launcher print-only audit | Pending remote qualification |
 | Production submission | **0/80 receipts; none claimed submitted** |
@@ -205,6 +205,35 @@ and runtime commit `1a32768c5104fd6f5be06cf55625275771307cf9`.
 They remain separate from the 80 production cells. A dependent audit job, `9011352`,
 will check frozen/learned tensors, eight exact learner reloads and all declared
 online spatial snapshots, then render the telemetry manifest.
+
+The eight short runs subsequently stalled before their first learner update.
+A compute-node inspection identified an exclusive `flock` on Mesa's shared
+shader-cache database. A saved cancellation audit verified zero learner frames
+in every row; only those eight jobs and dependent gate `9011352` were cancelled.
+Their manifests, logs and zero-frame checkpoints are retained. The corrected
+template disables Mesa's on-disk shader cache, without changing training code
+or learning settings. The separately named
+[replacement qualification](../../../hpc_runs/studies/ca3_action_transport_qualification_mesa_20261204.study.json)
+has workflow 1.17.0 and SHA
+`2ecc43c7edfe13b8b5259e221fae8ba68aad76bd4ab677a9314a14256ff22bbe`.
+It is an operational replacement, not another production matrix. Runtime
+`cfeb91c4afe7ca0e0a3b0ddaa4193067f414c69e` is pushed and remote-verified.
+
+The corrected qualification passed 72 remote workflow tests and its print-only
+review, then submitted exactly eight new rows with receipts `9011800`–`9011803`
+and `9011805`–`9011808`. Dependent tensor/reload/spatial gate `9011814` is queued.
+The earlier eight cancelled qualifications remain excluded from scientific
+results. Production still has zero receipts. This recovery changes only the
+renderer cache environment, study/output identities and analysis applicability.
+
+The canonical matched-command evaluator now optionally records factual action
+words and sensory outcomes for every exactly replayed branch. Recursive model
+forecasts use only the branch's initial memory and executed word. Terminal
+reset observations are excluded. Physical target regions come from independent
+calibration episodes and remain distinct from detector hits; silence and
+coincident field peaks are preserved. Twenty-one focused local evaluator tests
+pass. These analysis changes still require native qualification and are kept
+separate from the source currently running the eight training qualifications.
 
 Workflow 1.17.0 adds explicit metric applicability for production: the original
 baseline has no auxiliary statistics. Local real-event tests keep that absence

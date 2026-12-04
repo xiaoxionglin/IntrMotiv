@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-12-04T17:39:44.610726+00:00",
+  "reason": "All eight qualification learners remain at zero frames. Compute-node /proc PID 2836714 syscall 73 flock fd48 LOCK_EX blocked in wekafs_lock_helper; fd48 resolves to shared Mesa mesa_shader_cache_db/part0/mesa_cache.db. Disable on-disk shader cache in replacement template.",
+  "evidence": [
+    {
+      "job_id": "9011288",
+      "run": "00_ACTQ_BASE_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,530][2909439] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:42,535][2909439] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (49)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,645][2909442] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:42,648][2909442] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (50)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,834][2909440] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:42,835][2909440] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:42,835][2909440] {'worker_index': 7, 'vector_index': 1, 'env_id': 15} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,835][2909440] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,835][2909440] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:42,836][2909440] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,055][2909440] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,058][2909440] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (51)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011289",
+      "run": "00_ACTQ_SCALAR_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:38,923][2890074] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:38,923][2890074] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,077][2889971] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:39,081][2889971] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:39,081][2889971] {'worker_index': 13, 'vector_index': 1, 'env_id': 27} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,081][2889971] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,081][2889971] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,081][2889971] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,351][2890074] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:39,357][2890074] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (35)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:39,368][2889971] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:39,376][2889971] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (36)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011291",
+      "run": "00_ACTQ_PAR_LINEAR_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[36m[2026-12-04 18:39:43,588][1187864] {'worker_index': 23, 'vector_index': 1, 'env_id': 47} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,588][1187864] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,588][1187864] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,589][1187864] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,718][1187864] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,724][1187864] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (56)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:44,233][1187817] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:44,236][1187817] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:44,237][1187817] {'worker_index': 5, 'vector_index': 1, 'env_id': 11} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:44,237][1187817] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:44,237][1187817] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:44,237][1187817] depth_sensor  dmlab env True\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011292",
+      "run": "00_ACTQ_PAR_MLP_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,689][562842] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,689][562842] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,745][562845] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,746][562845] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,747][562845] {'worker_index': 11, 'vector_index': 1, 'env_id': 23} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,747][562845] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,747][562845] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,747][562845] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,980][562845] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,987][562845] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (63)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,995][562842] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:51,001][562842] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (64)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011293",
+      "run": "00_ACTQ_TAG_R1_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[36m[2026-12-04 18:39:43,030][2564920] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (56)\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,037][2565054] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (57)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,053][2565036] using reduced action set!\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,057][2565037] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,058][2565037] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,059][2565037] {'worker_index': 25, 'vector_index': 1, 'env_id': 51} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,059][2565037] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,059][2565037] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,059][2565037] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,059][2565036] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (58)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:39:43,287][2565037] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:39:43,293][2565037] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (59)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011294",
+      "run": "00_ACTQ_TAG_R2_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[36m[2026-12-04 18:38:50,409][2836829] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (61)\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,413][2836833] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (62)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,450][2836719] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,455][2836719] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (63)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,621][2836830] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,623][2836830] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,623][2836830] {'worker_index': 22, 'vector_index': 1, 'env_id': 45} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,623][2836830] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,623][2836830] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,623][2836830] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,795][2836830] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,801][2836830] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (64)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011295",
+      "run": "00_ACTQ_TAG_R2_MLP_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:49,984][482229] using reduced action set!\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:49,989][482204] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:49,989][482229] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (62)\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:49,995][482204] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (63)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,245][482098] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,247][482098] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,247][482098] {'worker_index': 3, 'vector_index': 1, 'env_id': 7} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,247][482098] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,247][482098] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,247][482098] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:50,409][482098] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:50,413][482098] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (64)\u001b[0m"
+      ]
+    },
+    {
+      "job_id": "9011296",
+      "run": "00_ACTQ_SHARED_R1_S99",
+      "max_learner_frames": 0,
+      "last_lines": [
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,364][489610] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,364][489610] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,364][489533] Decorrelating experience for 0 frames...\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:51,366][489533] Using GPU 0 for DMLab rendering!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:51,366][489533] {'worker_index': 15, 'vector_index': 1, 'env_id': 31} level openfield_map2_fixed_loc3_fixedlength_noreward task id 0\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,366][489533] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,366][489533] True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,366][489533] depth_sensor  dmlab env True\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,532][489610] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:51,538][489610] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (63)\u001b[0m",
+        "\u001b[37m\u001b[1m[2026-12-04 18:38:51,562][489533] using reduced action set!\u001b[0m",
+        "\u001b[36m[2026-12-04 18:38:51,568][489533] Updated number of used seeds for level openfield_map2_fixed_loc3_fixedlength_noreward (64)\u001b[0m"
+      ]
+    }
+  ],
+  "accounting_before": "JobID|JobName|State|Elapsed|ExitCode|MaxRSS\n9011288|00_ACTQ_BASE_S99|RUNNING|00:16:02|0:0|\n9011288.batch|batch|RUNNING|00:16:02|0:0|\n9011288.extern|extern|RUNNING|00:16:02|0:0|\n9011289|00_ACTQ_SCALAR_S99|RUNNING|00:16:02|0:0|\n9011289.batch|batch|RUNNING|00:16:02|0:0|\n9011289.extern|extern|RUNNING|00:16:02|0:0|\n9011291|00_ACTQ_PAR_LINEAR_S99|RUNNING|00:15:51|0:0|\n9011291.batch|batch|RUNNING|00:15:51|0:0|\n9011291.extern|extern|RUNNING|00:15:51|0:0|\n9011292|00_ACTQ_PAR_MLP_S99|RUNNING|00:15:49|0:0|\n9011292.batch|batch|RUNNING|00:15:49|0:0|\n9011292.extern|extern|RUNNING|00:15:49|0:0|\n9011293|00_ACTQ_TAG_R1_S99|RUNNING|00:15:47|0:0|\n9011293.batch|batch|RUNNING|00:15:47|0:0|\n9011293.extern|extern|RUNNING|00:15:47|0:0|\n9011294|00_ACTQ_TAG_R2_S99|RUNNING|00:14:57|0:0|\n9011294.batch|batch|RUNNING|00:14:57|0:0|\n9011294.extern|extern|RUNNING|00:14:57|0:0|\n9011294.0|bash|COMPLETED|00:00:54|0:0|10120K\n9011294.1|bash|COMPLETED|00:01:38|0:0|33392K\n9011295|00_ACTQ_TAG_R2_MLP_S99|RUNNING|00:14:46|0:0|\n9011295.batch|batch|RUNNING|00:14:46|0:0|\n9011295.extern|extern|RUNNING|00:14:46|0:0|\n9011296|00_ACTQ_SHARED_R1_S99|RUNNING|00:14:36|0:0|\n9011296.batch|batch|RUNNING|00:14:36|0:0|\n9011296.extern|extern|RUNNING|00:14:36|0:0|\n9011352|ACTQ_RELOAD_AUDIT_20261204|PENDING|00:00:00|0:0|\n",
+  "policy": "Cancel only this audited failed qualification and its dependent audit. Preserve all artifacts. No production submitted."
+}

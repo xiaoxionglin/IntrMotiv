@@ -2242,6 +2242,20 @@ For each finding, record:
 
 # Diagnose stalled Sample Factory learner progress in short NEMO2 qualifications
 
+- **Additional startup failure, 4 December 2026:** All eight action-transport
+  qualification jobs (`9011288`, `9011289`, `9011291`–`9011296`) remained at zero
+  learner frames. A compute-allocation process inspection found rollout PID
+  2836714 in syscall 73 (`flock`), waiting for an exclusive lock on descriptor
+  48, the shared Mesa `mesa_shader_cache_db/part0/mesa_cache.db`; most workers
+  waited in `wekafs_lock_helper`. The exact manifest was audited at zero frames
+  and those jobs plus dependent audit `9011352` were cancelled, retaining their
+  files. The template now sets `MESA_SHADER_CACHE_DISABLE=true`, which disables
+  the disk shader cache according to the [Mesa documentation](https://docs.mesa3d.org/envvars.html).
+  Model and learning arguments are unchanged. A distinct eight-cell replacement
+  qualification is declared; recovery is not accepted until learner progress,
+  terminal tensor audit and exact reload pass. The 80 production cells remain
+  unsubmitted. See the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
+
 - **Recurring evidence, 10 October 2026:** Corrected-core encoder-wave job
   8322468 raised `Learner update invariant violated: fewer than two valid
   decisions reached PPO` near 0.5M frames. Workers stopped within 30 minutes,

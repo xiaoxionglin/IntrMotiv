@@ -148,6 +148,32 @@ replot from its `--source-bundle` without reading a checkpoint or launching an
 environment; the [cross-run poster survey](../06_experiments/results/A0_poster_analysis_20260926/cross_run_scatter/report.md)
 records the metric mapping and scope.
 
+## Executed sensory branches and calibrated physical targets
+
+The action-transport evaluation extends the existing matched-command backend.
+`target_control_interventions.py --record-sensory-branches` records each
+verified branch's initial state, executed actions, sensory outcomes and
+recursive predictions. Use the ordinary manifest runner with
+`INTRMOTIV_RECORD_SENSORY_BRANCHES=1`; bulk branch NPZs stay in the allocated
+workspace. A terminal step is censored because the batched wrapper may return
+the next episode's reset observation. The diagnostic does not claim that
+predicted actions were executed unless their branch was actually replayed.
+
+`ca3_action_prediction.py --calibrate-target-regions FILE` writes optional
+physical destination cells from the declared calibration episodes only.
+Cells require ten visits, use occupancy-normalized activity, and retain silent
+units and coincident peaks. These are bounded evaluation destinations, not a
+claim that every DG unit has one place field. Pass the provenance-bound JSON
+with `--target-regions FILE` or the manifest runner's
+`INTRMOTIV_TARGET_REGIONS` variable. Report actual region entry, starts already
+inside a region, missing targets, detector hits and episode censoring separately.
+
+Training and ordinary field/control evaluation templates disable Mesa's disk
+shader cache to avoid the observed shared database lock on the distributed
+filesystem. This changes caching only; the fixed visual trunk and rendering
+settings remain unchanged. The [action-transport execution record](../06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md)
+tracks local tests and pending native qualification of these additions.
+
 ## Authoritative Locations
 
 NEMO2 source checkout:
