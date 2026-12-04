@@ -190,7 +190,7 @@
   ],
   "production_release_record": "../../production_release/submitted_audit.json",
   "production_source_frozen": true,
-  "analysis_runtime_branch_commit": "574d555dc29ec97bf87cd3061acedca3e9652946",
+  "analysis_runtime_branch_commit": "244cce3459b27e0876c82aa1df9fdfde939fc42a",
   "analysis_runtime_deployed_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
   "analysis_prefix_native_gate": "9012584",
   "analysis_prefix_native_gate_state": "COMPLETED",
@@ -200,12 +200,12 @@
     "reason": "Legacy qualification manifest lacks the required common-panel protocol; stopped before native collection"
   },
   "production_last_observed": {
-    "utc": "2026-12-04T19:59:38+00:00",
+    "utc": "2026-12-04T20:30:09.108610+00:00",
     "running": 80,
     "pending": 0,
     "positive_saved_checkpoints": 80,
-    "minimum_checkpoint_frames": 2588672,
-    "maximum_checkpoint_frames": 8978432,
+    "minimum_checkpoint_frames": 5832704,
+    "maximum_checkpoint_frames": 13205504,
     "reported_errors": 0,
     "stalled_checkpoint_progress": 0
   },
@@ -233,5 +233,14 @@
   },
   "production_terminal_audit_job": "9012787",
   "production_terminal_audit_state": "SUBMITTED_WITH_AFTEROK_DEPENDENCY",
-  "production_terminal_audit_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/terminal_audit_v2_20261204"
+  "production_terminal_audit_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/terminal_audit_v2_20261204",
+  "silent_gap_analysis_local_tests": 21,
+  "analysis_availability_audit": {
+    "job": "9013074",
+    "state": "COMPLETED",
+    "elapsed": "00:00:34",
+    "passed": true,
+    "prespecified_cells": 8,
+    "missing_required_tags": 0
+  }
 }

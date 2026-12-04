@@ -1,0 +1,13 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/online_availability_20261204/slurm-%j.out",
+    "--error",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/online_availability_20261204/slurm-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_online_availability.sbatch"
+  ],
+  "script_sha256": "7872b80bb6d6efb81e626ebce4eeaf19304896fff7252c9f1675254e087ff6ff",
+  "scope": "Read-only declared-tag availability check; no native rollout or training"
+}

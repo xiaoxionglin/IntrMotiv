@@ -59,7 +59,8 @@ checkpoint listed in
 Its exact path is in the StudySpec. Remote hash/configuration, unchanged projection/BN and nonzero sensory activity
 passed the release gates.
 The workers are freshly trained under the same original goal-command
-interface; this is **not a pretrained-worker transfer test**.
+interface and matched settings/seeds. Seed labels do not imply bitwise identical
+worker tensors across differently sized memory inputs; this is **not a pretrained-worker transfer test**.
 
 The main on-policy training arms share settings and seeds. Their trajectories
 can diverge when their policies diverge, so these are not identical-data fits.
@@ -384,7 +385,10 @@ For terminal sensory analysis, use horizons 1/2/4/8/16/32/64 and source stride
 eight on the fixed common panel and on each separate 10k-decision own-policy
 panel. Calibration uses the first two episode IDs; test windows use subsequent
 episodes and never cross resets. These choices precede inspection of production
-efficacy. Frozen DG maps are identical functions across arms; own-policy field
+efficacy. Silent gaps are reported separately at 8–70 decisions (a factual landmark
+trace can survive) and at 71 or more decisions (the finite trace has expired).
+The latter cannot by itself test whether transport retains an extant landmark
+anchor. Frozen DG maps are identical functions across arms; own-policy field
 differences can reflect occupancy and sampling, not representation plasticity.
 
 The control-result adapter requires the same sealed prefix panel, complete
@@ -425,7 +429,9 @@ all 400 declared spatial snapshots, and render 112 field, 40 trajectory and
 step and a 5M-frame window; the exact shared endpoint is recorded. An initial
 pending audit (`9012785`) was withdrawn at zero execution to correct its
 assumption that periodic summaries necessarily end at exactly 75M frames.
-No training job or training budget changed.
+No training job or training budget changed. Early availability audit `9013074`
+confirmed every applicable declared analysis tag in the eight prespecified
+seed-99 cells; this checks instrumentation, not efficacy.
 
 ## Reproduction and continuation
 
