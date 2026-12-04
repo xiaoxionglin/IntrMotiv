@@ -1,0 +1,17 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/physical_strata_gate_20261204/slurm-%j.out",
+    "--error",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/physical_strata_gate_20261204/slurm-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_physical_native_gate.sbatch"
+  ],
+  "runtime_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
+  "scope": "separate native analysis qualification; no training",
+  "files": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_physical_native_gate.py": "927683efde8bb4ee8da38d9ce9580ea5311691b9491e782752105309c0202566",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_physical_native_gate.sbatch": "63d0668ea0674a0a04887e4baced2abb13d377f3e316ec0c40216467dace5e24"
+  }
+}

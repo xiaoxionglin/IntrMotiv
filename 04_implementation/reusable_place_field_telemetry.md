@@ -974,3 +974,10 @@ records acceptance criteria.
 For the 100-episode production coverage jobs, request an explicit longer wall
 limit (for example `--time-limit 24:00:00`), rather than the one-hour field-only
 default. Keep per-job TMPDIR short and beneath the allocated workspace root.
+
+The canonical submitter also supports `--record-observation-panel-dir DIR`: each
+selected manifest row writes `DIR/<label_suffix>.npz`, allowing own-policy
+sensory diagnostics without a second rollout. Single common-panel recording
+still requires one selected row. Existing outputs, duplicate names and path
+escapes fail before submission. Submission receipts use microsecond timestamps
+and exclusive creation so closely spaced calls cannot overwrite earlier jobs.

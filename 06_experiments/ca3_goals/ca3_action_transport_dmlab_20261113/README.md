@@ -360,7 +360,8 @@ discovery seeds and a 64-decision horizon. The original qualification and
 production StudySpecs remain unchanged. The gate requires multiple native
 child processes, nonempty prefixes and both BASE and TAG_R2 checkpoints.
 The geometric-context sidecar (`0edae3a1`) separately passes 14 local tests;
-its native integration gate is next. Its wall labels are geometric proximity, and
+native gate `9012757` passed in 3m10s, including archived-map/pose
+agreement, both predictor loads, frozen state and identical encoded senses. Its wall labels are geometric proximity, and
 its loop labels are quantized pose revisits, without claiming native collision
 flags or exact route aliasing.
 
@@ -369,6 +370,29 @@ requires all 80 reports and the canonical terminal manifest, retains undefined
 forecasts and intentional no-predictor arms, and resamples paired learning
 seeds for uncertainty. The combined local workflow/evaluator suite passes
 100 tests plus eight subtests. Training remains pinned to workflow 1.17.1.
+
+Full common-prefix discovery job `9012756` uses 480 fixed reset seeds
+(31000–31479), at most 128 decisions each, and four bounded child processes.
+Its donor is the prespecified short BASE seed-99 checkpoint, sharing the same
+frozen DG. The analysis-only fixture protocol is hashed
+`6b32993b6a224d9f75718d27cc532e3caad04275349e9fd6de543aaf8ce1e716`;
+no command outcome participates in source selection. The complete production
+control protocol remains 16 possible sources, eight repeats, three target
+commands and a fixed 256-decision horizon. Missing source witnesses are retained.
+
+For terminal sensory analysis, use horizons 1/2/4/8/16/32/64 and source stride
+eight on the fixed common panel and on each separate 10k-decision own-policy
+panel. Calibration uses the first two episode IDs; test windows use subsequent
+episodes and never cross resets. These choices precede inspection of production
+efficacy. Frozen DG maps are identical functions across arms; own-policy field
+differences can reflect occupancy and sampling, not representation plasticity.
+
+The control-result adapter requires the same sealed prefix panel, complete
+trials and all 80 terminal identities. It separates physical entry from DG
+hits, retains initially satisfied targets and terminal censoring counts, and
+reports sensory errors conditional on observed outcomes separately when any
+future outcomes are unavailable. Condition identification intervals are not
+misrepresented as differences of their lower endpoints.
 
 | Component | Required analysis and current missing input |
 | --- | --- |

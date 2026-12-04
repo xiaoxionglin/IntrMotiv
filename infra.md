@@ -213,6 +213,15 @@ use this log for the infrastructure needed to resolve them.
   checkpoint labels before rendering; report missing cells rather than silently
   substituting an earlier age.
 - **4 December metric-applicability implementation:** The 80-cell action-memory study has the same issue for its original baseline, which has no auxiliary loss. Workflow 1.17.0 adds validated `analysis.metric_where` selectors and per-cell applicability flags. Strict common-window/history collection requires only applicable metrics, preserving inapplicable values as NaN with zero observations. Applicable missing data still fail. Real TensorBoard tests cover both cases; invalid selectors are rejected before launch. Failed-run exclusions and checkpoint-age fallback validation remain open. The submitted eight-cell qualification specification stays immutable; only the unsubmitted production study adds these analysis selectors. See the [workflow guide](04_implementation/standardized_study_workflow.md#metrics-that-apply-to-selected-conditions).
+- **4 December complete-denominator inference:** Workflow 1.18.0 adds opt-in
+  complete-denominator summaries and linear contrasts. Prediction adapters
+  require every declared run, retain unavailable and nonfinite forecasts, and
+  leave paired means/intervals undefined when a replicate is missing. Control
+  aggregation additionally checks the full common-prefix trial set and keeps
+  unobserved future sensory outcomes separate from observed-only errors.
+  Tests cover diverged seeds, missing/duplicate trials, unsupported action
+  controls and censored horizons. Previously submitted studies and their
+  training releases remain immutable.
 - **Acceptance:** The canonical collector and telemetry renderer process the
   44 completed rows from this immutable 45-run StudySpec in one call, preserve
   C01's inapplicable HRL metrics as missing, and state that C15's failed cell
@@ -1361,7 +1370,18 @@ use this log for the infrastructure needed to resolve them.
   environment-aware, resolved workspace validator. A focused test saves in
   the declared workspace and rejects symlink escape and accidental overwrite.
   The new common-panel predictor reuses this collector instead of introducing
-  another recorder. Native Slurm panel-save qualification remains pending.
+  another recorder. Native Slurm panel-save qualification `9012091` passed
+  10k decisions on 4 December; `9012107` verified identical encoded senses
+  across all eight model conditions on that panel.
+- **4 December per-row recording:** The canonical submitter now assigns one
+  unique panel path per manifest row through `--record-observation-panel-dir`.
+  This supports own-policy sensory analysis from the same field rollout,
+  without a duplicate environment sweep or separate handwritten row list.
+  It rejects existing files, unsafe labels and duplicate panel paths. Receipt
+  filenames now include microseconds and use exclusive creation: sequential
+  single-row calls previously could overwrite a same-second receipt. Focused
+  path/submission tests pass locally; remote qualification is pending. No
+  observed production receipt loss is attributed to the old behavior.
 - **Acceptance:** A panel save under a declared active workspace succeeds and
   a path outside it fails; a print-only manifest can read an immutable
   checkpoint in an older allocation while every writable path remains in the
