@@ -1,6 +1,6 @@
 # Action-conditioned CA3: 80-run DMLab execution record
 
-**Status, 13 November 2026: local implementation and native qualification passed;
+**Status, 4 December 2026: NEMO2 access restored and remote qualification underway;
 0 production Slurm receipts. No DMLab result is established.**
 
 This is the execution/result owner for the
@@ -101,7 +101,7 @@ observed in an executed matched-start intervention.
 | Production launcher print-only audit | Pending remote qualification |
 | Production submission | **0/80 receipts; none claimed submitted** |
 
-The project worktree is `/tmp/intrmotiv-ca3-action-80-20261113`, branch
+The restored project worktree is `/tmp/intrmotiv-ca3-action-80-20261204`, branch
 `codex/ca3-action-transport-80-20261113`, based on project commit `11c950a`.
 The clean runtime mirror was `master` at `206ee833`; runtime changes are
 isolated at `/tmp/intrmotiv-ca3-action-runtime`, branch
@@ -117,13 +117,13 @@ mirror remained clean at `206ee8330f048b910c19ea9b82e6215a58a63c8d`.
 The originating chat added its delivery receipt independently on project main;
 this branch does not overwrite that receipt.
 
-[Study validation](study_validation.json) binds candidate production fingerprint
+The [original local validation](study_validation.json) bound the superseded draft fingerprint
 `7ffacbbb1229821e835f505099cc46f4fe99a66d919fe26ba150d213be6aa63e`
 to 80 actual Sample Factory command expansions. The separate
 [qualification StudySpec](../../../hpc_runs/studies/ca3_action_transport_qualification_20261113.study.json)
 contains eight 1,048,576-frame cells and has fingerprint
 `4f908120eee94b572b7a6bc1674c2cc849512c26e8aa20276fb4129f1b2406f3`.
-Neither has Slurm receipts. Adapter command expansion is not a remote launcher
+Those original drafts were not submitted. [Current candidate validation](qualification/remote_20261204/candidate_validation.json) binds the revised 1.16.0 studies. Adapter command expansion is not a remote launcher
 print-only/submission audit. The final release must revalidate these drafts.
 
 The [resource audit](qualification/condition_resources.json) records actual
@@ -135,9 +135,11 @@ parameters; shared rank 1 has 13. Linear prediction heads have 33,495 scalar,
 settings, not equal state/parameter/compute budgets. Compute-node throughput
 and peak memory remain to be measured.
 
-The saved NEMO2 access note records a prior authentication failure. Per
-`AGENTS.md`, automated SSH is paused until the user confirms a successful
-manual `ssh nemo2`/OTP login. Local implementation continues meanwhile.
+The user confirmed manual OTP login on 4 December, and automated access
+succeeded. The first remote source/checkpoint, storage and queue/history audit
+found no submitted action-transport production rows. The allocation has about
+1.2 TB free and expires on 28 December. The shared runtime has unrelated edits
+and remains untouched.
 Do not submit unrelated old plans or resubmit jobs `8306935`/`8314863`.
 
 Workflow 1.15.3 tightens explicit write-path audits without changing the v1
@@ -170,6 +172,32 @@ Audit queue/history and existing receipts for these identities before the
 single submission. Keep all qualifications in separately named namespaces;
 they are not additional production cells. Changes before release require a
 fresh print-only review. Do not change a submitted StudySpec.
+
+## Remote continuation on 4 December
+
+[Machine-readable status](qualification/remote_20261204/status.json) records
+receipts and open gates. The learned source checkpoint and config hashes are
+now bound in both draft studies. They match F16, threshold 2.43, instruction
+coefficient 9, raw depth and the intentional frozen ImageNet layer-2 trunk.
+
+Native gate `9010908` ended with 623 passing, four failing and 15 skipped tests
+before reaching its rollout. The failures were exact report comparisons in
+the existing normalization-audit fixture, which computed its expected visual
+features in a different batch partition. The revised test uses the same two
+three-image batches and retains exact capture/report and unchanged-state
+assertions. A compute-node diagnostic records the actual numerical difference.
+The failed log is preserved. No production learning code was changed by this
+fixture correction.
+
+Revised native gate `9011145` is pending completion.
+
+The prelaunch review also found that the draft did not enable initial
+checkpoints. Both unsubmitted studies now request them. Workflow 1.16.0 adds
+a fixed-DG action-memory audit using the canonical tensor/source checks. It
+requires frozen encoder/BN equality, fresh optimizer state, learned worker and
+critic, learned declared map/head parameters, finite auxiliary telemetry and
+actual action/active-event support. Exact reload and physical-control analysis
+remain separate gates. The superseded 1.15.3 print-only audit remains archived.
 
 ## Analysis completion ledger
 

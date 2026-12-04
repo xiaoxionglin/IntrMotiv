@@ -2,7 +2,7 @@
 
 ## Status
 
-Current implementation: **1.15.3** (explicit writable-path audit, plus transfer plasticity and checkpoint restoration qualification; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
+Current implementation: **1.16.0** (fixed-DG action-memory qualification, plus writable-path, transfer and checkpoint audits; deployment evidence in `hpc_runs/intrmotiv_study/LATEST.md`); study schema:
 **`intrmotiv/study/v1`**. Canonical code: `hpc_runs/intrmotiv_study/`.
 Reference study: `hpc_runs/studies/graph_stabilized_recruitment.study.json`
 
@@ -143,6 +143,14 @@ old allocation as full while a new allocation has space. Update the StudySpec's
 `workspace_root`, every output/cache path, and `online_spatial_workspace_root`
 together; also update Slurm temporary/cache variables, preserve parent provenance,
 then validate and regenerate print-only plans. Allocation does not migrate data.
+
+For fixed-DG action-memory studies, explicitly enable
+`--save_initial_checkpoint=True` before rendering the launch plan. Use
+`python -m hpc_runs.intrmotiv_study.action_memory_audit STUDY BATCH_ROOT --output REPORT`
+to check immutable initial/terminal tensors, the declared source, and sensory
+learning telemetry. This reuses the source and tensor audit primitives without
+requiring an external-task-vector model. A passing mechanics certificate does
+not establish improved prediction or physical control.
 
 For shortened qualification runs that retain production identities, use
 `python -m hpc_runs.intrmotiv_study.checkpoint_reload` to certify an immutable

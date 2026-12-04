@@ -1,0 +1,1865 @@
+.............................................Loaded 1/1: GSR_C05_D4_H5K_S99
+Loaded 1/1: GSR_C05_D4_H5K_S99
+wrote 1 telemetry rows, 1 trajectory rows, and 0 intervention rows to /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/tmpgjrkl0cq/render-telemetry-default
+wrote 1 telemetry rows, 1 trajectory rows, and 0 intervention rows to /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/tmpgjrkl0cq/render-telemetry-legacy
+Loaded 1/1: GSR_C05_D4_H5K_S99
+wrote 1 telemetry rows, 1 trajectory rows, and 0 intervention rows to /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/tmpgjrkl0cq/render-telemetry-training
+../work/classic/fr_xl1014-corridor-geometry/tmp/9010908/tmppdv6m_01/graph.svg
+.........[33m[2026-12-04 18:08:44,822][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:44,824][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:44,884][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:44,892][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:44,894][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:44,930][3605846] get out size called: 37[0m
+.[33m[2026-12-04 18:08:44,934][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:44,936][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:44,971][3605846] get out size called: 29[0m
+.[33m[2026-12-04 18:08:44,978][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:44,979][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:45,016][3605846] get out size called: 29[0m
+.[33m[2026-12-04 18:08:45,019][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,030][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,038][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,047][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,061][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,074][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,097][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:45,121][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+..[33m[2026-12-04 18:08:45,141][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:46,382][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:46,763][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:47,237][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:47,462][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[36m[2026-12-04 18:08:47,525][3605846] register_encoder_factory: <function make_hipposlam_encoder at 0x7f611ad16cb0>[0m
+[36m[2026-12-04 18:08:47,525][3605846] register_model_core_factory: <function make_hipposlam_core at 0x7f6128e59240>[0m
+[36m[2026-12-04 18:08:47,526][3605846] register_decoder_factory: <function make_hipposlam_decoder at 0x7f611ab25ab0>[0m
+[36m[2026-12-04 18:08:47,802][3605846] RunningMeanStd input shape: (1,)[0m
+[37m[1m[2026-12-04 18:08:47,815][3605846] True[0m
+[37m[1m[2026-12-04 18:08:47,815][3605846] using depth sensor True[0m
+[36m[2026-12-04 18:08:47,815][3605846] Num input channels for depth encoder: 1[0m
+[36m[2026-12-04 18:08:47,816][3605846] original obs space: Box(0, 255, (4, 72, 96), uint8)[0m
+[37m[1m[2026-12-04 18:08:47,924][3605846] DMLab policy head output size: 3843[0m
+[37m[1m[2026-12-04 18:08:47,928][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:47,929][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:47,930][3605846] using bypass, dim 13[0m
+[33m[2026-12-04 18:08:47,932][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:47,933][3605846] get out size called: 28[0m
+[36m[2026-12-04 18:08:48,026][3605846] get out size called: 28[0m
+[37m[1m[2026-12-04 18:08:48,028][3605846] Froze DG weights and normalization statistics for transfer[0m
+[36m[2026-12-04 18:08:48,228][3605846] RunningMeanStd input shape: (1,)[0m
+[37m[1m[2026-12-04 18:08:48,237][3605846] True[0m
+[37m[1m[2026-12-04 18:08:48,237][3605846] using depth sensor True[0m
+[36m[2026-12-04 18:08:48,238][3605846] Num input channels for depth encoder: 1[0m
+[36m[2026-12-04 18:08:48,239][3605846] original obs space: Box(0, 255, (4, 72, 96), uint8)[0m
+[37m[1m[2026-12-04 18:08:48,340][3605846] DMLab policy head output size: 3843[0m
+[37m[1m[2026-12-04 18:08:48,341][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:48,344][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:48,344][3605846] using bypass, dim 13[0m
+[33m[2026-12-04 18:08:48,358][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:48,359][3605846] get out size called: 28[0m
+[36m[2026-12-04 18:08:48,372][3605846] get out size called: 28[0m
+[37m[1m[2026-12-04 18:08:48,376][3605846] Froze DG weights and normalization statistics for transfer[0m
+[36m[2026-12-04 18:08:48,697][3605846] RunningMeanStd input shape: (1,)[0m
+[37m[1m[2026-12-04 18:08:48,705][3605846] True[0m
+[37m[1m[2026-12-04 18:08:48,706][3605846] using depth sensor True[0m
+[36m[2026-12-04 18:08:48,707][3605846] Num input channels for depth encoder: 1[0m
+[36m[2026-12-04 18:08:48,708][3605846] original obs space: Box(0, 255, (4, 72, 96), uint8)[0m
+[37m[1m[2026-12-04 18:08:48,809][3605846] DMLab policy head output size: 3843[0m
+[37m[1m[2026-12-04 18:08:48,811][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:48,812][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:48,812][3605846] using bypass, dim 13[0m
+[33m[2026-12-04 18:08:48,813][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:48,814][3605846] get out size called: 40[0m
+[36m[2026-12-04 18:08:48,826][3605846] get out size called: 40[0m
+[37m[1m[2026-12-04 18:08:48,828][3605846] Froze DG weights and normalization statistics for transfer[0m
+........s......[33m[2026-12-04 18:08:49,189][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,197][3605846] get out size called: 17[0m
+[33m[2026-12-04 18:08:49,198][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:49,200][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:49,204][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:49,207][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,208][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:49,210][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:49,214][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+........................[33m[2026-12-04 18:08:49,745][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,750][3605846] get out size called: 16[0m
+.[33m[2026-12-04 18:08:49,752][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:49,755][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.........[33m[2026-12-04 18:08:49,788][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,789][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:49,823][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,825][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:49,860][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,861][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:49,863][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,863][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:49,868][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,869][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:49,920][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:49,923][3605846] get out size called: 28[0m
+.................[33m[2026-12-04 18:08:50,911][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:50,921][3605846] get out size called: 17[0m
+[33m[2026-12-04 18:08:50,922][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:50,924][3605846] get out size called: 1154[0m
+.[33m[2026-12-04 18:08:50,940][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:50,942][3605846] get out size called: 17[0m
+[33m[2026-12-04 18:08:50,944][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:50,945][3605846] get out size called: 4610[0m
+.....[33m[2026-12-04 18:08:50,983][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:50,985][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:51,019][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,020][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:51,047][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,048][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:51,057][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,058][3605846] get out size called: 17[0m
+........[33m[2026-12-04 18:08:51,105][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,106][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,115][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,116][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,127][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,128][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,131][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,132][3605846] get out size called: 28[0m
+.s.[36m[2026-12-04 18:08:51,138][3605846] test finished initialization![0m
+.[36m[2026-12-04 18:08:51,140][3605846] test finished initialization![0m
+............[33m[2026-12-04 18:08:51,182][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:51,183][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+....................[33m[2026-12-04 18:08:51,575][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,576][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,594][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,596][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,600][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,601][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,620][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,621][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,632][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,634][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,638][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,642][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,655][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,656][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,667][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,670][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,673][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,674][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,689][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,691][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,704][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,705][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,708][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,711][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,718][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,720][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,733][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,734][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,737][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,738][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,742][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,743][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,754][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,756][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,759][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,760][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,765][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,766][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,777][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,778][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,781][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,782][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,788][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,790][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,801][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,802][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,805][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,810][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,823][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,825][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,837][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,838][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,841][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,842][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,854][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,855][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,881][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,906][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,909][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,910][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,919][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,920][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,931][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,932][3605846] get out size called: 28[0m
+[33m[2026-12-04 18:08:51,935][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,936][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,948][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,949][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:51,979][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:51,981][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,010][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,011][3605846] get out size called: 28[0m
+..[33m[2026-12-04 18:08:52,030][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,033][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,098][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,099][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,134][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,137][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,165][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,166][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,200][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,201][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,228][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,229][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,258][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,259][3605846] get out size called: 28[0m
+.[33m[2026-12-04 18:08:52,270][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:52,271][3605846] get out size called: 28[0m
+.......................s[37m[1m[2026-12-04 18:08:52,549][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:08:52,648][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_geometry_snapshot_preserv0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000005000000.npz[0m
+.....[33m[2026-12-04 18:08:52,968][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+...[36m[2026-12-04 18:08:52,984][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,986][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,987][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,988][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,989][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,990][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,992][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,993][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,994][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,994][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,995][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,996][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:52,996][3605846] Num input channels for depth encoder: 1[0m
+..[36m[2026-12-04 18:08:53,301][3605846] Num input channels for depth encoder: 1[0m
+[33m[2026-12-04 18:08:53,420][3605846] Loading existing experiment configuration from /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0/depth_default_migration/config.json[0m
+[36m[2026-12-04 18:08:53,420][3605846] Adding new argument 'help'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,420][3605846] Adding new argument 'algo'='APPO' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,420][3605846] Adding new argument 'env'='openfield_map2_fixed_loc3_fixedlength_noreward' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,420][3605846] Adding new argument 'experiment'='depth_default_migration' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'train_dir'='/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'restart_behavior'='resume' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'device'='gpu' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'seed'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_policies'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'async_rl'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'serial_mode'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'batched_sampling'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_batches_to_accumulate'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'worker_num_splits'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'policy_workers_per_policy'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'max_policy_lag'=1000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_workers'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_envs_per_worker'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'batch_size'=1024 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_batches_per_epoch'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,421][3605846] Adding new argument 'num_epochs'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'rollout'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'recurrence'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'shuffle_minibatches'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'gamma'=0.99 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'reward_scale'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'reward_clip'=1000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'value_bootstrap'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'normalize_returns'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'exploration_loss_coeff'=0.003 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'value_loss_coeff'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'kl_loss_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'exploration_loss'='entropy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'gae_lambda'=0.95 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'ppo_clip_ratio'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'ppo_clip_value'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'with_vtrace'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'vtrace_rho'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,422][3605846] Adding new argument 'vtrace_c'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'optimizer'='adam' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'adam_eps'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'adam_beta1'=0.9 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'adam_beta2'=0.999 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'max_grad_norm'=4.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'learning_rate'=0.0001 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'preserve_loaded_optimizer_lr'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'lr_schedule'='constant' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'lr_schedule_kl_threshold'=0.008 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'lr_adaptive_min'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'lr_adaptive_max'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'obs_subtract_mean'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'obs_scale'=255.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'normalize_input'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'normalize_input_keys'=['obs'] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'decorrelate_experience_max_seconds'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'decorrelate_envs_on_one_worker'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'actor_worker_gpus'=[] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,423][3605846] Adding new argument 'set_workers_cpu_affinity'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'force_envs_single_thread'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'default_niceness'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'log_to_file'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'experiment_summaries_interval'=10 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'flush_summaries_interval'=30 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'stats_avg'=100 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'summaries_use_frameskip'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'heartbeat_interval'=20 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'heartbeat_reporting_interval'=180 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'train_for_env_steps'=10000000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'train_for_seconds'=10000000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'save_every_sec'=120 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'keep_checkpoints'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'load_checkpoint_kind'='latest' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'save_milestones_sec'=-1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'save_best_every_sec'=5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'save_best_metric'='reward' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,424][3605846] Adding new argument 'save_best_after'=100000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'benchmark'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'encoder_mlp_layers'=[512, 512] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'encoder_conv_architecture'='layer2_resnet18' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'encoder_conv_mlp_layers'=[512] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'use_rnn'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'rnn_size'=3533 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'rnn_type'='lstm' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'rnn_num_layers'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'decoder_mlp_layers'=[128, 128] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'nonlinearity'='relu' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'policy_initialization'='orthogonal' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'policy_init_gain'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'actor_critic_share_weights'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'adaptive_stddev'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'continuous_tanh_scale'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'initial_stddev'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'use_env_info_cache'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'env_gpu_actions'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,425][3605846] Adding new argument 'env_gpu_observations'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'env_frameskip'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'env_framestack'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pixel_format'='CHW' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'use_record_episode_statistics'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'episode_counter'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'with_wandb'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_user'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_project'='sample_factory' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_group'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_job_type'='SF' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_tags'=[] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'wandb_dir'='/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/wandb' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'with_pbt'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_mix_policies_in_one_env'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_period_env_steps'=5000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_start_mutation'=20000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_replace_fraction'=0.3 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_mutation_rate'=0.15 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,426][3605846] Adding new argument 'pbt_replace_reward_gap'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'pbt_replace_reward_gap_absolute'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'pbt_optimize_gamma'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'pbt_target_objective'='true_objective' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'pbt_perturb_min'=1.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'pbt_perturb_max'=1.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'recover_empty_ppo_minibatches'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'study_id'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'study_condition'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'study_base'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_learning'='ppo' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_replay_state'='reconstruct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_her'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_epsilon'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_target_updates'=100 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_replay_capacity'=200000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_td_positions'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_decisions_per_update'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_learning_starts'=16384 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,427][3605846] Adding new argument 'controller_her_positions'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'controller_her_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'controller_epsilon_decay_decisions'=250000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'controller_preflight'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'controller_cache_visual'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'decoder_reward_gate'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'dg_ca3_reentry_inhibition'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_mode'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_reward_max'=6.4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_controller'='shared' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_reference_checkpoint'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'intrinsic_goal_initialize_live_from_reference'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'Hippo_n_feature'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'Hippo_R'=8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'Hippo_L'=48 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'simple_sequence'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'core_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'encoder_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,428][3605846] Adding new argument 'layer2_lstm_baseline'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'encoder_load_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_model_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_scope'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_freeze_dg'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_calibrate_frozen_dg'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_freeze_worker'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'transfer_graph'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'dmlab_runfiles_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'fixed_task_conditioning'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'fixed_task_goal_mixture'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'fixed_task_target_id'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'fixed_task_goal_init'='nominated' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'shared_dg_projection'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_lr'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_temperature'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_batch_q'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_softmax'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_detect'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,429][3605846] Adding new argument 'DG_novelty'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'head_l1_coef'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'fix_encoder_when_load'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'dmlab_reduced_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'dmlab_navigation_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'with_number_instruction'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'number_instruction_coef'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'reward_instruction_count'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'DG_BN_intercept'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'with_pos_obs'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'use_jit'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'refractory'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'rec_distances'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'masked_distance_matrix'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'distance_learning'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'normalize_advantage'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'advantage_reward_source'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'hrl_controllable_graph'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,430][3605846] Adding new argument 'hrl_graph_memory'='episode' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_target_timing'='delayed' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_persistent_fast_weights'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_fast_weight_half_life_options'=10000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_edge_confidence_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_timeout_margin_ratio'=0.2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_timeout_margin_steps'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_bootstrap_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_exploration_mode'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_manager_exploration_probability'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_exploration_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_manager_mode'='visit_direct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_passive_edge_confidence_threshold'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_passive_min_displacement'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_passive_max_path_length'=64.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_frontier_uncertainty_weight'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_edge_exploration'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_edge_reliability_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_edge_connectivity_weight'=0.25 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,431][3605846] Adding new argument 'hrl_behavior_mode_condition'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_goal_conditioning'='legacy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_exploration_policy'='shared' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_exploration_decoder_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_action_path_integration'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_motion_policy_input'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'dg_path_scatter_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'dg_path_scatter_min_displacement'=8.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'dg_path_scatter_min_straightness'=0.8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'dg_path_scatter_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_landmark_geometry'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_geometry_neighbors'=3 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_geometry_max_distance'=32.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_geometry_update_steps'=5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_geometry_learning_rate'=0.05 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_min_target_visits'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_worker_reward_mode'='hit' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_target_hit_reward'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_distance_bonus_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,432][3605846] Adding new argument 'hrl_control_outcome'='target_hit' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'hrl_direct_target_selection'='frontier' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'hrl_empirical_her'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'hrl_empirical_her_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'hrl_empirical_her_coeff'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_predictor_shadow'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_mode'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory_tag_dim'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory_rank'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory_hidden_size'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_action_memory_bypass_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_dim'=16 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_horizon'=16 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_action_conditioning'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_active_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,433][3605846] Adding new argument 'ca3_state_readout_zero_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_state_readout_var_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_state_readout_cov_coeff'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_state_readout_lr_scale'=0.2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_worker_goal_mode'='target_id' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_worker_decoder'='film' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_graph_anchor_mode'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_graph_anchor_ema_alpha'=0.05 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_graph_anchor_ema_min_confirmations'=8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_graph_anchor_ema_margin'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_candidate_mode'='exclusive' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_graph_contextual_hits'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_similarity_space'='probe' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_calibration_capacity'=512 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_calibration_min_pairs'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_calibration_interval'=32768 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_context_calibration_quantile'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_predictor_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_predictor_horizon'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,434][3605846] Adding new argument 'ca3_predictor_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'exploration_coverage_telemetry'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'exploration_coverage_grid_size'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'exploration_window_steps'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_telemetry'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_window_observations'=100000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_scalar_window_observations'=10000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_scalar_interval_frames'=1000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_snapshot_interval_frames'=25000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_snapshot_max_frames'=100000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_snapshot_targets'='auto' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_grid_grain'=19 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_x_min'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_x_max'=2000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_y_min'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_y_max'=2000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_stationary_distance'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_max_segment_jump_distance'=250.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_workspace_root'='/work/classic/fr_xl1014-corridor-geometry' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,435][3605846] Adding new argument 'online_spatial_output_root'='' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'hrl_pbt_max_silent_fraction'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'encoder_population_usage_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'encoder_usage_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'encoder_density_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'encoder_collision_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'encoder_target_density'=0.03 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_global_punishment_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_global_punishment_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_row_repulsion_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_ca3_temporal_exclusion_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_orthogonal_recruitment'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_orthogonal_recruitment_mode'='legacy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_victim_rule'='incident' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_connectivity_threshold'=0.25 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_redundancy_max_steps'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_passive_half_life_events'=5000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_attempt_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,436][3605846] Adding new argument 'dg_recruitment_pred_min_context_attempts'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_recruitment_pred_half_life_options'=5000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_recruitment_endpoint_gate'='silent' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_batchnorm_semantics'='legacy_batch' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_recruitment_reset_goal_adapter'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_recruitment_forced_preflight_row'=-1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_recruitment_forced_preflight_after_updates'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_orthogonal_recruitment_margin'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_orthogonal_recruitment_residual_eps'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_orthogonal_recruitment_max_per_rollout'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'use_internal'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'use_external'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'extra_encoder_losses'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'double_value'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'reset_critic'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'reset_decoder'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'encoder_grad_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'iterative_update'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'save_initial_checkpoint'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,437][3605846] Adding new argument 'dg_goal_input'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'ppo_dg_gradient'='stop' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_context_feedback'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_context_history'='ca3' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_context_gradient'='direct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_transition_prediction'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_transition_prediction_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'dg_transition_prediction_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'iterative_initial_encoder_steps'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'iterative_decoder_steps'=512 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'iterative_encoder_steps'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'iterative_start_phase'='decoder' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'metric'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_reward_method'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_reward_recipient'='arrival' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_reward_require_local_predecessor'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'load_model_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_batch_loss'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_batch_loss_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,438][3605846] Adding new argument 'encoder_multi_activation_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'encoder_unused_sequence_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'extra_decoder_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_map_seed'=1001 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_wall_removal_probability'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_map_rows'=21 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_map_cols'=21 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_cue_layout_seed'=20260923 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_landmark_cues'='rich' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_geometry_manifest'='' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'res_w'=96 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'res_h'=72 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_throughput_benchmark'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_renderer'='software' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_gpus'=[0] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab30_dataset'='~/datasets/brady_konkle_oliva2008' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_with_instructions'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_extended_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_use_level_cache'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,439][3605846] Adding new argument 'dmlab_level_cache_path'='/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0/runtime/dmlab_cache' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'dmlab_one_task_per_worker'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'command_line'='--env=openfield_map2_fixed_loc3_fixedlength_noreward --experiment=depth_default_migration --train_dir=/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0 --depth_sensor=True --normalize_input=False --encoder_conv_architecture=layer2_resnet18' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'cli_args'={'env': 'openfield_map2_fixed_loc3_fixedlength_noreward', 'experiment': 'depth_default_migration', 'train_dir': '/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0', 'normalize_input': False, 'encoder_conv_architecture': 'layer2_resnet18', 'depth_sensor': True, 'rnn_size': 3533} that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'git_hash'='5a2a1462caf933da7d198e2180281bbc2dfb308f' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'git_repo_name'='git@github.com:xiaoxionglin/SF_hipposlam.git' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'extra_policy_output_shapes'=(('dg_activity', [64]),) that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'wandb_step_metric_namespaces'=('intrmotiv',) that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'head_l1_size'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Adding new argument 'rnn_persistent_state_size'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:53,440][3605846] Num input channels for depth encoder: 1[0m
+[33m[2026-12-04 18:08:54,090][3605846] Loading existing experiment configuration from /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0/depth_default_migration/config.json[0m
+[36m[2026-12-04 18:08:54,090][3605846] Overriding arg 'depth_sensor_inverse' with value True passed from command line[0m
+[36m[2026-12-04 18:08:54,090][3605846] Adding new argument 'help'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,090][3605846] Adding new argument 'algo'='APPO' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,090][3605846] Adding new argument 'env'='openfield_map2_fixed_loc3_fixedlength_noreward' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,090][3605846] Adding new argument 'experiment'='depth_default_migration' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'train_dir'='/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'restart_behavior'='resume' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'device'='gpu' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'seed'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'num_policies'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'async_rl'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'serial_mode'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'batched_sampling'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'num_batches_to_accumulate'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'worker_num_splits'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'policy_workers_per_policy'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'max_policy_lag'=1000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'num_workers'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'num_envs_per_worker'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'batch_size'=1024 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,091][3605846] Adding new argument 'num_batches_per_epoch'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'num_epochs'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'rollout'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'recurrence'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'shuffle_minibatches'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'gamma'=0.99 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'reward_scale'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'reward_clip'=1000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'value_bootstrap'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'normalize_returns'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'exploration_loss_coeff'=0.003 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'value_loss_coeff'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'kl_loss_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'exploration_loss'='entropy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'gae_lambda'=0.95 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'ppo_clip_ratio'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'ppo_clip_value'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'with_vtrace'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,092][3605846] Adding new argument 'vtrace_rho'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'vtrace_c'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'optimizer'='adam' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'adam_eps'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'adam_beta1'=0.9 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'adam_beta2'=0.999 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'max_grad_norm'=4.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'learning_rate'=0.0001 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'preserve_loaded_optimizer_lr'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'lr_schedule'='constant' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'lr_schedule_kl_threshold'=0.008 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'lr_adaptive_min'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'lr_adaptive_max'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'obs_subtract_mean'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'obs_scale'=255.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'normalize_input'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'normalize_input_keys'=['obs'] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'decorrelate_experience_max_seconds'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,093][3605846] Adding new argument 'decorrelate_envs_on_one_worker'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'actor_worker_gpus'=[] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'set_workers_cpu_affinity'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'force_envs_single_thread'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'default_niceness'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'log_to_file'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'experiment_summaries_interval'=10 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'flush_summaries_interval'=30 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'stats_avg'=100 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'summaries_use_frameskip'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'heartbeat_interval'=20 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'heartbeat_reporting_interval'=180 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'train_for_env_steps'=10000000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'train_for_seconds'=10000000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'save_every_sec'=120 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'keep_checkpoints'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'load_checkpoint_kind'='latest' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'save_milestones_sec'=-1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'save_best_every_sec'=5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,094][3605846] Adding new argument 'save_best_metric'='reward' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'save_best_after'=100000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'benchmark'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'encoder_mlp_layers'=[512, 512] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'encoder_conv_architecture'='layer2_resnet18' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'encoder_conv_mlp_layers'=[512] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'use_rnn'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'rnn_size'=3533 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'rnn_type'='lstm' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'rnn_num_layers'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'decoder_mlp_layers'=[128, 128] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'nonlinearity'='relu' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'policy_initialization'='orthogonal' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'policy_init_gain'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'actor_critic_share_weights'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'adaptive_stddev'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'continuous_tanh_scale'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'initial_stddev'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'use_env_info_cache'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,095][3605846] Adding new argument 'env_gpu_actions'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'env_gpu_observations'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'env_frameskip'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'env_framestack'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'pixel_format'='CHW' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'use_record_episode_statistics'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'episode_counter'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'with_wandb'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_user'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_project'='sample_factory' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_group'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_job_type'='SF' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_tags'=[] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'wandb_dir'='/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/wandb' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'with_pbt'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'pbt_mix_policies_in_one_env'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'pbt_period_env_steps'=5000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'pbt_start_mutation'=20000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,096][3605846] Adding new argument 'pbt_replace_fraction'=0.3 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_mutation_rate'=0.15 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_replace_reward_gap'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_replace_reward_gap_absolute'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_optimize_gamma'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_target_objective'='true_objective' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_perturb_min'=1.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'pbt_perturb_max'=1.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'recover_empty_ppo_minibatches'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'study_id'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'study_condition'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'study_base'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_learning'='ppo' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_replay_state'='reconstruct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_her'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_epsilon'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_target_updates'=100 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_replay_capacity'=200000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_td_positions'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,097][3605846] Adding new argument 'controller_decisions_per_update'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_learning_starts'=16384 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_her_positions'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_her_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_epsilon_decay_decisions'=250000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_preflight'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'controller_cache_visual'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'decoder_reward_gate'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'dg_ca3_reentry_inhibition'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_mode'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_reward_max'=6.4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_controller'='shared' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_reference_checkpoint'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'intrinsic_goal_initialize_live_from_reference'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'Hippo_n_feature'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'Hippo_R'=8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'Hippo_L'=48 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'simple_sequence'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,098][3605846] Adding new argument 'core_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'encoder_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'layer2_lstm_baseline'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'encoder_load_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_model_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_scope'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_freeze_dg'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_calibrate_frozen_dg'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_freeze_worker'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'transfer_graph'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'dmlab_runfiles_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'fixed_task_conditioning'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'fixed_task_goal_mixture'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'fixed_task_target_id'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'fixed_task_goal_init'='nominated' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'shared_dg_projection'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'DG_lr'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'DG_temperature'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'DG_batch_q'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,099][3605846] Adding new argument 'DG_softmax'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'DG_name'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'DG_detect'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'DG_novelty'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'head_l1_coef'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'fix_encoder_when_load'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'dmlab_reduced_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'dmlab_navigation_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'with_number_instruction'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'number_instruction_coef'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'reward_instruction_count'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'DG_BN_intercept'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'with_pos_obs'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'use_jit'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'refractory'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'rec_distances'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'masked_distance_matrix'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'distance_learning'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'normalize_advantage'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,100][3605846] Adding new argument 'advantage_reward_source'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_controllable_graph'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_graph_memory'='episode' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_target_timing'='delayed' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_persistent_fast_weights'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_fast_weight_half_life_options'=10000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_edge_confidence_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_timeout_margin_ratio'=0.2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_timeout_margin_steps'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_bootstrap_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_exploration_mode'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_manager_exploration_probability'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_exploration_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_manager_mode'='visit_direct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_passive_edge_confidence_threshold'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_passive_min_displacement'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_passive_max_path_length'=64.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_frontier_uncertainty_weight'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,101][3605846] Adding new argument 'hrl_edge_exploration'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_edge_reliability_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_edge_connectivity_weight'=0.25 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_behavior_mode_condition'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_goal_conditioning'='legacy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_exploration_policy'='shared' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_exploration_decoder_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_action_path_integration'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_motion_policy_input'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'dg_path_scatter_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'dg_path_scatter_min_displacement'=8.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'dg_path_scatter_min_straightness'=0.8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'dg_path_scatter_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_landmark_geometry'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_geometry_neighbors'=3 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_geometry_max_distance'=32.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_geometry_update_steps'=5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_geometry_learning_rate'=0.05 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_min_target_visits'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,102][3605846] Adding new argument 'hrl_worker_reward_mode'='hit' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_target_hit_reward'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_distance_bonus_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_control_outcome'='target_hit' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_direct_target_selection'='frontier' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_empirical_her'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_empirical_her_horizon'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'hrl_empirical_her_coeff'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_predictor_shadow'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_state_readout_mode'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory_tag_dim'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory_rank'=2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory_hidden_size'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_action_memory_bypass_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_state_readout_dim'=16 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_state_readout_horizon'=16 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_state_readout_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,103][3605846] Adding new argument 'ca3_state_readout_action_conditioning'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_active_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_zero_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_var_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_cov_coeff'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_state_readout_lr_scale'=0.2 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_worker_goal_mode'='target_id' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_worker_decoder'='film' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_graph_anchor_mode'='off' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_graph_anchor_ema_alpha'=0.05 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_graph_anchor_ema_min_confirmations'=8 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_graph_anchor_ema_margin'=0.01 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_candidate_mode'='exclusive' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_graph_contextual_hits'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_similarity_space'='probe' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_calibration_capacity'=512 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_calibration_min_pairs'=256 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_calibration_interval'=32768 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,104][3605846] Adding new argument 'ca3_context_calibration_quantile'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'ca3_predictor_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'ca3_predictor_horizon'=32 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'ca3_predictor_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'exploration_coverage_telemetry'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'exploration_coverage_grid_size'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'exploration_window_steps'=0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_telemetry'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_window_observations'=100000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_scalar_window_observations'=10000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_scalar_interval_frames'=1000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_snapshot_interval_frames'=25000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_snapshot_max_frames'=100000000 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_snapshot_targets'='auto' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_grid_grain'=19 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_x_min'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_x_max'=2000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_y_min'=100.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_y_max'=2000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,105][3605846] Adding new argument 'online_spatial_stationary_distance'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'online_spatial_max_segment_jump_distance'=250.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'online_spatial_workspace_root'='/work/classic/fr_xl1014-corridor-geometry' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'online_spatial_output_root'='' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'hrl_pbt_max_silent_fraction'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'encoder_population_usage_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'encoder_usage_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'encoder_density_loss_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'encoder_collision_loss_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'encoder_target_density'=0.03 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_global_punishment_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_global_punishment_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_row_repulsion_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_ca3_temporal_exclusion_coeff'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_orthogonal_recruitment'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_orthogonal_recruitment_mode'='legacy' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_recruitment_victim_rule'='incident' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_recruitment_connectivity_threshold'=0.25 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_recruitment_redundancy_max_steps'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,106][3605846] Adding new argument 'dg_recruitment_passive_half_life_events'=5000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_attempt_threshold'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_pred_min_context_attempts'=2.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_pred_half_life_options'=5000.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_endpoint_gate'='silent' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_batchnorm_semantics'='legacy_batch' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_reset_goal_adapter'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_forced_preflight_row'=-1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_recruitment_forced_preflight_after_updates'=4 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_orthogonal_recruitment_margin'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_orthogonal_recruitment_residual_eps'=1e-06 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'dg_orthogonal_recruitment_max_per_rollout'=1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'use_internal'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'use_external'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'extra_encoder_losses'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'double_value'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'reset_critic'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'reset_decoder'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'encoder_grad_coeff'=1.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,107][3605846] Adding new argument 'iterative_update'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'save_initial_checkpoint'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_goal_input'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'ppo_dg_gradient'='stop' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_context_feedback'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_context_history'='ca3' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_context_gradient'='direct' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_transition_prediction'='none' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_transition_prediction_hidden_size'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'dg_transition_prediction_coeff'=0.1 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'iterative_initial_encoder_steps'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'iterative_decoder_steps'=512 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'iterative_encoder_steps'=128 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'iterative_start_phase'='decoder' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'metric'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'encoder_reward_method'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'encoder_reward_recipient'='arrival' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'encoder_reward_require_local_predecessor'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'load_model_path'=None that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,108][3605846] Adding new argument 'encoder_batch_loss'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'encoder_batch_loss_temperature'=0.5 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'encoder_multi_activation_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'encoder_unused_sequence_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'extra_decoder_loss'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_map_seed'=1001 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_wall_removal_probability'=0.0 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_map_rows'=21 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_map_cols'=21 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_cue_layout_seed'=20260923 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_landmark_cues'='rich' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_geometry_manifest'='' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'res_w'=96 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'res_h'=72 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_throughput_benchmark'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_renderer'='software' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_gpus'=[0] that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab30_dataset'='~/datasets/brady_konkle_oliva2008' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_with_instructions'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,109][3605846] Adding new argument 'dmlab_extended_action_set'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'dmlab_use_level_cache'=True that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'dmlab_level_cache_path'='/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0/runtime/dmlab_cache' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'dmlab_one_task_per_worker'=False that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'command_line'='--env=openfield_map2_fixed_loc3_fixedlength_noreward --experiment=depth_default_migration --train_dir=/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0 --depth_sensor=True --normalize_input=False --encoder_conv_architecture=layer2_resnet18 --depth_sensor_inverse=True' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'cli_args'={'env': 'openfield_map2_fixed_loc3_fixedlength_noreward', 'experiment': 'depth_default_migration', 'train_dir': '/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_fresh_inverse_default_pre0', 'normalize_input': False, 'encoder_conv_architecture': 'layer2_resnet18', 'depth_sensor': True, 'depth_sensor_inverse': True, 'rnn_size': 3533} that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'git_hash'='5a2a1462caf933da7d198e2180281bbc2dfb308f' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'git_repo_name'='git@github.com:xiaoxionglin/SF_hipposlam.git' that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'extra_policy_output_shapes'=(('dg_activity', [64]),) that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'wandb_step_metric_namespaces'=('intrmotiv',) that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'head_l1_size'=64 that is not in the saved config file![0m
+[36m[2026-12-04 18:08:54,110][3605846] Adding new argument 'rnn_persistent_state_size'=0 that is not in the saved config file![0m
+.[36m[2026-12-04 18:08:54,114][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:54,116][3605846] Num input channels for depth encoder: 1[0m
+.[36m[2026-12-04 18:08:54,117][3605846] Num input channels for depth encoder: 1[0m
+..........................[37m[1m[2026-12-04 18:08:55,846][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:08:55,923][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_online_snapshot_uses_nati0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000005000000.npz[0m
+.s....[33m[2026-12-04 18:08:56,102][3605846] Skipped 4 PPO minibatches with fewer than two valid decisions[0m
+.[33m[2026-12-04 18:08:56,103][3605846] Skipped 4 PPO minibatches with fewer than two valid decisions[0m
+...[33m[2026-12-04 18:08:56,107][3605846] Skipped 3 PPO minibatches with fewer than two valid decisions[0m
+.[33m[2026-12-04 18:08:56,117][3605846] Skipped 3 PPO minibatches with fewer than two valid decisions[0m
+.[33m[2026-12-04 18:08:56,119][3605846] Skipped 2 PPO minibatches with fewer than two valid decisions[0m
+.[36m[2026-12-04 18:08:56,121][3605846] Early stopping after 2 epochs (2 sgd steps), loss delta 0.0000000[0m
+[33m[2026-12-04 18:08:56,121][3605846] Skipped 2 PPO minibatches with fewer than two valid decisions[0m
+.....[33m[2026-12-04 18:08:56,133][3605846] Skipped 1 PPO minibatches with fewer than two valid decisions[0m
+.......................[33m[2026-12-04 18:08:56,465][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,465][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:56,469][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,470][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,471][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:56,472][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:56,472][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,473][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,474][3605846] get out size called: 17[0m
+[36m[2026-12-04 18:08:56,474][3605846] get out size called: 17[0m
+[33m[2026-12-04 18:08:56,476][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,476][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:56,478][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,479][3605846] get out size called: 17[0m
+.[33m[2026-12-04 18:08:56,481][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,482][3605846] get out size called: 17[0m
+.[37m[1m[2026-12-04 18:08:56,489][3605846] Initialized 4 dg transfer tensors from source.pth[0m
+.[37m[1m[2026-12-04 18:08:56,491][3605846] Initialized 8 policy transfer tensors from source.pth[0m
+[37m[1m[2026-12-04 18:08:56,491][3605846] Froze DG weights and normalization statistics for transfer[0m
+.[37m[1m[2026-12-04 18:08:56,493][3605846] Initialized 18 task_general transfer tensors from source.pth[0m
+...[37m[1m[2026-12-04 18:08:56,498][3605846] Froze DG weights and normalization statistics for transfer[0m
+.[37m[1m[2026-12-04 18:08:56,499][3605846] Initialized 2 graph evidence buffers from source.pth[0m
+[37m[1m[2026-12-04 18:08:56,500][3605846] Initialized 10 policy transfer tensors from source.pth[0m
+.[37m[1m[2026-12-04 18:08:56,501][3605846] Initialized 2 graph evidence buffers from source.pth[0m
+[37m[1m[2026-12-04 18:08:56,501][3605846] Initialized 10 policy transfer tensors from source.pth[0m
+......[33m[2026-12-04 18:08:56,511][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,525][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,556][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:56,563][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:08:56,568][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,572][3605846] get out size called: 82[0m
+[33m[2026-12-04 18:08:56,572][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,577][3605846] get out size called: 162[0m
+[33m[2026-12-04 18:08:56,577][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[36m[2026-12-04 18:08:56,583][3605846] get out size called: 322[0m
+.[33m[2026-12-04 18:08:56,621][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.......................[33m[2026-12-04 18:08:56,686][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:08:56,687][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.........[33m[2026-12-04 18:08:56,697][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+............[33m[2026-12-04 18:08:56,710][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+...................[33m[2026-12-04 18:08:56,749][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+................[36m[2026-12-04 18:08:57,327][3605846] register_encoder_factory: <function make_hipposlam_encoder at 0x7f611ad16cb0>[0m
+[36m[2026-12-04 18:08:57,327][3605846] register_model_core_factory: <function make_hipposlam_core at 0x7f6128e59240>[0m
+[36m[2026-12-04 18:08:57,327][3605846] register_decoder_factory: <function make_hipposlam_decoder at 0x7f611ab25ab0>[0m
+[36m[2026-12-04 18:08:57,352][3605846] RunningMeanStd input shape: (1,)[0m
+[37m[1m[2026-12-04 18:08:57,361][3605846] True[0m
+[37m[1m[2026-12-04 18:08:57,361][3605846] using depth sensor True[0m
+[36m[2026-12-04 18:08:57,361][3605846] Num input channels for depth encoder: 1[0m
+[36m[2026-12-04 18:08:57,361][3605846] original obs space: Box(0, 255, (4, 72, 96), uint8)[0m
+[37m[1m[2026-12-04 18:08:57,465][3605846] DMLab policy head output size: 3843[0m
+[37m[1m[2026-12-04 18:08:57,468][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:57,468][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:57,468][3605846] using bypass, dim 13[0m
+[36m[2026-12-04 18:08:57,469][3605846] get out size called: {self.core_output_size}[0m
+.[36m[2026-12-04 18:08:58,460][3605846] register_encoder_factory: <function make_hipposlam_encoder at 0x7f611ad16cb0>[0m
+[36m[2026-12-04 18:08:58,460][3605846] register_model_core_factory: <function make_hipposlam_core at 0x7f6128e59240>[0m
+[36m[2026-12-04 18:08:58,460][3605846] register_decoder_factory: <function make_hipposlam_decoder at 0x7f611ab25ab0>[0m
+[36m[2026-12-04 18:08:58,492][3605846] RunningMeanStd input shape: (1,)[0m
+[37m[1m[2026-12-04 18:08:58,504][3605846] True[0m
+[37m[1m[2026-12-04 18:08:58,504][3605846] using depth sensor True[0m
+[36m[2026-12-04 18:08:58,504][3605846] Num input channels for depth encoder: 1[0m
+[36m[2026-12-04 18:08:58,504][3605846] original obs space: Box(0, 255, (4, 72, 96), uint8)[0m
+[37m[1m[2026-12-04 18:08:58,606][3605846] DMLab policy head output size: 3843[0m
+[37m[1m[2026-12-04 18:08:58,608][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:58,608][3605846] denpth_sensor True[0m
+[37m[1m[2026-12-04 18:08:58,608][3605846] using bypass, dim 13[0m
+[36m[2026-12-04 18:08:58,610][3605846] get out size called: {self.core_output_size}[0m
+..[36m[2026-12-04 18:08:59,937][3605846] get out size called: {self.core_output_size}[0m
+......................[37m[1m[2026-12-04 18:09:01,136][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+.[37m[1m[2026-12-04 18:09:01,168][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+.[37m[1m[2026-12-04 18:09:01,198][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+.[37m[1m[2026-12-04 18:09:01,218][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:09:01,335][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_one_and_twenty_five_milli0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000025000128.npz[0m
+[37m[1m[2026-12-04 18:09:01,359][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_one_and_twenty_five_milli0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000025000000_actual_000025000128.npz[0m
+[37m[1m[2026-12-04 18:09:01,694][3605846] Online spatial telemetry policy 0 resumes at 25000000 frames; snapshot window=4, scalar window=4, next scalar=26000000, next snapshot=50000000[0m
+[37m[1m[2026-12-04 18:09:01,754][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_one_and_twenty_five_milli0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000050000000_actual_000050000000.npz[0m
+[37m[1m[2026-12-04 18:09:01,814][3605846] Online spatial telemetry policy 1 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:09:01,856][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_one_and_twenty_five_milli0/analysis/online_spatial/train_dir/run/policy_01/snapshot_target_000005000000_actual_000025000000.npz[0m
+[37m[1m[2026-12-04 18:09:01,880][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_one_and_twenty_five_milli0/analysis/online_spatial/train_dir/run/policy_01/snapshot_target_000025000000_actual_000025000000.npz[0m
+.[37m[1m[2026-12-04 18:09:02,326][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=2, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:09:02,428][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_snapshot_uses_full_window0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000005000000.npz[0m
+.[37m[1m[2026-12-04 18:09:02,688][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:09:02,771][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_graph_buffers_diagnostics0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000005000000.npz[0m
+.[37m[1m[2026-12-04 18:09:02,952][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+[37m[1m[2026-12-04 18:09:03,015][3605846] Wrote online spatial snapshot /work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_passive_recruitment_buffe0/analysis/online_spatial/train_dir/run/policy_00/snapshot_target_000005000000_actual_000005000000.npz[0m
+.[37m[1m[2026-12-04 18:09:03,270][3605846] Online spatial telemetry policy 0 resumes at 0 frames; snapshot window=4, scalar window=4, next scalar=1000000, next snapshot=5000000[0m
+...............................[37m[1m[2026-12-04 18:09:03,961][3605846] False[0m
+[36m[2026-12-04 18:09:03,961][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:03,961][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:03,962][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:03,962][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,023][3605846] False[0m
+[36m[2026-12-04 18:09:04,023][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,024][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,024][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,024][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,042][3605846] False[0m
+[36m[2026-12-04 18:09:04,042][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,042][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,043][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,043][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,059][3605846] False[0m
+[36m[2026-12-04 18:09:04,059][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,059][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,060][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,060][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,108][3605846] False[0m
+[36m[2026-12-04 18:09:04,108][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,108][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,109][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,109][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,126][3605846] False[0m
+[36m[2026-12-04 18:09:04,127][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,127][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,127][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,127][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,185][3605846] False[0m
+[36m[2026-12-04 18:09:04,185][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,185][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,186][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,186][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,204][3605846] False[0m
+[36m[2026-12-04 18:09:04,204][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,205][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,205][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,205][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,222][3605846] False[0m
+[36m[2026-12-04 18:09:04,223][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,223][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,223][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,223][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,237][3605846] False[0m
+[36m[2026-12-04 18:09:04,237][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,237][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,238][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,238][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,312][3605846] False[0m
+[36m[2026-12-04 18:09:04,312][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,312][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,313][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,313][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,338][3605846] False[0m
+[36m[2026-12-04 18:09:04,338][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,338][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,339][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,339][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,373][3605846] False[0m
+[36m[2026-12-04 18:09:04,373][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,374][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,374][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,374][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,414][3605846] False[0m
+[36m[2026-12-04 18:09:04,414][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,415][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,415][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,415][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,493][3605846] False[0m
+[36m[2026-12-04 18:09:04,493][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,494][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,494][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,494][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,530][3605846] False[0m
+[36m[2026-12-04 18:09:04,530][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,530][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,531][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,531][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,563][3605846] False[0m
+[36m[2026-12-04 18:09:04,563][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,564][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,564][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,564][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,585][3605846] False[0m
+[36m[2026-12-04 18:09:04,586][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,586][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,587][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,587][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,610][3605846] False[0m
+[36m[2026-12-04 18:09:04,611][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,611][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,611][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,611][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,635][3605846] False[0m
+[36m[2026-12-04 18:09:04,635][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,636][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,636][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,636][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,699][3605846] False[0m
+[36m[2026-12-04 18:09:04,699][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,700][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,700][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,700][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,758][3605846] False[0m
+[36m[2026-12-04 18:09:04,758][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,758][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,759][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,759][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,787][3605846] False[0m
+[36m[2026-12-04 18:09:04,787][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,787][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,788][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,788][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,801][3605846] False[0m
+[36m[2026-12-04 18:09:04,802][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,802][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,802][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,802][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,824][3605846] False[0m
+[36m[2026-12-04 18:09:04,824][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,824][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,825][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,825][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,864][3605846] False[0m
+[36m[2026-12-04 18:09:04,865][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,865][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,865][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,865][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:04,902][3605846] False[0m
+[36m[2026-12-04 18:09:04,902][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,902][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,902][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,903][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:04,946][3605846] False[0m
+[36m[2026-12-04 18:09:04,946][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:04,947][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:04,947][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:04,947][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:05,079][3605846] False[0m
+[36m[2026-12-04 18:09:05,079][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,079][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,080][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,080][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,160][3605846] False[0m
+[36m[2026-12-04 18:09:05,160][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,160][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,164][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,164][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,270][3605846] False[0m
+[36m[2026-12-04 18:09:05,270][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,270][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,273][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,273][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:05,349][3605846] False[0m
+[36m[2026-12-04 18:09:05,349][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,349][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,350][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,350][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,387][3605846] False[0m
+[36m[2026-12-04 18:09:05,387][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,388][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,390][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,390][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,413][3605846] False[0m
+[36m[2026-12-04 18:09:05,413][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,413][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,420][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,420][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:05,566][3605846] False[0m
+[36m[2026-12-04 18:09:05,566][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,566][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,567][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,567][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,745][3605846] False[0m
+[36m[2026-12-04 18:09:05,745][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,745][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,749][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,749][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,774][3605846] False[0m
+[36m[2026-12-04 18:09:05,774][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,774][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,777][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,777][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:05,901][3605846] False[0m
+[36m[2026-12-04 18:09:05,901][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,901][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,902][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,902][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,952][3605846] False[0m
+[36m[2026-12-04 18:09:05,952][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,952][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:05,956][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:05,956][3605846] using bypass, dim 8[0m
+[37m[1m[2026-12-04 18:09:05,996][3605846] False[0m
+[36m[2026-12-04 18:09:05,996][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:05,997][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:06,021][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:06,021][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:06,141][3605846] False[0m
+[36m[2026-12-04 18:09:06,141][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:06,142][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:06,142][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:06,142][3605846] using bypass, dim 8[0m
+{
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu0/checkpoint.pth",
+  "feature_centered_rms": 1.3347795009613037,
+  "feature_count": 5,
+  "feature_dimension": 8,
+  "feature_mean_norm": 1.4439332485198975,
+  "intercept": -0.2,
+  "learning_rate": 0.0002,
+  "modes": {
+    "input_centered_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 6.556510925292969e-07,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+      "gradient_common_direction_norm": 0.08395880460739136,
+      "gradient_cosine_with_legacy": 0.5451624989509583,
+      "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+      "gradient_norm": 0.5622634887695312,
+      "gradient_row_pair_cosine_mean": 0.018584227189421654,
+      "loss": -0.1811460554599762,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "legacy_batch": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.38033509254455566,
+      "gradient_common_direction_norm": 0.023839592933654785,
+      "gradient_cosine_with_legacy": 1.0000001192092896,
+      "gradient_mean_row_to_feature_mean_cosine": 0.011556604877114296,
+      "gradient_norm": 0.09824255108833313,
+      "gradient_row_pair_cosine_mean": 0.07754494994878769,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_current": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 0.8999999761581421,
+      "forward_max_abs_difference_from_legacy": 1.382560133934021,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.07437800616025925,
+      "gradient_cosine_with_legacy": 0.5159251689910889,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.332421213388443,
+      "gradient_row_pair_cosine_mean": 0.0722217932343483,
+      "loss": -0.12000703066587448,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_poststep_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.26709920167922974,
+      "gradient_cosine_with_legacy": 0.3638196289539337,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.8696495294570923,
+      "gradient_row_pair_cosine_mean": 0.07222172617912292,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    }
+  },
+  "reference_credit_event_count": 11,
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu0"
+}
+F[37m[1m[2026-12-04 18:09:08,098][3605846] False[0m
+[36m[2026-12-04 18:09:08,099][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:08,099][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:08,099][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:08,100][3605846] using bypass, dim 8[0m
+{
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu1/checkpoint.pth",
+  "feature_centered_rms": 1.3347795009613037,
+  "feature_count": 5,
+  "feature_dimension": 8,
+  "feature_mean_norm": 1.4439332485198975,
+  "intercept": -0.2,
+  "learning_rate": 0.0002,
+  "modes": {
+    "input_centered_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 6.556510925292969e-07,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+      "gradient_common_direction_norm": 0.08395880460739136,
+      "gradient_cosine_with_legacy": 0.5451624989509583,
+      "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+      "gradient_norm": 0.5622634887695312,
+      "gradient_row_pair_cosine_mean": 0.018584227189421654,
+      "loss": -0.1811460554599762,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "legacy_batch": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.38033509254455566,
+      "gradient_common_direction_norm": 0.023839592933654785,
+      "gradient_cosine_with_legacy": 1.0000001192092896,
+      "gradient_mean_row_to_feature_mean_cosine": 0.011556604877114296,
+      "gradient_norm": 0.09824255108833313,
+      "gradient_row_pair_cosine_mean": 0.07754494994878769,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_current": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 0.8999999761581421,
+      "forward_max_abs_difference_from_legacy": 1.382560133934021,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.07437800616025925,
+      "gradient_cosine_with_legacy": 0.5159251689910889,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.332421213388443,
+      "gradient_row_pair_cosine_mean": 0.0722217932343483,
+      "loss": -0.12000703066587448,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_poststep_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.26709920167922974,
+      "gradient_cosine_with_legacy": 0.3638196289539337,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.8696495294570923,
+      "gradient_row_pair_cosine_mean": 0.07222172617912292,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    }
+  },
+  "reference_credit_event_count": 11,
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu1"
+}
+F[37m[1m[2026-12-04 18:09:08,170][3605846] False[0m
+[36m[2026-12-04 18:09:08,170][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:08,171][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:08,171][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:08,171][3605846] using bypass, dim 8[0m
+{
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu2/checkpoint.pth",
+  "feature_centered_rms": 1.3347795009613037,
+  "feature_count": 5,
+  "feature_dimension": 8,
+  "feature_mean_norm": 1.4439332485198975,
+  "intercept": -0.2,
+  "learning_rate": 0.0002,
+  "modes": {
+    "input_centered_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 6.556510925292969e-07,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+      "gradient_common_direction_norm": 0.08395880460739136,
+      "gradient_cosine_with_legacy": 0.5451624989509583,
+      "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+      "gradient_norm": 0.5622634887695312,
+      "gradient_row_pair_cosine_mean": 0.018584227189421654,
+      "loss": -0.1811460554599762,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "legacy_batch": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.38033509254455566,
+      "gradient_common_direction_norm": 0.023839592933654785,
+      "gradient_cosine_with_legacy": 1.0000001192092896,
+      "gradient_mean_row_to_feature_mean_cosine": 0.011556604877114296,
+      "gradient_norm": 0.09824255108833313,
+      "gradient_row_pair_cosine_mean": 0.07754494994878769,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_current": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 0.8999999761581421,
+      "forward_max_abs_difference_from_legacy": 1.382560133934021,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.07437800616025925,
+      "gradient_cosine_with_legacy": 0.5159251689910889,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.332421213388443,
+      "gradient_row_pair_cosine_mean": 0.0722217932343483,
+      "loss": -0.12000703066587448,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_poststep_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.26709920167922974,
+      "gradient_cosine_with_legacy": 0.3638196289539337,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.8696495294570923,
+      "gradient_row_pair_cosine_mean": 0.07222172617912292,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    }
+  },
+  "reference_credit_event_count": 11,
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu2"
+}
+F[37m[1m[2026-12-04 18:09:08,264][3605846] False[0m
+[36m[2026-12-04 18:09:08,264][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:08,264][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:08,265][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:08,265][3605846] using bypass, dim 8[0m
+{
+  "checkpoint": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu3/checkpoint.pth",
+  "feature_centered_rms": 1.3347795009613037,
+  "feature_count": 5,
+  "feature_dimension": 8,
+  "feature_mean_norm": 1.4439332485198975,
+  "intercept": -0.2,
+  "learning_rate": 0.0002,
+  "modes": {
+    "input_centered_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 6.556510925292969e-07,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8425458073616028,
+      "gradient_common_direction_norm": 0.08395880460739136,
+      "gradient_cosine_with_legacy": 0.5451624989509583,
+      "gradient_mean_row_to_feature_mean_cosine": -0.38987812399864197,
+      "gradient_norm": 0.5622634887695312,
+      "gradient_row_pair_cosine_mean": 0.018584227189421654,
+      "loss": -0.1811460554599762,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "legacy_batch": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.38033509254455566,
+      "gradient_common_direction_norm": 0.023839592933654785,
+      "gradient_cosine_with_legacy": 1.0000001192092896,
+      "gradient_mean_row_to_feature_mean_cosine": 0.011556604877114296,
+      "gradient_norm": 0.09824255108833313,
+      "gradient_row_pair_cosine_mean": 0.07754494994878769,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_current": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 0.8999999761581421,
+      "forward_max_abs_difference_from_legacy": 1.382560133934021,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.07437800616025925,
+      "gradient_cosine_with_legacy": 0.5159251689910889,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.332421213388443,
+      "gradient_row_pair_cosine_mean": 0.0722217932343483,
+      "loss": -0.12000703066587448,
+      "one_step_active_mask_change_fraction": 0.0
+    },
+    "running_poststep_atomic": {
+      "active_fraction": 0.550000011920929,
+      "active_mask_agreement_with_legacy": 1.0,
+      "forward_max_abs_difference_from_legacy": 0.0,
+      "gradient_abs_row_to_feature_mean_cosine": 0.8928941488265991,
+      "gradient_common_direction_norm": 0.26709920167922974,
+      "gradient_cosine_with_legacy": 0.3638196289539337,
+      "gradient_mean_row_to_feature_mean_cosine": -0.5366939306259155,
+      "gradient_norm": 0.8696495294570923,
+      "gradient_row_pair_cosine_mean": 0.07222172617912292,
+      "loss": -0.181146040558815,
+      "one_step_active_mask_change_fraction": 0.0
+    }
+  },
+  "reference_credit_event_count": 11,
+  "run_dir": "/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu3"
+}
+F[37m[1m[2026-12-04 18:09:08,354][3605846] False[0m
+[36m[2026-12-04 18:09:08,355][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:08,355][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:08,356][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:08,356][3605846] using bypass, dim 8[0m
+.[37m[1m[2026-12-04 18:09:08,453][3605846] False[0m
+[36m[2026-12-04 18:09:08,453][3605846] original obs space: Box(0, 255, (3, 2, 2), uint8)[0m
+[37m[1m[2026-12-04 18:09:08,453][3605846] DMLab policy head output size: 8[0m
+[37m[1m[2026-12-04 18:09:08,454][3605846] denpth_sensor False[0m
+[37m[1m[2026-12-04 18:09:08,454][3605846] using bypass, dim 8[0m
+...........[33m[2026-12-04 18:09:08,508][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:09:08,508][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+[33m[2026-12-04 18:09:08,510][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.........................................[33m[2026-12-04 18:09:08,661][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.....[33m[2026-12-04 18:09:08,711][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+.[33m[2026-12-04 18:09:08,745][3605846] USING SIMPLESEQUENCEWITHBYPASSCORE[0m
+...........s.s.s.s.s.s.s.s.s..ss..................
+=================================== FAILURES ===================================
+_ test_normalization_audit_captures_live_backend_once_and_preserves_results[none-False] _
+
+tmp_path = PosixPath('/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f610d429d80>
+flag = 'False', context = 'none'
+
+    @pytest.mark.parametrize("flag", ("False", "True"))
+    @pytest.mark.parametrize("context", ("none", "gate"))
+    def test_normalization_audit_captures_live_backend_once_and_preserves_results(tmp_path, monkeypatch, flag, context):
+        torch.manual_seed(13)
+        encoder = make_encoder(flag, dg_context_feedback=context, DG_BN_intercept=-0.2).eval()
+        # A second same-type detector must not double the captured sample count.
+        import copy
+    
+        encoder.goal_reference_projection = copy.deepcopy(encoder.DG_projection).requires_grad_(False).eval()
+        projection = encoder.DG_projection
+        before = {key: value.clone() for key, value in encoder.state_dict().items()}
+        obs = observations(6)
+        expected_features = encoder.projection_input(obs).detach()[:5]
+        expected = normalization_audit.audit(expected_features, projection, 2e-4)
+        checkpoint = tmp_path / "checkpoint.pth"
+    
+        def fake_loader(*args, **kwargs):
+            return encoder.cfg, None, None, SimpleNamespace(encoder=encoder), checkpoint, torch.device("cpu")
+    
+        def fake_rollout(*args, **kwargs):
+            assert kwargs == {"max_num_frames": 9, "deterministic": False, "checkpoint_rank": 2}
+            loaded = normalization_audit.place_fields.load_policy_env(*args, **kwargs)
+            with torch.no_grad():
+                for start in (0, 3):
+                    encoder({key: value[start : start + 3] for key, value in obs.items()})
+            return loaded[0], loaded[4]
+    
+        monkeypatch.setattr(normalization_audit.place_fields, "load_policy_env", fake_loader)
+        monkeypatch.setattr(normalization_audit.place_fields, "rollout_dg", fake_rollout)
+        output = tmp_path / "audit.json"
+        monkeypatch.setattr(
+            sys,
+            "argv",
+            [
+                "audit",
+                "--run-dir",
+                str(tmp_path),
+                "--output",
+                str(output),
+                "--max-num-frames",
+                "9",
+                "--max-features",
+                "5",
+                "--checkpoint-rank",
+                "2",
+            ],
+        )
+        normalization_audit.main()
+        result = json.loads(output.read_text())
+>       assert result == {**expected, "run_dir": str(tmp_path), "checkpoint": str(checkpoint)}
+E       AssertionError: assert {'checkpoint'...sion': 8, ...} == {'checkpoint'...sion': 8, ...}
+E         Omitting 9 identical items, use -vv to show
+E         Differing items:
+E         {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}} != {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}}
+E         Use -v to get more diff
+
+sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py:220: AssertionError
+_ test_normalization_audit_captures_live_backend_once_and_preserves_results[none-True] _
+
+tmp_path = PosixPath('/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f610e00af50>
+flag = 'True', context = 'none'
+
+    @pytest.mark.parametrize("flag", ("False", "True"))
+    @pytest.mark.parametrize("context", ("none", "gate"))
+    def test_normalization_audit_captures_live_backend_once_and_preserves_results(tmp_path, monkeypatch, flag, context):
+        torch.manual_seed(13)
+        encoder = make_encoder(flag, dg_context_feedback=context, DG_BN_intercept=-0.2).eval()
+        # A second same-type detector must not double the captured sample count.
+        import copy
+    
+        encoder.goal_reference_projection = copy.deepcopy(encoder.DG_projection).requires_grad_(False).eval()
+        projection = encoder.DG_projection
+        before = {key: value.clone() for key, value in encoder.state_dict().items()}
+        obs = observations(6)
+        expected_features = encoder.projection_input(obs).detach()[:5]
+        expected = normalization_audit.audit(expected_features, projection, 2e-4)
+        checkpoint = tmp_path / "checkpoint.pth"
+    
+        def fake_loader(*args, **kwargs):
+            return encoder.cfg, None, None, SimpleNamespace(encoder=encoder), checkpoint, torch.device("cpu")
+    
+        def fake_rollout(*args, **kwargs):
+            assert kwargs == {"max_num_frames": 9, "deterministic": False, "checkpoint_rank": 2}
+            loaded = normalization_audit.place_fields.load_policy_env(*args, **kwargs)
+            with torch.no_grad():
+                for start in (0, 3):
+                    encoder({key: value[start : start + 3] for key, value in obs.items()})
+            return loaded[0], loaded[4]
+    
+        monkeypatch.setattr(normalization_audit.place_fields, "load_policy_env", fake_loader)
+        monkeypatch.setattr(normalization_audit.place_fields, "rollout_dg", fake_rollout)
+        output = tmp_path / "audit.json"
+        monkeypatch.setattr(
+            sys,
+            "argv",
+            [
+                "audit",
+                "--run-dir",
+                str(tmp_path),
+                "--output",
+                str(output),
+                "--max-num-frames",
+                "9",
+                "--max-features",
+                "5",
+                "--checkpoint-rank",
+                "2",
+            ],
+        )
+        normalization_audit.main()
+        result = json.loads(output.read_text())
+>       assert result == {**expected, "run_dir": str(tmp_path), "checkpoint": str(checkpoint)}
+E       AssertionError: assert {'checkpoint'...sion': 8, ...} == {'checkpoint'...sion': 8, ...}
+E         Omitting 9 identical items, use -vv to show
+E         Differing items:
+E         {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}} != {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}}
+E         Use -v to get more diff
+
+sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py:220: AssertionError
+_ test_normalization_audit_captures_live_backend_once_and_preserves_results[gate-False] _
+
+tmp_path = PosixPath('/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f610e00a7a0>
+flag = 'False', context = 'gate'
+
+    @pytest.mark.parametrize("flag", ("False", "True"))
+    @pytest.mark.parametrize("context", ("none", "gate"))
+    def test_normalization_audit_captures_live_backend_once_and_preserves_results(tmp_path, monkeypatch, flag, context):
+        torch.manual_seed(13)
+        encoder = make_encoder(flag, dg_context_feedback=context, DG_BN_intercept=-0.2).eval()
+        # A second same-type detector must not double the captured sample count.
+        import copy
+    
+        encoder.goal_reference_projection = copy.deepcopy(encoder.DG_projection).requires_grad_(False).eval()
+        projection = encoder.DG_projection
+        before = {key: value.clone() for key, value in encoder.state_dict().items()}
+        obs = observations(6)
+        expected_features = encoder.projection_input(obs).detach()[:5]
+        expected = normalization_audit.audit(expected_features, projection, 2e-4)
+        checkpoint = tmp_path / "checkpoint.pth"
+    
+        def fake_loader(*args, **kwargs):
+            return encoder.cfg, None, None, SimpleNamespace(encoder=encoder), checkpoint, torch.device("cpu")
+    
+        def fake_rollout(*args, **kwargs):
+            assert kwargs == {"max_num_frames": 9, "deterministic": False, "checkpoint_rank": 2}
+            loaded = normalization_audit.place_fields.load_policy_env(*args, **kwargs)
+            with torch.no_grad():
+                for start in (0, 3):
+                    encoder({key: value[start : start + 3] for key, value in obs.items()})
+            return loaded[0], loaded[4]
+    
+        monkeypatch.setattr(normalization_audit.place_fields, "load_policy_env", fake_loader)
+        monkeypatch.setattr(normalization_audit.place_fields, "rollout_dg", fake_rollout)
+        output = tmp_path / "audit.json"
+        monkeypatch.setattr(
+            sys,
+            "argv",
+            [
+                "audit",
+                "--run-dir",
+                str(tmp_path),
+                "--output",
+                str(output),
+                "--max-num-frames",
+                "9",
+                "--max-features",
+                "5",
+                "--checkpoint-rank",
+                "2",
+            ],
+        )
+        normalization_audit.main()
+        result = json.loads(output.read_text())
+>       assert result == {**expected, "run_dir": str(tmp_path), "checkpoint": str(checkpoint)}
+E       AssertionError: assert {'checkpoint'...sion': 8, ...} == {'checkpoint'...sion': 8, ...}
+E         Omitting 9 identical items, use -vv to show
+E         Differing items:
+E         {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}} != {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}}
+E         Use -v to get more diff
+
+sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py:220: AssertionError
+_ test_normalization_audit_captures_live_backend_once_and_preserves_results[gate-True] _
+
+tmp_path = PosixPath('/work/classic/fr_xl1014-corridor-geometry/tmp/9010908/pytest-of-fr_xl1014/pytest-0/test_normalization_audit_captu3')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f610d42b8b0>
+flag = 'True', context = 'gate'
+
+    @pytest.mark.parametrize("flag", ("False", "True"))
+    @pytest.mark.parametrize("context", ("none", "gate"))
+    def test_normalization_audit_captures_live_backend_once_and_preserves_results(tmp_path, monkeypatch, flag, context):
+        torch.manual_seed(13)
+        encoder = make_encoder(flag, dg_context_feedback=context, DG_BN_intercept=-0.2).eval()
+        # A second same-type detector must not double the captured sample count.
+        import copy
+    
+        encoder.goal_reference_projection = copy.deepcopy(encoder.DG_projection).requires_grad_(False).eval()
+        projection = encoder.DG_projection
+        before = {key: value.clone() for key, value in encoder.state_dict().items()}
+        obs = observations(6)
+        expected_features = encoder.projection_input(obs).detach()[:5]
+        expected = normalization_audit.audit(expected_features, projection, 2e-4)
+        checkpoint = tmp_path / "checkpoint.pth"
+    
+        def fake_loader(*args, **kwargs):
+            return encoder.cfg, None, None, SimpleNamespace(encoder=encoder), checkpoint, torch.device("cpu")
+    
+        def fake_rollout(*args, **kwargs):
+            assert kwargs == {"max_num_frames": 9, "deterministic": False, "checkpoint_rank": 2}
+            loaded = normalization_audit.place_fields.load_policy_env(*args, **kwargs)
+            with torch.no_grad():
+                for start in (0, 3):
+                    encoder({key: value[start : start + 3] for key, value in obs.items()})
+            return loaded[0], loaded[4]
+    
+        monkeypatch.setattr(normalization_audit.place_fields, "load_policy_env", fake_loader)
+        monkeypatch.setattr(normalization_audit.place_fields, "rollout_dg", fake_rollout)
+        output = tmp_path / "audit.json"
+        monkeypatch.setattr(
+            sys,
+            "argv",
+            [
+                "audit",
+                "--run-dir",
+                str(tmp_path),
+                "--output",
+                str(output),
+                "--max-num-frames",
+                "9",
+                "--max-features",
+                "5",
+                "--checkpoint-rank",
+                "2",
+            ],
+        )
+        normalization_audit.main()
+        result = json.loads(output.read_text())
+>       assert result == {**expected, "run_dir": str(tmp_path), "checkpoint": str(checkpoint)}
+E       AssertionError: assert {'checkpoint'...sion': 8, ...} == {'checkpoint'...sion': 8, ...}
+E         Omitting 9 identical items, use -vv to show
+E         Differing items:
+E         {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}} != {'modes': {'input_centered_atomic': {'active_fraction': 0.550000011920929, 'active_mask_agreement_with_legacy': 1.0, '...0, 'forward_max_abs_difference_from_legacy': 0.0, 'gradient_abs_row_to_feature_mean_cosine': 0.8928941488265991, ...}}}
+E         Use -v to get more diff
+
+sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py:220: AssertionError
+=============================== warnings summary ===============================
+../SF_hipposlam/runtime/controller_terminal_binding_v1/deepmind_lab/__init__.py:24
+  /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/runtime/controller_terminal_binding_v1/deepmind_lab/__init__.py:24: DeprecationWarning: the imp module is deprecated in favour of importlib and slated for removal in Python 3.12; see the module's documentation for alternative uses
+    import imp
+
+../SF_hipposlam/runtime/controller_terminal_binding_v1/deepmind_lab/__init__.py:26
+  /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/runtime/controller_terminal_binding_v1/deepmind_lab/__init__.py:26: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+    import pkg_resources
+
+sf_working_directories/IntrMotiv/tests/test_ca3_action_memory.py: 24 warnings
+sf_working_directories/IntrMotiv/tests/test_ca3_memory.py: 7 warnings
+sf_working_directories/IntrMotiv/tests/test_contextual_dg.py: 3 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_actor_memory.py: 4 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_batched_events.py: 2 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_decoder_only.py: 4 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_history.py: 4 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_padded_transport.py: 4 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_q.py: 2 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_stored_replay.py: 33 warnings
+sf_working_directories/IntrMotiv/tests/test_controller_transition.py: 11 warnings
+sf_working_directories/IntrMotiv/tests/test_cued_reward_transfer.py: 1 warning
+sf_working_directories/IntrMotiv/tests/test_fixed_reward_transfer.py: 10 warnings
+sf_working_directories/IntrMotiv/tests/test_goal_conditioned_dg.py: 8 warnings
+sf_working_directories/IntrMotiv/tests/test_graph_stabilized_recruitment.py: 2 warnings
+sf_working_directories/IntrMotiv/tests/test_hrl_controllable_graph.py: 3 warnings
+sf_working_directories/IntrMotiv/tests/test_source_credit_retirement.py: 3 warnings
+sf_working_directories/IntrMotiv/tests/test_topological_frontier.py: 3 warnings
+  /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/sf_working_directories/IntrMotiv/dmlab/custom_core.py:475: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+    log.warn("USING SIMPLESEQUENCEWITHBYPASSCORE")
+
+sf_working_directories/IntrMotiv/tests/test_empty_minibatch_recovery.py::test_partial_then_all_empty_epoch_does_not_advance_scheduler[False]
+  /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/sf_working_directories/IntrMotiv/dmlab/custom_learner.py:4063: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /home/conda/feedstock_root/build_artifacts/libtorch_1768330775932/work/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+    epoch_actor_losses.append(float(actor_loss))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py::test_normalization_audit_captures_live_backend_once_and_preserves_results[none-False]
+FAILED sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py::test_normalization_audit_captures_live_backend_once_and_preserves_results[none-True]
+FAILED sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py::test_normalization_audit_captures_live_backend_once_and_preserves_results[gate-False]
+FAILED sf_working_directories/IntrMotiv/tests/test_shared_dg_encoder.py::test_normalization_audit_captures_live_backend_once_and_preserves_results[gate-True]
+4 failed, 623 passed, 15 skipped, 131 warnings in 140.39s (0:02:20)

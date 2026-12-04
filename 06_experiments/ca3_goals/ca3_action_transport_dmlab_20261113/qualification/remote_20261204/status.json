@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "production_submitted": 0,
+  "otp_confirmed_by_user": true,
+  "remote_access_verified": true,
+  "runtime_release_commit": "1a32768c5104fd6f5be06cf55625275771307cf9",
+  "runtime_release_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113",
+  "native_qualification_attempts": [
+    {
+      "job_id": "9010908",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "tests_passed": 623,
+      "tests_failed": 4,
+      "tests_skipped": 15,
+      "native_rollout_started": false,
+      "reason": "exact normalization report comparison used different visual batch partitions"
+    },
+    {
+      "job_id": "9011145",
+      "state": "RUNNING",
+      "runtime_commit": "1a32768c5104fd6f5be06cf55625275771307cf9"
+    }
+  ],
+  "source_checkpoint_sha256": "f47335baed6ecc7deb322c2b371f44fdcfc3c6e3a4caf1501eeddd86cc5ea9f8",
+  "source_config_sha256": "920ce4e6093eeeaeca8684dd9bcb80b8a805cb4c15dff10e39b2917fc05c07f4",
+  "workspace_expiration": "2026-12-28",
+  "workspace_available_df": "1.2T",
+  "project_worktree": "/tmp/intrmotiv-ca3-action-80-20261204",
+  "runtime_worktree": "/tmp/intrmotiv-ca3-action-runtime",
+  "production_remaining_gates": [
+    "native learned-source gradients",
+    "8 shortened qualifications",
+    "frozen encoder and learned tensor audit",
+    "exact checkpoint reload",
+    "online-spatial artifacts",
+    "resources and duplicate audit",
+    "final immutable 80-row print-only audit"
+  ],
+  "study_fingerprints": {
+    "ca3_action_transport_80_20261113": "85564bb2dc67364cfcc53be7db74f699967e0687caae074d63c07e7a9d5cb64f",
+    "ca3_action_transport_qualification_20261113": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245"
+  }
+}

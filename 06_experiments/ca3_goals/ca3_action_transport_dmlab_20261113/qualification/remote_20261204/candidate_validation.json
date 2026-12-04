@@ -1,0 +1,32 @@
+{
+  "ca3_action_transport_80_20261113": {
+    "schema": "intrmotiv/study/v1",
+    "workflow_version": "1.16.0",
+    "study_workflow_version": "1.16.0",
+    "study_id": "ca3_action_transport_80_20261113",
+    "study_spec": "/tmp/intrmotiv-ca3-action-80-20261204/hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+    "study_sha256": "85564bb2dc67364cfcc53be7db74f699967e0687caae074d63c07e7a9d5cb64f",
+    "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+    "training_mode": "sample_factory",
+    "expected_runs": 80,
+    "adapter_experiments": 80,
+    "unique_names": 80,
+    "command_sha256": "ab5269dd1a75f9eeff01c436273fba31fea957e630a61b5fe08addad579238ad",
+    "status": "validated_and_expanded_not_submitted"
+  },
+  "ca3_action_transport_qualification_20261113": {
+    "schema": "intrmotiv/study/v1",
+    "workflow_version": "1.16.0",
+    "study_workflow_version": "1.16.0",
+    "study_id": "ca3_action_transport_qualification_20261113",
+    "study_spec": "/tmp/intrmotiv-ca3-action-80-20261204/hpc_runs/studies/ca3_action_transport_qualification_20261113.study.json",
+    "study_sha256": "e5c78f341b8bf72bbe20b207b3dd82477b34c7c798c30b7962ea68d30282e245",
+    "batch_name": "intrmotiv_ca3_action_transport_qualification_20261113",
+    "training_mode": "sample_factory",
+    "expected_runs": 8,
+    "adapter_experiments": 8,
+    "unique_names": 8,
+    "command_sha256": "49b603232ef71cfc793c15de2459fffccb05b0eb82388e799f5fa4cf7c8a1030",
+    "status": "validated_and_expanded_not_submitted"
+  }
+}
