@@ -1,0 +1,574 @@
+{
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.17.1",
+  "study_workflow_version": "1.17.1",
+  "study_id": "ca3_action_transport_80_20261113",
+  "study_spec": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+  "training_mode": "sample_factory",
+  "expected_runs": 80,
+  "paths_resolved": true,
+  "rows": [
+    {
+      "run": "00_ACT80_BASE_S8",
+      "model": "off",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S8_/00_ACT80_BASE_S8"
+    },
+    {
+      "run": "00_ACT80_BASE_S17",
+      "model": "off",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S17_/00_ACT80_BASE_S17"
+    },
+    {
+      "run": "00_ACT80_BASE_S23",
+      "model": "off",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S23_/00_ACT80_BASE_S23"
+    },
+    {
+      "run": "00_ACT80_BASE_S41",
+      "model": "off",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S41_/00_ACT80_BASE_S41"
+    },
+    {
+      "run": "00_ACT80_BASE_S42",
+      "model": "off",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S42_/00_ACT80_BASE_S42"
+    },
+    {
+      "run": "00_ACT80_BASE_S99",
+      "model": "off",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S99_/00_ACT80_BASE_S99"
+    },
+    {
+      "run": "00_ACT80_BASE_S123",
+      "model": "off",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S123_/00_ACT80_BASE_S123"
+    },
+    {
+      "run": "00_ACT80_BASE_S1234",
+      "model": "off",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S1234_/00_ACT80_BASE_S1234"
+    },
+    {
+      "run": "00_ACT80_BASE_S2026",
+      "model": "off",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S2026_/00_ACT80_BASE_S2026"
+    },
+    {
+      "run": "00_ACT80_BASE_S9999",
+      "model": "off",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_BASE_S9999_/00_ACT80_BASE_S9999"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S8",
+      "model": "scalar",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S8_/00_ACT80_SCALAR_S8"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S17",
+      "model": "scalar",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S17_/00_ACT80_SCALAR_S17"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S23",
+      "model": "scalar",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S23_/00_ACT80_SCALAR_S23"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S41",
+      "model": "scalar",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S41_/00_ACT80_SCALAR_S41"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S42",
+      "model": "scalar",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S42_/00_ACT80_SCALAR_S42"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S99",
+      "model": "scalar",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S99_/00_ACT80_SCALAR_S99"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S123",
+      "model": "scalar",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S123_/00_ACT80_SCALAR_S123"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S1234",
+      "model": "scalar",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S1234_/00_ACT80_SCALAR_S1234"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S2026",
+      "model": "scalar",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S2026_/00_ACT80_SCALAR_S2026"
+    },
+    {
+      "run": "00_ACT80_SCALAR_S9999",
+      "model": "scalar",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SCALAR_S9999_/00_ACT80_SCALAR_S9999"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S8",
+      "model": "parallel",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S8_/00_ACT80_PAR_LINEAR_S8"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S17",
+      "model": "parallel",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S17_/00_ACT80_PAR_LINEAR_S17"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S23",
+      "model": "parallel",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S23_/00_ACT80_PAR_LINEAR_S23"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S41",
+      "model": "parallel",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S41_/00_ACT80_PAR_LINEAR_S41"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S42",
+      "model": "parallel",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S42_/00_ACT80_PAR_LINEAR_S42"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S99",
+      "model": "parallel",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S99_/00_ACT80_PAR_LINEAR_S99"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S123",
+      "model": "parallel",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S123_/00_ACT80_PAR_LINEAR_S123"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S1234",
+      "model": "parallel",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S1234_/00_ACT80_PAR_LINEAR_S1234"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S2026",
+      "model": "parallel",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S2026_/00_ACT80_PAR_LINEAR_S2026"
+    },
+    {
+      "run": "00_ACT80_PAR_LINEAR_S9999",
+      "model": "parallel",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_LINEAR_S9999_/00_ACT80_PAR_LINEAR_S9999"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S8",
+      "model": "parallel",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S8_/00_ACT80_PAR_MLP_S8"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S17",
+      "model": "parallel",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S17_/00_ACT80_PAR_MLP_S17"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S23",
+      "model": "parallel",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S23_/00_ACT80_PAR_MLP_S23"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S41",
+      "model": "parallel",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S41_/00_ACT80_PAR_MLP_S41"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S42",
+      "model": "parallel",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S42_/00_ACT80_PAR_MLP_S42"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S99",
+      "model": "parallel",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S99_/00_ACT80_PAR_MLP_S99"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S123",
+      "model": "parallel",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S123_/00_ACT80_PAR_MLP_S123"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S1234",
+      "model": "parallel",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S1234_/00_ACT80_PAR_MLP_S1234"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S2026",
+      "model": "parallel",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S2026_/00_ACT80_PAR_MLP_S2026"
+    },
+    {
+      "run": "00_ACT80_PAR_MLP_S9999",
+      "model": "parallel",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_PAR_MLP_S9999_/00_ACT80_PAR_MLP_S9999"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S8",
+      "model": "per_action",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S8_/00_ACT80_TAG_R1_S8"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S17",
+      "model": "per_action",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S17_/00_ACT80_TAG_R1_S17"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S23",
+      "model": "per_action",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S23_/00_ACT80_TAG_R1_S23"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S41",
+      "model": "per_action",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S41_/00_ACT80_TAG_R1_S41"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S42",
+      "model": "per_action",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S42_/00_ACT80_TAG_R1_S42"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S99",
+      "model": "per_action",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S99_/00_ACT80_TAG_R1_S99"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S123",
+      "model": "per_action",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S123_/00_ACT80_TAG_R1_S123"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S1234_/00_ACT80_TAG_R1_S1234"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S2026_/00_ACT80_TAG_R1_S2026"
+    },
+    {
+      "run": "00_ACT80_TAG_R1_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R1_S9999_/00_ACT80_TAG_R1_S9999"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S8",
+      "model": "per_action",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S8_/00_ACT80_TAG_R2_S8"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S17",
+      "model": "per_action",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S17_/00_ACT80_TAG_R2_S17"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S23",
+      "model": "per_action",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S23_/00_ACT80_TAG_R2_S23"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S41",
+      "model": "per_action",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S41_/00_ACT80_TAG_R2_S41"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S42",
+      "model": "per_action",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S42_/00_ACT80_TAG_R2_S42"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S99",
+      "model": "per_action",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S99_/00_ACT80_TAG_R2_S99"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S123",
+      "model": "per_action",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S123_/00_ACT80_TAG_R2_S123"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S1234_/00_ACT80_TAG_R2_S1234"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S2026_/00_ACT80_TAG_R2_S2026"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_S9999_/00_ACT80_TAG_R2_S9999"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S8",
+      "model": "per_action",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S8_/00_ACT80_TAG_R2_MLP_S8"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S17",
+      "model": "per_action",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S17_/00_ACT80_TAG_R2_MLP_S17"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S23",
+      "model": "per_action",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S23_/00_ACT80_TAG_R2_MLP_S23"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S41",
+      "model": "per_action",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S41_/00_ACT80_TAG_R2_MLP_S41"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S42",
+      "model": "per_action",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S42_/00_ACT80_TAG_R2_MLP_S42"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S99",
+      "model": "per_action",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S99_/00_ACT80_TAG_R2_MLP_S99"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S123",
+      "model": "per_action",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S123_/00_ACT80_TAG_R2_MLP_S123"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S1234_/00_ACT80_TAG_R2_MLP_S1234"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S2026_/00_ACT80_TAG_R2_MLP_S2026"
+    },
+    {
+      "run": "00_ACT80_TAG_R2_MLP_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_TAG_R2_MLP_S9999_/00_ACT80_TAG_R2_MLP_S9999"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S8",
+      "model": "shared",
+      "seed": 8,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S8_/00_ACT80_SHARED_R1_S8"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S17",
+      "model": "shared",
+      "seed": 17,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S17_/00_ACT80_SHARED_R1_S17"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S23",
+      "model": "shared",
+      "seed": 23,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S23_/00_ACT80_SHARED_R1_S23"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S41",
+      "model": "shared",
+      "seed": 41,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S41_/00_ACT80_SHARED_R1_S41"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S42",
+      "model": "shared",
+      "seed": 42,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S42_/00_ACT80_SHARED_R1_S42"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S99",
+      "model": "shared",
+      "seed": 99,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S99_/00_ACT80_SHARED_R1_S99"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S123",
+      "model": "shared",
+      "seed": 123,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S123_/00_ACT80_SHARED_R1_S123"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S1234",
+      "model": "shared",
+      "seed": 1234,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S1234_/00_ACT80_SHARED_R1_S1234"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S2026",
+      "model": "shared",
+      "seed": 2026,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S2026_/00_ACT80_SHARED_R1_S2026"
+    },
+    {
+      "run": "00_ACT80_SHARED_R1_S9999",
+      "model": "shared",
+      "seed": 9999,
+      "frames": 75000000,
+      "destination": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/intrmotiv_ca3_action_transport_80_20261113/ACT80_SHARED_R1_S9999_/00_ACT80_SHARED_R1_S9999"
+    }
+  ]
+}

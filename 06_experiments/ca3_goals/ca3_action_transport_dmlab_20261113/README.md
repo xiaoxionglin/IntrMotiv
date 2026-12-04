@@ -1,7 +1,8 @@
 # Action-conditioned CA3: 80-run DMLab execution record
 
-**Status, 4 December 2026: all eight short training, tensor, reload and native evaluation gates passed;
-final immutable launch audit underway. 0 production Slurm receipts. No production efficacy result is established.**
+**Status, 4 December 2026: exactly 80 production jobs submitted once after all
+qualification and release audits passed. Monitoring and complete analysis are
+underway. No production efficacy result is established.**
 
 This is the execution/result owner for the
 [authorized handoff](../../../05_plans/ca3_action_transport_dmlab_handoff_20261113.md).
@@ -109,8 +110,8 @@ observed in an executed matched-start intervention.
 | Source checkpoint and native sensory activity | Hash/config verified; learned-source native gate 9011145 passed |
 | Compute-node short qualification and exact reload | First eight were audited/cancelled at zero frames; all eight Mesa-corrected jobs completed 0:0. All eight terminal audits/reloads, 16 spatial snapshots and the native sensory/control gate passed |
 | Resource/storage/queue audit | Native write/fsync and resolved cache/temp roots pass; source/history audited; corrected qualifications used 19.1–21.2 GiB, finishing 1.05M frames in 10m46s–17m20s |
-| Production launcher print-only audit | Final frozen release review underway |
-| Production submission | **0/80 receipts; none claimed submitted** |
+| Production launcher print-only audit | Passed: 80 exact commands, source/path/duplicate audits and 85 remote focused tests |
+| Production submission | **80/80 distinct receipts; submitted audit passed** |
 
 The restored project worktree is `/tmp/intrmotiv-ca3-action-80-20261204`, branch
 `codex/ca3-action-transport-80-20261113`, based on project commit `11c950a`.
@@ -266,7 +267,7 @@ remain separate gates. The superseded 1.15.3 print-only audit remains archived.
 
 All eight replacement training jobs completed with exit 0:0. Their elapsed
 range was 10m46s–17m20s and peak reported memory was 19.1–21.2 GiB.
-No production row has been submitted. The initial post-training audit
+The initial post-training audit
 (`9011814`) incorrectly required source worker-command compatibility for a
 DG-only transfer. Revised audit `9012049` then exposed the graph's intentional
 positive-infinity unavailable-state buffers. Both failed reports are retained.
@@ -304,6 +305,25 @@ The shared command panel uses independently calibrated DG targets, fixed
 prefix seeds/action words and a fixed horizon across arms; it does not select
 a different command set from each arm's learned graph. Physical region entry
 and DG detector hits have separate denominators and paired contrasts.
+
+## Immutable production release
+
+The single submission on 4 December uses runtime commit
+`998bdcee482f4f2d899a95a02f6ae7c0dc93869c` and workflow 1.17.1. All learning
+source is byte-identical to the completed eight-arm qualification release
+`cfeb91c4afe7ca0e0a3b0ddaa4193067f414c69e`; later changes concern evaluation,
+audits and the released specification. The submitted StudySpec must remain
+unchanged. Both source branches were pushed and their remote hashes verified.
+
+The [canonical submitted audit](production_release/submitted_audit.json) records 80 distinct job IDs between 9012389
+and 9012471, with gaps belonging to other submissions. Use its explicit list,
+never a numerical range. The release control directory is
+`/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/production_20261204`.
+The [release adapters](production_release/) preserve the print-only review,
+exclusive submission marker and receipt-based health checks while delegating
+the actual matrix and submission to the canonical StudySpec/Sample Factory
+backend. Interrupted or failed cells require a separate audit; these adapters
+must not be rerun as an automatic retry.
 
 ## Analysis completion ledger
 

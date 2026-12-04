@@ -1,0 +1,429 @@
+{
+  "run_name": "intrmotiv_ca3_action_transport_80_20261113",
+  "created_at": "2026-12-04T18:51:52.068377+00:00",
+  "launcher_args": {
+    "train_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir",
+    "run": "hpc_runs.ca3_action_transport_80_20261113",
+    "backend": "slurm",
+    "pause_between": 1,
+    "experiment_suffix": "",
+    "slurm_gpus_per_job": 0,
+    "slurm_cpus_per_gpu": 14,
+    "slurm_cpus_per_job": 32,
+    "slurm_memory": "64G",
+    "slurm_print_only": true,
+    "slurm_workdir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/production_20261204/launcher",
+    "slurm_log_dir": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/production_20261204/slurm",
+    "slurm_separate_stderr": true,
+    "slurm_partition": "cpu",
+    "slurm_sbatch_template": "hpc_runs/ca3_action_transport_nemo.sh",
+    "slurm_timeout": "48:00:00"
+  },
+  "template_sha256": "540af3ab6636d37109f8502da8438f37c70402e5b5365bb7087d13254de60e53",
+  "git": {
+    "commit": "998bdcee482f4f2d899a95a02f6ae7c0dc93869c",
+    "status": "?? runfiles/"
+  },
+  "jobs": [
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_BASE_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SCALAR_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_LINEAR_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_PAR_MLP_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R1_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_TAG_R2_MLP_S9999"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S8"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S17"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S23"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S41"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S42"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S99"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S123"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S1234"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S2026"
+    },
+    {
+      "job_id": "",
+      "status": "generated",
+      "experiment": "00_ACT80_SHARED_R1_S9999"
+    }
+  ]
+}

@@ -2267,7 +2267,8 @@ For each finding, record:
   10m46s–17m20s, 19.1–21.2 GiB peak RSS). All eight terminal tensor audits
   and exact reloads passed in 9012139; native sensory/executed-branch gate
   9012107 and cache/config gate 9012268 passed. Recovery is qualified; the
-  immutable 80-cell release audit is underway. See the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
+  immutable 80-cell release audit passed and exactly 80 distinct production
+  receipts were issued. Monitoring and complete analysis remain open. See the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
 
 - **Recurring evidence, 10 October 2026:** Corrected-core encoder-wave job
   8322468 raised `Learner update invariant violated: fewer than two valid

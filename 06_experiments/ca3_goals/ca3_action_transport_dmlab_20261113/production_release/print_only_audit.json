@@ -1,0 +1,21 @@
+{
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.17.1",
+  "study_workflow_version": "1.17.1",
+  "study_id": "ca3_action_transport_80_20261113",
+  "study_spec": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113/hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+  "training_mode": "sample_factory",
+  "expected_runs": 80,
+  "jobs_tsv": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/production_20261204/launcher/jobs.tsv",
+  "rows": 80,
+  "status_counts": {
+    "generated": 80
+  },
+  "job_ids": [],
+  "submitted_complete": false,
+  "commands_match_study": true,
+  "workspace_paths_valid": true,
+  "workspace_path_scope": "lexical command/log paths; remote symlinks and job environment require release preflight"
+}
