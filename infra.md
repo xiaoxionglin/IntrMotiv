@@ -1380,8 +1380,10 @@ use this log for the infrastructure needed to resolve them.
   It rejects existing files, unsafe labels and duplicate panel paths. Receipt
   filenames now include microseconds and use exclusive creation: sequential
   single-row calls previously could overwrite a same-second receipt. Focused
-  path/submission tests pass locally; remote qualification is pending. No
-  observed production receipt loss is attributed to the old behavior.
+  path/submission tests pass locally and remotely. Native gate `9012776`
+  completed the per-row panel, geometry sidecar and seven-horizon sensory
+  analysis in 28m05s; frozen weights and pose exclusion passed. No observed
+  production receipt loss is attributed to the old behavior.
 - **Acceptance:** A panel save under a declared active workspace succeeds and
   a path outside it fails; a print-only manifest can read an immutable
   checkpoint in an older allocation while every writable path remains in the

@@ -190,7 +190,7 @@
   ],
   "production_release_record": "../../production_release/submitted_audit.json",
   "production_source_frozen": true,
-  "analysis_runtime_branch_commit": "244cce3459b27e0876c82aa1df9fdfde939fc42a",
+  "analysis_runtime_branch_commit": "e250d1661a4dc44fe48c4665e57bcb865d36940c",
   "analysis_runtime_deployed_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
   "analysis_prefix_native_gate": "9012584",
   "analysis_prefix_native_gate_state": "COMPLETED",
@@ -200,12 +200,12 @@
     "reason": "Legacy qualification manifest lacks the required common-panel protocol; stopped before native collection"
   },
   "production_last_observed": {
-    "utc": "2026-12-04T20:30:09.108610+00:00",
+    "utc": "2026-12-04T20:55:29.936555+00:00",
     "running": 80,
     "pending": 0,
     "positive_saved_checkpoints": 80,
-    "minimum_checkpoint_frames": 5832704,
-    "maximum_checkpoint_frames": 13205504,
+    "minimum_checkpoint_frames": 8421376,
+    "maximum_checkpoint_frames": 16711680,
     "reported_errors": 0,
     "stalled_checkpoint_progress": 0
   },
@@ -224,7 +224,7 @@
   "terminal_analysis_remote_tests_passed": 95,
   "terminal_analysis_local_tests_passed": 95,
   "terminal_analysis_native_gate": "9012776",
-  "terminal_analysis_native_gate_state": "RUNNING",
+  "terminal_analysis_native_gate_state": "COMPLETED",
   "withdrawn_unstarted_analysis_job": {
     "job": "9012785",
     "elapsed": "00:00:00",
@@ -242,5 +242,21 @@
     "passed": true,
     "prespecified_cells": 8,
     "missing_required_tags": 0
+  },
+  "terminal_analysis_native_gate_passed": true,
+  "composition_diagnostic": {
+    "runtime_commit": "b2b96040c17203676b9232d09ca9505acb893ca7",
+    "export_job": "9013729",
+    "offline_fits_planned": 20,
+    "additional_production_runs": 0,
+    "focused_tests_local": 16,
+    "focused_tests_remote": 16,
+    "export_state": "COMPLETED",
+    "export_elapsed": "00:01:50",
+    "fit_job": "9013914",
+    "fit_state": "SUBMITTED",
+    "protocol_sha256": "320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f",
+    "eight_action_unseen_windows": 263,
+    "eight_action_test_windows": 347
   }
 }

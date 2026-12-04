@@ -1,0 +1,271 @@
+{
+  "analysis_schema": "intrmotiv/fixed-data-action-composition/v1",
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.18.0",
+  "study_workflow_version": "1.17.1",
+  "study_id": "ca3_action_transport_80_20261113",
+  "study_spec": "hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+  "training_mode": "sample_factory",
+  "expected_runs": 80,
+  "role": "offline predictor diagnostic; zero additional production DMLab runs",
+  "encoded_panel": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/encoded_panel.npz",
+  "encoded_panel_sha256": "f5c41f59559ac414179f4a7c8306ed956537b2fddbab6920ff60bab8787d0c4b",
+  "input_metadata": {
+    "bypass_size": 13,
+    "checkpoint_sha256": "9daf3a108e88413d82f67a123f024cbb0837065628b57c505cf892f4c3e08488",
+    "config": {
+      "Hippo_L": 64,
+      "Hippo_R": 8,
+      "Hippo_n_feature": 16,
+      "adam_beta1": 0.9,
+      "adam_beta2": 0.999,
+      "adam_eps": 1e-06,
+      "ca3_action_memory_bypass_coeff": 1.0,
+      "ca3_action_memory_tag_dim": 4,
+      "ca3_state_readout_active_coeff": 1.0,
+      "ca3_state_readout_zero_coeff": 0.1,
+      "dmlab_extended_action_set": false,
+      "dmlab_navigation_action_set": false,
+      "dmlab_reduced_action_set": true,
+      "learning_rate": 0.0002,
+      "recurrence": 64
+    },
+    "encoded_sensory_sha256": "9998c55cddb15236c5d7cd43359298be080813d96bb14e75b9410e97afe2c84e",
+    "panel_sha256": "c2deeb4d3b2f88127df616fd1b013f1e09ba741b18a9ff9a326c3d1c12a6646d",
+    "policy_and_graph_frozen": true,
+    "pose_perturbation_leaves_policy_features_exact": true,
+    "schema": "intrmotiv/encoded-sensory-panel/v1"
+  },
+  "train_episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "test_episodes": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "epochs": 100,
+  "recurrence": 64,
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "source_stride": 8,
+  "workers": 4,
+  "fits": [
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S8",
+      "reference_run": "ACT80_PAR_LINEAR_S8",
+      "seed": 8,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S17",
+      "reference_run": "ACT80_PAR_LINEAR_S17",
+      "seed": 17,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S23",
+      "reference_run": "ACT80_PAR_LINEAR_S23",
+      "seed": 23,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S41",
+      "reference_run": "ACT80_PAR_LINEAR_S41",
+      "seed": 41,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S42",
+      "reference_run": "ACT80_PAR_LINEAR_S42",
+      "seed": 42,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S99",
+      "reference_run": "ACT80_PAR_LINEAR_S99",
+      "seed": 99,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S123",
+      "reference_run": "ACT80_PAR_LINEAR_S123",
+      "seed": 123,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S1234",
+      "reference_run": "ACT80_PAR_LINEAR_S1234",
+      "seed": 1234,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S2026",
+      "reference_run": "ACT80_PAR_LINEAR_S2026",
+      "seed": 2026,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_PAR_LINEAR_S9999",
+      "reference_run": "ACT80_PAR_LINEAR_S9999",
+      "seed": 9999,
+      "memory": "PAR_LINEAR"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S8",
+      "reference_run": "ACT80_TAG_R2_S8",
+      "seed": 8,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S17",
+      "reference_run": "ACT80_TAG_R2_S17",
+      "seed": 17,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S23",
+      "reference_run": "ACT80_TAG_R2_S23",
+      "seed": 23,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S41",
+      "reference_run": "ACT80_TAG_R2_S41",
+      "seed": 41,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S42",
+      "reference_run": "ACT80_TAG_R2_S42",
+      "seed": 42,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S99",
+      "reference_run": "ACT80_TAG_R2_S99",
+      "seed": 99,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S123",
+      "reference_run": "ACT80_TAG_R2_S123",
+      "seed": 123,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S1234",
+      "reference_run": "ACT80_TAG_R2_S1234",
+      "seed": 1234,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S2026",
+      "reference_run": "ACT80_TAG_R2_S2026",
+      "seed": 2026,
+      "memory": "TAG_R2"
+    },
+    {
+      "fit_id": "fixed_data/ACT80_TAG_R2_S9999",
+      "reference_run": "ACT80_TAG_R2_S9999",
+      "seed": 9999,
+      "memory": "TAG_R2"
+    }
+  ],
+  "streams": [
+    {
+      "training_action_support": [
+        1079,
+        582,
+        621,
+        2619,
+        2291
+      ],
+      "training_dg_support": [
+        121,
+        142,
+        510,
+        278,
+        109,
+        157,
+        463,
+        70,
+        99,
+        210,
+        115,
+        158,
+        203,
+        380,
+        248,
+        83
+      ],
+      "composition_support": {
+        "1": {
+          "training_distinct_words": 5,
+          "test_windows": 350,
+          "genuinely_unseen_test_windows": 0,
+          "source_indices_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "2": {
+          "training_distinct_words": 25,
+          "test_windows": 350,
+          "genuinely_unseen_test_windows": 0,
+          "source_indices_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "4": {
+          "training_distinct_words": 594,
+          "test_windows": 349,
+          "genuinely_unseen_test_windows": 2,
+          "source_indices_sha256": "ecf75bf14709503761c320f968d2da3707bab4b68d1fe1cc18de724db95194d7"
+        },
+        "8": {
+          "training_distinct_words": 6236,
+          "test_windows": 347,
+          "genuinely_unseen_test_windows": 263,
+          "source_indices_sha256": "d43528c06fa6d2790939820d4cee7e526358bc1fca0533e50aa92df5de84d624"
+        },
+        "16": {
+          "training_distinct_words": 7071,
+          "test_windows": 343,
+          "genuinely_unseen_test_windows": 343,
+          "source_indices_sha256": "ececcc247431ee0626420ee4515225b8b80764178b891aae5328f1aa35d79757"
+        },
+        "32": {
+          "training_distinct_words": 6944,
+          "test_windows": 335,
+          "genuinely_unseen_test_windows": 335,
+          "source_indices_sha256": "390b9fb066fa10a0e8459fa02b267e47f76680c810010a0c2e6518944e3a9ebc"
+        },
+        "64": {
+          "training_distinct_words": 6688,
+          "test_windows": 319,
+          "genuinely_unseen_test_windows": 319,
+          "source_indices_sha256": "4fd350983ca836ce58b4d0825feff9edd2b3b51585b7b3e7a50d3ed1187c3fea"
+        }
+      }
+    }
+  ],
+  "code_sha256": "59a6e3e5f8eb29561e8e775a09c418472ddf7e257a84224d1117a724c7d32359",
+  "replay_loss_sha256": "4539718a9956ce9ccaff033850cc95113e1e68459c2f379d866a933bab2519e1",
+  "evaluation_sha256": "fc9f20e9e6818f2ff97d6e3b570db60b4021f86e5ecb66a53dad21c22a21c099",
+  "scope": "Fresh memory and predictor only; chronological full-episode training, TBPTT boundaries; no PPO or worker optimization. One fixed sensory dataset and DG. Seeds replicate fitting, not environments.",
+  "primary": "TAG_R2 minus PAR_LINEAR: active DG MSE on unseen eight-action compositions",
+  "exposure": "Training word sets include all within-episode windows, conservatively including TBPTT chunk boundaries omitted by the one-step loss."
+}

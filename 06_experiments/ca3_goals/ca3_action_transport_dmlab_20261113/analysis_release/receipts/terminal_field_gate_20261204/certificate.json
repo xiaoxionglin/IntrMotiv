@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "job_id": "9012776",
+  "accounting": "9012776|COMPLETED|0:0|00:28:05",
+  "scope": "End-to-end canonical per-row recording, archived-floor strata, terminal observation-prediction adapter; qualification not production efficacy",
+  "runtime_commit": "574d555dc29ec97bf87cd3061acedca3e9652946",
+  "panel_sha256": "981e602ae3ff3fe66cd6d2a210d79ba154baa865fa742149a466407882c309c2",
+  "encoded_sensory_sha256": "c2f5be12536e33a67afea592c1057662bdb86ea4365b8dc28ab2fe0a3d8c1c17",
+  "pose_excluded": true,
+  "frozen": true,
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "source_stride": 8,
+  "report_sha256": "697066ac4332147e80b143cc115fe03ef90eb2b8dde869a0a8d27697422944ef",
+  "submission_receipt": [
+    {
+      "row_index": "5",
+      "label_suffix": "ACTQM_TAG_R2__s99__f1048576",
+      "job_id": "9012776",
+      "command": "sbatch --job-name=ca3-field-prediction-gate-ACTQM_TAG_R2__s99__f1048576 --partition=cpu --cpus-per-task=4 --mem=16G --time=02:00:00 --output=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/slurm/ACTQM_TAG_R2__s99__f1048576-%j.out --export=ALL,INTRMOTIV_RUNTIME_SOURCE=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_terminal_analysis_20261204,INTRMOTIV_WORKSPACE_ROOT=/work/classic/fr_xl1014-corridor-geometry,PLACE_FIELD_MAX_FRAMES=10000,PLACE_FIELD_COVERAGE_EPISODES=0,PLACE_FIELD_RANDOM_COVERAGE=0,TMPDIR=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/tmp,DMLAB_CACHE_DIR=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/dmlab_cache,XDG_CACHE_HOME=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/cache,WANDB_DIR=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/wandb,WANDB_MODE=disabled,PLACE_FIELD_RECORD_PANEL=/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation/panels/ACTQM_TAG_R2__s99__f1048576.npz /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_terminal_analysis_20261204/hpc_runs/run_ca3_action_field_analysis.sh /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/telemetry_plan/intervention_manifest.tsv 5 /work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/terminal_analysis_gate_20261204/evaluation"
+    }
+  ]
+}

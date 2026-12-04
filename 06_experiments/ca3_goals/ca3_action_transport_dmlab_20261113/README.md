@@ -433,6 +433,33 @@ No training job or training budget changed. Early availability audit `9013074`
 confirmed every applicable declared analysis tag in the eight prespecified
 seed-99 cells; this checks instrumentation, not efficacy.
 
+The complete field-to-prediction gate `9012776` passed in 28m05s: canonical
+per-row recording, archived-floor masks, seven prediction horizons, unchanged
+model/graph state and pose exclusion. This qualifies the terminal analysis
+path and does not supply production efficacy evidence.
+
+The strict composition diagnostic uses **20 separately recorded offline fits**:
+PAR_LINEAR and TAG_R2 with the ten declared learning seeds. It adds zero
+production DMLab runs. The existing frozen evaluator exports the fixed common
+panel as DG/bypass features, executed actions and episode boundaries; position
+and heading are excluded. Export job `9013729` passed in 1m50s. Offline fit
+job `9013914` was submitted once, with protocol SHA-256
+`320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f`.
+The fit protocol uses complete episodes 0–7 for training and subsequent episode
+IDs for testing, 100 chronological passes, recurrence 64, and the same Adam
+settings and canonical sensory replay loss. Only fresh memory/predictor
+parameters are fitted; no worker, manager, encoder or policy update occurs.
+All five actions and all DG identities must have training support. Exact action
+word sets are audited before fitting, with no episode crossing and conservative
+inclusion of chunk-boundary words. Of 347 scored eight-action test windows,
+263 words are absent from all fitting episodes; one- and two-action words have
+complete fitting support. The primary offline endpoint is active DG
+error on unseen eight-action compositions; other horizons are diagnostics.
+This tests capacity on one fixed dataset, not production-policy improvement.
+Local and remote focused suites pass 16 tests, including unchanged fitted
+weights after held-out observations are perturbed. The analysis adapter keeps
+all 20 fit receipts and leaves complete contrasts undefined when a fit fails.
+
 ## Reproduction and continuation
 
 Use `/home/xiaoxiong/miniforge3/envs/SF_git/bin/python` locally. From the project
