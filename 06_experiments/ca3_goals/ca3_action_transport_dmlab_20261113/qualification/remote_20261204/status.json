@@ -190,8 +190,8 @@
   ],
   "production_release_record": "../../production_release/submitted_audit.json",
   "production_source_frozen": true,
-  "analysis_runtime_branch_commit": "e250d1661a4dc44fe48c4665e57bcb865d36940c",
-  "analysis_runtime_deployed_commit": "14b8915e645f4e09d41ebba97c103b3ef42e0990",
+  "analysis_runtime_branch_commit": "630a7afafc8a6504d6b7b6351163ba5e7ea869ad",
+  "analysis_runtime_deployed_commit": "630a7afafc8a6504d6b7b6351163ba5e7ea869ad",
   "analysis_prefix_native_gate": "9012584",
   "analysis_prefix_native_gate_state": "COMPLETED",
   "analysis_prefix_prior_gate": {
@@ -200,12 +200,11 @@
     "reason": "Legacy qualification manifest lacks the required common-panel protocol; stopped before native collection"
   },
   "production_last_observed": {
-    "utc": "2026-12-04T20:55:29.936555+00:00",
+    "utc": "2026-12-04T21:45:59.911764+00:00",
     "running": 80,
-    "pending": 0,
     "positive_saved_checkpoints": 80,
-    "minimum_checkpoint_frames": 8421376,
-    "maximum_checkpoint_frames": 16711680,
+    "minimum_checkpoint_frames": 13565952,
+    "maximum_checkpoint_frames": 23789568,
     "reported_errors": 0,
     "stalled_checkpoint_progress": 0
   },
@@ -254,9 +253,41 @@
     "export_state": "COMPLETED",
     "export_elapsed": "00:01:50",
     "fit_job": "9013914",
-    "fit_state": "SUBMITTED",
+    "fit_state": "COMPLETED",
     "protocol_sha256": "320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f",
     "eight_action_unseen_windows": 263,
-    "eight_action_test_windows": 347
+    "eight_action_test_windows": 347,
+    "fit_elapsed": "00:16:44",
+    "completed_fits": 20,
+    "aggregation_job": "9014494",
+    "aggregation_state": "COMPLETED",
+    "primary_rank2_minus_parallel": 13.668843976283403,
+    "primary_ci95": [
+      9.810977974237229,
+      17.598315546882926
+    ],
+    "replication": "10 paired optimizer seeds conditional on one fixed dataset and learned DG"
+  },
+  "analysis_common_prefix_state": "COMPLETED",
+  "analysis_common_prefix_starts": 128,
+  "analysis_common_prefix_nonempty_starts": 128,
+  "analysis_common_prefix_missing_sources": [],
+  "analysis_common_prefix_sha256": "0cadd1ae7b77a7d8215da8bcc9dee8bdefc270d08c43930b9074cf399f7ae5b3",
+  "composition_static_context_diagnostic": {
+    "job": "9014708",
+    "state": "COMPLETED",
+    "elapsed": "00:00:54",
+    "models": 20,
+    "additional_optimizer_steps": 0,
+    "new_native_rollouts": 0,
+    "original_primary_results_unchanged": true,
+    "protocol_sha256": "83f99322e70e2874005726b0154bbceb87f08aa1fdb6149613932d327554b36c",
+    "remote_tests_passed": 20
+  },
+  "field_figure_review": {
+    "job": "9014555",
+    "state": "COMPLETED",
+    "elapsed": "00:00:24",
+    "visual_review_passed": true
   }
 }

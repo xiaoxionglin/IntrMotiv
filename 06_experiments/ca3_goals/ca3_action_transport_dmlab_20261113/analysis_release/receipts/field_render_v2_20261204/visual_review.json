@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "job_id": "9014555",
+  "source_commit": "3fd3e298eeeb22f546538fd3c00a06c296d938c0",
+  "inspected": [
+    "post-threshold DG 0-3",
+    "pre-threshold DG 0-3",
+    "all segmented trajectories",
+    "stored directed graph"
+  ],
+  "checks": [
+    "readable at report width",
+    "no title/axis/colorbar clipping or overlap",
+    "actual archived wall coordinates",
+    "integer DG ticks",
+    "shared map scales",
+    "vector SVG/PDF originals retained remotely"
+  ],
+  "meaning": "Qualification examples, not production results; green circles are segment starts and orange crosses are ends; gray map bins are unvisited, dark rectangles are archived walls."
+}

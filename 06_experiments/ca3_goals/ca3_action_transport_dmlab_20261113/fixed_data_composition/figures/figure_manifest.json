@@ -1,0 +1,29 @@
+{
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "protocol_sha256": "320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f",
+  "source_sha256": {
+    "analysis/records.csv": "49ee9f7949318724eecc3e3e27b4ec806593995008d56aac04c95aca273727e3",
+    "analysis/paired_contrasts.csv": "cbd9d917dcfc6a03af99545fbcc5a2a6a07e9f9ff4bbc92e197c37382a20f8e1",
+    "analysis/contrast_summary.csv": "4e2281fd7d67f06953150159743c4d9785e78968c3b9893a15d5db8ce17d9bd1",
+    "analysis/analysis_manifest.json": "ac6469206dea9d0e08449c728987861be6e8c41d97935b521b93eaa8755e4221",
+    "render_figures.py": "3b65b33dc57ede11db0fb77204ad5dee4568ef11796455e1460419c81a98b8ea"
+  },
+  "font": "/home/xiaoxiong/miniforge3/envs/SF_git/lib/python3.10/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
+  "matplotlib": "3.10.8",
+  "seeds": [
+    8,
+    17,
+    23,
+    41,
+    42,
+    99,
+    123,
+    1234,
+    2026,
+    9999
+  ],
+  "replication_unit": "optimizer seeds conditional on one fixed sensory dataset and DG",
+  "curves": "All test windows; thin lines individual fits, thick lines arithmetic seed means; logarithmic axes.",
+  "contrast": "263 unseen eight-action windows; 10 paired seed differences; existing pointwise paired-bootstrap 95% CI, 10000 resamples.",
+  "transforms": "No smoothing, filtering by performance, winsorization, or new inference."
+}

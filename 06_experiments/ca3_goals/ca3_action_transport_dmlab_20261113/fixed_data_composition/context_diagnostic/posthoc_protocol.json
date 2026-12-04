@@ -1,0 +1,223 @@
+{
+  "schema": "intrmotiv/study/v1",
+  "workflow_version": "1.18.0",
+  "study_workflow_version": "1.17.1",
+  "study_id": "ca3_action_transport_80_20261113",
+  "study_spec": "hpc_runs/studies/ca3_action_transport_80_20261113.study.json",
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "batch_name": "intrmotiv_ca3_action_transport_80_20261113",
+  "training_mode": "sample_factory",
+  "expected_runs": 80,
+  "analysis_schema": "intrmotiv/posthoc-known-static-context/v1",
+  "original_fit_protocol_sha256": "320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f",
+  "sources": [
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S8",
+      "seed": 8,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S8/final.pth",
+      "weights_sha256": "5ffcae299f684f06262b86f8fb26b9b897b6fd2c8d34d97d177ad51ba1db23b5",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S8/result.json",
+      "result_sha256": "7c5e0492cdda14e58e6c81d880c56c3f352858be7e606bf531d36b9ddab4f177"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S17",
+      "seed": 17,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S17/final.pth",
+      "weights_sha256": "56214f3004fb007019081a7a9802275865333d60d405b359f27c359ac93e06ab",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S17/result.json",
+      "result_sha256": "8b5274ce67e36d32d7fbaacce63d4ad9b141e25e1be726992a12978d9786cd1a"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S23",
+      "seed": 23,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S23/final.pth",
+      "weights_sha256": "a4cc2461489dc83e2faa2a1c871d2fc84bc58e7af2542f58ba343908c25157d7",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S23/result.json",
+      "result_sha256": "e2e83a40a4ad144999b4d23703daa760f6aea13d7bdafd44a0daddc1f3ecf933"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S41",
+      "seed": 41,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S41/final.pth",
+      "weights_sha256": "56c7f84827a19430990ab429cd8138dde9027561056bd9ba88b2c058c9633f1e",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S41/result.json",
+      "result_sha256": "2f77fd641d64e1606e86b2a8e2001f320915e79e1bf33c18bd1c8bd660cde763"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S42",
+      "seed": 42,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S42/final.pth",
+      "weights_sha256": "aac4c853f2a0d5078c61f2858a3733746805f68ed1e099ffa0de0294b2e29acd",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S42/result.json",
+      "result_sha256": "f0fde44202f7cebc5762c868293dc41948fd92046a2c299fd5c979d456bb7842"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S99",
+      "seed": 99,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S99/final.pth",
+      "weights_sha256": "8a751103d6d4143a569ff142a7563969be0462e884a22bfcd18b40bf89f81f8f",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S99/result.json",
+      "result_sha256": "9117ee4a91e40adbc5cf333656ef4a46422bfb68028ffc80e909adc5ce605230"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S123",
+      "seed": 123,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S123/final.pth",
+      "weights_sha256": "1b669edb7c94211ec352e32cfe5d75ee96305caab750c29d41070472aecf6f67",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S123/result.json",
+      "result_sha256": "a5832120d681c55a3c2adba85db38f761cd4e81e6920dd794d958ebabae8d303"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S1234",
+      "seed": 1234,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S1234/final.pth",
+      "weights_sha256": "2a1fa8b87c24d39b4f881583ff938d02aa0c918513331e9dc8fc71fbaba9f084",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S1234/result.json",
+      "result_sha256": "64354c21620ae22f8ebd1cf268ce5826f78f9b08a2bb2d593b5ae01b9a0c4e00"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S2026",
+      "seed": 2026,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S2026/final.pth",
+      "weights_sha256": "03e7baa97b8323663fe4a9229f4f6eefd8c8de54bf9fb13ed45e286d2d2aa98b",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S2026/result.json",
+      "result_sha256": "01beb091934d6c4c855ce0b9a1fc606987d5839675dbef799acbdda86d7a9940"
+    },
+    {
+      "reference_run": "ACT80_PAR_LINEAR_S9999",
+      "seed": 9999,
+      "memory": "PAR_LINEAR",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S9999/final.pth",
+      "weights_sha256": "7093ae93c558c04d70a97e86d6e8431e03ba79ab7881367c0f6d4e3e5699bc61",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_PAR_LINEAR_S9999/result.json",
+      "result_sha256": "3d9153022642d8d117fbf9c7f6e3c8122a44e12f5d1d3223113881deef708ab0"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S8",
+      "seed": 8,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S8/final.pth",
+      "weights_sha256": "c6d0df78881962c5bcb36afad8306ffd2f4743be970345d59d66c68235aec69e",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S8/result.json",
+      "result_sha256": "62d2b327e0f8d5e87305d7e8a8ff11a48d7b4bf786ef710dc49aae449f858b87"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S17",
+      "seed": 17,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S17/final.pth",
+      "weights_sha256": "fdd823d73f0aa738d74247bea4c624a4e9c0bbd0ebf72db230ef788f54781b94",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S17/result.json",
+      "result_sha256": "db64111b3c867bebec73944836da3f79b308225133c5c15aa8a648b96039a627"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S23",
+      "seed": 23,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S23/final.pth",
+      "weights_sha256": "706f3c2082c34df50d247880118351529703bb4d2fb92881147d0d688688a474",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S23/result.json",
+      "result_sha256": "fc13e649c212c32f0418698895761d182f32ce1e1594e910dd19c9a45a39b33f"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S41",
+      "seed": 41,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S41/final.pth",
+      "weights_sha256": "1d21dc79fcbd6c9083b93b9229a9486161f7217fa96535e0c7dc7848bca6bdce",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S41/result.json",
+      "result_sha256": "035f9243177bb7c48b0307ad687f2c4fd8a393ba554ac6701723e6834642713b"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S42",
+      "seed": 42,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S42/final.pth",
+      "weights_sha256": "adaddc60f57b64afe2dc2423d8902cd21de08f905c99817360fb302ee8a56ca5",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S42/result.json",
+      "result_sha256": "d0e8bf8d8a3b74584aeb2511e99f736a0441ea8f71d1847e2b05915b45e980c2"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S99",
+      "seed": 99,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S99/final.pth",
+      "weights_sha256": "ef6af8fdd30bf90a79804d49cff03c3d5af32b0ce5cea3b170f20f98a4d691e8",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S99/result.json",
+      "result_sha256": "4839fa51dc3422a3289583bafcbad98e2d5a6248e35b1618743f237583403fa6"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S123",
+      "seed": 123,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S123/final.pth",
+      "weights_sha256": "f2c22f132cd2d72edb7d7716e688a01db337d391460ab9694630c57268cce05d",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S123/result.json",
+      "result_sha256": "a97c0fcd2512de8d26a9f167ba36cc4116032cc1a33cf9de34f573607ff099ae"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S1234",
+      "seed": 1234,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S1234/final.pth",
+      "weights_sha256": "fc699438da0e1d032c964f9de039d5e7384a76024b63301fd2086b1308b0def3",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S1234/result.json",
+      "result_sha256": "e2d4964ee57c41af612aa20a7f7f8603447b8919134764c0db52e88b6ad1bb7c"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S2026",
+      "seed": 2026,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S2026/final.pth",
+      "weights_sha256": "a5e7b7eb67a9ef36e2be37521ab78df6f6aa6b8c6663777dcaa86c4adb170304",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S2026/result.json",
+      "result_sha256": "c26dbd91f13d3316b3cf4a153328fb79a2f11d90b560247d52de97710bcf3b1f"
+    },
+    {
+      "reference_run": "ACT80_TAG_R2_S9999",
+      "seed": 9999,
+      "memory": "TAG_R2",
+      "weights": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S9999/final.pth",
+      "weights_sha256": "ed532ea26502c2d63aa91d1b35ffd28bb0ba3b747252d1362f15c762179f4c95",
+      "result": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/ACT80_TAG_R2_S9999/result.json",
+      "result_sha256": "dc423fc2d74c7c5687bbc23a916725bcbc14fc6be3f0ca7135466d209707496c"
+    }
+  ],
+  "known_bypass_indices": [
+    10,
+    11,
+    12
+  ],
+  "known_source_values": [
+    0.0,
+    0.0,
+    9.0
+  ],
+  "additional_optimizer_steps": 0,
+  "additional_production_training_runs": 0,
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "source_stride": 8,
+  "workers": 4,
+  "evaluator_sha256": "ab543bacc4c1758e008911505c14f7d61095a5634b35771a241cf375c02c22ad",
+  "adapter_sha256": "32ea3288d5c000f81ec132b63e5cc0fbb52a8201f7b29fd795b2b490ed9832a8",
+  "motivation": "Observed offline recursive error grows despite lower one-step active-DG error; test whether predicting static map identity contributes.",
+  "status": "post-hoc diagnostic; original preregistered curves and primary contrast retained unchanged",
+  "information": "Only source-observed map identity is held; changing depth and DG remain model predictions; no future observation or physical pose is supplied."
+}

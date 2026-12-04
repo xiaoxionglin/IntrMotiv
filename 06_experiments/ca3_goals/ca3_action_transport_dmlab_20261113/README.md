@@ -2,7 +2,11 @@
 
 **Status, 4 December 2026: exactly 80 production jobs submitted once after all
 qualification and release audits passed. Monitoring and complete analysis are
-underway. No production efficacy result is established.**
+underway. No production efficacy result is established.** The separate fixed-data
+composition test completed: rank-2 tags have higher unseen eight-action
+prediction error than the parallel register (paired difference 13.67, 95%
+interval 9.81–17.60). See the [complete offline report](fixed_data_composition/README.md);
+this is not a production policy or control result.
 
 This is the execution/result owner for the
 [authorized handoff](../../../05_plans/ca3_action_transport_dmlab_handoff_20261113.md).
@@ -372,14 +376,20 @@ forecasts and intentional no-predictor arms, and resamples paired learning
 seeds for uncertainty. The combined local workflow/evaluator suite passes
 100 tests plus eight subtests. Training remains pinned to workflow 1.17.1.
 
-Full common-prefix discovery job `9012756` uses 480 fixed reset seeds
+Full common-prefix discovery job `9012756` completed with exit 0:0 in 1h15m17s.
+It used 480 fixed reset seeds
 (31000–31479), at most 128 decisions each, and four bounded child processes.
 Its donor is the prespecified short BASE seed-99 checkpoint, sharing the same
 frozen DG. The analysis-only fixture protocol is hashed
 `6b32993b6a224d9f75718d27cc532e3caad04275349e9fd6de543aaf8ce1e716`;
 no command outcome participates in source selection. The complete production
 control protocol remains 16 possible sources, eight repeats, three target
-commands and a fixed 256-decision horizon. Missing source witnesses are retained.
+commands and a fixed 256-decision horizon. All 128 declared starts are present
+and nonempty (prefix lengths 1–122); all 30 discovery children passed. The sealed
+panel SHA is `0cadd1ae7b77a7d8215da8bcc9dee8bdefc270d08c43930b9074cf399f7ae5b3`.
+Its worst-case per-model budget is 184,108 decisions, below the declared 250,000
+cap. [Certificate and immutable panel](analysis_release/receipts/common_prefix_complete_20261204/)
+are retained; no source is silently dropped.
 
 For terminal sensory analysis, use horizons 1/2/4/8/16/32/64 and source stride
 eight on the fixed common panel and on each separate 10k-decision own-policy
@@ -443,7 +453,7 @@ PAR_LINEAR and TAG_R2 with the ten declared learning seeds. It adds zero
 production DMLab runs. The existing frozen evaluator exports the fixed common
 panel as DG/bypass features, executed actions and episode boundaries; position
 and heading are excluded. Export job `9013729` passed in 1m50s. Offline fit
-job `9013914` was submitted once, with protocol SHA-256
+job `9013914` completed all 20 fits with exit 0:0 in 16m44s, with protocol SHA-256
 `320903c4a70b42da09fe22024e26005015b78b9fbc7592ccba6cec730c25322f`.
 The fit protocol uses complete episodes 0–7 for training and subsequent episode
 IDs for testing, 100 chronological passes, recurrence 64, and the same Adam
@@ -459,6 +469,21 @@ This tests capacity on one fixed dataset, not production-policy improvement.
 Local and remote focused suites pass 16 tests, including unchanged fitted
 weights after held-out observations are perturbed. The analysis adapter keeps
 all 20 fit receipts and leaves complete contrasts undefined when a fit fails.
+Aggregation `9014494` completed with all ten paired seeds. The
+[offline report and editable figures](fixed_data_composition/README.md) separate
+the primary unseen-composition result from all-window recursive diagnostics.
+The later known-static-instruction check (`9014708`, 54s) re-evaluates the same
+20 frozen weights with zero optimizer steps. It preserves every original result
+and still favors the parallel register; holding fixed context does not remove
+the recursive instability.
+
+Field figure gate `9014555` passed in 24s using existing qualification data.
+The StudySpec-driven renderer rejects missing/duplicate selected conditions,
+uses archived wall coordinates, respects episode boundaries and exports editable
+SVG/PDF plus legible PNG. Four views were visually checked: thresholded and
+pre-threshold maps, trajectories and stored graph evidence. This replaces the
+legacy hardcoded-label plotter for this study without claiming that historical
+plotter has been rewritten.
 
 ## Reproduction and continuation
 

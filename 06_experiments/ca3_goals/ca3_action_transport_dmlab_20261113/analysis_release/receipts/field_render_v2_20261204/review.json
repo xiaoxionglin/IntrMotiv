@@ -1,0 +1,18 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/field_render_gate_v2_20261204/slurm-%j.out",
+    "--error",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/qualification_mesa_20261204/field_render_gate_v2_20261204/slurm-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_field_render_gate_v2.sbatch"
+  ],
+  "prior_job": "9014445",
+  "revision": "Visual review: distinguish archived walls from unvisited floor; integer DG ticks; 150-DPI graph PNG",
+  "scope": "Existing qualification artifacts only; no native rollout or fitting",
+  "files": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_field_render_gate_v2.sbatch": "7c9ba9b99401011dd27ea95eb7835d557b91cb9a1ddc7f4791ea984e755c7f66",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_field_render_gate_v2.py": "a349b0cc71658e994c118fb225322718d6a1c58c6eb028723b3dbcb2f206df37"
+  }
+}

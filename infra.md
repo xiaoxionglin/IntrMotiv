@@ -354,9 +354,17 @@ use this log for the infrastructure needed to resolve them.
   same arms.
 - **Impact:** A successful plotting command can produce an empty figure that
   appears to show no movement, obscuring valid rollout data.
-- **Improvement/status:** Pending. Derive panel labels and ordering from the
-  manifest or skip legacy aggregate panels whose selected row set is empty;
-  keep the canonical atlas as the current trajectory view.
+- **Improvement/status:** A StudySpec-driven adapter,
+  `hpc_runs/ca3_action_field_figures.py`, now reuses canonical artifact discovery
+  and graph rendering, rejects missing/duplicate/unknown selected conditions,
+  and preserves episode-segment boundaries. The legacy hardcoded-label plotter
+  remains unchanged; use this adapter for the action-CA3 study. On 4 December,
+  native-data figure gate `9014555` completed in 24s and four exported views
+  passed visual review. The first render revealed fractional DG ticks and
+  absent wall geometry; the corrected renderer uses integer labels, certified
+  world-cell walls and 150-dpi PNG plus editable SVG/PDF. Focused selection,
+  reset-boundary, world-coordinate and shared graph checks pass.
+  [Review evidence](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/analysis_release/receipts/field_render_v2_20261204/visual_review.json).
 - **Acceptance:** A four-arm source-clock manifest renders at least one
   nonempty trajectory per selected arm, and an empty selection fails or is
   labeled unavailable instead of saving blank axes.

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--dependency=afterok:9013914",
+    "--output",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/analysis-%j.out",
+    "--error",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/analysis-%j.err",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_composition_analysis.sbatch"
+  ],
+  "scope": "Read-only aggregation of 20 offline fits; zero production training cells",
+  "files": {
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/ca3_composition_analysis.sbatch": "d4b39018637b3f036eb512b80f5f0d1927098775c43398b27c7250ecb8d6d610",
+    "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/SF_hipposlam/train_dir/analysis/ca3_action_transport_20261113/composition_diagnostic_20261204/fits/protocol.json": "99f1b3979f4354ba0814a89cfef14eebcd70c84631dadb7df1994560efbd6983"
+  }
+}
