@@ -1,0 +1,1610 @@
+{
+  "timestamp": "2026-12-05T01:02:59.250515+00:00",
+  "study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
+  "states": {
+    "RUNNING": 80
+  },
+  "progressing": 80,
+  "rows": [
+    {
+      "job_id": "9012389",
+      "run": "00_ACT80_BASE_S8",
+      "model": "off",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:08:39",
+        "0:0",
+        "2026-12-04T19:54:20",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 51347456,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012390",
+      "run": "00_ACT80_BASE_S17",
+      "model": "off",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:08:27",
+        "0:0",
+        "2026-12-04T19:54:32",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 50659328,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012391",
+      "run": "00_ACT80_BASE_S23",
+      "model": "off",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:08:04",
+        "0:0",
+        "2026-12-04T19:54:55",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49610752,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012392",
+      "run": "00_ACT80_BASE_S41",
+      "model": "off",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:07:55",
+        "0:0",
+        "2026-12-04T19:55:04",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49872896,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012393",
+      "run": "00_ACT80_BASE_S42",
+      "model": "off",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:07:34",
+        "0:0",
+        "2026-12-04T19:55:25",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46039040,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012394",
+      "run": "00_ACT80_BASE_S99",
+      "model": "off",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:06:55",
+        "0:0",
+        "2026-12-04T19:56:04",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 50495488,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012395",
+      "run": "00_ACT80_BASE_S123",
+      "model": "off",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:06:15",
+        "0:0",
+        "2026-12-04T19:56:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 39976960,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012397",
+      "run": "00_ACT80_BASE_S1234",
+      "model": "off",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:06:15",
+        "0:0",
+        "2026-12-04T19:56:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 40140800,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012398",
+      "run": "00_ACT80_BASE_S2026",
+      "model": "off",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:05:56",
+        "0:0",
+        "2026-12-04T19:57:03",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 51380224,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012399",
+      "run": "00_ACT80_BASE_S9999",
+      "model": "off",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:05:10",
+        "0:0",
+        "2026-12-04T19:57:49",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 38699008,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012400",
+      "run": "00_ACT80_SCALAR_S8",
+      "model": "scalar",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:04:34",
+        "0:0",
+        "2026-12-04T19:58:25",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49610752,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012401",
+      "run": "00_ACT80_SCALAR_S17",
+      "model": "scalar",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:03:34",
+        "0:0",
+        "2026-12-04T19:59:25",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49315840,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012402",
+      "run": "00_ACT80_SCALAR_S23",
+      "model": "scalar",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:03:29",
+        "0:0",
+        "2026-12-04T19:59:30",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48693248,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012403",
+      "run": "00_ACT80_SCALAR_S41",
+      "model": "scalar",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:03:05",
+        "0:0",
+        "2026-12-04T19:59:54",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 50036736,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012404",
+      "run": "00_ACT80_SCALAR_S42",
+      "model": "scalar",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:03:00",
+        "0:0",
+        "2026-12-04T19:59:59",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 39157760,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012405",
+      "run": "00_ACT80_SCALAR_S99",
+      "model": "scalar",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:02:54",
+        "0:0",
+        "2026-12-04T20:00:05",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46825472,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012406",
+      "run": "00_ACT80_SCALAR_S123",
+      "model": "scalar",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:01:55",
+        "0:0",
+        "2026-12-04T20:01:04",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49872896,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012407",
+      "run": "00_ACT80_SCALAR_S1234",
+      "model": "scalar",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:01:19",
+        "0:0",
+        "2026-12-04T20:01:40",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 50724864,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012408",
+      "run": "00_ACT80_SCALAR_S2026",
+      "model": "scalar",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:01:00",
+        "0:0",
+        "2026-12-04T20:01:59",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 39616512,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012409",
+      "run": "00_ACT80_SCALAR_S9999",
+      "model": "scalar",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:00:42",
+        "0:0",
+        "2026-12-04T20:02:17",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45350912,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012410",
+      "run": "00_ACT80_PAR_LINEAR_S8",
+      "model": "parallel",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:00:40",
+        "0:0",
+        "2026-12-04T20:02:19",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49315840,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012411",
+      "run": "00_ACT80_PAR_LINEAR_S17",
+      "model": "parallel",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "06:00:38",
+        "0:0",
+        "2026-12-04T20:02:21",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 50266112,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012412",
+      "run": "00_ACT80_PAR_LINEAR_S23",
+      "model": "parallel",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:59:46",
+        "0:0",
+        "2026-12-04T20:03:13",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48463872,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012413",
+      "run": "00_ACT80_PAR_LINEAR_S41",
+      "model": "parallel",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:57:32",
+        "0:0",
+        "2026-12-04T20:05:27",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 38633472,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012414",
+      "run": "00_ACT80_PAR_LINEAR_S42",
+      "model": "parallel",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:56:26",
+        "0:0",
+        "2026-12-04T20:06:33",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49086464,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012415",
+      "run": "00_ACT80_PAR_LINEAR_S99",
+      "model": "parallel",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:56:15",
+        "0:0",
+        "2026-12-04T20:06:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48562176,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012416",
+      "run": "00_ACT80_PAR_LINEAR_S123",
+      "model": "parallel",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:55:51",
+        "0:0",
+        "2026-12-04T20:07:08",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48726016,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012417",
+      "run": "00_ACT80_PAR_LINEAR_S1234",
+      "model": "parallel",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:55:15",
+        "0:0",
+        "2026-12-04T20:07:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 39026688,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012418",
+      "run": "00_ACT80_PAR_LINEAR_S2026",
+      "model": "parallel",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:54:50",
+        "0:0",
+        "2026-12-04T20:08:09",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47808512,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012419",
+      "run": "00_ACT80_PAR_LINEAR_S9999",
+      "model": "parallel",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:53:34",
+        "0:0",
+        "2026-12-04T20:09:25",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48103424,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012420",
+      "run": "00_ACT80_PAR_MLP_S8",
+      "model": "parallel",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:53:11",
+        "0:0",
+        "2026-12-04T20:09:48",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 49217536,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012421",
+      "run": "00_ACT80_PAR_MLP_S17",
+      "model": "parallel",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:52:28",
+        "0:0",
+        "2026-12-04T20:10:31",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48070656,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012422",
+      "run": "00_ACT80_PAR_MLP_S23",
+      "model": "parallel",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:50:38",
+        "0:0",
+        "2026-12-04T20:12:21",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47906816,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012423",
+      "run": "00_ACT80_PAR_MLP_S41",
+      "model": "parallel",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:50:11",
+        "0:0",
+        "2026-12-04T20:12:48",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T00:57:56.119243+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48005120,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012424",
+      "run": "00_ACT80_PAR_MLP_S42",
+      "model": "parallel",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:49:07",
+        "0:0",
+        "2026-12-04T20:13:52",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46399488,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012425",
+      "run": "00_ACT80_PAR_MLP_S99",
+      "model": "parallel",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:48:36",
+        "0:0",
+        "2026-12-04T20:14:23",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 37289984,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012426",
+      "run": "00_ACT80_PAR_MLP_S123",
+      "model": "parallel",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:48:27",
+        "0:0",
+        "2026-12-04T20:14:32",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47185920,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012427",
+      "run": "00_ACT80_PAR_MLP_S1234",
+      "model": "parallel",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:48:22",
+        "0:0",
+        "2026-12-04T20:14:37",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 48300032,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012428",
+      "run": "00_ACT80_PAR_MLP_S2026",
+      "model": "parallel",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:47:30",
+        "0:0",
+        "2026-12-04T20:15:29",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46891008,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012429",
+      "run": "00_ACT80_PAR_MLP_S9999",
+      "model": "parallel",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:47:08",
+        "0:0",
+        "2026-12-04T20:15:51",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47742976,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012430",
+      "run": "00_ACT80_TAG_R1_S8",
+      "model": "per_action",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:45:59",
+        "0:0",
+        "2026-12-04T20:17:00",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46759936,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012431",
+      "run": "00_ACT80_TAG_R1_S17",
+      "model": "per_action",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:45:48",
+        "0:0",
+        "2026-12-04T20:17:11",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47546368,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012432",
+      "run": "00_ACT80_TAG_R1_S23",
+      "model": "per_action",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:45:22",
+        "0:0",
+        "2026-12-04T20:17:37",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47710208,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012433",
+      "run": "00_ACT80_TAG_R1_S41",
+      "model": "per_action",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:44:14",
+        "0:0",
+        "2026-12-04T20:18:45",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46432256,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012434",
+      "run": "00_ACT80_TAG_R1_S42",
+      "model": "per_action",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:44:10",
+        "0:0",
+        "2026-12-04T20:18:49",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47349760,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012435",
+      "run": "00_ACT80_TAG_R1_S99",
+      "model": "per_action",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:43:55",
+        "0:0",
+        "2026-12-04T20:19:04",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46989312,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012436",
+      "run": "00_ACT80_TAG_R1_S123",
+      "model": "per_action",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:43:02",
+        "0:0",
+        "2026-12-04T20:19:57",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36503552,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012437",
+      "run": "00_ACT80_TAG_R1_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:42:41",
+        "0:0",
+        "2026-12-04T20:20:18",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44957696,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012438",
+      "run": "00_ACT80_TAG_R1_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:42:15",
+        "0:0",
+        "2026-12-04T20:20:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46694400,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012439",
+      "run": "00_ACT80_TAG_R1_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:41:55",
+        "0:0",
+        "2026-12-04T20:21:04",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 42565632,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012440",
+      "run": "00_ACT80_TAG_R2_S8",
+      "model": "per_action",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:41:50",
+        "0:0",
+        "2026-12-04T20:21:09",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46137344,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012441",
+      "run": "00_ACT80_TAG_R2_S17",
+      "model": "per_action",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:41:02",
+        "0:0",
+        "2026-12-04T20:21:57",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 37453824,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012442",
+      "run": "00_ACT80_TAG_R2_S23",
+      "model": "per_action",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:40:26",
+        "0:0",
+        "2026-12-04T20:22:33",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46202880,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012443",
+      "run": "00_ACT80_TAG_R2_S41",
+      "model": "per_action",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:40:10",
+        "0:0",
+        "2026-12-04T20:22:49",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 47185920,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012444",
+      "run": "00_ACT80_TAG_R2_S42",
+      "model": "per_action",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:40:04",
+        "0:0",
+        "2026-12-04T20:22:55",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 40992768,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012445",
+      "run": "00_ACT80_TAG_R2_S99",
+      "model": "per_action",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:39:32",
+        "0:0",
+        "2026-12-04T20:23:27",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45973504,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012446",
+      "run": "00_ACT80_TAG_R2_S123",
+      "model": "per_action",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:39:30",
+        "0:0",
+        "2026-12-04T20:23:29",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46268416,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012447",
+      "run": "00_ACT80_TAG_R2_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:39:20",
+        "0:0",
+        "2026-12-04T20:23:39",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36306944,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012448",
+      "run": "00_ACT80_TAG_R2_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:38:53",
+        "0:0",
+        "2026-12-04T20:24:06",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36175872,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012449",
+      "run": "00_ACT80_TAG_R2_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:38:36",
+        "0:0",
+        "2026-12-04T20:24:23",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36601856,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012450",
+      "run": "00_ACT80_TAG_R2_MLP_S8",
+      "model": "per_action",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:37:46",
+        "0:0",
+        "2026-12-04T20:25:13",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36274176,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012451",
+      "run": "00_ACT80_TAG_R2_MLP_S17",
+      "model": "per_action",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:37:19",
+        "0:0",
+        "2026-12-04T20:25:40",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45907968,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012452",
+      "run": "00_ACT80_TAG_R2_MLP_S23",
+      "model": "per_action",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:36:53",
+        "0:0",
+        "2026-12-04T20:26:06",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44793856,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012453",
+      "run": "00_ACT80_TAG_R2_MLP_S41",
+      "model": "per_action",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:36:23",
+        "0:0",
+        "2026-12-04T20:26:36",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 36077568,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012454",
+      "run": "00_ACT80_TAG_R2_MLP_S42",
+      "model": "per_action",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:35:16",
+        "0:0",
+        "2026-12-04T20:27:43",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 46170112,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012455",
+      "run": "00_ACT80_TAG_R2_MLP_S99",
+      "model": "per_action",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:34:56",
+        "0:0",
+        "2026-12-04T20:28:03",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44826624,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012456",
+      "run": "00_ACT80_TAG_R2_MLP_S123",
+      "model": "per_action",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:34:51",
+        "0:0",
+        "2026-12-04T20:28:08",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45416448,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012457",
+      "run": "00_ACT80_TAG_R2_MLP_S1234",
+      "model": "per_action",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:34:47",
+        "0:0",
+        "2026-12-04T20:28:12",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 35028992,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012458",
+      "run": "00_ACT80_TAG_R2_MLP_S2026",
+      "model": "per_action",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:34:10",
+        "0:0",
+        "2026-12-04T20:28:49",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45187072,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012461",
+      "run": "00_ACT80_TAG_R2_MLP_S9999",
+      "model": "per_action",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:34:06",
+        "0:0",
+        "2026-12-04T20:28:53",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 41418752,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012462",
+      "run": "00_ACT80_SHARED_R1_S8",
+      "model": "shared",
+      "seed": 8,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:33:15",
+        "0:0",
+        "2026-12-04T20:29:44",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45645824,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012463",
+      "run": "00_ACT80_SHARED_R1_S17",
+      "model": "shared",
+      "seed": 17,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:32:56",
+        "0:0",
+        "2026-12-04T20:30:03",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45121536,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012464",
+      "run": "00_ACT80_SHARED_R1_S23",
+      "model": "shared",
+      "seed": 23,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:32:33",
+        "0:0",
+        "2026-12-04T20:30:26",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 41320448,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012465",
+      "run": "00_ACT80_SHARED_R1_S41",
+      "model": "shared",
+      "seed": 41,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:32:25",
+        "0:0",
+        "2026-12-04T20:30:34",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44793856,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012466",
+      "run": "00_ACT80_SHARED_R1_S42",
+      "model": "shared",
+      "seed": 42,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:44",
+        "0:0",
+        "2026-12-04T20:31:15",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 34275328,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012467",
+      "run": "00_ACT80_SHARED_R1_S99",
+      "model": "shared",
+      "seed": 99,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:42",
+        "0:0",
+        "2026-12-04T20:31:17",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44761088,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012468",
+      "run": "00_ACT80_SHARED_R1_S123",
+      "model": "shared",
+      "seed": 123,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:40",
+        "0:0",
+        "2026-12-04T20:31:19",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45023232,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012469",
+      "run": "00_ACT80_SHARED_R1_S1234",
+      "model": "shared",
+      "seed": 1234,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:30",
+        "0:0",
+        "2026-12-04T20:31:29",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 44204032,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012470",
+      "run": "00_ACT80_SHARED_R1_S2026",
+      "model": "shared",
+      "seed": 2026,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:26",
+        "0:0",
+        "2026-12-04T20:31:33",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 35553280,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    },
+    {
+      "job_id": "9012471",
+      "run": "00_ACT80_SHARED_R1_S9999",
+      "model": "shared",
+      "seed": 9999,
+      "state": "RUNNING",
+      "accounting": [
+        "RUNNING",
+        "05:31:06",
+        "0:0",
+        "2026-12-04T20:31:53",
+        "Unknown"
+      ],
+      "last_checkpoint_progress_at": "2026-12-05T01:02:59.250515+00:00",
+      "stalled_checkpoint_progress": false,
+      "checkpoint_frames": 45547520,
+      "planned_frames": 75000000,
+      "checkpoints": 8,
+      "errors": []
+    }
+  ]
+}

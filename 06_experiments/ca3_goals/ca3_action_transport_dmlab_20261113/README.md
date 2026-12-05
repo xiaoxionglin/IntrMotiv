@@ -1,8 +1,11 @@
 # Action-conditioned CA3: 80-run DMLab execution record
 
-**Status, 4 December 2026: exactly 80 production jobs submitted once after all
-qualification and release audits passed. Monitoring and complete analysis are
-underway. No production efficacy result is established.** The separate fixed-data
+**Status, 5 December 2026: exactly 80 production jobs were submitted once after
+all release audits passed. At 01:02:59 UTC all 80 were RUNNING, at 34.28–51.38M
+of 75M frames, without reported errors or stalls. A subsequent SSH authentication
+failure stopped the watcher without retry. Manual OTP reconfirmation is required
+to resume remote monitoring; production completion and full analysis remain
+unverified. No production efficacy result is established.** The separate fixed-data
 composition test completed: rank-2 tags have higher unseen eight-action
 prediction error than the parallel register (paired difference 13.67, 95%
 interval 9.81–17.60). See the [complete offline report](fixed_data_composition/README.md);
@@ -486,6 +489,15 @@ legacy hardcoded-label plotter for this study without claiming that historical
 plotter has been rewritten.
 
 ## Reproduction and continuation
+
+Remote access failed after the last [verified 80-row health snapshot](production_release/last_verified_health_20261205.json).
+The active watcher exited with code 1 and made no automatic retry. Do not retry
+SSH until the user explicitly confirms another manual `ssh nemo2` OTP login.
+After confirmation, make one bounded access check, audit the original receipts
+and dependent terminal audit, then continue the
+[prepared terminal-analysis sequence](analysis_release/README.md). Never rerun
+production submission. The terminal evaluation jobs have not yet been submitted.
+
 
 Use `/home/xiaoxiong/miniforge3/envs/SF_git/bin/python` locally. From the project
 worktree:

@@ -22,6 +22,11 @@ certified geometry at all field checkpoints; predictor loading occurs only for
 terminal rows. This corrects the earlier terminal-only sidecar assumption without
 adding rollouts or changing prediction/control semantics.
 
+**Access update, 5 December:** the watcher exited after `Permission denied` at
+2026-12-05T01:08:00.065902+00:00. No retry occurred. Manual OTP reconfirmation is pending.
+All 80 runs were healthy at the last successful snapshot, 01:02:59 UTC; their
+current state and the terminal audit cannot be verified until access returns.
+
 The local production watcher is `/tmp/ca3_watch_production.py`, with state in
 `/tmp/ca3_production_watch`. It checks the explicit 80 receipts every five minutes
 and never submits or resumes jobs. Do not start a duplicate watcher. On an SSH

@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "production_submitted": 80,
   "otp_confirmed_by_user": true,
-  "remote_access_verified": true,
+  "remote_access_verified": false,
   "runtime_release_commit": "998bdcee482f4f2d899a95a02f6ae7c0dc93869c",
   "runtime_release_root": "/work/classic/fr_xl1014-corridor-geometry/IntrMotiv/source_ca3_action_transport_20261113",
   "native_qualification_attempts": [
@@ -104,7 +104,7 @@
   "native_evaluation_passed": true,
   "native_matched_starts": 4,
   "production_release_bundle_sha256": "55ae187e72703a982343e7e1722cd75065baf6ff97311910b2ae2c00a8696303",
-  "production_status": "80 distinct Slurm receipts; submitted audit passed; monitoring and complete analysis underway",
+  "production_status": "80 distinct submissions; last verified all RUNNING with no reported errors or stalls; remote monitoring blocked by authentication failure; no retry or resubmission",
   "production_study_sha256": "337e1f96d640092920e6c15be41892fdb795edefc7f10f16e05d19f974230571",
   "production_job_ids": [
     "9012389",
@@ -200,11 +200,11 @@
     "reason": "Legacy qualification manifest lacks the required common-panel protocol; stopped before native collection"
   },
   "production_last_observed": {
-    "utc": "2026-12-04T21:45:59.911764+00:00",
+    "utc": "2026-12-05T01:02:59.250515+00:00",
     "running": 80,
     "positive_saved_checkpoints": 80,
-    "minimum_checkpoint_frames": 13565952,
-    "maximum_checkpoint_frames": 23789568,
+    "minimum_checkpoint_frames": 34275328,
+    "maximum_checkpoint_frames": 51380224,
     "reported_errors": 0,
     "stalled_checkpoint_progress": 0
   },
@@ -291,5 +291,13 @@
     "visual_review_passed": true
   },
   "final_analysis_remote_tests_passed": 28,
-  "terminal_evaluation_submission": "Prepared, not submitted; require 9012787 completion and print-only review"
+  "terminal_evaluation_submission": "Prepared, not submitted; await renewed OTP access, 9012787 completion and print-only review",
+  "otp_reconfirmation_required": true,
+  "remote_access_failure": {
+    "observed_utc": "2026-12-05T01:08:00.065902+00:00",
+    "error": "Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password,keyboard-interactive)",
+    "automatic_retries": 0,
+    "watcher_exit_code": 1,
+    "user_action": "Manual ssh nemo2 OTP login and explicit confirmation before any automated SSH retry"
+  }
 }

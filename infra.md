@@ -27,6 +27,14 @@ keep implementation guidance in the canonical workflow documents linked below.
 - **Acceptance:** One receiving chat is linked, the requested model/effort is
   verified, substantive execution is observed, no duplicate writer starts,
   and the user-facing status distinguishes local work from submitted jobs.
+- **5 December execution follow-up:** The receiving chat submitted exactly 80
+  production rows once and retained the canonical receipt audit. Its watcher
+  checked only those IDs and their saved training progress. All 80 were healthy
+  at 01:02:59 UTC; authentication was rejected at 01:08:00 UTC, so the watcher
+  exited without retry. A dated last-verified snapshot and the pending manual
+  OTP prerequisite are saved in the [execution record](06_experiments/ca3_goals/ca3_action_transport_dmlab_20261113/README.md).
+  A cached healthy snapshot must not be presented as a current scheduler check.
+  Resume monitoring the same receipts after confirmed login; do not resubmit.
 
 ## Find an issue by problem
 
